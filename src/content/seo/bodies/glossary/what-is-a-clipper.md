@@ -12,7 +12,7 @@ A clipper's job is to take one long video and get many short ones out of it. A t
 - **Add captions and a hook.** Most short-form viewers watch with the sound off, so captions matter. The first few seconds have to stop the scroll. See [the video hook and the first 3 seconds](/glossary/video-hook-first-3-seconds).
 - **Deliver or post.** A freelance clipper sends the finished files to the creator. A campaign clipper posts the clips on their own accounts.
 
-For the full workflow on one kind of source, see [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video).
+For the full workflow on one kind of source, see [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video). For platform specifics, see [TikTok clipping](/guides/tiktok-clipping) and [Instagram clipping](/guides/instagram-clipping).
 
 Most clippers use simple tools. CapCut is the most common starting point, and Premiere Pro or DaVinci Resolve are popular once the work gets more complex. Our guide to [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares them.
 

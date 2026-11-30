@@ -6,7 +6,7 @@ Use this page if you need recurring Reels, not a one-off template. You can post 
 
 ## What does a Reels clipper do?
 
-A Reels clipper cuts short vertical videos for Instagram. That usually means more than trimming a clip to 9:16. The editor chooses the strongest opening line, reframes the subject, adds burned-in captions, removes dead air, balances music or voice, and exports files that work inside Instagram's UI.
+A Reels clipper cuts short vertical videos for Instagram (see [how Instagram clipping works](/guides/instagram-clipping) for the clipper's side). That usually means more than trimming a clip to 9:16. The editor chooses the strongest opening line, reframes the subject, adds burned-in captions, removes dead air, balances music or voice, and exports files that work inside Instagram's UI.
 
 For creator-led brands, the best Reels editors also protect consistency. Your captions, colours, hook style, pacing, and recurring segments should feel like the same account week after week.
 

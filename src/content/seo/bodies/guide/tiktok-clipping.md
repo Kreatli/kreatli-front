@@ -57,6 +57,7 @@ Read [do you need permission to clip streams](/guides/do-you-need-permission-to-
 
 - **Clipping jobs:** creators post jobs on [Kreatli Marketplace](/clipping-jobs) with the pay type, deliverables and schedule. Apply with two or three TikTok-style samples in the creator's niche.
 - **CPM campaigns:** platforms such as Whop Content Rewards run TikTok campaigns. Compare them in [the best clipping platforms](/guides/best-clipping-platforms), and read each campaign's rules before you post.
+- **Instagram too:** the same 9:16 edits work as Reels. See [Instagram clipping](/guides/instagram-clipping) for the Instagram-specific rules.
 - **Reach out directly:** find creators who post long videos but few or no TikToks. Send one free sample clip made from their own content and a clear offer, such as "10 TikToks a week, delivered within 48 hours."
 
 New to clipping? Start with [how to become a clipper](/guides/how-to-become-a-clipper), and check [whether clipping is legit](/guides/is-clipping-legit) so you can spot scams.
