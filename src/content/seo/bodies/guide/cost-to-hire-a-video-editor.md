@@ -35,7 +35,7 @@ Short-form editing means turning long videos, streams or podcasts into vertical 
 
 Typical prices from our [clipper pay rates](/guides/clipper-pay-rates):
 
-- **$15 to $35** for a simple clip, like a podcast or talking-head moment with captions
+- **$15 to $35** for a simple clip, like a [podcast](/glossary/podcast-clipping-meaning) or talking-head moment with captions
 - **$30 to $50** for a mid-level clip with B-roll, zooms or branded captions
 - **$50 to $75 or more** for complex clips with gaming effects, memes or motion graphics
 - **About $800 to $3,500 or more a month** on a retainer

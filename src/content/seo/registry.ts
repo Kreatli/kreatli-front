@@ -618,6 +618,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['video-retention-rate-meaning', 'jump-cut-definition', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-11-30',
   },
   {
     id: 20,

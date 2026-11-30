@@ -16,7 +16,7 @@ This guide covers both models, a step-by-step way to make a TikTok clip that hol
 
 ### Fixed pay: clipping for a creator's TikTok
 
-A streamer, podcaster or YouTuber sends you their long videos. You return a batch of finished vertical clips, and they post them on their own TikTok. Example: a podcast pays $25 per clip for 12 clips a week, which is $300 a week or about $1,200 a month. This is how clipping works on [Kreatli Marketplace](/clipping-jobs).
+A streamer, podcaster or YouTuber sends you their long videos. You return a batch of finished vertical clips, and they post them on their own TikTok. Example: a podcast pays $25 per clip for 12 clips a week, which is $300 a week or about $1,200 a month. This is how clipping works on [Kreatli Marketplace](/clipping-jobs). If your source is a YouTube upload, the steps are in [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video). For podcasts, see [what podcast clipping is](/glossary/podcast-clipping-meaning).
 
 ### CPM campaigns: posting on your own TikTok
 

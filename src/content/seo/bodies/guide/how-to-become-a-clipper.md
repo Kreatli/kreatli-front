@@ -77,7 +77,7 @@ Generalists compete on price. Specialists compete on taste. Pick a lane you alre
 - **Education and business:** clarity, on-screen text, simple motion graphics
 - **IRL and Just Chatting:** personality, reaction timing, context cards
 
-Each platform also has its own rhythm. See the platform guides for [clipping Twitch streams](/guides/get-paid-to-clip-twitch-streams), [clipping Kick streams](/guides/get-paid-to-clip-kick-streams), and [clipping YouTube videos](/guides/get-paid-to-clip-youtube-videos).
+Each platform also has its own rhythm. See the platform guides for [clipping Twitch streams](/guides/get-paid-to-clip-twitch-streams), [clipping Kick streams](/guides/get-paid-to-clip-kick-streams), and [clipping YouTube videos](/guides/get-paid-to-clip-youtube-videos). For the hands-on steps of turning a YouTube video into Shorts, see [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video).
 
 ## Step 4: Build a portfolio of 5–10 clips
 
