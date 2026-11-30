@@ -158,3 +158,12 @@ pinned account fails, report it and skip the step rather than trying another acc
 - 2026-11-27: volumes are now exact lookups, **worldwide English** (owner decision), via `seo:keywords` and `seo:volumes`.
   Worldwide is often 3x US for clipping searches ("clip farming" 14,800 vs 5,400; "clipping jobs" 480 vs 110), so
   volumes in older tickets and lessons above are US-only and not comparable. Say "/mo worldwide" in new tickets.
+- 2026-11-30: brand searches "clipping.io" (9,900/mo worldwide) and "contentrewards" (4,400) are navigational: their
+  "alternatives"/"review" variants have no planner data, so they were dropped. "clipping websites" (2,400) and "best
+  clipping websites" (480) mean web clippers (Evernote, Notion); only "clipping websites that pay" (90) fits (SEO-50).
+  "facebook clipping" (390) is mixed (web clippers, download tools) and was skipped. "instagram clipping" (720) is
+  clipping-economy content on page 1, so it got a TikTok-style guide (SEO-48).
+- 2026-11-30: "clipping agency" is 6,600/mo worldwide (not press clipping as the US check suggested). Search Console spread
+  the agency/services cluster over seven pages at positions 11 to 43 with 0 clicks, although SEO-40 had already assigned an
+  owner. An owner in `targets` doesn't move rankings by itself: check that the owner's copy actually answers the cluster,
+  and file a rewrite if it doesn't (SEO-49). "clipping services" (1,000) and "clipping company" (260) had no owner.
