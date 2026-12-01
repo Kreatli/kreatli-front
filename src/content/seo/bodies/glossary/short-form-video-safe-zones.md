@@ -1,6 +1,6 @@
-# Safe Zones for TikTok, Reels and Shorts Explained
+# What Is a Video Safe Zone? A Guide for Short-Form Clips
 
-A **safe zone** is the part of a vertical video frame that stays visible after the app adds its own buttons, captions, usernames, and progress bars on top. When editors talk about the **safe zone on TikTok, Reels, and Shorts**, they mean the central area where text, faces, and logos will not be covered. Anything placed outside it may be hidden or hard to read in the feed.
+A **video safe zone** is the part of a vertical video frame that stays visible after the app adds its own buttons, captions, usernames, and progress bars on top. On short-form apps it is the central area where text, faces, and logos will not be covered. Anything placed outside it may be hidden or hard to read in the feed.
 
 ## Why it matters
 
@@ -39,7 +39,7 @@ Those points carry over to organic clips as a rule of thumb: longer descriptions
 ## How editors work with safe zones
 
 1. **Edit in 9:16.** Start with a correctly sized [vertical video](/glossary/vertical-video-9-16-aspect-ratio) frame, usually 1080×1920.
-2. **Use an overlay.** Many editors place a transparent safe zone guide over the timeline while editing, then hide it before export.
+2. **Use an overlay.** Many editors place a transparent safe zone guide over the timeline while editing, then hide it before export. To check an export, preview it free on kreatli.com. There is a [TikTok safe zone](https://kreatli.com/safe-zone-checker/tiktok-safe-zone-checker) checker, an [Instagram Reels safe zone](https://kreatli.com/safe-zone-checker/instagram-safe-zone-checker) checker and a [YouTube Shorts safe zone](https://kreatli.com/safe-zone-checker/youtube-safe-zone-checker) checker.
 3. **Keep captions central.** Put captions roughly in the middle of the frame, clear of the bottom and right edges.
 4. **Frame faces high but not too high.** Leave room above the head for the top bar, and keep faces above the bottom overlay.
 5. **Keep the hook readable.** Opening text should sit fully inside the safe area, since it carries the [first 3 seconds](/glossary/video-hook-first-3-seconds).
@@ -59,9 +59,9 @@ If you want an editor who already handles this, creators on **Kreatli Marketplac
 
 ## FAQ
 
-### What is the safe zone on TikTok?
+### What is a vertical video safe zone?
 
-It is the central area of a 9:16 video that the app's buttons, username, and caption do not cover. Keep key text and faces away from the bottom and right edges, and preview in the app because the space taken by the caption changes with its length.
+It is the central area of a 9:16 video that the app's buttons, username, and caption do not cover. Keep key text and faces away from the bottom and right edges, and preview in the app, because the space the caption takes changes with its length.
 
 ### Are safe zones the same on TikTok, Reels, and Shorts?
 

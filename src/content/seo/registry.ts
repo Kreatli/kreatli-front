@@ -2369,31 +2369,27 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'short-form-video-safe-zones',
-    title: 'Safe Zones for TikTok, Reels and Shorts Explained',
-    metaDescription: 'Safe zone guide for TikTok, Reels and Shorts: where app buttons and captions cover your video, and where to place text and faces instead.',
-    primaryKeyword: 'safe zone TikTok Reels Shorts',
+    title: 'What Is a Video Safe Zone? A Guide for Short-Form Clips',
+    seoTitle: 'Video Safe Zones for Short-Form Clips',
+    metaDescription: 'Video safe zone guide for short-form clips: the vertical video safe zone that app buttons don’t cover, and where to put captions, faces and hook text.',
+    primaryKeyword: 'video safe zone',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['vertical-video-9-16-aspect-ratio', 'burned-in-captions-meaning', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-01',
+    // KRE-104: "tiktok safe zone", "instagram reels safe zone", "youtube shorts safe zone" and "tiktok safe area"
+    // belong to the kreatli.com safe-zone checkers (another site, so they can't go in ownedElsewhere).
+    // Don't target them here; the body links to the checkers instead.
     targets: {
-      primary: { query: 'safe zone tiktok reels shorts', variants: ['safe zones tiktok reels shorts'], volume: null },
-      secondary: [
-        {
-          query: 'tiktok safe zone',
-          variants: ['tiktok safe zones', 'safe zones tiktok', 'tiktok safety zone'],
-          volume: 9900,
-        },
-        { query: 'instagram reels safe zone', variants: ['reels safe zone'], volume: 9900 },
-        { query: 'youtube shorts safe zone', variants: ['yt short safe zone'], volume: 1300 },
-        { query: 'tiktok safe area', variants: ['tiktok text safe area'], volume: 1000 },
-      ],
+      primary: { query: 'video safe zone', variants: ['video safe zones', 'safe zone video'], volume: 210 },
+      secondary: [{ query: 'vertical video safe zone', variants: ['vertical video safe zones'], volume: 90 }],
       questions: [
         {
-          id: 'tiktok',
-          label: 'What is the safe zone on TikTok?',
-          headingPhrases: ['what is the safe zone on tiktok'],
+          id: 'vertical',
+          label: 'What is a vertical video safe zone?',
+          headingPhrases: ['vertical video safe zone'],
         },
         {
           id: 'same',
