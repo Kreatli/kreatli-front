@@ -1,18 +1,57 @@
-# Clipping Agency vs Clipping Marketplace: Which Should Creators Use?
+# Clipping Agency: Pricing, How It Works, and Alternatives
 
-A **clipping agency** manages clipping for you: it sources clippers, runs the brief and review, and reports results, usually for a campaign budget or retainer. A clipping marketplace like **Kreatli Marketplace** lets you hire clippers directly and manage the relationship yourself, with no agency layer in between.
+A **clipping agency** is a company that runs clipping for creators and brands: it finds the clippers, manages the brief and review, and reports results. Most clipping agencies charge a monthly retainer or a campaign budget, often with a minimum spend, and the price includes their management on top of the clips. If you would rather hire clippers yourself and pay only for the clips, a [clipping marketplace](/glossary/what-is-a-clipping-marketplace) like **Kreatli Marketplace** is the direct route.
 
-Agencies are the better choice for some creators and brands. This page explains how each model works and when each one wins.
+Agencies are the better choice for some creators and brands. This page covers how a clipping agency works, how it prices, how to choose one, and when hiring directly wins.
 
 ## What a clipping agency does
 
 "Clipping agency" covers two different businesses, and it helps to know which one you are talking to.
 
-**1. Campaign agencies (distribution).** These run [clipping campaigns](/glossary/what-is-a-clipping-campaign) on your behalf. The agency writes the brief, recruits clippers from its network, reviews submissions, tracks views, and reports back. Clippers usually post on their own accounts, and pricing is typically tied to verified views. Published minimums tend to be in the thousands of dollars. For example, Lumina lists a **$5,000 minimum per campaign** as of 2026, priced as a custom CPM that covers strategy, clip production, distribution through its creator network, brand-safety review, and reporting.
+**1. Campaign agencies (distribution).** These run [clipping campaigns](/glossary/what-is-a-clipping-campaign) for you. The agency writes the brief, recruits clippers from its network, reviews submissions, tracks views, and reports back. Clippers usually post on their own accounts, and the price is tied to verified views. Minimum budgets are common.
 
 **2. Production agencies (editing for your channel).** These assign an editor or small team to turn your long videos into clips for your own channels. You pay a package or monthly retainer, and an account manager handles scheduling, revisions, and quality control.
 
 Both sell **managed outcomes**. You are paying for coordination, quality checks, and backup capacity, not only the edits.
+
+## Clipping agency pricing
+
+Clipping agency pricing follows a few common models. Few agencies publish full price lists, so treat these as the shapes to ask about, not fixed rates.
+
+| Pricing model | How it works | What to ask |
+| --- | --- | --- |
+| Monthly retainer | A set fee for an agreed number of clips per week or month | How many clips, how many revisions, notice period |
+| Campaign budget (CPM) | You fund a pool that pays clippers per 1,000 verified views | Minimum budget, how views are verified, what happens to unspent budget |
+| CPM budget plus management fee | The view pool plus a separate fee or percentage for running it | Is the fee a flat amount or a share of the budget? |
+| Per-clip package | A price per clip or per batch, with editing and posting handled | What counts as one clip, turnaround, rush fees |
+
+To see what the clips themselves cost, compare with direct rates. Freelance clippers typically charge **$15 to $35** per simple clip, **$30 to $50** for mid-level edits, and **$50 to $75 or more** for complex gaming or motion work. Monthly clipper retainers run about **$800 to $3,500 or more**, and CPM campaigns pay clippers about **$0.50 to $3 per 1,000 views** ([clipper pay rates](/guides/clipper-pay-rates)).
+
+An agency quote above those numbers is not a red flag on its own. The difference pays for sourcing, management, reporting, and backup. The question is whether you need those services.
+
+**Worked example.** Say you want 20 simple clips a month. Hired directly at $25 a clip, that is 20 × $25 = **$500 a month**. If an agency quotes $1,500 a month for the same 20 clips, you are paying about $1,000 for management and reporting. That can be worth it if you have no time to manage anyone. It is a poor deal if you would have reviewed every clip yourself anyway.
+
+For a view-based campaign, estimate the budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator). For sample monthly budgets when hiring directly, see [how much to pay clippers](/guides/how-much-to-pay-clippers).
+
+## How to choose a clipping agency (and what to check in reviews)
+
+There is no neutral ranking of the best clipping agency, and some "best agency" lists are published by agencies themselves. Use this checklist on any agency you are considering, and look for these points in reviews:
+
+- **Who the clippers are.** In-house editors, vetted freelancers, or an open network anyone can join? Ask to see recent clips made for creators in your niche.
+- **Who owns the accounts.** For campaigns, clips go on clippers' accounts. For production, clips should go on yours, and you should keep the logins and analytics.
+- **How views are verified.** For CPM work, ask how fake or bought views are caught and whether you can see the raw numbers. Our guide to [verifying clip views](/guides/how-to-verify-clip-views) lists the questions to ask.
+- **Reporting.** What you get each week or month, and whether it shows views per clip or only totals.
+- **Contract length and minimums.** Monthly rolling, three months, or longer? What is the minimum spend?
+- **Exit terms.** How much notice you must give, and whether you keep the source files and style guides when you leave.
+- **Permissions.** The agency should only clip content you own or have rights to. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) for the general rules.
+
+Reviews that mention specific results, response times, and how problems were handled are more useful than star ratings. Be wary of any agency that promises a set number of views or followers.
+
+## Clipping services and clipping companies
+
+"Clipping services" and "clipping company" usually mean the same thing as a clipping agency: a business that makes or distributes short clips from your long videos for a fee. The checklist above applies to all of them.
+
+One note: "clipping service" also means two unrelated things. **Press clipping services** track where a brand is mentioned in the news, and **photo clipping path services** cut products out of photo backgrounds. This page is about short-form video clipping only.
 
 ## What a clipping marketplace does
 
@@ -22,9 +61,9 @@ On **Kreatli Marketplace**, creators (streamers, YouTubers, podcasters, and bran
 - Review applications and profiles. Clipper profiles are reviewed by the Kreatli team, but you choose who to hire.
 - Work **directly** with your clipper on briefs, feedback, and turnaround.
 - Receive finished files and post them on **your own channels**.
-- Agree payment terms directly. Kreatli **does not process payments or hold escrow**; jobs list payment preferences such as PayPal, bank transfer, or crypto.
+- Agree payment terms directly. Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto.
 
-Posting a job is free. You do the hiring and managing; there is no account manager in the middle.
+Posting a job is free. You do the hiring and managing, and there is no account manager in the middle. The step-by-step version is in [how to hire a clipper](/guides/how-to-hire-a-clipper).
 
 ## Clipping agency vs marketplace at a glance
 
@@ -62,13 +101,7 @@ Hiring directly on a clipping marketplace usually wins when:
 - **You want fast feedback.** Notes go straight to the clipper, not through an account manager.
 - **Your budget is below agency minimums**, or you want to scale up and down week to week without a retainer.
 
-The trade-off is that you take on the coordination: writing the brief, reviewing clips, agreeing payment terms in writing, and replacing a clipper if it does not work out.
-
-## Comparing the costs
-
-Agency pricing bundles management into the price, so it is usually higher than paying a clipper directly for the same clips. Campaign agencies price against views, with campaign minimums; production agencies price by package or retainer. Ask any agency for its minimum, what is included, and how views or deliverables are verified. The guide to [verifying clip views](/guides/how-to-verify-clip-views) lists the questions worth asking.
-
-Direct hires price per clip or per period. Freelance clips typically run **$15 to $35** for simple talking-head or podcast edits and **$50 to $75 or more** for complex gaming or motion work. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for sample budgets, or estimate a view-based campaign with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+The trade-off is that you take on the coordination: writing the brief, reviewing clips, agreeing payment terms in writing, and replacing a clipper if it does not work out. If you are weighing other places to find clippers, see [the best clipping platforms](/guides/best-clipping-platforms).
 
 ## A middle path
 
@@ -78,13 +111,17 @@ To try the direct route, [post a clipping job](/jobs/create) and review applicat
 
 ## FAQ
 
-### What is a clipping agency?
-
-A clipping agency is a company that manages clipping for creators and brands. Some run view-based campaigns through a network of clippers who post on their own accounts; others assign editors to produce clips for your own channels on a package or retainer.
-
 ### How much does a clipping agency cost?
 
-It varies by agency and model. Campaign agencies usually price against verified views and set minimum budgets; Lumina, for example, lists a $5,000 minimum per campaign as of 2026. Production agencies charge packages or monthly retainers. Ask for minimums and what is included before signing.
+It depends on the model. Production agencies charge a monthly retainer or a per-clip package, and campaign agencies ask for a view-based budget, often with a minimum and sometimes a separate management fee. Either way the price includes management on top of the clips. For comparison, freelance clippers hired directly charge about $15 to $35 per simple clip or $800 to $3,500 or more a month on retainer.
+
+### What's the difference between a clipping agency and a clipping service?
+
+Usually there is none. "Clipping service" and "clipping company" are other names for the same managed service that makes or distributes clips for you. The exception is press clipping services, which track media mentions, and photo clipping path services, which edit product photos. Neither has anything to do with short-form video.
+
+### Are clipping agencies worth it?
+
+They are worth it when you need distribution at scale, have no time to manage clippers, or need a formal approval process with reporting. They are usually not worth it for a solo creator who wants a steady flow of clips on their own channels, because hiring a clipper directly costs less and keeps you in control.
 
 ### Is a clipping agency better than hiring a clipper directly?
 
