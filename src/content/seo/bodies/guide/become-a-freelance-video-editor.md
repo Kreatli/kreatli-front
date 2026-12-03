@@ -6,6 +6,17 @@ This guide covers the career and business side of freelance editing: which niche
 
 **Only interested in clipping?** If you want to turn streams, podcasts, and videos into Shorts, TikToks, and Reels, the step-by-step [guide to becoming a clipper](/guides/how-to-become-a-clipper) covers that path in detail, including CPM campaigns. This page is about the wider freelance editing career.
 
+## How to start freelance video editing, step by step
+
+1. **Pick one lane,** such as short-form clips, long-form YouTube or podcast episodes. The table below compares them.
+2. **Learn one editing tool** well enough to deliver a finished file. Free tools are enough to start.
+3. **Make three to five samples** in that lane, using footage you are allowed to use.
+4. **Set a simple price** per clip, video or episode, and write down what it includes.
+5. **Pitch a few clients every week** with one relevant sample and a clear offer.
+6. **Turn good first jobs into repeat work,** such as a weekly batch or a monthly retainer.
+
+Each step is covered in more detail below.
+
 ## What freelance video editors actually do
 
 "Video editor" covers several different businesses. The main lanes for freelancers:
@@ -56,6 +67,20 @@ A common path is to start with short-form to learn fast feedback loops and clien
 You do not need paid work to prove you can edit. Use footage you are allowed to use: your own recordings, Creative Commons material, or creators who openly invite editors. Build three to five samples in your chosen lane, and label spec work honestly.
 
 Pick one editing tool and learn it properly. The tool matters less than what you deliver. For a full walkthrough on building samples, read [how to build a portfolio before you have clients](/guides/video-editing-portfolio-no-clients).
+
+## Software you need
+
+You can start for free and upgrade once paid work justifies it.
+
+| Tool | Cost | Good for |
+| --- | --- | --- |
+| **DaVinci Resolve** | Free version, paid Studio version | Full editing, color and audio; the free version is enough for most client work |
+| **CapCut** | Free, with a paid tier | Fast short-form edits and captions, on desktop and phone |
+| **Shotcut** | Free and open source | Simple edits on older computers |
+| **Adobe Premiere Pro** | Subscription | The tool many agencies and long-form clients expect |
+| **Final Cut Pro** | One-time purchase, Mac only | Fast long-form editing on a Mac |
+
+Learn one tool deeply rather than five a little. Clients care about the finished file, not the software.
 
 ## Pricing models for freelance editors
 
@@ -118,7 +143,7 @@ Pick your lane, build three to five samples, and start pitching. If short-form i
 
 ### Do I need a degree to become a freelance video editor?
 
-No. Clients hire based on samples and reliability. A degree or course can speed up learning, but job posts rarely ask for one.
+No. You can become a video editor without a degree, because clients hire based on samples and reliability. A degree or course can speed up learning, but job posts rarely ask for one.
 
 ### Should I start with short-form or long-form editing?
 

@@ -897,15 +897,16 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'clipper',
     slug: 'become-a-freelance-video-editor',
     title: 'How to Become a Freelance Video Editor With No Experience',
-    seoTitle: 'Become a Freelance Video Editor',
-    metaDescription: 'How to become a freelance video editor with no experience: choose a niche, compare short-form and long-form, set pricing, and win repeat clients.',
+    seoTitle: 'How to Become a Freelance Video Editor in 2026',
+    metaDescription:
+      'How to become a freelance video editor, step by step: pick a niche, learn one tool, build samples, set your rates and land your first clients.',
     primaryKeyword: 'how to become a freelance video editor',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'find-first-video-editing-client', 'video-editing-portfolio-no-clients'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-03',
     targets: {
       primary: {
         query: 'how to become a freelance video editor',
