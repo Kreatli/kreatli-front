@@ -83,6 +83,10 @@ default, and never touch kreatli.com's.
 | IndexNow | key `379261fdcb0dcbf2e5a3cf207855594c` (`public/`) | kreatli.com's key |
 | Repo, publishing | `kreatli-front`, straight to `main` | `kreatli-review-tool-front`, one PR per ticket |
 
+**Sponsored placement (owner decision, 3 Dec 2026):** `/guides/best-clipping-platforms` lists Clipster first as a paid,
+disclosed sponsorship in place of Whop Content Rewards. Don't add Whop back to that page, reorder the list or edit the
+Clipster entry without the owner's OK. Link the Whop guide from other pages instead.
+
 **One approved cross-site link (owner OK, 3 Dec 2026):** `/glossary/short-form-video-safe-zones` links kreatli.com's
 TikTok, Instagram Reels and YouTube Shorts safe-zone checkers, and those searches belong to kreatli.com (KRE-104). Keep
 the links and don't retarget those searches here. Don't add other links to kreatli.com without the owner's OK.
