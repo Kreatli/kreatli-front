@@ -20,7 +20,7 @@ This is how [clipping jobs on Kreatli Marketplace](/clipping-jobs) work. Creator
 
 ### CPM pay: per 1,000 views
 
-In CPM or "content rewards" campaigns, you edit clips from a creator's or brand's footage, **post them on your own accounts**, and earn based on views. A campaign sets a rate per 1,000 views, often with a **minimum view threshold** before a clip qualifies and a **payout cap** per clip. See [CPM meaning in clipping](/glossary/cpm-meaning-clipping) for the basics.
+In CPM or "content rewards" campaigns, you edit clips from a creator's or brand's footage, **post them on your own accounts**, and earn based on views. A campaign sets a rate per 1,000 views, often with a **minimum view threshold** before a clip qualifies and a **payout cap** per clip. See [CPM meaning in clipping](/glossary/cpm-meaning-clipping) for the basics, and [Whop clipping](/guides/whop-clipping) for what the largest campaign platform pays after its fee.
 
 CPM has real upside. A clip that takes off can pay more than a week of freelance work. It also carries real volatility, since a well-made clip that stalls at a few hundred views earns nothing.
 

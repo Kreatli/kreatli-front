@@ -2864,7 +2864,8 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'whop-clipping',
     title: 'Whop Clipping: How It Works, What It Pays and How to Start',
     seoTitle: 'Whop Clipping: How It Works and What It Pays',
-    metaDescription: 'Whop clipping explained: how Content Rewards campaigns work, what you earn per 1,000 views, what cuts into pay, and how it compares with fixed-pay jobs.',
+    metaDescription:
+      'Whop clipping explained: how Content Rewards works now, what it pays per 1,000 views, the 10% fee and payout timing, and fixed-pay alternatives.',
     primaryKeyword: 'Whop clipping',
     searchIntent: 'informational',
     wave: 1,
@@ -2872,6 +2873,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-19: "whop clipping" 2,900/mo LOW; secondary whop clipping legit (30), how does whop clipping work (20), cpm meaning in whop (10)',
     relatedSlugs: ['kreatli-vs-whop-clips', 'content-rewards-meaning', 'clipper-pay-rates'],
     publishedAt: '2026-10-27',
+    updatedAt: '2026-12-03',
     targets: {
       primary: { query: 'whop clipping', volume: 33100 },
       secondary: [
