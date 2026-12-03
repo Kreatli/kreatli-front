@@ -117,7 +117,7 @@ const projectIssue = (workspace: Workspace, identifier: string | undefined) => {
   }
   const { issue } = graphql(
     `query($id: String!) { issue(id: $id) { id ${ISSUE_FIELDS} description project { id }
-      comments(last: 5) { nodes { createdAt body } } } }`,
+      comments(first: 50) { nodes { createdAt body } } } }`,
     { id: identifier },
   );
   if (issue.project?.id !== workspace.project.id) {
@@ -198,7 +198,11 @@ const run = () => {
       const issue = projectIssue(workspace, positional[0]);
       printIssue(issue);
       console.log(`\n${issue.description ?? ''}\n`);
-      issue.comments.nodes.forEach((comment: { createdAt: string; body: string }) => {
+      // Linear returns comments newest first and pages from there; show the five newest, oldest to newest.
+      const newest = [...issue.comments.nodes]
+        .sort((x: { createdAt: string }, y: { createdAt: string }) => x.createdAt.localeCompare(y.createdAt))
+        .slice(-5);
+      newest.forEach((comment: { createdAt: string; body: string }) => {
         console.log(`--- comment ${comment.createdAt.slice(0, 16)}\n${comment.body}\n`);
       });
       break;
