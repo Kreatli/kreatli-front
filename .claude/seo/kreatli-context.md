@@ -83,6 +83,10 @@ default, and never touch kreatli.com's.
 | IndexNow | key `379261fdcb0dcbf2e5a3cf207855594c` (`public/`) | kreatli.com's key |
 | Repo, publishing | `kreatli-front`, straight to `main` | `kreatli-review-tool-front`, one PR per ticket |
 
+**One approved cross-site link (owner OK, 3 Dec 2026):** `/glossary/short-form-video-safe-zones` links kreatli.com's
+TikTok, Instagram Reels and YouTube Shorts safe-zone checkers, and those searches belong to kreatli.com (KRE-104). Keep
+the links and don't retarget those searches here. Don't add other links to kreatli.com without the owner's OK.
+
 `composio execute AMPLITUDE_...` with no `--account` reaches an unrelated project: never call it that way. If a
 pinned account fails, report it and skip the step rather than trying another account.
 
