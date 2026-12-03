@@ -22,7 +22,7 @@ Each platform uses its own method, and most do not publish every detail. The gen
 
 1. **Account connection.** Clippers link their social accounts so the platform can read view counts, usually through official platform data or tracking tools.
 2. **Submission and approval.** The sponsor or platform reviews each clip against campaign rules. Unapproved clips earn nothing.
-3. **Filtering.** Views flagged as bots, purchased, or otherwise suspicious are excluded. As of 2026, Whop states that its Content Rewards counts only legitimate views and excludes bot or paid-inducement traffic.
+3. **Filtering.** Views flagged as bots, purchased, or otherwise suspicious are excluded. Whop's earlier terms for Content Rewards state that it counts only legitimate views and excludes bot or paid-inducement traffic.
 4. **Counting window.** Some campaigns only count views within a set period after posting or approval.
 5. **Payout.** Verified views are multiplied by the rate, then limited by any [payout cap](/glossary/payout-cap-meaning) or remaining budget.
 

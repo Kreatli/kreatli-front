@@ -24,7 +24,7 @@ Most campaigns follow the same basic flow, whether they run on a content-rewards
 4. **Submissions get reviewed.** The sponsor or platform approves or rejects each clip against the rules.
 5. **Views are counted and paid.** Only views that meet the platform's rules count as [verified views](/glossary/verified-views-meaning). Payout is calculated until the clip hits its cap or the budget runs out.
 
-As of 2026, Whop's Content Rewards documentation describes this structure directly: sponsors set a reward rate per 1,000 views, a total budget, a minimum payout before a clip reaches review, and an optional maximum payout per video. Other platforms use similar levers. Check each platform's current terms, since rules change often.
+Whop's earlier documentation for Content Rewards (now at contentrewards.com) describes this structure directly: sponsors set a reward rate per 1,000 views, a total budget, a minimum payout before a clip reaches review, and an optional maximum payout per video. Other platforms use similar levers. Check each platform's current terms, since rules change often.
 
 ### Common campaign settings
 

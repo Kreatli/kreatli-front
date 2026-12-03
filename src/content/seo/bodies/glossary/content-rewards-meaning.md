@@ -14,9 +14,9 @@ For **clippers**, content rewards offer upside without needing a client. The tra
 
 Content rewards are a type of [clipping campaign](/glossary/what-is-a-clipping-campaign). The details vary by platform, but most use the same levers.
 
-### The Whop model (as of 2026)
+### The Content Rewards model (formerly on Whop)
 
-Whop's documentation for Content Rewards describes this setup:
+Content Rewards started on Whop in late 2024 and moved to its own site, contentrewards.com, in August 2026; Whop still handles payouts. Whop's earlier documentation describes this setup, and the current FAQ confirms the review step and a maximum payout per clip:
 
 - **Budget.** The business funds a total budget for the campaign and can add more later.
 - **Reward rate.** The business sets how much clippers earn per 1,000 views.
@@ -26,7 +26,7 @@ Whop's documentation for Content Rewards describes this setup:
 - **Platforms.** The business chooses which platforms count, such as TikTok, YouTube Shorts, Instagram Reels, or X.
 - **Review.** The business approves or rejects each submission against its requirements. After approval, payment is based on views.
 
-Platforms change their terms often, and fees may apply, so check the current documentation before you join or fund a campaign.
+As of November 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%); Whop's earlier terms charged a 10% fee to the business instead. Platforms change their terms often, so check the current documentation before you join or fund a campaign.
 
 ## The terms that shape your earnings
 
@@ -75,7 +75,7 @@ You can model scenarios like this with the [clipping earnings calculator](/tools
 
 ### What is Whop Content Rewards?
 
-It is a Whop feature that lets businesses fund campaigns where clippers post short videos and earn a rate per 1,000 views after approval. As of 2026, Whop's documentation describes settings for budget, reward rate, minimum and maximum payout per video, an optional flat fee, and accepted platforms.
+It is the old name for Content Rewards, from when it ran inside Whop. Since August 2026 it has its own site, contentrewards.com, and Whop handles payouts. Businesses fund campaigns where clippers post short videos and earn a rate per 1,000 views after approval, with a budget, a maximum payout per clip and accepted platforms. See the [Whop clipping](/guides/whop-clipping) guide for fees and payout timing.
 
 ### Are content rewards worth it for clippers?
 

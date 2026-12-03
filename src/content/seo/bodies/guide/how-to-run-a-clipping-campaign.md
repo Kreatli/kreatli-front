@@ -19,7 +19,7 @@ For a definition of the campaign format, see [what is a clipping campaign](/glos
 
 ## Setting up a CPM campaign
 
-CPM campaigns usually run on a content rewards platform or through a community such as a Discord server. Platforms differ in fees and features, so check their current terms. As of 2026, Whop's Content Rewards, for example, has brands set a rate per 1,000 views, fund a budget, and optionally set a minimum and maximum payout per video, then approve or reject submissions. The steps below apply to most setups.
+CPM campaigns usually run on a content rewards platform or through a community such as a Discord server. Platforms differ in fees and features, so check their current terms. Content Rewards (formerly part of Whop, now at contentrewards.com), for example, has brands set a rate per 1,000 views, fund a budget, and optionally set a minimum and maximum payout per video, then approve or reject submissions. The steps below apply to most setups.
 
 ### 1. Set the budget
 

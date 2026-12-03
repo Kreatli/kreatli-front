@@ -6,7 +6,7 @@ This page explains how each option works as of 2026, who it suits, and how to ch
 
 ## How Whop Content Rewards works
 
-Whop's own documentation describes Content Rewards as a campaign the business funds with a budget. The business sets **how much creators earn per 1,000 views**, can add an optional flat fee per approved submission, and can set a **minimum payout** per video (which controls what enters the review queue) and a **maximum payout** per video. Clippers post to their own social accounts, the business approves or rejects each submission against its stated requirements, and Whop pays out based on views after approval. As of 2026, Whop's Content Rewards terms set a **10% fee paid by the business** on amounts paid out to clippers; clippers are paid without that deduction. Check Whop's current terms before relying on any of these details.
+Content Rewards started on Whop in late 2024 and moved to its own site, contentrewards.com, in August 2026; Whop still handles payouts. Whop's earlier documentation describes it as a campaign the business funds with a budget. The business sets **how much creators earn per 1,000 views**, can add an optional flat fee per approved submission, and can set a **minimum payout** per video (which controls what enters the review queue) and a **maximum payout** per video. Clippers post to their own social accounts, the business approves or rejects each submission against its stated requirements, and clippers are paid based on views after approval. As of November 2026, Content Rewards takes a **10% fee from what clippers earn** (some older campaigns show 7%); Whop's earlier terms charged the business instead. Check the current terms before relying on any of these details.
 
 It is a legitimate model with real upside. A clip that takes off can pay far more than a flat editing fee. It also carries volatility, campaign budgets that run out, and a review step before money moves. For the full mechanics, see [what a clipping campaign is](/glossary/what-is-a-clipping-campaign). For a clipper's step-by-step, see [how Whop clipping works](/guides/whop-clipping).
 
@@ -46,7 +46,7 @@ If you like the view-based model but want more campaigns, other platforms work t
 
 - **Vyro**, unveiled by MrBeast in October 2025, lists campaigns with a pay rate per 1,000 views. Clippers post to their own Instagram, TikTok, YouTube Shorts, or X accounts and submit the link. Per Vyro's site, earnings stay pending until a campaign ends and a final view check runs, with withdrawals from a $10 minimum once per week as of 2026.
 - **ClipAffiliates** is a content-rewards clipping platform where clippers join campaigns and earn on performance.
-- **ClipFarm** is Airrack's clipping community, built on Whop and running its campaigns through Whop's Content Rewards. It is an alternative source of campaigns more than an alternative system.
+- **ClipFarm** is Airrack's clipping community, which launched with Whop and runs its campaigns through Content Rewards. It is an alternative source of campaigns more than an alternative system.
 
 Rates on these platforms commonly sit around **$0.50 to $3 per 1,000 views**, with payout caps and minimum view thresholds that vary by campaign.
 

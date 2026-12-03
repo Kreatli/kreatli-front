@@ -6,17 +6,17 @@ This page is a direct two-way comparison. For the wider field, including other C
 
 ## How Whop Content Rewards works
 
-Whop's documentation and Content Rewards terms describe the model as follows, as of 2026:
+Content Rewards started on Whop in late 2024 and moved to its own site, contentrewards.com, in August 2026; Whop still handles payouts. Its documentation describes the model as follows:
 
 - The business running the campaign **funds a budget** and sets a **reward rate per 1,000 views**.
 - It can add an optional **flat fee per approved submission** on top of the view-based reward.
 - A **minimum payout** per video decides which submissions enter the review queue, and a **maximum payout** caps what a single video can earn.
 - Clippers post to **their own social accounts** on the platforms the business accepts, such as TikTok, YouTube Shorts, Instagram Reels, and X.
-- The business **approves or rejects** each submission against its stated requirements, and Whop pays approved clips based on their views.
-- Approved clips are paid first come, first served until the campaign's payout limit is reached or its end date passes. Views Whop attributes to bots or automation are excluded.
-- Whop's terms set a **10% Content Reward Fee** on the amounts a business pays out to clippers, charged to the business.
+- The business **approves or rejects** each submission against its stated requirements, and approved clips are paid based on their views.
+- Approved clips are paid first come, first served until the campaign's payout limit is reached or its end date passes. Views attributed to bots or automation are excluded.
+- As of November 2026, Content Rewards takes a **10% fee** from what clippers earn (some older campaigns show 7%). Whop's earlier terms charged a 10% fee to the business instead.
 
-In short, the business buys **views on other people's accounts**, with Whop handling tracking and payouts. If CPM is new to you, read [what CPM means in clipping](/glossary/cpm-meaning-clipping).
+In short, the business buys **views on other people's accounts**, with Content Rewards tracking views and Whop handling payouts. If CPM is new to you, read [what CPM means in clipping](/glossary/cpm-meaning-clipping).
 
 ## How Kreatli Marketplace works
 
@@ -40,7 +40,7 @@ Joining and posting jobs is free. Clippers can use an optional Premium subscript
 | Who does the work | Any clipper who joins and gets approved | A clipper you pick after reviewing samples |
 | Output | Whatever the campaign attracts and you approve | Agreed deliverables and weekly volume |
 | Cost controls | Budget, rate, and max payout per video | Agreed price per clip, project, or period |
-| Platform fee | 10% Content Reward Fee charged to the business | Free to post jobs |
+| Platform fee | 10% of what clippers earn (as of Nov 2026) | Free to post jobs |
 | Payment handling | Whop pays approved views | Arranged directly between creator and clipper |
 | Clipper needs | Posting accounts that get views | A portfolio and the ability to win jobs |
 
@@ -94,7 +94,7 @@ Neither is better in general. Whop Content Rewards buys views on clippers' own a
 
 ### Who pays the Whop Content Rewards fee?
 
-As of 2026, Whop's Content Rewards terms set a 10% fee on amounts the business pays out to clippers, charged to the business, which must hold enough funds to cover payouts plus fees. Check Whop's current terms before budgeting, since fees can change.
+As of November 2026, Content Rewards' FAQ describes a 10% fee taken from what clippers earn (some older campaigns show 7%). Whop's earlier terms charged a 10% fee to the business on amounts paid out. Check the current terms for any brand-side costs before budgeting, since fees change.
 
 ### Does Kreatli pay clippers per view?
 

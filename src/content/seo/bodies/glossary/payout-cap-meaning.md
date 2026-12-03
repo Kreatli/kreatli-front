@@ -21,7 +21,7 @@ Before you join or fund a campaign, check:
 
 ### Per-clip cap
 
-The most common type. It limits what one clip can earn. As of 2026, Whop's Content Rewards documentation describes a "maximum payout" setting that caps how much a creator can earn from one video. Example: at $2 per 1,000 views with a $500 cap, a clip stops earning at 250,000 verified views.
+The most common type. It limits what one clip can earn. Content Rewards (formerly part of Whop) sets a "maximum payout" on each campaign that caps how much a creator can earn from one video. Example: at $2 per 1,000 views with a $500 cap, a clip stops earning at 250,000 verified views.
 
 ### Per-clipper cap
 
@@ -33,7 +33,7 @@ Every campaign has a total budget. When it is spent, payouts stop for everyone, 
 
 ### Minimum view threshold
 
-Not a cap, but the other half of the equation. Many campaigns require a minimum number of views, or a minimum payout amount, before a clip is reviewed or paid. Whop's documentation, for example, describes a minimum payout that a video must reach before it enters the sponsor's review queue.
+Not a cap, but the other half of the equation. Many campaigns require a minimum number of views, or a minimum payout amount, before a clip is reviewed or paid. Whop's earlier documentation for Content Rewards, for example, describes a minimum payout that a video must reach before it enters the sponsor's review queue.
 
 | Rule | What it limits | Who it protects |
 | --- | --- | --- |

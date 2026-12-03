@@ -60,7 +60,7 @@ Retainers often pay a little less per clip in return for steady work. For exampl
 
 ## View-based clipping is a different model
 
-Some clipping platforms, such as Whop Content Rewards or Vyro, pay per view instead of per clip. You post clips on your own accounts and earn a set rate for every 1,000 views. That rate is called CPM. Rates commonly sit around **$0.50 to $3 per 1,000 views**.
+Some clipping platforms, such as Content Rewards (formerly part of Whop) or Vyro, pay per view instead of per clip. You post clips on your own accounts and earn a set rate for every 1,000 views. That rate is called CPM. Rates commonly sit around **$0.50 to $3 per 1,000 views**.
 
 This can pay well when a clip takes off. But most clips earn little, and many campaigns set a minimum view count and a cap per clip. It's a fair option to test, but it isn't the same as being paid to edit for a creator. See [how much clippers make](/guides/how-much-do-clippers-make) for worked view-based examples.
 

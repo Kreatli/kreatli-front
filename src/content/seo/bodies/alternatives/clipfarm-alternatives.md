@@ -1,6 +1,6 @@
 # ClipFarm Alternatives for Clippers
 
-The best **ClipFarm alternatives** depend on what you want to change. For more CPM campaigns, look at the wider Whop Content Rewards marketplace, Vyro, ClipAffiliates, or a clipping agency. For pay that does not depend on views, look at fixed-pay options like **Kreatli Marketplace**, Fiverr, or Upwork. For a different community, look at streamer-run Discord servers.
+The best **ClipFarm alternatives** depend on what you want to change. For more CPM campaigns, look at the wider Content Rewards marketplace, Vyro, ClipAffiliates, or a clipping agency. For pay that does not depend on views, look at fixed-pay options like **Kreatli Marketplace**, Fiverr, or Upwork. For a different community, look at streamer-run Discord servers.
 
 This page explains how ClipFarm works as of 2026, why clippers look elsewhere, and which option fits each goal.
 
@@ -8,19 +8,19 @@ This page explains how ClipFarm works as of 2026, why clippers look elsewhere, a
 
 ClipFarm is the clipping community YouTuber **Airrack** (Eric Decker) launched with Whop. Whop's blog announced it in August 2025 and describes it as a clipping agency: clippers take a creator's long videos and cut them into short clips for TikTok, Reels, and YouTube Shorts.
 
-Under the hood, ClipFarm runs on **Whop Content Rewards**. Per Whop's documentation, that means:
+Under the hood, ClipFarm's campaigns run on **Content Rewards**, which started on Whop and moved to its own site, contentrewards.com, in August 2026 (Whop still handles payouts). Per Whop's earlier documentation, that means:
 
 - The brand or creator funds a campaign and sets a **rate per 1,000 views**
 - It can add an optional flat fee per approved submission
 - It sets a **minimum payout** per video, which decides when a clip reaches the review queue, and a **maximum payout** per video
 - You post the clip to your own account and submit the link
-- The campaign owner approves or rejects it against the brief, and Whop pays based on views after approval
+- The campaign owner approves or rejects it against the brief, and you're paid based on views after approval
 
-Whop's Content Rewards terms set a **10% Content Reward Fee**, deducted from the seller's account on amounts paid to clippers. Check the current terms for any withdrawal or processing costs on your side.
+As of November 2026, Content Rewards takes a **10% fee** from what clippers earn (some older campaigns show 7%); Whop's earlier terms charged it to the seller instead. Check the current terms for any withdrawal or processing costs on your side.
 
 When we checked ClipFarm's public campaign listing in October 2026, it reported 256 open or recent campaigns. Of the 48 shown on the page, rates ran from **$0.05 to $3 per 1,000 views**, and 31 of them paid **$1 to $1.50**. The lowest rates were on music-promotion and watermark campaigns. ClipFarm's Whop page showed more than 580,000 members, and its Discord about 60,000.
 
-ClipFarm is a real, established community with real campaigns. It is also a source of campaigns more than a separate system, so it shares the strengths and limits of Whop Content Rewards.
+ClipFarm is a real, established community with real campaigns. It is also a source of campaigns more than a separate system, so it shares the strengths and limits of Content Rewards.
 
 ## Why clippers look for ClipFarm alternatives
 
@@ -39,9 +39,9 @@ Which of these bothers you most decides where to look.
 
 Stay in the same model and add campaign sources. Rates across these platforms commonly sit around **$0.50 to $3 per 1,000 views**, with caps and thresholds set per campaign. The [clipper pay rates](/guides/clipper-pay-rates) page lists publicly stated examples.
 
-### The wider Whop Content Rewards marketplace
+### The wider Content Rewards marketplace
 
-ClipFarm is one community on Whop. Many other brands and creators run Content Rewards campaigns under the same rules, so you can widen your choice without learning a new system. See [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives) for how it compares with everything else.
+ClipFarm is one community among many. Other brands and creators run Content Rewards campaigns under the same rules, so you can widen your choice without learning a new system. See [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives) for how it compares with everything else.
 
 ### Vyro
 
@@ -87,7 +87,7 @@ Part of ClipFarm's appeal is the community around it. If that is what you want t
 
 | Option | Pay model | What changes vs. ClipFarm | Best for |
 | --- | --- | --- | --- |
-| Whop Content Rewards (wider) | CPM | Same rules, more campaigns | Staying in the model |
+| Content Rewards (wider) | CPM | Same rules, more campaigns | Staying in the model |
 | Vyro | CPM | Big-creator campaigns, $10 weekly withdrawals | Clippers with posting accounts |
 | ClipAffiliates | CPM and UGC | 9% brand fee, 72-hour brand review | A second campaign source |
 | Clipping agencies | Mostly CPM | Agency sets the rate and briefs | Steady briefs |
@@ -105,7 +105,7 @@ You do not have to leave ClipFarm. Many clippers keep a few CPM campaigns for up
 
 ### Is ClipFarm legit?
 
-Yes. ClipFarm is Airrack's clipping community, announced with Whop in August 2025, and its campaigns run through Whop Content Rewards. As with any CPM campaign, your earnings depend on views, caps, approval, and the campaign budget, so read each brief before you start.
+Yes. ClipFarm is Airrack's clipping community, announced with Whop in August 2025, and its campaigns run through Content Rewards, which has had its own site since August 2026. As with any CPM campaign, your earnings depend on views, caps, approval, and the campaign budget, so read each brief before you start.
 
 ### How much does ClipFarm pay?
 
@@ -121,4 +121,4 @@ Generally yes, as long as each clip follows the rules of the campaign it is subm
 
 ### Does ClipFarm charge clippers a fee?
 
-Whop's Content Rewards terms place the 10% Content Reward Fee on the seller, the business funding the campaign. Check Whop's current terms for any payout or processing costs on the clipper side.
+As of November 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%). Whop's earlier terms placed the fee on the seller, the business funding the campaign. Check the current terms before you rely on either.

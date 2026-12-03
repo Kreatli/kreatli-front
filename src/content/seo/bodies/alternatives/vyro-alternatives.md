@@ -48,8 +48,8 @@ Freelance clips typically pay **$15 to $35** for simple talking-head edits and *
 
 If the per-view model suits you, these work like Vyro:
 
-- **Whop Content Rewards.** Whop's documentation describes campaigns where the business sets a rate per 1,000 views, an optional flat fee per approved submission, and minimum and maximum payouts per video. Submissions are approved or rejected against stated requirements, and as of 2026 Whop's Content Rewards terms set a 10% fee, paid by the business, on amounts paid out to clippers.
-- **ClipFarm.** Airrack's clipping community, built on Whop. Its campaigns run through Whop Content Rewards. See [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives) for more.
+- **Content Rewards** (formerly Whop Content Rewards, now at contentrewards.com). Whop's earlier documentation describes campaigns where the business sets a rate per 1,000 views, an optional flat fee per approved submission, and minimum and maximum payouts per video. Submissions are approved or rejected against stated requirements, and as of November 2026 Content Rewards takes a 10% fee from what clippers earn.
+- **ClipFarm.** Airrack's clipping community, launched with Whop. Its campaigns run through Content Rewards. See [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives) for more.
 - **ClipAffiliates.** A content-rewards clipping platform where clippers join campaigns and earn on performance.
 
 CPM rates commonly advertised across these platforms sit roughly between **$0.50 and $3 per 1,000 views**, with [payout caps](/glossary/payout-cap-meaning) and minimum view thresholds that vary by campaign.

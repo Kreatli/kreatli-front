@@ -23,7 +23,7 @@ Some campaigns state the rule directly, such as "clips need 10,000 views to qual
 
 ### Stated as a minimum payout
 
-Other platforms set a minimum dollar amount instead, and the view count follows from the rate. As of 2026, Whop's Content Rewards documentation describes a **minimum payout** a video must reach before it enters the sponsor's review queue. Whop's example: with a $3 rate per 1,000 views and a $6 minimum, only videos with at least 2,000 views are submitted for review.
+Other platforms set a minimum dollar amount instead, and the view count follows from the rate. Whop's earlier documentation for Content Rewards (now at contentrewards.com) describes a **minimum payout** a video must reach before it enters the sponsor's review queue. Whop's example: with a $3 rate per 1,000 views and a $6 minimum, only videos with at least 2,000 views are submitted for review.
 
 To convert a minimum payout into views:
 

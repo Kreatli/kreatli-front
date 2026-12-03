@@ -60,7 +60,7 @@ In CPM campaigns you post clips on your own accounts and earn per 1,000 views at
 | --- | --- | --- |
 | Vyro campaign listings (Vyro site, as of 2026) | $1.50 and $2.50 per 1,000 views | Sample campaign listings |
 | ClipFarm campaign listing (October 2026) | $0.05 to $3 per 1,000 views; most of the 48 shown paid $1 to $1.50 | Live and recent campaigns |
-| Whop Content Rewards terms | "$1 per 1000 views" | Example rate in the terms |
+| Whop's earlier Content Rewards terms | "$1 per 1000 views" | Example rate in the terms |
 | Clipping, per Bloomberg (reported by Complex, November 2025) | $300 to $1,500 per million views ($0.30 to $1.50 per 1,000) | What the agency paid editors |
 | Clipping Culture (Net Influencer, September 2025) | About $0.10 per 1,000 for simple sound-use posts; $2 to $3 for complex work | Agency rates |
 | NPR (May 2026) | $0.50 per 1,000 (Polymarket); $1 per 1,000 (MLB clips via Content Rewards); $25 per 1,000 (an AI startup) | Individual campaigns |
@@ -73,11 +73,11 @@ To turn a rate into earnings: **(views ÷ 1,000) × rate**, then apply the campa
 
 The headline CPM rate is only part of the deal. Check these before you start:
 
-- **Minimum payout or view threshold.** Whop's documentation describes a minimum payout per video that decides when a clip enters review. Its example: at $3 per 1,000 views with a $6 minimum, a clip needs about 2,000 views. Vyro's site says approved posts must reach a minimum view threshold before they earn.
+- **Minimum payout or view threshold.** Whop's earlier documentation for Content Rewards describes a minimum payout per video that decides when a clip enters review. Its example: at $3 per 1,000 views with a $6 minimum, a clip needs about 2,000 views. Vyro's site says approved posts must reach a minimum view threshold before they earn.
 - **Maximum payout per clip.** Whop's example: a $3,000 cap at $3 per 1,000 views stops paying at 1 million views. See [payout caps](/glossary/payout-cap-meaning).
 - **Campaign budget.** Vyro pays until the campaign's budget runs out. A strong clip submitted late can earn little.
 - **Approval.** Most platforms review clips against the brief, and a rejected clip earns nothing.
-- **Fees.** As of 2026, ClipAffiliates lists a 9% fee on brand deposits (a third-party review also reports a fee on clipper payouts, so check its current pricing), and Whop's Content Rewards terms deduct a 10% fee from the seller. Vyro sets a $10 minimum withdrawal, once per week.
+- **Fees.** As of 2026, ClipAffiliates lists a 9% fee on brand deposits (a third-party review also reports a fee on clipper payouts, so check its current pricing), and Content Rewards takes 10% of what clippers earn (as of November 2026). Vyro sets a $10 minimum withdrawal, once per week.
 
 A $3 rate with a low cap can pay less than a $1 rate with a high cap. Compare the whole package.
 
