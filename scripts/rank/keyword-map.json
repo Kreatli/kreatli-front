@@ -162,6 +162,20 @@
       "clipping agency reviews"
      ],
      null
+    ],
+    [
+     "clipping services",
+     [
+      "clipping services"
+     ],
+     1000
+    ],
+    [
+     "clipping company",
+     [
+      "clipping company"
+     ],
+     260
     ]
    ]
   },
@@ -1076,46 +1090,21 @@
    "kind": "content",
    "queries": [
     [
-     "safe zone tiktok reels shorts",
+     "video safe zone",
      [
-      "safe zone tiktok reels shorts",
-      "safe zones tiktok reels shorts"
+      "video safe zone",
+      "video safe zones",
+      "safe zone video"
      ],
-     null
+     210
     ],
     [
-     "tiktok safe zone",
+     "vertical video safe zone",
      [
-      "tiktok safe zone",
-      "tiktok safe zones",
-      "safe zones tiktok",
-      "tiktok safety zone"
+      "vertical video safe zone",
+      "vertical video safe zones"
      ],
-     9900
-    ],
-    [
-     "instagram reels safe zone",
-     [
-      "instagram reels safe zone",
-      "reels safe zone"
-     ],
-     9900
-    ],
-    [
-     "youtube shorts safe zone",
-     [
-      "youtube shorts safe zone",
-      "yt short safe zone"
-     ],
-     1300
-    ],
-    [
-     "tiktok safe area",
-     [
-      "tiktok safe area",
-      "tiktok text safe area"
-     ],
-     1000
+     90
     ]
    ]
   },
@@ -1397,6 +1386,28 @@
       "how to become a clipper on tiktok"
      ],
      170
+    ]
+   ]
+  },
+  {
+   "key": "/guides/instagram-clipping",
+   "title": "/guides/instagram-clipping",
+   "target": "/guides/instagram-clipping",
+   "kind": "content",
+   "queries": [
+    [
+     "instagram clipping",
+     [
+      "instagram clipping"
+     ],
+     720
+    ],
+    [
+     "clipping on instagram",
+     [
+      "clipping on instagram"
+     ],
+     20
     ]
    ]
   },

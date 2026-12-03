@@ -1,6 +1,10 @@
 # marketplace.kreatli.com weekly ranking check: locked method
 
-**Version v8, 27 Nov 2026 (SEO-44, owner-approved).** v8 = v7 with the ClipAffiliates compare page's primary switched
+**Version v9, 3 Dec 2026 (owner-approved).** v9 = v8 with the map rebuilt after the week's target changes: the safe
+zones glossary now targets "video safe zone" and "vertical video safe zone" (its TikTok, Reels and Shorts safe-zone
+searches went to the kreatli.com checkers, KRE-104), the agency compare page adds "clipping services" and "clipping
+company" (SEO-49), and the new Instagram clipping guide (SEO-48) is tracked. Same computation.
+**v8 (SEO-44, owner-approved).** v8 = v7 with the ClipAffiliates compare page's primary switched
 to "clipaffiliates" (what its searchers type), "clipaffiliates vs kreatli" kept as a secondary. Same computation.
 **v7 (SEO-46, owner-approved).** v7 = v6 with "what is a clipping agency" moved from the agency
 compare page to the clipping marketplace glossary page. The numbers are computed the same way.
