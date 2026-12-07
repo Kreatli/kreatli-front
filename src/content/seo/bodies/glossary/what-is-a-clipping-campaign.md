@@ -63,6 +63,7 @@ On **Kreatli Marketplace**, creators post a job, hire a clipper, and receive fin
 - [How to run a clipping campaign](/guides/how-to-run-a-clipping-campaign) for setting budgets and rules
 - [Kreatli Marketplace vs. Whop Clips](/compare/kreatli-vs-whop-clips) for a model-by-model comparison
 - [What is a clipping agency?](/glossary/what-is-a-clipping-marketplace) for a team that runs clipping for you, compared with a marketplace
+- [Best clipping agencies for brands](/guides/best-clipping-agencies) for fees and minimum budgets, vendor by vendor
 
 ## FAQ
 
