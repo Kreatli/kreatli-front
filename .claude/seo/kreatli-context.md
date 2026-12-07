@@ -175,3 +175,13 @@ pinned account fails, report it and skip the step rather than trying another acc
   the agency/services cluster over seven pages at positions 11 to 43 with 0 clicks, although SEO-40 had already assigned an
   owner. An owner in `targets` doesn't move rankings by itself: check that the owner's copy actually answers the cluster,
   and file a rewrite if it doesn't (SEO-49). "clipping services" (1,000) and "clipping company" (260) had no owner.
+- 2026-12-07: the 28 days after the Oct 21 to Nov 3 publishing wave left 21 `striking` findings, many with only 1 to 5
+  impressions per query. File rewrites only where a head query has volume or clear snippet failure (SEO-54 to SEO-60); skip
+  `poor-fit` b-roll and VOD (SEO-9), and the video-editing-cost pages that are improving on their own (position 66 to 47).
+  Keyword run again found nothing new: "tiktok safe zone" belongs to kreatli.com (KRE-104), the rest are the cost cluster,
+  press/path "clipping" terms and UGC. `no-impressions` pages that are "Submitted and indexed" get no ticket.
+- 2026-12-07: `AMPLITUDE_GET_EVENT_SEGMENTATION` needs `e` as a JSON string, `i` as "30", and group by `gp:first_landing_type`
+  (the `gp:` prefix is required for user properties). 1 Nov to 6 Dec: signups mostly land on /clipping-jobs (53) and / (38);
+  guides 7, hire 7, compare 1. `job_created` is 1 and `clipper_applied` is 14, so content pages convert little.
+- 2026-12-07: `seo:indexnow --submit` refuses when it can't fetch the key file; the run's network could not reach
+  marketplace.kreatli.com (curl timeout). Report it and don't retry.
