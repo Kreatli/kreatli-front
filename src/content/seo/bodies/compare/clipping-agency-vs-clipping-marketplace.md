@@ -35,7 +35,7 @@ For a view-based campaign, estimate the budget with the [clipping campaign cost 
 
 ## How to choose a clipping agency (and what to check in reviews)
 
-There is no neutral ranking of the best clipping agency, and some "best agency" lists are published by agencies themselves. Use this checklist on any agency you are considering, and look for these points in reviews:
+There is no neutral ranking of the best clipping agency, and some "best agency" lists are published by agencies themselves. For fees and minimum budgets vendor by vendor, see our list of the [best clipping agencies for brands](/guides/best-clipping-agencies). Use this checklist on any agency you are considering, and look for these points in reviews:
 
 - **Who the clippers are.** In-house editors, vetted freelancers, or an open network anyone can join? Ask to see recent clips made for creators in your niche.
 - **Who owns the accounts.** For campaigns, clips go on clippers' accounts. For production, clips should go on yours, and you should keep the logins and analytics.

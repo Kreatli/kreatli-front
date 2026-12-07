@@ -30,7 +30,11 @@ const AlternativesIndexPage = ({ pages }: Props) => (
           <Link as={NextLink} href="/compare/clipping-agency-vs-clipping-marketplace" color="secondary" underline="hover">
             clipping agency
           </Link>{' '}
-          with a clipping marketplace.
+          with a clipping marketplace, or see the{' '}
+          <Link as={NextLink} href="/guides/best-clipping-agencies" color="secondary" underline="hover">
+            best clipping agencies for brands
+          </Link>
+          .
         </>
       }
     />
