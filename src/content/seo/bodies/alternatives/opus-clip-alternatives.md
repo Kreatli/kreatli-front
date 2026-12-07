@@ -43,7 +43,7 @@ OpusClip works well for many creators. These are the most common reasons people 
 
 ### Other AI clipping apps
 
-These apps work like OpusClip: a subscription, and software that does the first pass. Switching can help if you want a different caption style or workflow, but the limits above mostly stay the same.
+These apps work like OpusClip: a subscription, and software that does the first pass. Switching can help if you want a different caption style or workflow, but the limits above mostly stay the same. For prices and free plans side by side, see our list of the [best AI clip generators](/guides/best-ai-clipping-tools).
 
 - **Submagic:** best known for animated captions and quick edits on short videos. See [Submagic alternatives](/alternatives/submagic-alternatives).
 - **Vizard:** turns long videos into draft clips, similar to OpusClip.
