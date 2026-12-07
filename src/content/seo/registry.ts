@@ -296,7 +296,6 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'clipping agency', variants: ['clipping agencies'], volume: 6600 },
       secondary: [
-        { query: 'best clipping agency', variants: ['best clipping agencies'], volume: 90 },
         { query: 'clipping agency pricing', variants: ['clipping agency cost'], volume: null },
         { query: 'clipping agency reviews', volume: null },
         { query: 'clipping services', volume: 1000 },
@@ -329,7 +328,10 @@ export const SEO_PAGES: SeoPage[] = [
           headingPhrases: ['better than hiring a clipper directly'],
         },
       ],
-      ownedElsewhere: [{ query: 'what is a clipping agency', owner: '/glossary/what-is-a-clipping-marketplace' }],
+      ownedElsewhere: [
+        { query: 'what is a clipping agency', owner: '/glossary/what-is-a-clipping-marketplace' },
+        { query: 'best clipping agency', owner: '/guides/best-clipping-agencies' },
+      ],
       exceptions: [],
     },
   },
@@ -3060,6 +3062,58 @@ export const SEO_PAGES: SeoPage[] = [
         },
       ],
       ownedElsewhere: [],
+      exceptions: [],
+    },
+  },
+  {
+    id: 110,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'best-clipping-agencies',
+    title: 'Best Clipping Agencies for Brands in 2026',
+    seoTitle: 'Best Clipping Agencies for Brands (2026)',
+    metaDescription: 'The best clipping agency for your brand: managed agencies and self-serve clipping campaign platforms compared on fees, minimum budgets and view checks.',
+    primaryKeyword: 'best clipping agency',
+    searchIntent: 'commercial',
+    wave: 1,
+    status: 'published',
+    notes: 'SEO-63: best clipping agency (90/mo worldwide). Vendor fees and minimums from each vendor site, checked 2026-12-07',
+    relatedSlugs: ['how-to-run-a-clipping-campaign', 'how-much-to-pay-clippers', 'best-clipping-platforms'],
+    publishedAt: '2026-12-07',
+    targets: {
+      primary: { query: 'best clipping agency', variants: ['best clipping agencies'], volume: 90 },
+      secondary: [
+        { query: 'top clipping agencies', variants: ['top clipping agency'], volume: 30 },
+        { query: 'clipping campaign platform', variants: ['clipping campaign platforms'], volume: 40 },
+      ],
+      questions: [
+        {
+          id: 'small-budget',
+          label: 'What is the best clipping agency for a small budget?',
+          headingPhrases: ['best clipping agency for a small budget'],
+        },
+        {
+          id: 'managed-or-self-serve',
+          label: 'Should I use a managed agency or a self-serve platform?',
+          headingPhrases: ['managed agency or a self-serve platform'],
+        },
+        {
+          id: 'cost',
+          label: 'What do clipping agencies charge?',
+          headingPhrases: ['what clipping agencies charge'],
+        },
+        {
+          id: 'verify',
+          label: 'How do clipping agencies verify views?',
+          headingPhrases: ['how clipping agencies verify views'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'clipping agency', owner: '/compare/clipping-agency-vs-clipping-marketplace' },
+        { query: 'clipping agency reviews', owner: '/compare/clipping-agency-vs-clipping-marketplace' },
+        { query: 'clipping campaigns', owner: '/glossary/what-is-a-clipping-campaign' },
+        { query: 'how much does a clipping campaign cost', owner: '/tools/clipping-campaign-cost-calculator' },
+      ],
       exceptions: [],
     },
   },
