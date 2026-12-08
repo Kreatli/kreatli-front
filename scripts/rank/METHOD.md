@@ -1,6 +1,12 @@
 # marketplace.kreatli.com weekly ranking check: locked method
 
-**Version v9, 3 Dec 2026 (owner-approved).** v9 = v8 with the map rebuilt after the week's target changes: the safe
+**Version v10, 8 Dec 2026 (owner-approved).** v10 = v9 with the map rebuilt after the week's target changes: four
+pages are tracked for the first time (best AI clipping tools, SEO-64; best clipping agencies, SEO-63; the YouTube
+reused content guide, SEO-57; the video hook glossary, SEO-33), "ai clipping tools" moves from the AI tools compare page
+to the new AI tools guide, "best clipping agency" moves from the agency compare page to the new agencies guide, and the
+best clipping platforms guide adds "clipping websites" (SEO-62). 55 pages, 174 searches. Same computation; `report.mjs` now orders lock versions by number,
+so v10 counts as newer than v9.
+**v9, 3 Dec 2026 (owner-approved).** v9 = v8 with the map rebuilt after the week's target changes: the safe
 zones glossary now targets "video safe zone" and "vertical video safe zone" (its TikTok, Reels and Shorts safe-zone
 searches went to the kreatli.com checkers, KRE-104), the agency compare page adds "clipping services" and "clipping
 company" (SEO-49), and the new Instagram clipping guide (SEO-48) is tracked. Same computation.

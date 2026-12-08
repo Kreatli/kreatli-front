@@ -72,7 +72,7 @@ const currentLock = () => {
   const versions = fs
     .readdirSync(LOCK_DIR)
     .filter((name) => fs.existsSync(path.join(LOCK_DIR, name, 'MANIFEST.sha256')))
-    .sort();
+    .sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); // v10 after v9
   return versions.at(-1) ?? null;
 };
 

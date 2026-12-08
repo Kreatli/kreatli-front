@@ -89,14 +89,6 @@
       "ai clipping tools vs human clipper"
      ],
      null
-    ],
-    [
-     "ai clipping tools",
-     [
-      "ai clipping tools",
-      "ai clipping tool"
-     ],
-     2400
     ]
    ]
   },
@@ -139,14 +131,6 @@
       "clipping agencies"
      ],
      6600
-    ],
-    [
-     "best clipping agency",
-     [
-      "best clipping agency",
-      "best clipping agencies"
-     ],
-     90
     ],
     [
      "clipping agency pricing",
@@ -357,6 +341,51 @@
       "jump cut examples"
      ],
      720
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/video-hook-first-3-seconds",
+   "title": "/glossary/video-hook-first-3-seconds",
+   "target": "/glossary/video-hook-first-3-seconds",
+   "kind": "content",
+   "queries": [
+    [
+     "video hook",
+     [
+      "video hook",
+      "video hooks",
+      "video hook first 3 seconds"
+     ],
+     4400
+    ],
+    [
+     "hook in video",
+     [
+      "hook in video"
+     ],
+     110
+    ],
+    [
+     "hook for videos",
+     [
+      "hook for videos"
+     ],
+     70
+    ],
+    [
+     "short form video hooks",
+     [
+      "short form video hooks"
+     ],
+     30
+    ],
+    [
+     "first 3 seconds of a video",
+     [
+      "first 3 seconds of a video"
+     ],
+     20
     ]
    ]
   },
@@ -1131,6 +1160,15 @@
      1600
     ],
     [
+     "clipping websites",
+     [
+      "clipping websites",
+      "clipping website",
+      "clipping sites"
+     ],
+     2400
+    ],
+    [
      "clipping websites that pay",
      [
       "clipping websites that pay",
@@ -1497,6 +1535,42 @@
    ]
   },
   {
+   "key": "/guides/youtube-reused-content-policy-for-clips",
+   "title": "/guides/youtube-reused-content-policy-for-clips",
+   "target": "/guides/youtube-reused-content-policy-for-clips",
+   "kind": "content",
+   "queries": [
+    [
+     "youtube reused content policy",
+     [
+      "youtube reused content policy"
+     ],
+     590
+    ],
+    [
+     "reused content youtube",
+     [
+      "reused content youtube"
+     ],
+     720
+    ],
+    [
+     "youtube reused content",
+     [
+      "youtube reused content"
+     ],
+     260
+    ],
+    [
+     "what is reused content on youtube",
+     [
+      "what is reused content on youtube"
+     ],
+     50
+    ]
+   ]
+  },
+  {
    "key": "/alternatives/submagic-alternatives",
    "title": "/alternatives/submagic-alternatives",
    "target": "/alternatives/submagic-alternatives",
@@ -1532,6 +1606,91 @@
       "is submagic free"
      ],
      170
+    ]
+   ]
+  },
+  {
+   "key": "/guides/best-clipping-agencies",
+   "title": "/guides/best-clipping-agencies",
+   "target": "/guides/best-clipping-agencies",
+   "kind": "content",
+   "queries": [
+    [
+     "best clipping agency",
+     [
+      "best clipping agency",
+      "best clipping agencies"
+     ],
+     90
+    ],
+    [
+     "top clipping agencies",
+     [
+      "top clipping agencies",
+      "top clipping agency"
+     ],
+     30
+    ],
+    [
+     "clipping campaign platform",
+     [
+      "clipping campaign platform",
+      "clipping campaign platforms"
+     ],
+     40
+    ]
+   ]
+  },
+  {
+   "key": "/guides/best-ai-clipping-tools",
+   "title": "/guides/best-ai-clipping-tools",
+   "target": "/guides/best-ai-clipping-tools",
+   "kind": "content",
+   "queries": [
+    [
+     "ai clip generator",
+     [
+      "ai clip generator",
+      "ai clip generators"
+     ],
+     3600
+    ],
+    [
+     "ai clipping tools",
+     [
+      "ai clipping tools",
+      "ai clipping tool"
+     ],
+     2400
+    ],
+    [
+     "ai video clipper",
+     [
+      "ai video clipper"
+     ],
+     1600
+    ],
+    [
+     "best ai clipping tool",
+     [
+      "best ai clipping tool",
+      "best ai clipping tools"
+     ],
+     480
+    ],
+    [
+     "ai clip maker",
+     [
+      "ai clip maker"
+     ],
+     6600
+    ],
+    [
+     "ai clipper",
+     [
+      "ai clipper"
+     ],
+     9900
     ]
    ]
   },
