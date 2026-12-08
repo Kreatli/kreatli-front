@@ -2119,13 +2119,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'what-is-clip-farming',
     title: 'What Is Clip Farming?',
-    metaDescription: 'Clip farming means posting large numbers of clips to farm views or payouts. The two meanings of the term and where it crosses into spam.',
+    metaDescription: 'What is clip farming? Posting lots of clips to farm views or view-based pay. Both meanings of the term, and when it crosses into spam.',
     primaryKeyword: 'what is clip farming',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'what-is-a-clipper', 'verified-views-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-08',
     targets: {
       primary: { query: 'what is clip farming', variants: ['what does clip farming mean'], volume: 3600 },
       secondary: [
