@@ -354,7 +354,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-6: expanded from a definition to cover the job, pay and how to start (clipper job / clipper work meaning queries)',
     relatedSlugs: ['how-to-become-a-clipper', 'how-much-do-clippers-make', 'cpm-meaning-clipping'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-25',
+    updatedAt: '2026-12-08',
     targets: {
       primary: { query: 'what is a clipper', variants: ['what are clippers', 'what is clipper'], volume: 5400 },
       secondary: [
@@ -373,6 +373,11 @@ export const SEO_PAGES: SeoPage[] = [
           headingPhrases: ['how do clippers get paid', 'do clippers get paid'],
         },
         { id: 'job', label: 'What is a clipper job?', headingPhrases: ['what is a clipper job'] },
+        {
+          id: 'in-editing',
+          label: 'What is a clipper in video editing?',
+          headingPhrases: ['what is a clipper in video editing'],
+        },
         {
           id: 'vs-editor',
           label: 'Is a clipper the same as a video editor?',

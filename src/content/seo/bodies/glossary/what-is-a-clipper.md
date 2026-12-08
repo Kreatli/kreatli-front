@@ -1,6 +1,8 @@
 # What Is a Clipper? The Job, the Pay, and How to Start
 
-A **clipper** is a person who turns long videos, such as streams, podcasts and YouTube uploads, into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. Clippers find the best moments, cut them down to under a minute, and add captions and a strong hook. They get paid in one of two ways: a **fixed fee per clip** from the creator who hires them, or **pay per 1,000 views** when they post clips on their own accounts in a CPM campaign. That is the clipper meaning in the creator world; it has nothing to do with hair clippers.
+A **clipper** is a person who turns long videos, such as streams, podcasts and YouTube uploads, into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. Clippers find the best moments, cut them down to under a minute, and add captions and a strong hook. They get paid in one of two ways: a **fixed fee per clip** from the creator who hires them, or **pay per 1,000 views** when they post clips on their own accounts in a CPM campaign.
+
+This page is about video clippers. It is not about hair clippers, nail clippers, the Clipper transit card or clipping path software. If you want paid work, skip to [how clippers get paid](#how-do-clippers-get-paid) or browse open [clipping jobs](/clipping-jobs).
 
 ## What does a clipper do?
 
@@ -25,6 +27,18 @@ You will see "clipper" used in two places, and they mean slightly different thin
 **On social media**, "clipper" usually means someone in the clipping economy. These are people who post clips of streamers, podcasters or brands on TikTok and Shorts, often as part of a paid campaign. When people say "clippers grew this streamer's audience," this is the kind they mean.
 
 The skills are the same. What differs is who owns the account the clip is posted on, and how the clipper gets paid.
+
+## Clipper vs video editor vs streamer clip
+
+Three terms get mixed up. They are different things.
+
+| Term | What it is | Who does it | Typical output |
+|---|---|---|---|
+| Clipper | Someone who cuts short-form clips out of long videos | A freelancer or campaign poster | Many 15 to 60 second vertical clips |
+| Video editor | A broad role covering long videos, ads, films and short-form | A freelancer or in-house editor | Anything from a Short to a full video |
+| Streamer clip | A moment saved with a platform's clip button, such as a Twitch clip | The viewer or streamer, in seconds | One raw, uncaptioned moment |
+
+A streamer clip is raw material. A clipper turns that kind of moment into a finished short with captions and a hook. Learn more in [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video).
 
 ## How do clippers get paid?
 
@@ -103,6 +117,18 @@ It is paid work making short clips from someone else's long content. It can be a
 ### Is a clipper the same as a video editor?
 
 A clipper is a kind of video editor. General editors may work on long YouTube videos, ads or films. Clippers focus only on short-form output: vertical framing, hooks, captions and fast pacing, usually cut from longer content.
+
+### What is a clipper in video editing?
+
+In video editing, a clipper is an editor who focuses on short-form repurposing. They cut moments out of long content and finish them with 9:16 framing, captions and a hook. They are judged on pacing and hooks, not on long-form storytelling.
+
+### What does "clipper work" mean?
+
+Clipper work means paid work making short clips from someone else's long videos. It can be freelance jobs, a monthly retainer or posting in a CPM campaign. See [clipper pay rates](/guides/clipper-pay-rates) for typical figures.
+
+### Is it "clipper" or "cliper"?
+
+The word is spelled "clipper", with two p's. "Cliper" is a common typo, and searches for it mean the same video-clipping job described on this page.
 
 ### Do clippers post the clips themselves?
 
