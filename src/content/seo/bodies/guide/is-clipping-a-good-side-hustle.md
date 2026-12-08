@@ -1,4 +1,4 @@
-# Is Clipping a Good Side Hustle? Time, Pay and Who It Suits
+# Is Clipping a Good Side Hustle? Yes, If You Can Edit
 
 **Clipping can be a good side hustle if you can edit, can commit a few hours a week, and want small, steady income.** It's a poor fit if you expect fast or passive money. There are two ways to do it on the side: fixed-pay client work, where a creator pays you per clip and posts the clips themselves, and view-based campaigns, where you post clips on your own accounts and get paid per 1,000 views. The first is steadier. The second can pay more on a good week but often pays nothing.
 
@@ -12,7 +12,7 @@ A creator, such as a streamer, podcaster or YouTuber, pays you to turn their lon
 - **Pay is known upfront.** Simple clips typically pay $15 to $35 each. See [clipper pay rates](/guides/clipper-pay-rates).
 - **You need a client.** Finding the first one takes the most effort.
 
-This is how clipping works on Kreatli Marketplace. Creators post jobs with the pay already set, and you apply. You agree terms directly with the creator, because Kreatli doesn't process payments.
+This is how clipping works on Kreatli Marketplace. Creators post [clipping jobs](/clipping-jobs) with the pay already set, and you apply. You agree terms directly with the creator, because Kreatli doesn't process payments.
 
 ### View-based campaigns (CPM)
 
@@ -103,6 +103,14 @@ It can be, if you treat it as real part-time work. Fixed-pay clients typically p
 ### How much can you make clipping on the side?
 
 In our examples, a beginner doing 10 simple clips a week at $15 earns about $600 a month, and 10 clips a week at $25 is about $1,000 a month. Campaign income varies a lot and can be close to zero. Your result depends on your speed, rates and clients.
+
+### Does clipping actually make money?
+
+Yes, but how much depends on the model. Fixed-pay clients typically pay $15 to $35 per simple clip, so 10 clips a week at $15 is about $600 a month. View-based campaigns commonly advertise about $0.50 to $3 per 1,000 views, and most clips earn little. The figures come from our [clipper pay rates](/guides/clipper-pay-rates) and [how much clippers make](/guides/how-much-do-clippers-make) guides.
+
+### Is clipping a good way to make money?
+
+It's a good way to earn steady part-time money if you can edit and keep a schedule. It's a poor way to make fast or passive money. Client work pays a known price per clip, while campaign pay swings with views, so most people who do well have at least one steady client.
 
 ### Do you need followers to start clipping?
 
