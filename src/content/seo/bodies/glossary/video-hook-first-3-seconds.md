@@ -1,4 +1,4 @@
-# The Hook: Why the First 3 Seconds Matter
+# Video Hook: Why the First 3 Seconds Matter
 
 A **video hook** is the opening moment of a clip designed to stop the scroll and give viewers a reason to keep watching. In short-form, the **video hook in the first 3 seconds** carries the most weight, because that is when a viewer decides whether to stay or swipe. A hook can be a line of dialogue, a visual, on-screen text, or a sound, and the strongest hooks usually combine more than one.
 
@@ -12,7 +12,7 @@ Platforms generally weigh how long people watch when deciding whether to show a 
 
 For **creators**, hooks are often the biggest difference between clips that travel and clips that stall. For **clippers**, choosing and building the hook is one of the main skills that separates a solid editor from a fast trimmer.
 
-## Types of hooks
+## Types of short-form video hooks
 
 | Hook type | What it looks like | Works well for |
 | --- | --- | --- |

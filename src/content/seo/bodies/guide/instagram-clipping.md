@@ -56,7 +56,7 @@ What adds value is real editing: choosing the moment, a new hook, captions, refr
 | | Instagram Reels | TikTok |
 | --- | --- | --- |
 | Format | Vertical 9:16, same edit works on both | Vertical 9:16 |
-| Reposted clips | Unoriginal reposts may not be recommended | Same idea: add your own edit |
+| Reposted clips | Unoriginal reposts may not be recommended | Add your own edit either way |
 | Most common clipping model | Creator posts the clips (fixed pay), plus campaigns | Both models are common |
 
 For the TikTok side, see [TikTok clipping](/guides/tiktok-clipping).
