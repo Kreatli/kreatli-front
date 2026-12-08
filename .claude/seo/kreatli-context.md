@@ -185,3 +185,7 @@ pinned account fails, report it and skip the step rather than trying another acc
   guides 7, hire 7, compare 1. `job_created` is 1 and `clipper_applied` is 14, so content pages convert little.
 - 2026-12-07: `seo:indexnow --submit` refuses when it can't fetch the key file; the run's network could not reach
   marketplace.kreatli.com (curl timeout). Report it and don't retry.
+- 2026-12-08: a site-wide rules check (`seo:onpage --gsc` + `seo:qa --all`) found 44 of 96 pages without `targets`,
+  including `/guides/how-to-clip-a-youtube-video`, published this month. Add targets in the same commit as a new page.
+  The `/guides` index outranks child guides for their own primaries (clipping platforms, how to become a clipper),
+  so check hub copy and anchors before rewriting the child. Tickets SEO-65 to SEO-80; held ones carry a due date.
