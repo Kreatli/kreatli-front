@@ -1,8 +1,8 @@
-# YouTube Reused Content Policy: What It Means for Clips and Clip Channels
+# YouTube Reused Content Policy for Clips
 
 YouTube's **reused content policy** is a monetization rule, not a copyright rule. If a channel mostly reposts other people's content without adding much of its own, YouTube can keep it out of the Partner Program or remove its ads. The rule looks at your **whole channel**, and it applies **even if you have permission**. For clips, the test is simple: viewers should see a clear difference between the original and your video.
 
-This guide explains the policy for clippers and clip channel owners. It is based on YouTube's help pages as read on November 3, 2026. It is general information, not legal advice. YouTube's [channel monetization policies](https://support.google.com/youtube/answer/1311392) are the source of truth.
+This guide explains the policy for clippers and clip channel owners. It is based on YouTube's help pages as read on December 8, 2026. In its July 15, 2025 policy update, YouTube said there was no change to its reused content policy, which reviews content like commentary, clips, compilations and reaction videos. It is general information, not legal advice. YouTube's [channel monetization policies](https://support.google.com/youtube/answer/1311392) are the source of truth.
 
 ## What YouTube counts as reused content
 
@@ -77,6 +77,18 @@ YouTube doesn't publish a checklist, and nothing guarantees approval. Its exampl
 
 Captions alone are a weak signal. Every allowed example YouTube gives involves commentary, a story, or real editing. Word-for-word subtitles on an unchanged moment are a small change.
 
+### A quick transformative-content checklist
+
+Before you upload a clip, ask:
+
+1. **Did I add something a viewer can point to?** Commentary, context, a story, or editing choices that change how the moment plays.
+2. **Would the clip still make sense with my additions removed?** If yes, and nothing else changed, you probably added too little.
+3. **Is this one of many near-identical uploads?** YouTube reviews the channel as a whole, so a pattern of thin reposts matters more than one clip.
+4. **Do my title and description say what I added?** Reviewers may look at video titles, descriptions and the channel description, not only the video.
+5. **Is the source mine, or do I have permission?** That is a separate, copyright question, and it doesn't settle this one.
+
+Passing this checklist doesn't guarantee monetization. YouTube's reviewers make the call.
+
 Turning one long video into many short ones is [repurposing content](/glossary/repurposing-content-meaning). That is fine on the creator's own channel. On someone else's channel, it is the pattern this policy targets.
 
 ## Does the policy apply to Shorts?
@@ -119,6 +131,14 @@ Some can. An official clip channel that posts a creator's own content is in a st
 ### Does adding captions avoid the reused content policy?
 
 Not on its own. YouTube's allowed examples all add commentary, a story or real editing. Captions that only repeat what was said are a small change. They are unlikely to make a channel of reposted clips eligible.
+
+### Is reused content the same as a reupload?
+
+A straight reupload of someone else's video is the clearest kind of reused content, but the policy is wider than that. YouTube also counts content repurposed from YouTube or another online source without significant original commentary, substantive changes, or educational or entertainment value. Lightly edited clips can count too.
+
+### Does permission fix reused content?
+
+No. Permission answers the copyright question, not the monetization one. A channel that posts clips it has permission to use can still be refused ads if it adds little of its own. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) for the copyright side, and [is clipping legit](/guides/is-clipping-legit) for which kinds of clipping work hold up.
 
 ### Is reused content the same as copyright?
 
