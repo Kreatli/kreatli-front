@@ -20,6 +20,38 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-whop-clips'],
     publishedAt: '2026-07-01',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'clipping marketplace', volume: 260 },
+      secondary: [
+        { query: 'clip marketplace', volume: 50 },
+        { query: 'video editor marketplace', variants: ['video editing marketplace'], volume: 20 },
+      ],
+      questions: [
+        {
+          id: 'campaign',
+          label: 'Is a clipping marketplace the same as a clipping campaign platform?',
+          headingPhrases: ['same as a clipping campaign platform'],
+        },
+        {
+          id: 'general',
+          label: 'Can I hire a clipper on a general video editor marketplace?',
+          headingPhrases: ['hire a clipper on a general video editor marketplace'],
+        },
+        {
+          id: 'which',
+          label: 'Should I use a clipping marketplace or a video editor marketplace?',
+          headingPhrases: ['clipping marketplace or a video editor marketplace'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'what is a clipping marketplace',
+          owner: '/glossary/what-is-a-clipping-marketplace',
+        },
+        { query: 'clipping campaign platform', owner: '/guides/best-clipping-agencies' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 2,
@@ -73,6 +105,35 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-discord-clipping-communities'],
     publishedAt: '2026-07-01',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'upwork alternative for clippers', volume: null },
+      secondary: [
+        {
+          query: 'upwork clipping',
+          variants: ['clipping upwork', 'upwork clipping jobs'],
+          volume: 10,
+        },
+      ],
+      questions: [
+        {
+          id: 'jobs',
+          label: 'Are there clipping jobs on Upwork?',
+          headingPhrases: ['clipping jobs on upwork'],
+        },
+        {
+          id: 'best',
+          label: 'What is the best Upwork alternative for clippers?',
+          headingPhrases: ['best upwork alternative for clippers'],
+        },
+        {
+          id: 'fees',
+          label: 'How much does Upwork charge freelancers?',
+          headingPhrases: ['how much does upwork charge'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'fiverr vs upwork', owner: '/guides/fiverr-vs-upwork-for-clippers' }],
+      exceptions: [],
+    },
   },
   {
     id: 4,
@@ -82,7 +143,7 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'Clipping Discord Servers vs. Kreatli Marketplace: Where to Find Clippers and Clipping Work',
     seoTitle: 'Clipping Discord Servers vs. Kreatli',
     metaDescription: 'How clipping Discord servers work, how to vet them, and when Kreatli Marketplace is better for finding clippers or fixed-pay clipping work in 2026.',
-    primaryKeyword: 'clipping Discord servers',
+    primaryKeyword: 'clipping Discord',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
@@ -90,6 +151,42 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-upwork', 'kreatli-vs-whop-clips'],
     publishedAt: '2026-07-01',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'clipping discord', variants: ['discord clipping'], volume: 1300 },
+      secondary: [
+        {
+          query: 'clipping discord server',
+          variants: ['clipping discord servers', 'discord clipping servers'],
+          volume: 480,
+        },
+        { query: 'kick clipping discord', variants: ['kick clipping discord server'], volume: 260 },
+        {
+          query: 'clipping campaign discord',
+          variants: ['clipping campaigns discord'],
+          volume: 90,
+        },
+        { query: 'clippers discord', variants: ['discord clippers'], volume: 70 },
+      ],
+      questions: [
+        {
+          id: 'find',
+          label: 'How do I find clipping Discord servers?',
+          headingPhrases: ['find clipping discord servers'],
+        },
+        {
+          id: 'legit',
+          label: 'Are clipping Discord servers legit?',
+          headingPhrases: ['clipping discord servers legit'],
+        },
+        {
+          id: 'paid',
+          label: 'How do clippers get paid in Discord servers?',
+          headingPhrases: ['get paid in discord servers'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'kick clipping program', owner: '/guides/get-paid-to-clip-kick-streams' }],
+      exceptions: [],
+    },
   },
   {
     id: 5,
@@ -146,6 +243,25 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-whop-clips', 'kreatli-vs-clipaffiliates', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'vyro vs kreatli', variants: ['kreatli vs vyro'], volume: null },
+      secondary: [{ query: 'is vyro legit', volume: 260 }, { query: 'vyro clipping', volume: 5400 }],
+      questions: [
+        {
+          id: 'better',
+          label: 'Is Vyro or Kreatli better for clippers?',
+          headingPhrases: ['vyro or kreatli better'],
+        },
+        {
+          id: 'pay',
+          label: 'When does Vyro pay clippers?',
+          headingPhrases: ['when does vyro pay'],
+        },
+        { id: 'legit', label: 'Is Vyro legit?', headingPhrases: ['is vyro legit'] },
+      ],
+      ownedElsewhere: [{ query: 'vyro alternatives', owner: '/alternatives/vyro-alternatives' }],
+      exceptions: [],
+    },
   },
   {
     id: 7,
@@ -594,6 +710,47 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'podcast-clipping-meaning', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'talking head edit', variants: ['talking-head edit'], volume: 50 },
+      secondary: [
+        { query: 'talking head video', volume: 5400 },
+        { query: 'talking head meaning', volume: 2900 },
+        {
+          query: 'what is a talking head video',
+          variants: ['what is talking head video'],
+          volume: 480,
+        },
+        {
+          query: 'talking head video editing',
+          variants: ['talking head video editor'],
+          volume: 170,
+        },
+      ],
+      questions: [
+        {
+          id: 'meaning',
+          label: 'What does talking head mean in video editing?',
+          headingPhrases: ['talking head mean in video editing'],
+        },
+        {
+          id: 'engaging',
+          label: 'How do you make talking-head videos more engaging?',
+          headingPhrases: ['more engaging'],
+        },
+        {
+          id: 'length',
+          label: 'How long should a talking-head short be?',
+          headingPhrases: ['how long should a talking-head short be'],
+        },
+        {
+          id: 'beginner',
+          label: 'Is talking-head editing good for beginner clippers?',
+          headingPhrases: ['beginner clippers'],
+        },
+      ],
+      ownedElsewhere: [],
+      exceptions: [],
+    },
   },
   {
     id: 17,
@@ -602,13 +759,51 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'podcast-clipping-meaning',
     title: 'What Is Podcast Clipping?',
     metaDescription: 'Podcast clipping means cutting standalone moments from episodes into vertical videos. How it works, what makes a good podcast clip, and who does it.',
-    primaryKeyword: 'podcast clipping meaning',
+    primaryKeyword: 'podcast clipping',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['talking-head-edit', 'repurposing-content-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'podcast clipping',
+        variants: ['what is podcast clipping', 'podcast clipping meaning'],
+        volume: 1300,
+      },
+      secondary: [
+        { query: 'podcast clips', volume: 1300 },
+        { query: 'clipping podcasts', variants: ['clipping a podcast'], volume: 70 },
+      ],
+      questions: [
+        {
+          id: 'meaning',
+          label: 'What does clipping a podcast mean?',
+          headingPhrases: ['what does clipping a podcast mean'],
+        },
+        {
+          id: 'howmany',
+          label: 'How many clips should you get from one podcast episode?',
+          headingPhrases: ['how many clips should you get'],
+        },
+        {
+          id: 'length',
+          label: 'How long should a podcast clip be?',
+          headingPhrases: ['how long should a podcast clip be'],
+        },
+        {
+          id: 'ai',
+          label: 'Should I use AI or a human editor for podcast clips?',
+          headingPhrases: ['ai or a human editor'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'podcast clipper', owner: '/hire/hire-a-podcast-clipper' },
+        { query: 'repurpose podcast into clips', owner: '/guides/repurpose-podcast-into-clips' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 18,
@@ -617,13 +812,50 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'vertical-video-9-16-aspect-ratio',
     title: 'Vertical Video / 9:16 Aspect Ratio Explained',
     metaDescription: 'Vertical video uses a 9:16 aspect ratio, usually 1080x1920. How to reframe horizontal footage for TikTok, Shorts and Reels without losing the action.',
-    primaryKeyword: '9:16 aspect ratio video',
+    primaryKeyword: '9:16 aspect ratio',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'video-hook-first-3-seconds', 'repurposing-content-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: '9:16 aspect ratio',
+        variants: ['9 16 aspect ratio', '9:16 aspect ratio video'],
+        volume: 8100,
+      },
+      secondary: [
+        { query: 'vertical video', volume: 9900 },
+        { query: '9:16 resolution', volume: 2900 },
+        { query: 'what is vertical video', volume: 1000 },
+        { query: 'vertical video aspect ratio', volume: 480 },
+      ],
+      questions: [
+        {
+          id: 'resolution',
+          label: 'What is the best resolution for 9:16 video?',
+          headingPhrases: ['best resolution for 9:16 video'],
+        },
+        {
+          id: '1080',
+          label: 'Is 9:16 the same as 1080×1920?',
+          headingPhrases: ['is 9:16 the same as'],
+        },
+        {
+          id: 'upload',
+          label: 'Can I upload 16:9 video to TikTok or Shorts?',
+          headingPhrases: ['upload 16:9 video'],
+        },
+        {
+          id: 'safezone',
+          label: 'What is the safe zone for vertical video?',
+          headingPhrases: ['safe zone for vertical video'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'vertical video safe zone', owner: '/glossary/short-form-video-safe-zones' }],
+      exceptions: [],
+    },
   },
   {
     id: 19,
@@ -665,13 +897,45 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'video-retention-rate-meaning',
     title: 'What Is Retention Rate in Short-Form Video?',
     metaDescription: 'Retention rate shows how much of a video people actually watch. How to read retention curves for short-form clips and the edits that improve them.',
-    primaryKeyword: 'video retention rate meaning',
+    primaryKeyword: 'video retention rate',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['video-hook-first-3-seconds', 'jump-cut-definition', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'video retention rate',
+        variants: ['retention rate in short-form video', 'video retention rate meaning'],
+        volume: 30,
+      },
+      secondary: [{ query: 'audience retention', volume: 1000 }, { query: 'viewer retention', volume: 480 }],
+      questions: [
+        {
+          id: 'good',
+          label: 'What is a good retention rate for short-form video?',
+          headingPhrases: ['good retention rate'],
+        },
+        {
+          id: 'watchtime',
+          label: 'What is the difference between retention rate and watch time?',
+          headingPhrases: ['retention rate and watch time'],
+        },
+        {
+          id: 'over100',
+          label: 'Why is my retention rate over 100%?',
+          headingPhrases: ['over 100'],
+        },
+        {
+          id: 'improve',
+          label: 'How do I improve retention on Shorts and TikTok?',
+          headingPhrases: ['improve retention'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'watch time', owner: '/glossary/watch-time-meaning' }],
+      exceptions: [],
+    },
   },
   {
     id: 21,
@@ -680,13 +944,62 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'burned-in-captions-meaning',
     title: 'What Are Burned-In Captions?',
     metaDescription: 'Burned-in captions are subtitles rendered into the video itself. How they differ from closed captions and why short-form clips almost always use them.',
-    primaryKeyword: 'burned in captions meaning',
+    primaryKeyword: 'burned-in captions',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['vertical-video-9-16-aspect-ratio', 'motion-graphics-short-form-video', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'burned-in captions',
+        variants: ['burned in captions', 'burnt in captions'],
+        volume: 320,
+      },
+      secondary: [
+        {
+          query: 'burned in captions meaning',
+          variants: ['burned-in captions meaning'],
+          volume: 90,
+        },
+        {
+          query: 'burned in subtitles',
+          variants: ['burn in subtitles', 'burned-in subtitles'],
+          volume: 720,
+        },
+        { query: 'hardcoded subtitles', variants: ['hardcoded captions'], volume: 390 },
+        {
+          query: 'open captions vs closed captions',
+          variants: ['open vs closed captions'],
+          volume: 3600,
+        },
+      ],
+      questions: [
+        {
+          id: 'subtitles',
+          label: 'What is the difference between burned-in captions and subtitles?',
+          headingPhrases: ['burned-in captions and subtitles'],
+        },
+        {
+          id: 'accessibility',
+          label: 'Are burned-in captions good for accessibility?',
+          headingPhrases: ['good for accessibility'],
+        },
+        {
+          id: 'perform',
+          label: 'Do burned-in captions help short-form videos perform better?',
+          headingPhrases: ['perform better'],
+        },
+        {
+          id: 'remove',
+          label: 'Can you remove burned-in captions?',
+          headingPhrases: ['remove burned-in captions'],
+        },
+      ],
+      ownedElsewhere: [],
+      exceptions: [],
+    },
   },
   {
     id: 22,
@@ -695,13 +1008,46 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'l-cut-j-cut-editing',
     title: 'L-Cut and J-Cut Explained',
     metaDescription: 'L-cuts and J-cuts let audio lead or trail the picture. How clippers use them to smooth podcast, interview and talking-head edits in short clips.',
-    primaryKeyword: 'L-cut J-cut editing',
+    primaryKeyword: 'L-cut and J-cut',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'talking-head-edit', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'l-cut and j-cut',
+        variants: ['l cut and j cut', 'j cut and l cut', 'l-cut j-cut editing'],
+        volume: 1900,
+      },
+      secondary: [
+        { query: 'j cut', variants: ['j-cut'], volume: 9900 },
+        { query: 'l cut', variants: ['l-cut'], volume: 4400 },
+        { query: 'l cut vs j cut', variants: ['j cut vs l cut', 'l-cut vs j-cut'], volume: 1600 },
+        { query: 'l cut j cut', volume: 1000 },
+        { query: 'what is an l cut', variants: ['what is an l-cut'], volume: 260 },
+      ],
+      questions: [
+        {
+          id: 'difference',
+          label: 'What is the difference between an L-cut and a J-cut?',
+          headingPhrases: ['difference between an l-cut and a j-cut'],
+        },
+        {
+          id: 'shortform',
+          label: 'Are L-cuts and J-cuts used in short-form video?',
+          headingPhrases: ['used in short-form video'],
+        },
+        {
+          id: 'software',
+          label: 'Can you make L-cuts and J-cuts in CapCut or Premiere Pro?',
+          headingPhrases: ['capcut or premiere pro'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'jump cut', owner: '/glossary/jump-cut-definition' }],
+      exceptions: [],
+    },
   },
   {
     id: 23,
@@ -710,13 +1056,49 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'motion-graphics-short-form-video',
     title: 'What Are Motion Graphics (for Short-Form Video)?',
     metaDescription: 'Motion graphics in short-form video: animated captions, titles, zooms and stickers. What they add to a clip and when they get in the way.',
-    primaryKeyword: 'motion graphics short form video',
+    primaryKeyword: 'motion graphics',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'what-is-b-roll', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'motion graphics', volume: 74000 },
+      secondary: [
+        { query: 'what are motion graphics', variants: ['what is motion graphics'], volume: 4400 },
+        { query: 'motion graphics for social media', volume: 170 },
+        {
+          query: 'motion graphics short form video',
+          variants: ['motion graphics for short-form video'],
+          volume: null,
+        },
+      ],
+      questions: [
+        {
+          id: 'need',
+          label: 'Do short-form clips need motion graphics?',
+          headingPhrases: ['clips need motion graphics'],
+        },
+        {
+          id: 'software',
+          label: 'What software do editors use for motion graphics?',
+          headingPhrases: ['software do editors use'],
+        },
+        {
+          id: 'brief',
+          label: 'How do I tell a clipper what motion graphics I want?',
+          headingPhrases: ['what motion graphics i want'],
+        },
+        {
+          id: 'vfx',
+          label: 'Are motion graphics the same as visual effects (VFX)?',
+          headingPhrases: ['visual effects'],
+        },
+      ],
+      ownedElsewhere: [],
+      exceptions: [],
+    },
   },
   {
     id: 24,
@@ -732,6 +1114,54 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['repurposing-content-meaning', 'burned-in-captions-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'royalty free music for clips',
+        variants: ['royalty-free music for clips', 'royalty-free music licensing for clips'],
+        volume: null,
+      },
+      secondary: [
+        {
+          query: 'royalty free music licensing',
+          variants: ['royalty-free music licensing'],
+          volume: 1900,
+        },
+        {
+          query: 'royalty free music for tiktok',
+          variants: ['royalty-free music for tiktok'],
+          volume: 3600,
+        },
+        {
+          query: 'is royalty free music free',
+          variants: ['is royalty-free music free'],
+          volume: 20,
+        },
+      ],
+      questions: [
+        {
+          id: 'free',
+          label: 'Is royalty-free music free to use?',
+          headingPhrases: ['royalty-free music free to use'],
+        },
+        {
+          id: 'trending',
+          label: 'Can I use trending TikTok sounds in my clips?',
+          headingPhrases: ['trending tiktok sounds'],
+        },
+        {
+          id: 'claim',
+          label: 'Who is responsible if a clip gets a copyright claim?',
+          headingPhrases: ['copyright claim'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'youtube reused content policy',
+          owner: '/guides/youtube-reused-content-policy-for-clips',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 25,
@@ -740,7 +1170,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'repurposing-content-meaning',
     title: 'What Does "Repurposing Content" Mean?',
     metaDescription: 'Repurposing content means turning one piece, like a podcast or stream, into many formats. How creators repurpose long videos into short clips.',
-    primaryKeyword: 'repurposing content meaning',
+    primaryKeyword: 'repurposing content',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
@@ -748,6 +1178,60 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['podcast-clipping-meaning', 'vertical-video-9-16-aspect-ratio', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
     updatedAt: '2026-10-26',
+    targets: {
+      primary: { query: 'repurposing content', variants: ['content repurposing'], volume: 1300 },
+      secondary: [
+        {
+          query: 'repurposing content meaning',
+          variants: ['what does repurposing content mean'],
+          volume: 50,
+        },
+        {
+          query: 'what is repurposing content',
+          variants: ['what is content repurposing'],
+          volume: 210,
+        },
+        {
+          query: 'repurpose content meaning',
+          variants: [
+            'repurposed content meaning',
+            'what does repurpose content mean',
+            'define repurpose content',
+          ],
+          volume: 90,
+        },
+      ],
+      questions: [
+        {
+          id: 'example',
+          label: 'What is an example of repurposing content?',
+          headingPhrases: ['example of repurposing content'],
+        },
+        {
+          id: 'duplicate',
+          label: 'Is repurposing content the same as duplicate content?',
+          headingPhrases: ['duplicate content'],
+        },
+        {
+          id: 'others',
+          label: 'Can I repurpose other people\'s content?',
+          headingPhrases: ['repurpose other people'],
+        },
+        {
+          id: 'hire',
+          label: 'Should I repurpose content myself or hire someone?',
+          headingPhrases: ['myself or hire someone'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'repurpose podcast into clips', owner: '/guides/repurpose-podcast-into-clips' },
+        {
+          query: 'youtube reused content policy',
+          owner: '/guides/youtube-reused-content-policy-for-clips',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 26,
@@ -756,7 +1240,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'faceless-channel-meaning',
     title: 'What Is a Faceless Channel?',
     metaDescription: 'A faceless channel is a YouTube or TikTok account where the creator never appears on camera. Common formats and why editing carries these channels.',
-    primaryKeyword: 'faceless channel meaning',
+    primaryKeyword: 'faceless channel',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
@@ -764,6 +1248,41 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['what-is-b-roll', 'repurposing-content-meaning', 'motion-graphics-short-form-video'],
     publishedAt: '2026-10-21',
     updatedAt: '2026-10-26',
+    targets: {
+      primary: { query: 'faceless channel', variants: ['faceless channels'], volume: 1300 },
+      secondary: [
+        {
+          query: 'faceless youtube channel',
+          variants: ['faceless youtube channels'],
+          volume: 6600,
+        },
+        { query: 'what is a faceless channel', variants: ['faceless channel meaning'], volume: 30 },
+        { query: 'what is a faceless youtube channel', volume: 480 },
+        { query: 'faceless channel ideas', volume: 320 },
+      ],
+      questions: [
+        {
+          id: 'money',
+          label: 'Can faceless channels make money?',
+          headingPhrases: ['faceless channels make money'],
+        },
+        {
+          id: 'editor',
+          label: 'Do faceless channels need an editor?',
+          headingPhrases: ['faceless channels need an editor'],
+        },
+        {
+          id: 'niches',
+          label: 'What niches work well for faceless channels?',
+          headingPhrases: ['niches work well'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'faceless youtube channel editor', owner: '/hire/hire-a-faceless-channel-editor' },
+        { query: 'faceless youtube editor', owner: '/hire/hire-a-faceless-channel-editor' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 27,
@@ -772,13 +1291,49 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'escrow-payment-freelance-meaning',
     title: 'What Is Escrow Payment (Freelance Marketplace Term)?',
     metaDescription: 'Escrow payment in freelancing: the client funds the job up front and a neutral party holds it until delivery is approved. How it protects both sides.',
-    primaryKeyword: 'escrow payment freelance meaning',
+    primaryKeyword: 'escrow payment',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'gig-vs-project-vs-retainer', 'what-is-a-clipping-marketplace'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'escrow payment', variants: ['escrow payments'], volume: 3600 },
+      secondary: [
+        { query: 'what is escrow payment', variants: ['what is an escrow payment'], volume: 9900 },
+        { query: 'escrow payment meaning', volume: 1000 },
+        {
+          query: 'escrow for freelancers',
+          variants: ['freelancer escrow', 'freelance escrow', 'freelancer escrow services'],
+          volume: 50,
+        },
+      ],
+      questions: [
+        {
+          id: 'kreatli',
+          label: 'Does Kreatli Marketplace use escrow?',
+          headingPhrases: ['kreatli marketplace use escrow'],
+        },
+        {
+          id: 'safe',
+          label: 'Is escrow safe for freelancers?',
+          headingPhrases: ['escrow safe for freelancers'],
+        },
+        {
+          id: 'notpaid',
+          label: 'How do I avoid not getting paid as a freelance clipper?',
+          headingPhrases: ['not getting paid'],
+        },
+        {
+          id: 'dispute',
+          label: 'What happens to escrow money in a dispute?',
+          headingPhrases: ['in a dispute'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'milestone payment', owner: '/glossary/milestone-payment-freelance' }],
+      exceptions: [],
+    },
   },
   {
     id: 28,
@@ -787,13 +1342,53 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'milestone-payment-freelance',
     title: 'What Is a Milestone Payment?',
     metaDescription: 'A milestone payment pays a freelancer per completed stage of a project. How to set milestones for clipping and video editing work.',
-    primaryKeyword: 'milestone payment freelance',
+    primaryKeyword: 'milestone payment',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['escrow-payment-freelance-meaning', 'gig-vs-project-vs-retainer', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'milestone payment', variants: ['milestone payments'], volume: 1300 },
+      secondary: [
+        { query: 'milestone payment meaning', volume: 1900 },
+        {
+          query: 'what is a milestone payment',
+          variants: ['what is milestone payment'],
+          volume: 170,
+        },
+        {
+          query: 'freelancer milestone payment',
+          variants: ['milestone payment freelance', 'what is milestone payment in freelancer'],
+          volume: 20,
+        },
+      ],
+      questions: [
+        {
+          id: 'example',
+          label: 'What is an example of a milestone payment?',
+          headingPhrases: ['example of a milestone payment'],
+        },
+        {
+          id: 'howmany',
+          label: 'How many milestones should a freelance project have?',
+          headingPhrases: ['how many milestones'],
+        },
+        {
+          id: 'kreatli',
+          label: 'Does Kreatli Marketplace handle milestone payments?',
+          headingPhrases: ['kreatli marketplace handle milestone'],
+        },
+        {
+          id: 'amounts',
+          label: 'How do I set milestone amounts?',
+          headingPhrases: ['milestone amounts'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'escrow payment', owner: '/glossary/escrow-payment-freelance-meaning' }],
+      exceptions: [],
+    },
   },
   {
     id: 29,
@@ -809,6 +1404,41 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'escrow-payment-freelance-meaning', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'gig vs project vs retainer',
+        variants: ['gig project and retainer', 'gig project or retainer'],
+        volume: null,
+      },
+      secondary: [
+        { query: 'freelance retainer', variants: ['retainer freelance'], volume: 90 },
+        { query: 'retainer vs project', variants: ['project vs retainer'], volume: null },
+      ],
+      questions: [
+        {
+          id: 'better',
+          label: 'Is a retainer better than per-project pay?',
+          headingPhrases: ['retainer better than per-project pay'],
+        },
+        {
+          id: 'retainer',
+          label: 'What is a retainer in freelance video editing?',
+          headingPhrases: ['retainer in freelance video editing'],
+        },
+        {
+          id: 'gigproject',
+          label: 'What\'s the difference between a gig and a project?',
+          headingPhrases: ['difference between a gig and a project'],
+        },
+        {
+          id: 'first',
+          label: 'How should a new clipper get their first retainer?',
+          headingPhrases: ['first retainer'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'clipper pay rates', owner: '/guides/clipper-pay-rates' }],
+      exceptions: [],
+    },
   },
   {
     id: 30,
@@ -824,6 +1454,46 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['gig-vs-project-vs-retainer', 'milestone-payment-freelance', 'talking-head-edit'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'video editing turnaround time',
+        variants: ['turnaround time in video editing', 'video turnaround time'],
+        volume: null,
+      },
+      secondary: [
+        { query: 'what is turnaround time', volume: 2900 },
+        { query: 'turnaround time meaning', volume: 8100 },
+        {
+          query: 'fast video editing turnaround',
+          variants: ['24 hour video turnaround'],
+          volume: null,
+        },
+      ],
+      questions: [
+        {
+          id: 'good',
+          label: 'What is a good turnaround time for short-form clips?',
+          headingPhrases: ['good turnaround time'],
+        },
+        {
+          id: 'jobpost',
+          label: 'How do I write turnaround time in a job post?',
+          headingPhrases: ['turnaround time in a job post'],
+        },
+        {
+          id: 'rush',
+          label: 'Is rush delivery worth paying extra for?',
+          headingPhrases: ['rush delivery'],
+        },
+        {
+          id: 'deadline',
+          label: 'What should a clipper do if they can\'t meet a deadline?',
+          headingPhrases: ['meet a deadline'],
+        },
+      ],
+      ownedElsewhere: [],
+      exceptions: [],
+    },
   },
   {
     id: 32,
@@ -832,13 +1502,44 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-to-brief-a-clipper',
     title: 'How to Brief a Clipper or Video Editor (Free Brief Template)',
     metaDescription: 'How to brief a clipper or video editor so the first batch comes back right, plus a free video brief template you can copy and reuse.',
-    primaryKeyword: 'clipping brief template',
+    primaryKeyword: 'how to brief a clipper',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-write-a-clipper-job-post', 'how-to-vet-a-clipper', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
     updatedAt: '2026-12-08',
+    targets: {
+      primary: { query: 'how to brief a clipper', variants: ['how to brief a video editor'], volume: null },
+      secondary: [
+        { query: 'video brief template', variants: ['video brief templates'], volume: 170 },
+        {
+          query: 'video editing brief template',
+          variants: ['video editor brief template'],
+          volume: 20,
+        },
+        { query: 'clipping brief template', volume: null },
+      ],
+      questions: [
+        {
+          id: 'trial',
+          label: 'Do I need a detailed brief for a trial batch?',
+          headingPhrases: ['detailed brief for a trial batch'],
+        },
+        {
+          id: 'moments',
+          label: 'What if I want the clipper to choose moments?',
+          headingPhrases: ['clipper to choose moments'],
+        },
+        {
+          id: 'jobpost',
+          label: 'Should the brief live in the job post?',
+          headingPhrases: ['brief live in the job post'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'clipper job post', owner: '/guides/how-to-write-a-clipper-job-post' }],
+      exceptions: [],
+    },
   },
   {
     id: 33,
@@ -855,6 +1556,42 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['hire-a-tiktok-clipper', 'hire-an-instagram-reels-clipper', 'how-to-vet-a-clipper'],
     publishedAt: '2026-07-09',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'find a tiktok clipper', variants: ['how to find a tiktok clipper'], volume: null },
+      secondary: [
+        { query: 'tiktok editor for hire', volume: 30 },
+        { query: 'tiktok video editor for hire', volume: 20 },
+        { query: 'reels clipper', volume: null },
+      ],
+      questions: [
+        {
+          id: 'where',
+          label: 'Where is the best place to find a TikTok clipper?',
+          headingPhrases: ['best place to find a tiktok clipper'],
+        },
+        {
+          id: 'reels',
+          label: 'Can the same clipper handle TikTok and Reels?',
+          headingPhrases: ['handle tiktok and reels'],
+        },
+        {
+          id: 'time',
+          label: 'How long does it take to find a good TikTok clipper?',
+          headingPhrases: ['how long does it take to find'],
+        },
+        {
+          id: 'test',
+          label: 'Should I ask for a free test clip?',
+          headingPhrases: ['free test clip'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'tiktok clipper', owner: '/hire/hire-a-tiktok-clipper' },
+        { query: 'hire a tiktok clipper', owner: '/hire/hire-a-tiktok-clipper' },
+        { query: 'how to find a clipper', owner: '/guides/how-to-hire-a-clipper' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 34,
@@ -871,6 +1608,57 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['hire-a-podcast-clipper', 'how-much-to-pay-clippers', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'repurpose podcast into clips',
+        variants: [
+          'repurpose a podcast into clips',
+          'repurpose a podcast into short clips',
+          'how to repurpose podcasts into short clips',
+        ],
+        volume: null,
+      },
+      secondary: [
+        {
+          query: 'repurpose podcast content',
+          variants: ['how to repurpose podcast content', 'repurpose podcast'],
+          volume: 30,
+        },
+        {
+          query: 'how to clip a podcast',
+          variants: ['how to clip a podcast for social media'],
+          volume: 20,
+        },
+      ],
+      questions: [
+        {
+          id: 'howmany',
+          label: 'How many clips should I make from one podcast episode?',
+          headingPhrases: ['clips should i make from one podcast episode'],
+        },
+        {
+          id: 'video',
+          label: 'Do I need a video podcast to clip effectively?',
+          headingPhrases: ['need a video podcast'],
+        },
+        {
+          id: 'crosspost',
+          label: 'Can I post the same podcast clip on TikTok, Reels, and Shorts?',
+          headingPhrases: ['same podcast clip on tiktok'],
+        },
+        {
+          id: 'campaign',
+          label: 'Is podcast clipping the same as a clipping campaign?',
+          headingPhrases: ['podcast clipping the same as a clipping campaign'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'podcast clipping', owner: '/glossary/podcast-clipping-meaning' },
+        { query: 'podcast clips', owner: '/glossary/podcast-clipping-meaning' },
+        { query: 'podcast clipper', owner: '/hire/hire-a-podcast-clipper' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 36,
@@ -886,6 +1674,40 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-upwork', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-02',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'vet a clipper', variants: ['how to vet a clipper'], volume: null },
+      secondary: [
+        { query: 'how to vet a video editor', volume: null },
+        { query: 'questions to ask a video editor before hiring', volume: null },
+      ],
+      questions: [
+        {
+          id: 'samples',
+          label: 'How many sample clips should I ask a clipper for?',
+          headingPhrases: ['how many sample clips'],
+        },
+        {
+          id: 'questions',
+          label: 'What questions should I ask a clipper before hiring?',
+          headingPhrases: ['questions should i ask a clipper'],
+        },
+        {
+          id: 'cheapest',
+          label: 'Should I hire the cheapest clipper?',
+          headingPhrases: ['hire the cheapest clipper'],
+        },
+        {
+          id: 'test',
+          label: 'How long should a test clip take?',
+          headingPhrases: ['how long should a test clip take'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'how to hire a clipper', owner: '/guides/how-to-hire-a-clipper' },
+        { query: 'how to find clippers', owner: '/guides/how-to-hire-a-clipper' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 37,
@@ -894,13 +1716,47 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-to-write-a-clipper-job-post',
     title: 'How to Write a Clipper Job Post (With Template)',
     metaDescription: 'How to write a clipper job post that attracts good clippers: what to include, pay details, and a copy-paste clipper job description template.',
-    primaryKeyword: 'clipper job description',
+    primaryKeyword: 'clipper job post',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-brief-a-clipper', 'how-much-to-pay-clippers', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'clipper job post', variants: ['clipper job posting'], volume: null },
+      secondary: [
+        { query: 'video editor job post', variants: ['video editor job posting'], volume: 90 },
+        { query: 'clipper job description', variants: ['clipper job descriptions'], volume: 10 },
+      ],
+      questions: [
+        {
+          id: 'include',
+          label: 'What should a clipper job description include?',
+          headingPhrases: ['clipper job description include'],
+        },
+        {
+          id: 'budget',
+          label: 'Can I hire without a budget?',
+          headingPhrases: ['hire without a budget'],
+        },
+        {
+          id: 'style',
+          label: 'What if I do not know my exact style yet?',
+          headingPhrases: ['exact style yet'],
+        },
+        {
+          id: 'test',
+          label: 'Should I ask for a free test edit?',
+          headingPhrases: ['free test edit'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'clipping brief template', owner: '/guides/how-to-brief-a-clipper' },
+        { query: 'how to hire a clipper', owner: '/guides/how-to-hire-a-clipper' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 38,
@@ -916,6 +1772,48 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-hire-a-clipper', 'hire-a-youtube-clipper', 'repurpose-podcast-into-clips'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'scale youtube shorts production', volume: null },
+      secondary: [
+        {
+          query: 'how often to post youtube shorts',
+          variants: [
+            'how many youtube shorts should i post',
+            'how many youtube shorts should i post per week',
+          ],
+          volume: 110,
+        },
+        {
+          query: 'how to make youtube shorts faster',
+          variants: ['make shorts faster'],
+          volume: 20,
+        },
+      ],
+      questions: [
+        {
+          id: 'perweek',
+          label: 'How many YouTube Shorts should I post per week?',
+          headingPhrases: ['how many youtube shorts should i post'],
+        },
+        {
+          id: 'faster',
+          label: 'How do I make Shorts faster?',
+          headingPhrases: ['make shorts faster'],
+        },
+        {
+          id: 'hire',
+          label: 'Should I hire a clipper for YouTube Shorts?',
+          headingPhrases: ['hire a clipper for youtube shorts'],
+        },
+        {
+          id: 'onelong',
+          label: 'Can I turn one long video into multiple Shorts?',
+          headingPhrases: ['one long video into multiple shorts'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'youtube shorts clipper', owner: '/hire/hire-a-youtube-clipper' }],
+      exceptions: [],
+    },
   },
   {
     id: 39,
@@ -1038,13 +1936,47 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'How to Build a Video Editing Portfolio With No Clients',
     seoTitle: 'How to Build a Video Editing Portfolio (No Clients)',
     metaDescription: 'How to build a video editing portfolio with no clients: which clipping samples to make, which niches to pick, and how to present them to creators.',
-    primaryKeyword: 'video editing portfolio no clients',
+    primaryKeyword: 'how to build a video editing portfolio',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['become-a-freelance-video-editor', 'find-first-video-editing-client', 'video-editing-proposal-template'],
     publishedAt: '2026-07-09',
     updatedAt: '2026-12-08',
+    targets: {
+      primary: {
+        query: 'how to build a video editing portfolio',
+        variants: [
+          'how to build a video editing portfolio with no clients',
+          'video editing portfolio no clients',
+        ],
+        volume: 40,
+      },
+      secondary: [
+        { query: 'video editing portfolio', variants: ['video editor portfolio'], volume: 5400 },
+        { query: 'how to make a video editing portfolio', volume: 110 },
+        { query: 'clipping portfolio', volume: 70 },
+      ],
+      questions: [
+        {
+          id: 'youtube',
+          label: 'Can I use footage from YouTube to practice?',
+          headingPhrases: ['footage from youtube to practice'],
+        },
+        {
+          id: 'howmany',
+          label: 'How many samples do I need?',
+          headingPhrases: ['how many samples'],
+        },
+        {
+          id: 'free',
+          label: 'Should I work for free to get samples?',
+          headingPhrases: ['work for free to get samples'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'how to get clips for edits', owner: '/guides/how-to-get-clips-for-edits' }],
+      exceptions: [],
+    },
   },
   {
     id: 42,
@@ -1053,13 +1985,50 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'find-first-video-editing-client',
     title: 'How to Find Video Editing Clients as a Beginner',
     metaDescription: 'How to find video editing clients as a beginner: pick a clipping niche, make targeted samples and reach out to creators who post every week.',
-    primaryKeyword: 'find first video editing client',
+    primaryKeyword: 'how to find video editing clients',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['become-a-freelance-video-editor', 'how-to-price-video-editing-services', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
     updatedAt: '2026-12-08',
+    targets: {
+      primary: {
+        query: 'how to find video editing clients',
+        variants: ['find your first video editing client', 'find first video editing client'],
+        volume: 90,
+      },
+      secondary: [
+        {
+          query: 'how to get clients for video editing',
+          variants: ['how to get video editing clients'],
+          volume: 210,
+        },
+        { query: 'where to find clients for video editing', volume: 40 },
+      ],
+      questions: [
+        {
+          id: 'howlong',
+          label: 'How long until I land client #1?',
+          headingPhrases: ['how long until i land client'],
+        },
+        {
+          id: 'free',
+          label: 'Should I work for free?',
+          headingPhrases: ['should i work for free'],
+        },
+        {
+          id: 'horizontal',
+          label: 'What if I only have horizontal edits in my portfolio?',
+          headingPhrases: ['horizontal edits'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'video editing portfolio', owner: '/guides/video-editing-portfolio-no-clients' },
+        { query: 'freelance video editor', owner: '/guides/become-a-freelance-video-editor' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 43,
@@ -1069,12 +2038,50 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'How to Write a Winning Proposal for Video Editing Gigs',
     seoTitle: 'Video Editing Proposal Template for Clipping Gigs',
     metaDescription: 'How to write a video editing proposal that wins clipping gigs: what creators want to see, mistakes to avoid, and a proposal template to adapt.',
-    primaryKeyword: 'video editing proposal template',
+    primaryKeyword: 'video editing proposal',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['video-editing-portfolio-no-clients', 'find-first-video-editing-client', 'how-to-price-video-editing-services'],
     publishedAt: '2026-07-09',
+    targets: {
+      primary: {
+        query: 'video editing proposal',
+        variants: ['video editor proposal', 'proposal for video editing'],
+        volume: 30,
+      },
+      secondary: [
+        {
+          query: 'video editing proposal template',
+          variants: ['video editing proposal templates'],
+          volume: 30,
+        },
+      ],
+      questions: [
+        {
+          id: 'customise',
+          label: 'Should I customise every proposal?',
+          headingPhrases: ['customise every proposal'],
+        },
+        {
+          id: 'samples',
+          label: 'How many samples should I send?',
+          headingPhrases: ['how many samples should i send'],
+        },
+        {
+          id: 'test',
+          label: 'Should I offer a free test edit?',
+          headingPhrases: ['offer a free test edit'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'how to find video editing clients',
+          owner: '/guides/find-first-video-editing-client',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 44,
@@ -1089,6 +2096,49 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'kreatli-vs-ai-clipping-tools', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'best video editing software for clippers', volume: null },
+      secondary: [
+        {
+          query: 'video editing software for clipping',
+          variants: ['top video editing software for clipping videos'],
+          volume: 10,
+        },
+        { query: 'best free video editing software for clipping', volume: null },
+      ],
+      questions: [
+        {
+          id: 'free',
+          label: 'What is the best free video editing software for clippers?',
+          headingPhrases: ['best free video editing software for clippers'],
+        },
+        {
+          id: 'capcut',
+          label: 'Do professional clippers use CapCut?',
+          headingPhrases: ['professional clippers use capcut'],
+        },
+        {
+          id: 'ai',
+          label: 'Can AI tools replace a clipping editor?',
+          headingPhrases: ['ai tools replace a clipping editor'],
+        },
+        {
+          id: 'captions',
+          label: 'Which software has the best auto-captions for clips?',
+          headingPhrases: ['best auto-captions'],
+        },
+        {
+          id: 'premiere',
+          label: 'Should I learn Premiere Pro or DaVinci Resolve?',
+          headingPhrases: ['premiere pro or davinci resolve'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'best ai clipping tools', owner: '/guides/best-ai-clipping-tools' },
+        { query: 'ai clipping tools', owner: '/guides/best-ai-clipping-tools' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 45,
@@ -1117,6 +2167,35 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-upwork', 'how-to-price-video-editing-services'],
     publishedAt: '2026-07-02',
     updatedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'fiverr vs upwork for clippers', volume: null },
+      secondary: [
+        { query: 'fiverr vs upwork', variants: ['upwork vs fiverr'], volume: 5400 },
+        { query: 'fiverr or upwork', variants: ['upwork or fiverr'], volume: 1300 },
+      ],
+      questions: [
+        {
+          id: 'better',
+          label: 'Is Fiverr or Upwork better for clippers?',
+          headingPhrases: ['fiverr or upwork better for clippers'],
+        },
+        {
+          id: 'fees',
+          label: 'Which platform has the lowest fees for clippers?',
+          headingPhrases: ['lowest fees for clippers'],
+        },
+        {
+          id: 'perview',
+          label: 'Does Kreatli pay clippers per view?',
+          headingPhrases: ['kreatli pay clippers per view'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'fiverr clipper', owner: '/compare/kreatli-vs-fiverr' },
+        { query: 'upwork alternative for clippers', owner: '/compare/kreatli-vs-upwork' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 47,
@@ -1923,6 +3002,51 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['is-clipping-legit', 'get-paid-to-clip-twitch-streams', 'royalty-free-music-for-clips'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'do you need permission to clip streams', volume: null },
+      secondary: [
+        {
+          query: 'is it illegal to clip streamers',
+          variants: ['is it illegal to clip streams'],
+          volume: 20,
+        },
+        { query: 'do you need permission to clip streamers', volume: 10 },
+      ],
+      questions: [
+        {
+          id: 'illegal',
+          label: 'Is it illegal to clip streams without permission?',
+          headingPhrases: ['illegal to clip streams'],
+        },
+        {
+          id: 'tiktok',
+          label: 'Can I post Twitch clips on TikTok?',
+          headingPhrases: ['post twitch clips on tiktok'],
+        },
+        {
+          id: 'fairuse',
+          label: 'Is clipping covered by fair use?',
+          headingPhrases: ['covered by fair use'],
+        },
+        {
+          id: 'credit',
+          label: 'Do I need permission if I give credit?',
+          headingPhrases: ['permission if i give credit'],
+        },
+        {
+          id: 'music',
+          label: 'What happens if I clip copyrighted music?',
+          headingPhrases: ['clip copyrighted music'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'youtube reused content policy',
+          owner: '/guides/youtube-reused-content-policy-for-clips',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 73,
@@ -1938,6 +3062,46 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'verified-views-meaning', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'is clipping legit', volume: 390 },
+      secondary: [{ query: 'is clipping a scam', variants: ['clipping scams', 'clipping scam'], volume: 20 }],
+      questions: [
+        {
+          id: 'money',
+          label: 'Is clipping a legit way to make money?',
+          headingPhrases: ['legit way to make money'],
+        },
+        {
+          id: 'discord',
+          label: 'Are clipping Discord servers legit?',
+          headingPhrases: ['clipping discord servers legit'],
+        },
+        {
+          id: 'notpaid',
+          label: 'Why did a clipping campaign not pay me?',
+          headingPhrases: ['campaign not pay me'],
+        },
+        {
+          id: 'pay',
+          label: 'Do I have to pay to become a clipper?',
+          headingPhrases: ['pay to become a clipper'],
+        },
+        {
+          id: 'real',
+          label: 'How do I know if a clipping job offer is real?',
+          headingPhrases: ['job offer is real'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'is whop clipping legit', owner: '/guides/whop-clipping' },
+        {
+          query: 'is clipping a good side hustle',
+          owner: '/guides/is-clipping-a-good-side-hustle',
+        },
+        { query: 'clipping discord', owner: '/compare/kreatli-vs-discord-clipping-communities' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 74,
@@ -2047,6 +3211,44 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'how-to-verify-clip-views', 'how-much-to-pay-clippers'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'how to run a clipping campaign', volume: null },
+      secondary: [
+        {
+          query: 'how to start a clipping campaign',
+          variants: ['how to create a clipping campaign'],
+          volume: null,
+        },
+        { query: 'clipping campaign budget', volume: null },
+      ],
+      questions: [
+        {
+          id: 'budget',
+          label: 'How much budget do I need for a clipping campaign?',
+          headingPhrases: ['budget do i need for a clipping campaign'],
+        },
+        {
+          id: 'cpm',
+          label: 'What is a good CPM rate for a clipping campaign?',
+          headingPhrases: ['good cpm rate'],
+        },
+        {
+          id: 'bots',
+          label: 'How do I stop people from botting views in my campaign?',
+          headingPhrases: ['botting views'],
+        },
+        {
+          id: 'both',
+          label: 'Can I run a clipping campaign and hire a clipper at the same time?',
+          headingPhrases: ['run a clipping campaign and hire a clipper'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'what is a clipping campaign', owner: '/glossary/what-is-a-clipping-campaign' },
+        { query: 'clipping campaign platform', owner: '/guides/best-clipping-agencies' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 77,
@@ -2055,12 +3257,44 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-to-verify-clip-views',
     title: 'How to Verify Clip Views and Spot Botted Clipping Results',
     metaDescription: 'How to verify clip views before paying clippers: analytics checks, engagement ratios and the signs of botted views in CPM clipping campaigns.',
-    primaryKeyword: 'clipping view verification',
+    primaryKeyword: 'how to verify clip views',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['verified-views-meaning', 'how-to-run-a-clipping-campaign', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'how to verify clip views',
+        variants: ['how to verify clipping views', 'clipping view verification'],
+        volume: null,
+      },
+      secondary: [{ query: 'botted views', variants: ['botted clipping views'], volume: 70 }],
+      questions: [
+        {
+          id: 'verify',
+          label: 'How do you verify views in a clipping campaign?',
+          headingPhrases: ['verify views in a clipping campaign'],
+        },
+        {
+          id: 'botted',
+          label: 'How can you tell if views are botted?',
+          headingPhrases: ['tell if views are botted'],
+        },
+        {
+          id: 'screenshots',
+          label: 'Are screenshots enough proof of clip views?',
+          headingPhrases: ['screenshots enough proof'],
+        },
+        {
+          id: 'holding',
+          label: 'What is a holding period in clipping campaigns?',
+          headingPhrases: ['holding period'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'verified views', owner: '/glossary/verified-views-meaning' }],
+      exceptions: [],
+    },
   },
   {
     id: 78,
@@ -2159,12 +3393,45 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'payout-cap-meaning',
     title: 'What Is a Payout Cap in Clipping Campaigns?',
     metaDescription: 'A payout cap is the most a clipping campaign will pay per clip, clipper or campaign. How caps and minimum view thresholds affect what you earn.',
-    primaryKeyword: 'clipping payout cap',
+    primaryKeyword: 'payout cap',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'verified-views-meaning', 'cpm-meaning-clipping'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'payout cap', variants: ['payout caps'], volume: 110 },
+      secondary: [
+        {
+          query: 'payout cap meaning',
+          variants: ['what is payout cap', 'what is a payout cap'],
+          volume: 50,
+        },
+        { query: 'clipping payout cap', variants: ['payout cap in clipping'], volume: null },
+      ],
+      questions: [
+        {
+          id: 'hits',
+          label: 'What happens when a clip hits its payout cap?',
+          headingPhrases: ['hits its payout cap'],
+        },
+        {
+          id: 'why',
+          label: 'Why do clipping campaigns have payout caps?',
+          headingPhrases: ['why do clipping campaigns have payout caps'],
+        },
+        {
+          id: 'sponsors',
+          label: 'How should sponsors set a payout cap?',
+          headingPhrases: ['set a payout cap'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'minimum view threshold', owner: '/glossary/minimum-view-threshold-meaning' },
+        { query: 'verified views', owner: '/glossary/verified-views-meaning' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 81,
@@ -2173,12 +3440,50 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'verified-views-meaning',
     title: 'What Are Verified Views in Clipping?',
     metaDescription: 'Verified views are the clip views a campaign actually pays on after filtering invalid traffic. Why they differ from your dashboard and how to check them.',
-    primaryKeyword: 'verified views clipping',
+    primaryKeyword: 'verified views',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['payout-cap-meaning', 'what-is-a-clipping-campaign', 'cpm-meaning-clipping'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'verified views',
+        variants: ['verified views in clipping', 'verified views clipping'],
+        volume: 110,
+      },
+      secondary: [
+        { query: 'what are verified views', volume: 10 },
+        { query: 'view verification', volume: 10 },
+      ],
+      questions: [
+        {
+          id: 'lower',
+          label: 'Why are my verified views lower than my actual views?',
+          headingPhrases: ['verified views lower'],
+        },
+        {
+          id: 'how',
+          label: 'How do clipping platforms verify views?',
+          headingPhrases: ['clipping platforms verify views'],
+        },
+        {
+          id: 'buying',
+          label: 'Can buying views help in clipping campaigns?',
+          headingPhrases: ['buying views'],
+        },
+        {
+          id: 'freelance',
+          label: 'Do freelance clippers get paid on verified views?',
+          headingPhrases: ['freelance clippers get paid on verified views'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'how to verify clip views', owner: '/guides/how-to-verify-clip-views' },
+        { query: 'botted views', owner: '/guides/how-to-verify-clip-views' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 82,
@@ -2358,12 +3663,38 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'highlight-reel-meaning',
     title: 'What Is a Highlight Reel?',
     metaDescription: 'Highlight reel meaning: what a highlight reel is, how it differs from a clip or VOD, and how editors build stream recaps that hold attention.',
-    primaryKeyword: 'highlight reel meaning',
+    primaryKeyword: 'highlight reel',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['what-is-a-vod', 'clip-channel-meaning', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'highlight reel', variants: ['highlight reels'], volume: 3600 },
+      secondary: [
+        { query: 'highlight reel meaning', variants: ['highlight reels meaning'], volume: 880 },
+        { query: 'what is a highlight reel', volume: 260 },
+      ],
+      questions: [
+        {
+          id: 'purpose',
+          label: 'What is the purpose of a highlight reel?',
+          headingPhrases: ['purpose of a highlight reel'],
+        },
+        {
+          id: 'length',
+          label: 'How long should a highlight reel be?',
+          headingPhrases: ['how long should a highlight reel be'],
+        },
+        {
+          id: 'clip',
+          label: 'Is a highlight reel the same as a clip?',
+          headingPhrases: ['highlight reel the same as a clip'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'what is a vod', owner: '/glossary/what-is-a-vod' }],
+      exceptions: [],
+    },
   },
   {
     id: 87,
@@ -2378,6 +3709,31 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-clip-farming', 'what-is-a-vod', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'clip channel', variants: ['clip channels', 'clipping channel'], volume: 390 },
+      secondary: [{ query: 'what is a clip channel', variants: ['what are clip channels'], volume: null }],
+      questions: [
+        { id: 'legal', label: 'Are clip channels legal?', headingPhrases: ['clip channels legal'] },
+        {
+          id: 'money',
+          label: 'Can you make money with a clip channel?',
+          headingPhrases: ['make money with a clip channel'],
+        },
+        {
+          id: 'official',
+          label: 'Should a creator run an official clip channel?',
+          headingPhrases: ['official clip channel'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'clip farming', owner: '/glossary/what-is-clip-farming' },
+        {
+          query: 'youtube reused content policy',
+          owner: '/guides/youtube-reused-content-policy-for-clips',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 88,
@@ -2392,6 +3748,52 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'minimum-view-threshold-meaning', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'content rewards clipping',
+        variants: ['content rewards in clipping', 'clipping content rewards'],
+        volume: 1900,
+      },
+      secondary: [
+        {
+          query: 'is content rewards legit',
+          variants: ['content rewards real or fake'],
+          volume: 720,
+        },
+        { query: 'clipping rewards', volume: 590 },
+        {
+          query: 'what is content rewards',
+          variants: ['what are content rewards', 'what does content rewards do'],
+          volume: 390,
+        },
+      ],
+      questions: [
+        {
+          id: 'whop',
+          label: 'What is Whop Content Rewards?',
+          headingPhrases: ['what is whop content rewards'],
+        },
+        {
+          id: 'worth',
+          label: 'Are content rewards worth it for clippers?',
+          headingPhrases: ['worth it for clippers'],
+        },
+        {
+          id: 'everyview',
+          label: 'Do content rewards pay for every view?',
+          headingPhrases: ['pay for every view'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'whop content rewards', owner: '/guides/whop-clipping' },
+        {
+          query: 'content rewards alternatives',
+          owner: '/alternatives/whop-content-rewards-alternatives',
+        },
+        { query: 'how do clippers get paid', owner: '/guides/how-much-do-clippers-make' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 89,
@@ -2449,6 +3851,36 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['cpm-meaning-clipping', 'watch-time-meaning', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'rpm vs cpm', variants: ['cpm vs rpm'], volume: 1000 },
+      secondary: [
+        { query: 'rpm meaning youtube', variants: ['youtube rpm meaning'], volume: 2400 },
+        { query: 'what is rpm on youtube', volume: 390 },
+        { query: 'rpm vs cpm youtube', variants: ['youtube rpm vs cpm'], volume: 170 },
+      ],
+      questions: [
+        {
+          id: 'lower',
+          label: 'Why is my YouTube RPM lower than my CPM?',
+          headingPhrases: ['rpm lower than my cpm'],
+        },
+        {
+          id: 'matters',
+          label: 'Which matters more for creators, RPM or CPM?',
+          headingPhrases: ['which matters more'],
+        },
+        {
+          id: 'clipping',
+          label: 'Is clipping CPM the same as YouTube CPM?',
+          headingPhrases: ['clipping cpm the same as youtube cpm'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'cpm meaning clipping', owner: '/glossary/cpm-meaning-clipping' },
+        { query: 'cpm clipping', owner: '/glossary/cpm-meaning-clipping' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 91,
@@ -2458,12 +3890,42 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'What Is a Minimum View Threshold in Clipping Campaigns?',
     seoTitle: 'Minimum View Threshold in Clipping Campaigns',
     metaDescription: 'Minimum view threshold in clipping: what it is, how campaigns set it in views or minimum payout, and how it changes what your clips earn.',
-    primaryKeyword: 'minimum view threshold clipping',
+    primaryKeyword: 'minimum view threshold',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['payout-cap-meaning', 'verified-views-meaning', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: {
+        query: 'minimum view threshold',
+        variants: ['minimum view threshold in clipping', 'minimum view threshold clipping'],
+        volume: null,
+      },
+      secondary: [{ query: 'minimum views', variants: ['minimum views clipping'], volume: 10 }],
+      questions: [
+        {
+          id: 'notreach',
+          label: 'What happens if my clip does not reach the minimum view threshold?',
+          headingPhrases: ['does not reach the minimum view threshold'],
+        },
+        {
+          id: 'same',
+          label: 'Is the minimum view threshold the same in every campaign?',
+          headingPhrases: ['same in every campaign'],
+        },
+        {
+          id: 'why',
+          label: 'Why do clipping campaigns use minimum view thresholds?',
+          headingPhrases: ['why do clipping campaigns use minimum view thresholds'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'payout cap', owner: '/glossary/payout-cap-meaning' },
+        { query: 'verified views', owner: '/glossary/verified-views-meaning' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 92,
@@ -2473,12 +3935,45 @@ export const SEO_PAGES: SeoPage[] = [
     title: 'What Is Watch Time (and Why It Matters for Short-Form Clips)?',
     seoTitle: 'What Is Watch Time? Why It Matters for Clips',
     metaDescription: 'Watch time meaning: what watch time measures, how it differs from views and retention, and why it matters for Shorts, TikToks and Reels.',
-    primaryKeyword: 'watch time meaning',
+    primaryKeyword: 'watch time',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['video-retention-rate-meaning', 'rpm-vs-cpm', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'watch time', volume: 33100 },
+      secondary: [
+        { query: 'what is watch time', volume: 110 },
+        { query: 'watch time youtube', variants: ['youtube watch time'], volume: 2400 },
+        { query: 'watch time hours', variants: ['watch hours'], volume: 1300 },
+        {
+          query: 'do shorts count towards watch hours',
+          variants: ['do shorts count toward watch hours', 'do shorts count toward youtube watch hours'],
+          volume: 170,
+        },
+        { query: 'watch time meaning', volume: 140 },
+      ],
+      questions: [
+        {
+          id: 'views',
+          label: 'What is the difference between watch time and views?',
+          headingPhrases: ['watch time and views'],
+        },
+        {
+          id: 'shorts',
+          label: 'Do Shorts count toward YouTube watch hours?',
+          headingPhrases: ['shorts count toward youtube watch hours'],
+        },
+        {
+          id: 'increase',
+          label: 'How can I increase watch time on short clips?',
+          headingPhrases: ['increase watch time'],
+        },
+      ],
+      ownedElsewhere: [{ query: 'audience retention', owner: '/glossary/video-retention-rate-meaning' }],
+      exceptions: [],
+    },
   },
   {
     id: 93,
@@ -2541,6 +4036,41 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['whop-content-rewards-alternatives', 'vyro-alternatives', 'best-clipping-platforms'],
     publishedAt: '2026-10-21',
+    targets: {
+      primary: { query: 'clipfarm alternatives', variants: ['clipfarm alternative'], volume: null },
+      secondary: [
+        { query: 'clip farm airrack', volume: 320 },
+        { query: 'airrack clipfarm', variants: ['clipfarm airrack'], volume: 110 },
+        { query: 'is clipfarm legit', variants: ['is clip farm by airrack legit'], volume: 20 },
+      ],
+      questions: [
+        { id: 'legit', label: 'Is ClipFarm legit?', headingPhrases: ['is clipfarm legit'] },
+        {
+          id: 'pay',
+          label: 'How much does ClipFarm pay?',
+          headingPhrases: ['how much does clipfarm pay'],
+        },
+        {
+          id: 'followers',
+          label: 'What is the best ClipFarm alternative for clippers without followers?',
+          headingPhrases: ['without followers'],
+        },
+        {
+          id: 'fee',
+          label: 'Does ClipFarm charge clippers a fee?',
+          headingPhrases: ['clipfarm charge clippers a fee'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'clip farming', owner: '/glossary/what-is-clip-farming' },
+        { query: 'vyro alternatives', owner: '/alternatives/vyro-alternatives' },
+        {
+          query: 'clipping website like whop',
+          owner: '/alternatives/whop-content-rewards-alternatives',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 97,
@@ -2659,6 +4189,58 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-24: how to clip a youtube video (4,400/mo) cluster. Clip button limits from YouTube Help (answer 10332730), checked 2026-10-29',
     relatedSlugs: ['get-paid-to-clip-youtube-videos', 'how-to-become-a-clipper', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-10-29',
+    targets: {
+      primary: {
+        query: 'how to clip a youtube video',
+        variants: ['how to clip youtube videos', 'how to clip youtube video'],
+        volume: 8100,
+      },
+      secondary: [
+        {
+          query: 'how to clip a part of a youtube video',
+          variants: ['how to clip part of a youtube video'],
+          volume: 390,
+        },
+        { query: 'how to make a clip on youtube', volume: 260 },
+        { query: 'youtube clip button', volume: 140 },
+        { query: 'how to clip a youtube video on iphone', volume: 140 },
+      ],
+      questions: [
+        {
+          id: 'length',
+          label: 'How long can a YouTube clip be?',
+          headingPhrases: ['how long can a youtube clip be'],
+        },
+        {
+          id: 'download',
+          label: 'Can I download a YouTube clip?',
+          headingPhrases: ['download a youtube clip'],
+        },
+        {
+          id: 'tiktok',
+          label: 'Can I post someone else\'s YouTube clip on TikTok?',
+          headingPhrases: ['youtube clip on tiktok'],
+        },
+        {
+          id: 'paid',
+          label: 'How do clippers get paid for YouTube clips?',
+          headingPhrases: ['paid for youtube clips'],
+        },
+        {
+          id: 'shorts',
+          label: 'What\'s the best way to clip a YouTube video for Shorts?',
+          headingPhrases: ['clip a youtube video for shorts'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'get paid to clip youtube videos',
+          owner: '/guides/get-paid-to-clip-youtube-videos',
+        },
+        { query: 'youtube clipping jobs', owner: '/guides/get-paid-to-clip-youtube-videos' },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 102,
@@ -2956,6 +4538,54 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-26: how to get clips for edits (1,300/mo), where to get clips for edits (590/mo), free clips for edits (390/mo). Pexels/Pixabay license pages and YouTube CC BY help checked 2026-11-03',
     relatedSlugs: ['do-you-need-permission-to-clip-streams', 'video-editing-portfolio-no-clients', 'how-to-become-a-clipper'],
     publishedAt: '2026-11-03',
+    targets: {
+      primary: {
+        query: 'how to get clips for edits',
+        variants: ['how do i get clips for edits', 'how do people get clips for edits'],
+        volume: 2900,
+      },
+      secondary: [
+        { query: 'clips for edits', volume: 12100 },
+        { query: 'where to get clips for edits', volume: 1600 },
+        { query: 'where to find clips for edits', volume: 590 },
+        { query: 'how to find clips for edits', volume: 390 },
+        { query: 'how to get clips for edits without copyright', volume: 70 },
+      ],
+      questions: [
+        {
+          id: 'free',
+          label: 'Where can I get free clips for edits?',
+          headingPhrases: ['free clips for edits'],
+        },
+        {
+          id: 'movie',
+          label: 'Can I use movie clips for edits?',
+          headingPhrases: ['movie clips for edits'],
+        },
+        {
+          id: 'permission',
+          label: 'Do I need permission to use clips in my edits?',
+          headingPhrases: ['permission to use clips'],
+        },
+        {
+          id: 'clippers',
+          label: 'Where do clippers get their footage?',
+          headingPhrases: ['clippers get their footage'],
+        },
+        {
+          id: 'practice',
+          label: 'What\'s the best footage to practice editing on?',
+          headingPhrases: ['footage to practice editing'],
+        },
+      ],
+      ownedElsewhere: [
+        {
+          query: 'do you need permission to clip streams',
+          owner: '/guides/do-you-need-permission-to-clip-streams',
+        },
+      ],
+      exceptions: [],
+    },
   },
   {
     id: 105,
