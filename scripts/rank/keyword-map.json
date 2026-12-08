@@ -8,6 +8,36 @@
  "historyStart": "2026-08-31",
  "sections": [
   {
+   "key": "/compare/clipping-marketplace-vs-video-editor-marketplace",
+   "title": "/compare/clipping-marketplace-vs-video-editor-marketplace",
+   "target": "/compare/clipping-marketplace-vs-video-editor-marketplace",
+   "kind": "buyer",
+   "queries": [
+    [
+     "clipping marketplace",
+     [
+      "clipping marketplace"
+     ],
+     260
+    ],
+    [
+     "clip marketplace",
+     [
+      "clip marketplace"
+     ],
+     50
+    ],
+    [
+     "video editor marketplace",
+     [
+      "video editor marketplace",
+      "video editing marketplace"
+     ],
+     20
+    ]
+   ]
+  },
+  {
    "key": "/compare/kreatli-vs-fiverr",
    "title": "/compare/kreatli-vs-fiverr",
    "target": "/compare/kreatli-vs-fiverr",
@@ -31,6 +61,79 @@
    ]
   },
   {
+   "key": "/compare/kreatli-vs-upwork",
+   "title": "/compare/kreatli-vs-upwork",
+   "target": "/compare/kreatli-vs-upwork",
+   "kind": "buyer",
+   "queries": [
+    [
+     "upwork alternative for clippers",
+     [
+      "upwork alternative for clippers"
+     ],
+     null
+    ],
+    [
+     "upwork clipping",
+     [
+      "upwork clipping",
+      "clipping upwork",
+      "upwork clipping jobs"
+     ],
+     10
+    ]
+   ]
+  },
+  {
+   "key": "/compare/kreatli-vs-discord-clipping-communities",
+   "title": "/compare/kreatli-vs-discord-clipping-communities",
+   "target": "/compare/kreatli-vs-discord-clipping-communities",
+   "kind": "buyer",
+   "queries": [
+    [
+     "clipping discord",
+     [
+      "clipping discord",
+      "discord clipping"
+     ],
+     1300
+    ],
+    [
+     "clipping discord server",
+     [
+      "clipping discord server",
+      "clipping discord servers",
+      "discord clipping servers"
+     ],
+     480
+    ],
+    [
+     "kick clipping discord",
+     [
+      "kick clipping discord",
+      "kick clipping discord server"
+     ],
+     260
+    ],
+    [
+     "clipping campaign discord",
+     [
+      "clipping campaign discord",
+      "clipping campaigns discord"
+     ],
+     90
+    ],
+    [
+     "clippers discord",
+     [
+      "clippers discord",
+      "discord clippers"
+     ],
+     70
+    ]
+   ]
+  },
+  {
    "key": "/compare/kreatli-vs-whop-clips",
    "title": "/compare/kreatli-vs-whop-clips",
    "target": "/compare/kreatli-vs-whop-clips",
@@ -43,6 +146,36 @@
       "kreatli vs whop clipping"
      ],
      null
+    ]
+   ]
+  },
+  {
+   "key": "/compare/kreatli-vs-vyro",
+   "title": "/compare/kreatli-vs-vyro",
+   "target": "/compare/kreatli-vs-vyro",
+   "kind": "buyer",
+   "queries": [
+    [
+     "vyro vs kreatli",
+     [
+      "vyro vs kreatli",
+      "kreatli vs vyro"
+     ],
+     null
+    ],
+    [
+     "is vyro legit",
+     [
+      "is vyro legit"
+     ],
+     260
+    ],
+    [
+     "vyro clipping",
+     [
+      "vyro clipping"
+     ],
+     5400
     ]
    ]
   },
@@ -345,6 +478,129 @@
    ]
   },
   {
+   "key": "/glossary/talking-head-edit",
+   "title": "/glossary/talking-head-edit",
+   "target": "/glossary/talking-head-edit",
+   "kind": "content",
+   "queries": [
+    [
+     "talking head edit",
+     [
+      "talking head edit",
+      "talking-head edit"
+     ],
+     50
+    ],
+    [
+     "talking head video",
+     [
+      "talking head video"
+     ],
+     5400
+    ],
+    [
+     "talking head meaning",
+     [
+      "talking head meaning"
+     ],
+     2900
+    ],
+    [
+     "what is a talking head video",
+     [
+      "what is a talking head video",
+      "what is talking head video"
+     ],
+     480
+    ],
+    [
+     "talking head video editing",
+     [
+      "talking head video editing",
+      "talking head video editor"
+     ],
+     170
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/podcast-clipping-meaning",
+   "title": "/glossary/podcast-clipping-meaning",
+   "target": "/glossary/podcast-clipping-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "podcast clipping",
+     [
+      "podcast clipping",
+      "what is podcast clipping",
+      "podcast clipping meaning"
+     ],
+     1300
+    ],
+    [
+     "podcast clips",
+     [
+      "podcast clips"
+     ],
+     1300
+    ],
+    [
+     "clipping podcasts",
+     [
+      "clipping podcasts",
+      "clipping a podcast"
+     ],
+     70
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/vertical-video-9-16-aspect-ratio",
+   "title": "/glossary/vertical-video-9-16-aspect-ratio",
+   "target": "/glossary/vertical-video-9-16-aspect-ratio",
+   "kind": "content",
+   "queries": [
+    [
+     "9:16 aspect ratio",
+     [
+      "9:16 aspect ratio",
+      "9 16 aspect ratio",
+      "9:16 aspect ratio video"
+     ],
+     8100
+    ],
+    [
+     "vertical video",
+     [
+      "vertical video"
+     ],
+     9900
+    ],
+    [
+     "9:16 resolution",
+     [
+      "9:16 resolution"
+     ],
+     2900
+    ],
+    [
+     "what is vertical video",
+     [
+      "what is vertical video"
+     ],
+     1000
+    ],
+    [
+     "vertical video aspect ratio",
+     [
+      "vertical video aspect ratio"
+     ],
+     480
+    ]
+   ]
+  },
+  {
    "key": "/glossary/video-hook-first-3-seconds",
    "title": "/glossary/video-hook-first-3-seconds",
    "target": "/glossary/video-hook-first-3-seconds",
@@ -384,6 +640,670 @@
      "first 3 seconds of a video",
      [
       "first 3 seconds of a video"
+     ],
+     20
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/video-retention-rate-meaning",
+   "title": "/glossary/video-retention-rate-meaning",
+   "target": "/glossary/video-retention-rate-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "video retention rate",
+     [
+      "video retention rate",
+      "retention rate in short-form video",
+      "video retention rate meaning"
+     ],
+     30
+    ],
+    [
+     "audience retention",
+     [
+      "audience retention"
+     ],
+     1000
+    ],
+    [
+     "viewer retention",
+     [
+      "viewer retention"
+     ],
+     480
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/burned-in-captions-meaning",
+   "title": "/glossary/burned-in-captions-meaning",
+   "target": "/glossary/burned-in-captions-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "burned-in captions",
+     [
+      "burned-in captions",
+      "burned in captions",
+      "burnt in captions"
+     ],
+     320
+    ],
+    [
+     "burned in captions meaning",
+     [
+      "burned in captions meaning",
+      "burned-in captions meaning"
+     ],
+     90
+    ],
+    [
+     "burned in subtitles",
+     [
+      "burned in subtitles",
+      "burn in subtitles",
+      "burned-in subtitles"
+     ],
+     720
+    ],
+    [
+     "hardcoded subtitles",
+     [
+      "hardcoded subtitles",
+      "hardcoded captions"
+     ],
+     390
+    ],
+    [
+     "open captions vs closed captions",
+     [
+      "open captions vs closed captions",
+      "open vs closed captions"
+     ],
+     3600
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/l-cut-j-cut-editing",
+   "title": "/glossary/l-cut-j-cut-editing",
+   "target": "/glossary/l-cut-j-cut-editing",
+   "kind": "content",
+   "queries": [
+    [
+     "l-cut and j-cut",
+     [
+      "l-cut and j-cut",
+      "l cut and j cut",
+      "j cut and l cut",
+      "l-cut j-cut editing"
+     ],
+     1900
+    ],
+    [
+     "j cut",
+     [
+      "j cut",
+      "j-cut"
+     ],
+     9900
+    ],
+    [
+     "l cut",
+     [
+      "l cut",
+      "l-cut"
+     ],
+     4400
+    ],
+    [
+     "l cut vs j cut",
+     [
+      "l cut vs j cut",
+      "j cut vs l cut",
+      "l-cut vs j-cut"
+     ],
+     1600
+    ],
+    [
+     "l cut j cut",
+     [
+      "l cut j cut"
+     ],
+     1000
+    ],
+    [
+     "what is an l cut",
+     [
+      "what is an l cut",
+      "what is an l-cut"
+     ],
+     260
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/motion-graphics-short-form-video",
+   "title": "/glossary/motion-graphics-short-form-video",
+   "target": "/glossary/motion-graphics-short-form-video",
+   "kind": "content",
+   "queries": [
+    [
+     "motion graphics",
+     [
+      "motion graphics"
+     ],
+     74000
+    ],
+    [
+     "what are motion graphics",
+     [
+      "what are motion graphics",
+      "what is motion graphics"
+     ],
+     4400
+    ],
+    [
+     "motion graphics for social media",
+     [
+      "motion graphics for social media"
+     ],
+     170
+    ],
+    [
+     "motion graphics short form video",
+     [
+      "motion graphics short form video",
+      "motion graphics for short-form video"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/royalty-free-music-for-clips",
+   "title": "/glossary/royalty-free-music-for-clips",
+   "target": "/glossary/royalty-free-music-for-clips",
+   "kind": "content",
+   "queries": [
+    [
+     "royalty free music for clips",
+     [
+      "royalty free music for clips",
+      "royalty-free music for clips",
+      "royalty-free music licensing for clips"
+     ],
+     null
+    ],
+    [
+     "royalty free music licensing",
+     [
+      "royalty free music licensing",
+      "royalty-free music licensing"
+     ],
+     1900
+    ],
+    [
+     "royalty free music for tiktok",
+     [
+      "royalty free music for tiktok",
+      "royalty-free music for tiktok"
+     ],
+     3600
+    ],
+    [
+     "is royalty free music free",
+     [
+      "is royalty free music free",
+      "is royalty-free music free"
+     ],
+     20
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/repurposing-content-meaning",
+   "title": "/glossary/repurposing-content-meaning",
+   "target": "/glossary/repurposing-content-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "repurposing content",
+     [
+      "repurposing content",
+      "content repurposing"
+     ],
+     1300
+    ],
+    [
+     "repurposing content meaning",
+     [
+      "repurposing content meaning",
+      "what does repurposing content mean"
+     ],
+     50
+    ],
+    [
+     "what is repurposing content",
+     [
+      "what is repurposing content",
+      "what is content repurposing"
+     ],
+     210
+    ],
+    [
+     "repurpose content meaning",
+     [
+      "repurpose content meaning",
+      "repurposed content meaning",
+      "what does repurpose content mean",
+      "define repurpose content"
+     ],
+     90
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/faceless-channel-meaning",
+   "title": "/glossary/faceless-channel-meaning",
+   "target": "/glossary/faceless-channel-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "faceless channel",
+     [
+      "faceless channel",
+      "faceless channels"
+     ],
+     1300
+    ],
+    [
+     "faceless youtube channel",
+     [
+      "faceless youtube channel",
+      "faceless youtube channels"
+     ],
+     6600
+    ],
+    [
+     "what is a faceless channel",
+     [
+      "what is a faceless channel",
+      "faceless channel meaning"
+     ],
+     30
+    ],
+    [
+     "what is a faceless youtube channel",
+     [
+      "what is a faceless youtube channel"
+     ],
+     480
+    ],
+    [
+     "faceless channel ideas",
+     [
+      "faceless channel ideas"
+     ],
+     320
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/escrow-payment-freelance-meaning",
+   "title": "/glossary/escrow-payment-freelance-meaning",
+   "target": "/glossary/escrow-payment-freelance-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "escrow payment",
+     [
+      "escrow payment",
+      "escrow payments"
+     ],
+     3600
+    ],
+    [
+     "what is escrow payment",
+     [
+      "what is escrow payment",
+      "what is an escrow payment"
+     ],
+     9900
+    ],
+    [
+     "escrow payment meaning",
+     [
+      "escrow payment meaning"
+     ],
+     1000
+    ],
+    [
+     "escrow for freelancers",
+     [
+      "escrow for freelancers",
+      "freelancer escrow",
+      "freelance escrow",
+      "freelancer escrow services"
+     ],
+     50
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/milestone-payment-freelance",
+   "title": "/glossary/milestone-payment-freelance",
+   "target": "/glossary/milestone-payment-freelance",
+   "kind": "content",
+   "queries": [
+    [
+     "milestone payment",
+     [
+      "milestone payment",
+      "milestone payments"
+     ],
+     1300
+    ],
+    [
+     "milestone payment meaning",
+     [
+      "milestone payment meaning"
+     ],
+     1900
+    ],
+    [
+     "what is a milestone payment",
+     [
+      "what is a milestone payment",
+      "what is milestone payment"
+     ],
+     170
+    ],
+    [
+     "freelancer milestone payment",
+     [
+      "freelancer milestone payment",
+      "milestone payment freelance",
+      "what is milestone payment in freelancer"
+     ],
+     20
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/gig-vs-project-vs-retainer",
+   "title": "/glossary/gig-vs-project-vs-retainer",
+   "target": "/glossary/gig-vs-project-vs-retainer",
+   "kind": "content",
+   "queries": [
+    [
+     "gig vs project vs retainer",
+     [
+      "gig vs project vs retainer",
+      "gig project and retainer",
+      "gig project or retainer"
+     ],
+     null
+    ],
+    [
+     "freelance retainer",
+     [
+      "freelance retainer",
+      "retainer freelance"
+     ],
+     90
+    ],
+    [
+     "retainer vs project",
+     [
+      "retainer vs project",
+      "project vs retainer"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/video-editing-turnaround-time",
+   "title": "/glossary/video-editing-turnaround-time",
+   "target": "/glossary/video-editing-turnaround-time",
+   "kind": "content",
+   "queries": [
+    [
+     "video editing turnaround time",
+     [
+      "video editing turnaround time",
+      "turnaround time in video editing",
+      "video turnaround time"
+     ],
+     null
+    ],
+    [
+     "what is turnaround time",
+     [
+      "what is turnaround time"
+     ],
+     2900
+    ],
+    [
+     "turnaround time meaning",
+     [
+      "turnaround time meaning"
+     ],
+     8100
+    ],
+    [
+     "fast video editing turnaround",
+     [
+      "fast video editing turnaround",
+      "24 hour video turnaround"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-brief-a-clipper",
+   "title": "/guides/how-to-brief-a-clipper",
+   "target": "/guides/how-to-brief-a-clipper",
+   "kind": "content",
+   "queries": [
+    [
+     "how to brief a clipper",
+     [
+      "how to brief a clipper",
+      "how to brief a video editor"
+     ],
+     null
+    ],
+    [
+     "video brief template",
+     [
+      "video brief template",
+      "video brief templates"
+     ],
+     170
+    ],
+    [
+     "video editing brief template",
+     [
+      "video editing brief template",
+      "video editor brief template"
+     ],
+     20
+    ],
+    [
+     "clipping brief template",
+     [
+      "clipping brief template"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-find-a-tiktok-clipper",
+   "title": "/guides/how-to-find-a-tiktok-clipper",
+   "target": "/guides/how-to-find-a-tiktok-clipper",
+   "kind": "content",
+   "queries": [
+    [
+     "find a tiktok clipper",
+     [
+      "find a tiktok clipper",
+      "how to find a tiktok clipper"
+     ],
+     null
+    ],
+    [
+     "tiktok editor for hire",
+     [
+      "tiktok editor for hire"
+     ],
+     30
+    ],
+    [
+     "tiktok video editor for hire",
+     [
+      "tiktok video editor for hire"
+     ],
+     20
+    ],
+    [
+     "reels clipper",
+     [
+      "reels clipper"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/repurpose-podcast-into-clips",
+   "title": "/guides/repurpose-podcast-into-clips",
+   "target": "/guides/repurpose-podcast-into-clips",
+   "kind": "content",
+   "queries": [
+    [
+     "repurpose podcast into clips",
+     [
+      "repurpose podcast into clips",
+      "repurpose a podcast into clips",
+      "repurpose a podcast into short clips",
+      "how to repurpose podcasts into short clips"
+     ],
+     null
+    ],
+    [
+     "repurpose podcast content",
+     [
+      "repurpose podcast content",
+      "how to repurpose podcast content",
+      "repurpose podcast"
+     ],
+     30
+    ],
+    [
+     "how to clip a podcast",
+     [
+      "how to clip a podcast",
+      "how to clip a podcast for social media"
+     ],
+     20
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-vet-a-clipper",
+   "title": "/guides/how-to-vet-a-clipper",
+   "target": "/guides/how-to-vet-a-clipper",
+   "kind": "content",
+   "queries": [
+    [
+     "vet a clipper",
+     [
+      "vet a clipper",
+      "how to vet a clipper"
+     ],
+     null
+    ],
+    [
+     "how to vet a video editor",
+     [
+      "how to vet a video editor"
+     ],
+     null
+    ],
+    [
+     "questions to ask a video editor before hiring",
+     [
+      "questions to ask a video editor before hiring"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-write-a-clipper-job-post",
+   "title": "/guides/how-to-write-a-clipper-job-post",
+   "target": "/guides/how-to-write-a-clipper-job-post",
+   "kind": "content",
+   "queries": [
+    [
+     "clipper job post",
+     [
+      "clipper job post",
+      "clipper job posting"
+     ],
+     null
+    ],
+    [
+     "video editor job post",
+     [
+      "video editor job post",
+      "video editor job posting"
+     ],
+     90
+    ],
+    [
+     "clipper job description",
+     [
+      "clipper job description",
+      "clipper job descriptions"
+     ],
+     10
+    ]
+   ]
+  },
+  {
+   "key": "/guides/scale-youtube-shorts-production",
+   "title": "/guides/scale-youtube-shorts-production",
+   "target": "/guides/scale-youtube-shorts-production",
+   "kind": "content",
+   "queries": [
+    [
+     "scale youtube shorts production",
+     [
+      "scale youtube shorts production"
+     ],
+     null
+    ],
+    [
+     "how often to post youtube shorts",
+     [
+      "how often to post youtube shorts",
+      "how many youtube shorts should i post",
+      "how many youtube shorts should i post per week"
+     ],
+     110
+    ],
+    [
+     "how to make youtube shorts faster",
+     [
+      "how to make youtube shorts faster",
+      "make shorts faster"
      ],
      20
     ]
@@ -460,6 +1380,163 @@
       "video editing rate sheet"
      ],
      10
+    ]
+   ]
+  },
+  {
+   "key": "/guides/video-editing-portfolio-no-clients",
+   "title": "/guides/video-editing-portfolio-no-clients",
+   "target": "/guides/video-editing-portfolio-no-clients",
+   "kind": "content",
+   "queries": [
+    [
+     "how to build a video editing portfolio",
+     [
+      "how to build a video editing portfolio",
+      "how to build a video editing portfolio with no clients",
+      "video editing portfolio no clients"
+     ],
+     40
+    ],
+    [
+     "video editing portfolio",
+     [
+      "video editing portfolio",
+      "video editor portfolio"
+     ],
+     5400
+    ],
+    [
+     "how to make a video editing portfolio",
+     [
+      "how to make a video editing portfolio"
+     ],
+     110
+    ],
+    [
+     "clipping portfolio",
+     [
+      "clipping portfolio"
+     ],
+     70
+    ]
+   ]
+  },
+  {
+   "key": "/guides/find-first-video-editing-client",
+   "title": "/guides/find-first-video-editing-client",
+   "target": "/guides/find-first-video-editing-client",
+   "kind": "content",
+   "queries": [
+    [
+     "how to find video editing clients",
+     [
+      "how to find video editing clients",
+      "find your first video editing client",
+      "find first video editing client"
+     ],
+     90
+    ],
+    [
+     "how to get clients for video editing",
+     [
+      "how to get clients for video editing",
+      "how to get video editing clients"
+     ],
+     210
+    ],
+    [
+     "where to find clients for video editing",
+     [
+      "where to find clients for video editing"
+     ],
+     40
+    ]
+   ]
+  },
+  {
+   "key": "/guides/video-editing-proposal-template",
+   "title": "/guides/video-editing-proposal-template",
+   "target": "/guides/video-editing-proposal-template",
+   "kind": "content",
+   "queries": [
+    [
+     "video editing proposal",
+     [
+      "video editing proposal",
+      "video editor proposal",
+      "proposal for video editing"
+     ],
+     30
+    ],
+    [
+     "video editing proposal template",
+     [
+      "video editing proposal template",
+      "video editing proposal templates"
+     ],
+     30
+    ]
+   ]
+  },
+  {
+   "key": "/guides/best-video-editing-software-for-clippers",
+   "title": "/guides/best-video-editing-software-for-clippers",
+   "target": "/guides/best-video-editing-software-for-clippers",
+   "kind": "content",
+   "queries": [
+    [
+     "best video editing software for clippers",
+     [
+      "best video editing software for clippers"
+     ],
+     null
+    ],
+    [
+     "video editing software for clipping",
+     [
+      "video editing software for clipping",
+      "top video editing software for clipping videos"
+     ],
+     10
+    ],
+    [
+     "best free video editing software for clipping",
+     [
+      "best free video editing software for clipping"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/fiverr-vs-upwork-for-clippers",
+   "title": "/guides/fiverr-vs-upwork-for-clippers",
+   "target": "/guides/fiverr-vs-upwork-for-clippers",
+   "kind": "content",
+   "queries": [
+    [
+     "fiverr vs upwork for clippers",
+     [
+      "fiverr vs upwork for clippers"
+     ],
+     null
+    ],
+    [
+     "fiverr vs upwork",
+     [
+      "fiverr vs upwork",
+      "upwork vs fiverr"
+     ],
+     5400
+    ],
+    [
+     "fiverr or upwork",
+     [
+      "fiverr or upwork",
+      "upwork or fiverr"
+     ],
+     1300
     ]
    ]
   },
@@ -867,6 +1944,60 @@
    ]
   },
   {
+   "key": "/guides/do-you-need-permission-to-clip-streams",
+   "title": "/guides/do-you-need-permission-to-clip-streams",
+   "target": "/guides/do-you-need-permission-to-clip-streams",
+   "kind": "content",
+   "queries": [
+    [
+     "do you need permission to clip streams",
+     [
+      "do you need permission to clip streams"
+     ],
+     null
+    ],
+    [
+     "is it illegal to clip streamers",
+     [
+      "is it illegal to clip streamers",
+      "is it illegal to clip streams"
+     ],
+     20
+    ],
+    [
+     "do you need permission to clip streamers",
+     [
+      "do you need permission to clip streamers"
+     ],
+     10
+    ]
+   ]
+  },
+  {
+   "key": "/guides/is-clipping-legit",
+   "title": "/guides/is-clipping-legit",
+   "target": "/guides/is-clipping-legit",
+   "kind": "content",
+   "queries": [
+    [
+     "is clipping legit",
+     [
+      "is clipping legit"
+     ],
+     390
+    ],
+    [
+     "is clipping a scam",
+     [
+      "is clipping a scam",
+      "clipping scams",
+      "clipping scam"
+     ],
+     20
+    ]
+   ]
+  },
+  {
    "key": "/guides/how-to-hire-a-clipper",
    "title": "/guides/how-to-hire-a-clipper",
    "target": "/guides/how-to-hire-a-clipper",
@@ -911,6 +2042,61 @@
       "how much to pay a clipper"
      ],
      null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-run-a-clipping-campaign",
+   "title": "/guides/how-to-run-a-clipping-campaign",
+   "target": "/guides/how-to-run-a-clipping-campaign",
+   "kind": "content",
+   "queries": [
+    [
+     "how to run a clipping campaign",
+     [
+      "how to run a clipping campaign"
+     ],
+     null
+    ],
+    [
+     "how to start a clipping campaign",
+     [
+      "how to start a clipping campaign",
+      "how to create a clipping campaign"
+     ],
+     null
+    ],
+    [
+     "clipping campaign budget",
+     [
+      "clipping campaign budget"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-verify-clip-views",
+   "title": "/guides/how-to-verify-clip-views",
+   "target": "/guides/how-to-verify-clip-views",
+   "kind": "content",
+   "queries": [
+    [
+     "how to verify clip views",
+     [
+      "how to verify clip views",
+      "how to verify clipping views",
+      "clipping view verification"
+     ],
+     null
+    ],
+    [
+     "botted views",
+     [
+      "botted views",
+      "botted clipping views"
+     ],
+     70
     ]
    ]
   },
@@ -982,6 +2168,70 @@
       "clip farm meaning"
      ],
      4400
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/payout-cap-meaning",
+   "title": "/glossary/payout-cap-meaning",
+   "target": "/glossary/payout-cap-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "payout cap",
+     [
+      "payout cap",
+      "payout caps"
+     ],
+     110
+    ],
+    [
+     "payout cap meaning",
+     [
+      "payout cap meaning",
+      "what is payout cap",
+      "what is a payout cap"
+     ],
+     50
+    ],
+    [
+     "clipping payout cap",
+     [
+      "clipping payout cap",
+      "payout cap in clipping"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/verified-views-meaning",
+   "title": "/glossary/verified-views-meaning",
+   "target": "/glossary/verified-views-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "verified views",
+     [
+      "verified views",
+      "verified views in clipping",
+      "verified views clipping"
+     ],
+     110
+    ],
+    [
+     "what are verified views",
+     [
+      "what are verified views"
+     ],
+     10
+    ],
+    [
+     "view verification",
+     [
+      "view verification"
+     ],
+     10
     ]
    ]
   },
@@ -1113,6 +2363,103 @@
    ]
   },
   {
+   "key": "/glossary/highlight-reel-meaning",
+   "title": "/glossary/highlight-reel-meaning",
+   "target": "/glossary/highlight-reel-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "highlight reel",
+     [
+      "highlight reel",
+      "highlight reels"
+     ],
+     3600
+    ],
+    [
+     "highlight reel meaning",
+     [
+      "highlight reel meaning",
+      "highlight reels meaning"
+     ],
+     880
+    ],
+    [
+     "what is a highlight reel",
+     [
+      "what is a highlight reel"
+     ],
+     260
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/clip-channel-meaning",
+   "title": "/glossary/clip-channel-meaning",
+   "target": "/glossary/clip-channel-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "clip channel",
+     [
+      "clip channel",
+      "clip channels",
+      "clipping channel"
+     ],
+     390
+    ],
+    [
+     "what is a clip channel",
+     [
+      "what is a clip channel",
+      "what are clip channels"
+     ],
+     null
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/content-rewards-meaning",
+   "title": "/glossary/content-rewards-meaning",
+   "target": "/glossary/content-rewards-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "content rewards clipping",
+     [
+      "content rewards clipping",
+      "content rewards in clipping",
+      "clipping content rewards"
+     ],
+     1900
+    ],
+    [
+     "is content rewards legit",
+     [
+      "is content rewards legit",
+      "content rewards real or fake"
+     ],
+     720
+    ],
+    [
+     "clipping rewards",
+     [
+      "clipping rewards"
+     ],
+     590
+    ],
+    [
+     "what is content rewards",
+     [
+      "what is content rewards",
+      "what are content rewards",
+      "what does content rewards do"
+     ],
+     390
+    ]
+   ]
+  },
+  {
    "key": "/glossary/short-form-video-safe-zones",
    "title": "/glossary/short-form-video-safe-zones",
    "target": "/glossary/short-form-video-safe-zones",
@@ -1134,6 +2481,124 @@
       "vertical video safe zones"
      ],
      90
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/rpm-vs-cpm",
+   "title": "/glossary/rpm-vs-cpm",
+   "target": "/glossary/rpm-vs-cpm",
+   "kind": "content",
+   "queries": [
+    [
+     "rpm vs cpm",
+     [
+      "rpm vs cpm",
+      "cpm vs rpm"
+     ],
+     1000
+    ],
+    [
+     "rpm meaning youtube",
+     [
+      "rpm meaning youtube",
+      "youtube rpm meaning"
+     ],
+     2400
+    ],
+    [
+     "what is rpm on youtube",
+     [
+      "what is rpm on youtube"
+     ],
+     390
+    ],
+    [
+     "rpm vs cpm youtube",
+     [
+      "rpm vs cpm youtube",
+      "youtube rpm vs cpm"
+     ],
+     170
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/minimum-view-threshold-meaning",
+   "title": "/glossary/minimum-view-threshold-meaning",
+   "target": "/glossary/minimum-view-threshold-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "minimum view threshold",
+     [
+      "minimum view threshold",
+      "minimum view threshold in clipping",
+      "minimum view threshold clipping"
+     ],
+     null
+    ],
+    [
+     "minimum views",
+     [
+      "minimum views",
+      "minimum views clipping"
+     ],
+     10
+    ]
+   ]
+  },
+  {
+   "key": "/glossary/watch-time-meaning",
+   "title": "/glossary/watch-time-meaning",
+   "target": "/glossary/watch-time-meaning",
+   "kind": "content",
+   "queries": [
+    [
+     "watch time",
+     [
+      "watch time"
+     ],
+     33100
+    ],
+    [
+     "what is watch time",
+     [
+      "what is watch time"
+     ],
+     110
+    ],
+    [
+     "watch time youtube",
+     [
+      "watch time youtube",
+      "youtube watch time"
+     ],
+     2400
+    ],
+    [
+     "watch time hours",
+     [
+      "watch time hours",
+      "watch hours"
+     ],
+     1300
+    ],
+    [
+     "do shorts count towards watch hours",
+     [
+      "do shorts count towards watch hours",
+      "do shorts count toward watch hours",
+      "do shorts count toward youtube watch hours"
+     ],
+     170
+    ],
+    [
+     "watch time meaning",
+     [
+      "watch time meaning"
+     ],
+     140
     ]
    ]
   },
@@ -1175,6 +2640,45 @@
       "clipping sites that pay"
      ],
      90
+    ]
+   ]
+  },
+  {
+   "key": "/alternatives/clipfarm-alternatives",
+   "title": "/alternatives/clipfarm-alternatives",
+   "target": "/alternatives/clipfarm-alternatives",
+   "kind": "buyer",
+   "queries": [
+    [
+     "clipfarm alternatives",
+     [
+      "clipfarm alternatives",
+      "clipfarm alternative"
+     ],
+     null
+    ],
+    [
+     "clip farm airrack",
+     [
+      "clip farm airrack"
+     ],
+     320
+    ],
+    [
+     "airrack clipfarm",
+     [
+      "airrack clipfarm",
+      "clipfarm airrack"
+     ],
+     110
+    ],
+    [
+     "is clipfarm legit",
+     [
+      "is clipfarm legit",
+      "is clip farm by airrack legit"
+     ],
+     20
     ]
    ]
   },
@@ -1264,6 +2768,52 @@
       "opusclip competitors"
      ],
      70
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-clip-a-youtube-video",
+   "title": "/guides/how-to-clip-a-youtube-video",
+   "target": "/guides/how-to-clip-a-youtube-video",
+   "kind": "content",
+   "queries": [
+    [
+     "how to clip a youtube video",
+     [
+      "how to clip a youtube video",
+      "how to clip youtube videos",
+      "how to clip youtube video"
+     ],
+     8100
+    ],
+    [
+     "how to clip a part of a youtube video",
+     [
+      "how to clip a part of a youtube video",
+      "how to clip part of a youtube video"
+     ],
+     390
+    ],
+    [
+     "how to make a clip on youtube",
+     [
+      "how to make a clip on youtube"
+     ],
+     260
+    ],
+    [
+     "youtube clip button",
+     [
+      "youtube clip button"
+     ],
+     140
+    ],
+    [
+     "how to clip a youtube video on iphone",
+     [
+      "how to clip a youtube video on iphone"
+     ],
+     140
     ]
    ]
   },
@@ -1478,6 +3028,58 @@
       "whop clipping is real or fake"
      ],
      1300
+    ]
+   ]
+  },
+  {
+   "key": "/guides/how-to-get-clips-for-edits",
+   "title": "/guides/how-to-get-clips-for-edits",
+   "target": "/guides/how-to-get-clips-for-edits",
+   "kind": "content",
+   "queries": [
+    [
+     "how to get clips for edits",
+     [
+      "how to get clips for edits",
+      "how do i get clips for edits",
+      "how do people get clips for edits"
+     ],
+     2900
+    ],
+    [
+     "clips for edits",
+     [
+      "clips for edits"
+     ],
+     12100
+    ],
+    [
+     "where to get clips for edits",
+     [
+      "where to get clips for edits"
+     ],
+     1600
+    ],
+    [
+     "where to find clips for edits",
+     [
+      "where to find clips for edits"
+     ],
+     590
+    ],
+    [
+     "how to find clips for edits",
+     [
+      "how to find clips for edits"
+     ],
+     390
+    ],
+    [
+     "how to get clips for edits without copyright",
+     [
+      "how to get clips for edits without copyright"
+     ],
+     70
     ]
    ]
   },

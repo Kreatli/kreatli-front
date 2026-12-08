@@ -1,6 +1,9 @@
 # marketplace.kreatli.com weekly ranking check: locked method
 
-**Version v10, 8 Dec 2026 (owner-approved).** v10 = v9 with the map rebuilt after the week's target changes: four
+**Version v11, 8 Dec 2026 (owner-approved).** v11 = v10 with the map rebuilt after targets batches 3 and 4 (SEO-74,
+SEO-75): the last 44 glossary, guide, compare and alternatives pages are tracked for the first time. The 55 pages and
+174 searches from v10 are unchanged. 99 pages, 333 searches. Same computation.
+**v10, 8 Dec 2026 (owner-approved).** v10 = v9 with the map rebuilt after the week's target changes: four
 pages are tracked for the first time (best AI clipping tools, SEO-64; best clipping agencies, SEO-63; the YouTube
 reused content guide, SEO-57; the video hook glossary, SEO-33), "ai clipping tools" moves from the AI tools compare page
 to the new AI tools guide, "best clipping agency" moves from the agency compare page to the new agencies guide, and the
@@ -31,7 +34,7 @@ decision: no Serper, no live rank checks.
 ## What it measures
 
 Every search in `keyword-map.json`. The map is built from the registry's `targets` (`src/content/seo/registry.ts`)
-and the app pages' targets (`src/content/seo/appPages.ts`) by `build-map.mjs`: 50 pages on 27 Nov 2026 (v5). The marketplace has no brand targets yet, so there's no
+and the app pages' targets (`src/content/seo/appPages.ts`) by `build-map.mjs`: 99 pages and 333 searches on 8 Dec 2026 (v11). The marketplace has no brand targets yet, so there's no
 brand section.
 
 - **Matching:** a Search Console query counts for a search when it equals the label or one of its variants. Case,
