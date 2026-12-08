@@ -3004,9 +3004,8 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'how-to-make-money-clipping-streamers',
-    title: 'How to Make Money Clipping Streamers: Fixed Pay vs. CPM Campaigns',
-    seoTitle: 'How to Make Money Clipping Streamers',
-    metaDescription: 'How clipping streamers pays: get hired for fixed pay per clip or join CPM campaigns paid per view. Rates, picking streamers, permission and pitching.',
+    title: 'How to Make Money Clipping Streamers',
+    metaDescription: 'How to make money clipping streamers: get hired for fixed pay per clip, or join CPM campaigns paid per view. Rates, picking streamers and pitching.',
     primaryKeyword: 'clipping streamers',
     searchIntent: 'informational',
     wave: 1,
@@ -3014,6 +3013,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-31: clipping streamers (110/mo) cluster ~300/mo. Platform-neutral hub; Twitch/Kick/YouTube guides keep their platform keywords. Figures from clipper-pay-rates',
     relatedSlugs: ['get-paid-to-clip-twitch-streams', 'clipper-pay-rates', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-11-03',
+    updatedAt: '2026-12-08',
     targets: {
       primary: { query: 'clipping streamers', volume: 390 },
       secondary: [

@@ -1,10 +1,10 @@
-# How to Make Money Clipping Streamers: Fixed Pay vs. CPM Campaigns
+# How to Make Money Clipping Streamers
 
 You make money clipping streamers in two ways. A **streamer pays you directly** per clip, per batch or per month to edit clips for their own channels, or a **clipping campaign pays you per 1,000 views** on clips you post to your own accounts. Clipping a streamer as a fan, with no deal in place, pays nothing. Most clippers start with one model, then add the other once they know what they are good at.
 
-This guide is the overview. It covers how each model pays, how to choose which streamers to clip, the permission question, and how to pitch. For platform details, see the guides for [Twitch](/guides/get-paid-to-clip-twitch-streams), [Kick](/guides/get-paid-to-clip-kick-streams) and [YouTube](/guides/get-paid-to-clip-youtube-videos).
+This guide is the overview. It covers how each model pays, how to choose which streamers to clip, the permission question, and how to pitch. For platform details, see the guides for [Twitch](/guides/get-paid-to-clip-twitch-streams), [Kick](/guides/get-paid-to-clip-kick-streams) and [YouTube](/guides/get-paid-to-clip-youtube-videos). New to clipping? Start with [how to become a clipper](/guides/how-to-become-a-clipper).
 
-## The two ways clipping streamers pays
+## Two ways to make money clipping streamers
 
 | | Hired by the streamer (fixed pay) | Clipping campaign (CPM) |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ This is the steadier model. A streamer who likes your clips will often move you 
 
 ### CPM: a campaign pays per view
 
-In a [clipping campaign](/glossary/what-is-a-clipping-campaign), a streamer or brand funds a budget and sets a rate per 1,000 views. You cut clips, post them on your own TikTok, Shorts, Reels or X accounts, and submit the links. Clips that pass review and reach the minimum views earn money, up to a [payout cap](/glossary/payout-cap-meaning).
+In a [clipping campaign](/glossary/what-is-a-clipping-campaign), a streamer or brand funds a budget and sets a rate per 1,000 views. Campaigns usually run on [clipping platforms](/guides/best-clipping-platforms) that track views and pay out. You cut clips, post them on your own TikTok, Shorts, Reels or X accounts, and submit the links. Clips that pass review and reach the minimum views earn money, up to a [payout cap](/glossary/payout-cap-meaning).
 
 CPM can pay well when a clip takes off. It can also pay nothing for a week of work, because clips that never reach the minimum earn nothing. Campaigns also only count [verified views](/glossary/verified-views-meaning), which can be lower than what your dashboard shows.
 
@@ -68,7 +68,7 @@ Our guide on [whether you need permission to clip streams](/guides/do-you-need-p
 
 ## How to pitch a streamer
 
-Most fixed-pay work starts with a short message and a sample.
+If you want to clip streamers for money without a campaign, you need to pitch. Most fixed-pay work starts with a short message and a sample.
 
 1. **Make one clip from their own stream.** A clip from last night's stream proves more than any portfolio link.
 2. **Keep the message short.** Say what you made, what you can deliver, and how fast.
