@@ -1,6 +1,6 @@
-# How to Find Your First Clip Editing Client
+# How to Find Video Editing Clients as a Beginner
 
-Your first clip editing client usually comes from a **narrow niche, visible samples, and direct outreach**, not from waiting on a profile to rank. Clip editing is competitive, but creators with weekly podcast or Shorts pipelines constantly need editors who understand hooks, captions, and 9:16 delivery.
+How to find video editing clients when you have none yet: your first clip editing client usually comes from a **narrow niche, visible samples, and direct outreach**, not from waiting on a profile to rank. Clip editing is competitive, but creators with weekly podcast or Shorts pipelines constantly need editors who understand hooks, captions, and 9:16 delivery.
 
 On **Kreatli Marketplace**, you join as a clipper, apply to posted jobs, and earn **fixed project pay** for deliverables, not per-view gambling on content-rewards campaigns.
 
