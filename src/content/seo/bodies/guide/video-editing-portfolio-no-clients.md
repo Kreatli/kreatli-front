@@ -1,8 +1,8 @@
-# How to Build a Portfolio Before You Have Clients
+# How to Build a Video Editing Portfolio With No Clients
 
 You do not need paid clients to build a video editing portfolio. You need proof that you can make useful edits for the kind of creators you want to work with. **Kreatli Marketplace** lets clip editors create profiles and apply to jobs, but your profile works much better when it shows clear, niche-specific samples.
 
-This guide shows how to build a portfolio from scratch without pretending you have client work.
+This guide shows how to build a clipping portfolio from scratch without pretending you have client work.
 
 ## Pick a niche first
 
@@ -95,7 +95,7 @@ Read job posts in your target niche and make practice samples that match them. I
 
 Your portfolio should answer the market, not your personal editing taste only.
 
-## Keep the portfolio easy to review
+## Keep your video editing portfolio easy to review
 
 Creators are busy. Make your portfolio scannable:
 
@@ -166,4 +166,4 @@ Free work can become messy. A better path is practice samples, then a low-risk p
 
 ### What next?
 
-Build three focused samples, write short notes for each, then create your clipper profile and start applying to jobs that match your niche.
+Build three focused samples, write short notes for each, then create your clipper profile and start applying to jobs that match your niche. Our guides on [finding your first video editing clients](/guides/find-first-video-editing-client) and [writing a video editing proposal](/guides/video-editing-proposal-template) cover the next steps.
