@@ -1,4 +1,4 @@
-import { Card, CardBody, CardFooter, CardHeader, Chip, Link } from '@nextui-org/react';
+import { Card, CardBody, CardHeader, Chip, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
@@ -33,20 +33,22 @@ export const SeoSectionIndex = ({ type, pages, description }: Props) => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           {pages.map((page) => (
             <Card key={page.slug} className="hover:shadow-lg transition-shadow">
-              <CardHeader className="flex flex-col items-start gap-2">
-                <Chip variant="flat" color="secondary" size="sm" classNames={{ content: 'font-semibold' }}>
-                  {page.primaryKeyword}
-                </Chip>
-                <h2 className="text-2xl font-semibold">{page.title}</h2>
+              <CardHeader>
+                <h2 className="text-2xl font-semibold">
+                  <Link
+                    as={NextLink}
+                    href={getPageUrl(page.type, page.slug)}
+                    color="foreground"
+                    underline="hover"
+                    className="text-2xl font-semibold"
+                  >
+                    {page.title}
+                  </Link>
+                </h2>
               </CardHeader>
               <CardBody>
                 <p className="text-foreground-500">{page.metaDescription}</p>
               </CardBody>
-              <CardFooter>
-                <Link as={NextLink} href={getPageUrl(page.type, page.slug)} color="secondary" underline="hover">
-                  Read more →
-                </Link>
-              </CardFooter>
             </Card>
           ))}
         </div>

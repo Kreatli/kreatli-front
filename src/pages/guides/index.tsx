@@ -18,7 +18,7 @@ const GuidesIndexPage = ({ pages }: Props) => (
     <SeoIndexHead
       section="guide"
       title="Clipping Guides for Creators and Clippers | Kreatli"
-      description="How to hire clippers, what to pay them, and how to become a clipper and get paid to clip streams and videos. Practical guides from Kreatli Marketplace."
+      description="Guides for creators who hire clippers and for clippers looking for paid work: pay rates, permissions, platforms and getting started. From Kreatli Marketplace."
     />
     <SeoSectionIndex
       type="guide"
