@@ -1,6 +1,6 @@
 # How to Brief a Clipper or Video Editor (Free Brief Template)
 
-A good clipper can only do so much with a vague brief. If you want clips that match your voice, platform, and audience, give your clipper or editor enough context to make smart choices. This guide walks through what to include and ends with a free **clipping brief template** you can copy, fill in, and reuse for every batch. **Kreatli Marketplace** helps creators hire clippers, but the best results come from clear briefs before the first batch starts.
+Here is how to brief a clipper so the first batch comes back right. A good clipper can only do so much with a vague brief. If you want clips that match your voice, platform, and audience, give your clipper or editor enough context to make smart choices. This guide walks through what to include and ends with a free **clipping brief template**, a video brief template you can copy, fill in, and reuse for every batch. **Kreatli Marketplace** helps creators hire clippers, but the best results come from clear briefs before the first batch starts.
 
 The system works for Shorts, TikToks, Reels, podcasts, livestreams, and other creator content. If you have not hired anyone yet, start with [how to hire a clipper](/guides/how-to-hire-a-clipper), then come back here once you have a shortlist.
 
