@@ -1,6 +1,8 @@
-# CPM Meaning in Clipping (and on Whop): Pay per 1,000 Views
+# CPM Meaning in Clipping: Pay per 1,000 Views
 
-**The CPM meaning in clipping is how much you earn for every 1,000 views your clip gets.** A $1 CPM pays $1 per 1,000 views, so a clip with 50,000 views earns $50. CPM stands for *cost per mille*, Latin for "per thousand." Clipping campaigns on Whop and similar platforms commonly advertise about **$0.50 to $3 per 1,000 views**.
+**The CPM meaning in clipping is how much you earn for every 1,000 views your clip gets.** A $1 CPM pays $1 per 1,000 views, so a clip with 50,000 views earns $50. CPM stands for *cost per mille*, Latin for "per thousand." Clipping campaigns on platforms like Content Rewards commonly advertise about **$0.50 to $3 per 1,000 views**.
+
+> **CPM vs. fixed pay, in short:** CPM pays per 1,000 views on clips you post yourself, so earnings swing with reach. Fixed pay is a set price per clip (typically $15 to $35 for a simple clip), agreed before you start. See [clipper pay rates](/guides/clipper-pay-rates) for both.
 
 CPM pay is tied to views, not to the editing work. That is the opposite of hiring a freelance clipper on **Kreatli Marketplace**, where the pay is agreed before the work starts and doesn't change with views.
 
@@ -18,7 +20,7 @@ A typical CPM (or "content rewards") campaign works like this:
 
 ## CPM on Whop clipping campaigns
 
-Whop Content Rewards is a widely used CPM clipping platform, which is why many people search "CPM meaning in Whop." For how campaigns, fees and payouts work today, see the [Whop clipping](/guides/whop-clipping) guide. Content Rewards started on Whop in late 2024 and moved to its own site, contentrewards.com, in August 2026; Whop still handles payouts. Whop's earlier documentation describes these settings for each campaign:
+Content Rewards is a widely used CPM clipping platform. It started on Whop in late 2024 and moved to its own site, contentrewards.com, in August 2026, with Whop still handling payouts. That's why many people still search "CPM meaning in Whop." For how campaigns, fees and payouts work today, see the [Whop clipping](/guides/whop-clipping) guide. Whop's earlier documentation describes these settings for each campaign:
 
 - **Reward rate:** the CPM, set by the business. Whop's terms use "$1 per 1000 views" as an example.
 - **Minimum payout:** a clip must earn a minimum amount before it is sent for review. Whop's example: at $3 per 1,000 views with a $6 minimum, a clip needs about 2,000 views. See [minimum view threshold](/glossary/minimum-view-threshold-meaning).
