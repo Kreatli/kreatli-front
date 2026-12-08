@@ -19,7 +19,7 @@ Knowing how campaigns work helps you:
 Most campaigns follow the same basic flow, whether they run on a content-rewards platform or a Discord server:
 
 1. **The sponsor sets terms.** This includes the total budget, the rate per 1,000 views, accepted platforms, content rules, and often a [payout cap](/glossary/payout-cap-meaning) and minimum view threshold.
-2. **Clippers pull source material.** They cut moments from the sponsor's streams, podcasts, or videos, or use provided assets.
+2. **Clippers pull source material.** They cut moments from the sponsor's streams, podcasts, or videos, or use provided assets. Streamer campaigns are covered in [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers).
 3. **Clippers post on their own accounts.** The clip lives on the clipper's profile, not the sponsor's.
 4. **Submissions get reviewed.** The sponsor or platform approves or rejects each clip against the rules.
 5. **Views are counted and paid.** Only views that meet the platform's rules count as [verified views](/glossary/verified-views-meaning). Payout is calculated until the clip hits its cap or the budget runs out.

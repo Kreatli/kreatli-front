@@ -78,7 +78,7 @@ Whether you work per clip or per view, a few factors push your earnings up or do
 ### For fixed-pay clippers
 
 - **Complexity:** captions-only talking-head clips sit at the low end; gaming SFX, motion graphics, and memes sit higher
-- **Source review:** finding moments in a raw four-hour stream is worth more than editing pre-timestamped segments
+- **Source review:** finding moments in a raw four-hour stream is worth more than editing pre-timestamped segments (see [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers))
 - **Niche knowledge:** clippers who understand a specific game, finance, or podcast genre can charge more
 - **Turnaround:** same-day or 24-hour delivery commands a premium
 - **Portfolio and reviews:** proof of past results makes higher rates easier to justify

@@ -72,7 +72,7 @@ Use one main editor and learn it well. **CapCut** is fast and popular for short-
 
 Generalists compete on price. Specialists compete on taste. Pick a lane you already understand:
 
-- **Gaming and streams:** fast cuts, sound effects, gameplay framing, chat context
+- **Gaming and streams:** fast cuts, sound effects, gameplay framing, chat context. See [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers) for how stream work pays.
 - **Podcasts and interviews:** clean talking-head edits, strong captions, quote-driven hooks
 - **Education and business:** clarity, on-screen text, simple motion graphics
 - **IRL and Just Chatting:** personality, reaction timing, context cards

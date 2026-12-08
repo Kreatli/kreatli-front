@@ -24,7 +24,7 @@ You will see "clipper" used in two places, and they mean slightly different thin
 
 **In video editing**, a clipper is an editor who specializes in short-form repurposing. They are not making long YouTube videos or ads. They make the short clips that come out of long content, and they are judged on hooks, pacing and captions.
 
-**On social media**, "clipper" usually means someone in the clipping economy. These are people who post clips of streamers, podcasters or brands on TikTok and Shorts, often as part of a paid campaign. When people say "clippers grew this streamer's audience," this is the kind they mean.
+**On social media**, "clipper" usually means someone in the clipping economy. These are people who post clips of streamers, podcasters or brands on TikTok and Shorts, often as part of a paid campaign. When people say "clippers grew this streamer's audience," this is the kind they mean. For how that pays, see [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers).
 
 The skills are the same. What differs is who owns the account the clip is posted on, and how the clipper gets paid.
 
