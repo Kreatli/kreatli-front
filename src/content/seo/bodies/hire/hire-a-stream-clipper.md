@@ -2,7 +2,7 @@
 
 Livestreams create more content than most teams can publish. If you are looking for a **stream clipper for hire**, **Kreatli Marketplace** lets you post a clipping job and hire clippers who turn Twitch, Kick, and YouTube Live VODs (plus webinars, live podcasts, and events) into Shorts, TikToks, Reels, highlight reels, and recap posts on a repeatable schedule.
 
-This page is for creators who want edited files delivered to them for their own channels. You post a job, agree pay per project, hour, or month, and hire a clipper who understands long recordings, timestamps, context, and fast turnaround. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) explains each step.
+This page is for streamers and creators who want edited files delivered for their own channels. A streamer clipper watches your VODs, finds the moments worth posting, and sends back finished clips. You post a job, agree pay per project, hour, or month, and hire a clipper who understands long recordings, timestamps, context, and fast turnaround. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) explains each step.
 
 ## What does a stream clipper do?
 
@@ -11,7 +11,7 @@ A stream clipper (or livestream VOD editor) reviews recorded live content and cr
 Common deliverables include:
 
 - Vertical clips for Shorts, TikTok, and Reels
-- 3-10 minute highlight cuts
+- 3 to 10 minute highlight cuts
 - Speaker reels from webinars or interviews
 - Event recap videos
 - Captioned quote clips
@@ -32,6 +32,19 @@ A stream clipper helps when:
 - You want Shorts/Reels/TikToks from live content
 - You need a faster post-event publishing workflow
 - Your team does not have time to review full recordings
+
+## Clippers for streamers: hire one or run a campaign
+
+There are two common ways streamers get clips made.
+
+| | Hire a clipper | Run a clipping campaign |
+| --- | --- | --- |
+| Who posts | You, on your own channels | Many clippers, on their own accounts |
+| How you pay | Per clip, per batch or monthly | Per 1,000 views, with caps |
+| What you control | Style, timing and every upload | Rules only, not each edit |
+| Best for | Growing your own Shorts or TikTok | Wide reach across many accounts |
+
+Some streamers use both. A campaign spreads clips across many small accounts, while a hired streamer clipper keeps your own channel posting every day. Campaigns are a different model from Kreatli Marketplace, which is for hiring. To learn how they work, see [what a clipping campaign is](/glossary/what-is-a-clipping-campaign) and [how to run a clipping campaign](/guides/how-to-run-a-clipping-campaign).
 
 If your live content is gaming or platform-specific, see [hire a Twitch clipper](/hire/hire-a-twitch-clipper), [hire a Kick clipper](/hire/hire-a-kick-clipper), or [hire a gaming clipper](/hire/hire-a-gaming-clipper).
 
@@ -62,7 +75,7 @@ The biggest pricing factor is review time. A 90-minute webinar with timestamps i
 | Event recap | Story structure, music, speaker balance |
 | Weekly stream package | Recurring volume and turnaround |
 
-Simple vertical clips may cost **$20-$50 each** when timestamps are provided. Full VOD review, multi-speaker cleanup, branded graphics, and recap videos can increase the price. For recurring streams, a weekly or monthly retainer often makes more sense than per-clip negotiation. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for benchmarks, or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+Simple vertical clips usually cost **$15 to $35 each** when timestamps are provided. Full VOD review, multi-speaker cleanup, branded graphics, and recap videos push complex clips to **$50 to $75 or more**. For recurring streams, a weekly or monthly retainer often makes more sense than per-clip negotiation. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for benchmarks, or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 
 ## Turn one live session into multiple assets
 
@@ -116,11 +129,11 @@ Many can. LinkedIn clips often need a cleaner, less meme-heavy style than TikTok
 
 ### How soon should clips go live?
 
-For events and streams, faster is usually better. Aim for 24-72 hours for short clips and longer for polished recaps.
+For events and streams, faster is usually better. Aim for 24 to 72 hours for short clips and longer for polished recaps.
 
 ### How much does a stream clipper cost?
 
-Simple vertical clips from timestamped moments typically cost **$20-$50 each**. Full VOD review, multi-speaker cleanup, and recap videos cost more, so many streamers agree a weekly or monthly rate.
+Simple vertical clips from timestamped moments typically cost **$15 to $35 each**. Full VOD review, multi-speaker cleanup, and recap videos cost more, so many streamers agree a weekly or monthly rate.
 
 ### How do I start?
 
