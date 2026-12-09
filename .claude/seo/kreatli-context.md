@@ -189,3 +189,8 @@ pinned account fails, report it and skip the step rather than trying another acc
   including `/guides/how-to-clip-a-youtube-video`, published this month. Add targets in the same commit as a new page.
   The `/guides` index outranks child guides for their own primaries (clipping platforms, how to become a clipper),
   so check hub copy and anchors before rewriting the child. Tickets SEO-65 to SEO-80; held ones carry a due date.
+- 2026-12-09: seed run (no Search Console run, since the Dec 7 report had nothing new). Off-fit: "clipping apps" (12,100: web
+  clippers and clipboard apps), "content clipping" (590: CSS), "clipping videos" (6,600: developer docs). Most clipper seeds map to
+  pages we already have, so they became rewrites, not new pages: "streamer clipper" (SEO-86, done), "clipping instagram" 1,600
+  (SEO-87), "best streamers to clip" (SEO-88), and "clipping guide/tutorial/course" added to SEO-69. Before filing a new page,
+  grep the bodies for the phrase as a heading. "best streamers to clip" was already an H2.
