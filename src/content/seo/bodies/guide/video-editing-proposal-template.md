@@ -18,7 +18,7 @@ Creators are looking for trust. Specificity creates trust.
 
 ## Read the job before you write
 
-Before applying, underline the details that matter:
+Before applying to any of the open [clipping jobs](/clipping-jobs), underline the details that matter:
 
 - Content type
 - Source footage
@@ -32,7 +32,7 @@ Before applying, underline the details that matter:
 
 Then mirror two or three of those details in your proposal. This is not flattery; it proves you are responding to their job, not blasting the same message everywhere.
 
-## Basic proposal structure
+## Video editing proposal template: the basic structure
 
 Use this format:
 
@@ -86,7 +86,7 @@ The proposal should make the creator confident enough to open your portfolio.
 
 ## How to price inside a proposal
 
-If the job has a budget, respond within that range or explain what you can do for it. If the job is unclear, quote a trial batch and define assumptions.
+If the job has a budget, respond within that range or explain what you can do for it. If it doesn't, check typical [clipper pay rates](/guides/clipper-pay-rates) before you quote. If the job is unclear, quote a trial batch and define assumptions.
 
 Example:
 

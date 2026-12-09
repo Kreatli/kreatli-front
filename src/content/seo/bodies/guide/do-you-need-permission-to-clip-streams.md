@@ -1,4 +1,4 @@
-# Do You Need Permission to Clip Streams? Rights, Copyright, and a Free Permission Template
+# Do You Need Permission to Clip Streams?
 
 In most cases, yes: you need permission to clip streams and post them, especially if you plan to post on your own accounts or earn money from the clips. A stream is the streamer's creative work, and it may also contain game footage, music, and other people, each with its own rights. The simplest way to stay safe is to work for the streamer directly, join an official clipping campaign, or get written permission. This page is **general information, not legal advice**. If you have a specific situation, talk to a qualified lawyer in your country.
 
@@ -102,7 +102,7 @@ If you would rather skip permission questions entirely, work directly for creato
 
 ### Is it illegal to clip streams without permission?
 
-Copying and reposting someone's copyrighted stream without permission can infringe their copyright, which may lead to takedowns, strikes, or legal claims depending on the situation and country. This is general information, not legal advice. Getting permission is the safest approach.
+Copying and reposting someone's copyrighted stream without permission can infringe their copyright, which may lead to takedowns, strikes, or legal claims depending on the situation and country. This is general information, not legal advice. So do you need permission to clip streamers? In practice, yes: getting permission is the safest approach.
 
 ### Can I post Twitch clips on TikTok?
 

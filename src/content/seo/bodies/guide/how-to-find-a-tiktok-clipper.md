@@ -18,6 +18,8 @@ A clipper who is great at fast gaming highlights may be the wrong fit for a calm
 
 ## Where to find TikTok and Reels clippers
 
+If you search for a TikTok video editor for hire, you'll land in one of these places:
+
 | Where to look | Good for | Watch out for |
 | --- | --- | --- |
 | Clipping marketplace | Applicants who already work in vertical short-form | You still need a clear brief |

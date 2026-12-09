@@ -1,4 +1,4 @@
-# Clipping Marketplace vs. Video Editor Marketplace: What a Clipping Marketplace Is and How It Differs
+# Clipping Marketplace vs. Video Editor Marketplace
 
 A **clipping marketplace** is a platform built around one kind of work: turning long videos, livestreams, and podcasts into short vertical clips for YouTube Shorts, TikTok, and Instagram Reels. A video editor marketplace covers every kind of editing, from long-form YouTube to ads and corporate video. If your goal is a steady flow of short-form clips, a clipping marketplace usually puts you in front of the right people faster.
 

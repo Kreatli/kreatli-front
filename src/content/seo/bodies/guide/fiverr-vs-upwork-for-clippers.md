@@ -73,8 +73,8 @@ Because Kreatli does not process payments, you and the creator agree on the paym
 
 ## A practical starting strategy
 
-1. **Build 3–5 vertical samples** in one niche. The [portfolio guide for editors with no clients](/guides/video-editing-portfolio-no-clients) shows how.
-2. **Set your rates.** Simple clips typically pay **$15–$35**, and complex gaming or motion edits **$50–$75+**. See [how to price video editing services](/guides/how-to-price-video-editing-services).
+1. **Build 3 to 5 vertical samples** in one niche. The [portfolio guide for editors with no clients](/guides/video-editing-portfolio-no-clients) shows how.
+2. **Set your rates.** Simple clips typically pay **$15 to $35**, and complex gaming or motion edits **$50 to $75+**. See [how to price video editing services](/guides/how-to-price-video-editing-services).
 3. **Make one platform your main focus.** For clipping work, start where buyers are already looking for clips.
 4. **Add a second channel selectively.** A tight Fiverr gig can help you collect a first review, and well-scoped Upwork posts can be worth a few proposals.
 5. **Review after 10 completed projects.** Put your time where repeat clients show up.
@@ -87,6 +87,7 @@ On any platform, the same habits win work:
 - **Apply with specifics,** such as "10 clips per episode, 48-hour delivery, two revision rounds"
 - **Treat the first batch as an audition** and deliver early if you can
 - **Ask for a review** after each completed job
+- **Reply fast.** Many buyers hire the first strong applicant, so check new posts at least once a day
 
 For outreach ideas beyond marketplaces, read [how to find your first video editing client](/guides/find-first-video-editing-client).
 

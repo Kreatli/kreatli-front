@@ -45,7 +45,7 @@ export const Home = () => {
           Why us
         </Chip>
         <h2 className="text-4xl font-semibold leading-tight max-w-lg mx-auto mb-8 sm:mb-16">
-          Why should <TextLinear>Creators</TextLinear> choose Kreatli Marketplace for clipping?
+          Why <TextLinear>Creators</TextLinear> hire a clipper on Kreatli
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-20 gap-y-12">
           {creatorFeatures.map((feature) => (

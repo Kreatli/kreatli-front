@@ -97,6 +97,10 @@ Simple talking-head podcast clips typically cost **$15–$35 per clip**, while m
 
 Creators scaling past one episode per week usually **stick with one clipper** who learns guest names, recurring bits, and your caption rules. Kreatli Marketplace supports ongoing relationships, so you can post a part-time or full-time job once you find the right fit.
 
+### Should I use a podcast clipping agency instead?
+
+An agency gives you a team and a manager, usually at a higher price and with less say over who edits your show. One freelance clipper costs less and learns your show's voice over time. If you need several shows clipped at once, an agency or two or three freelancers can both work.
+
 ### Is this the same as content-rewards clipping?
 
 No. Content-rewards programs pay clippers based on views on **their** accounts. On Kreatli Marketplace, you hire a clipper for **agreed pay** and clips go to **your** channels. Same word "clipper," different economics. See [what is a clipper](/glossary/what-is-a-clipper) for the full breakdown.

@@ -1,4 +1,4 @@
-# How to Scale Your YouTube Shorts Production Without Burning Out
+# How to Scale YouTube Shorts Production
 
 To **scale YouTube Shorts production** without burning out, stop treating each Short as a separate project. Build a system: source most Shorts from content you already make, batch the work into weekly blocks, use templates so every edit starts 80% done, and hand the repeatable parts to a dedicated clipper. The goal is more output per hour of your own time, not more hours.
 

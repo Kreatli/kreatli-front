@@ -12,7 +12,7 @@ import { breadcrumbSchema, faqSchema, webApplicationSchema } from '../../content
 const PATH = '/tools/clipping-campaign-cost-calculator';
 const NAME = 'Clipping Campaign Cost Calculator';
 const DESCRIPTION =
-  'Free clipping campaign cost calculator: compare what hiring clippers at a fixed rate costs with a CPM campaign that pays per 1,000 views.';
+  'How much does a clipping campaign cost? Use this free clipping campaign cost calculator to compare hiring clippers at a fixed rate with a CPM campaign.';
 
 const BREADCRUMBS = [
   { name: 'Free tools', path: '/tools' },

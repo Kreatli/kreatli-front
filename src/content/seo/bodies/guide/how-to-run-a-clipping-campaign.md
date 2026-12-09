@@ -1,8 +1,8 @@
-# How to Run a Clipping Campaign: CPM Campaigns vs. Hired Clippers
+# How to Run a Clipping Campaign (CPM or Hired)
 
 **How to run a clipping campaign** comes down to one choice first: pay many clippers per 1,000 views to post your clips on their own accounts (a CPM campaign), or hire dedicated clippers at a fixed rate to produce clips for your own channels. A CPM campaign needs a budget, a rate per 1,000 views, payout caps, minimum view thresholds, clear rules, a content kit, and a verification process. A hired-clipper campaign needs a scope, a job post, and a reliable editor.
 
-This guide covers how to set up each, and when to use one, the other, or both.
+This guide covers how to start a clipping campaign of each kind, and when to use one, the other, or both.
 
 ## Two kinds of clipping campaign
 

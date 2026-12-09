@@ -2,7 +2,7 @@
 
 To **vet a clipper** before hiring, check that their portfolio matches your niche and format, confirm the samples are really their work, run a paid test clip on your own footage, and watch how they communicate through one round of revisions. A polished highlight reel proves less than a single clip cut from your content under real deadlines.
 
-This guide gives you a checklist for each stage, plus the red flags worth walking away from.
+This guide gives you a checklist for each stage, plus the red flags worth walking away from. The same steps work if you want to know how to vet a video editor for long-form work.
 
 ## Why vetting matters for clipping
 
@@ -106,7 +106,7 @@ On Kreatli Marketplace you [post a clipping job](/jobs/create) with your pay typ
 
 Three to five vertical samples in your niche are enough for screening. The real decision should come from a paid test on your own footage, because samples can be cherry-picked.
 
-### What questions should I ask a clipper before hiring?
+### What questions should I ask a clipper or video editor before hiring?
 
 Ask how they find moments in a long episode or stream, what their usual turnaround is for a batch of ten clips, how they handle revisions, and whether they have clipped content like yours. Listen for specific answers, not general promises.
 

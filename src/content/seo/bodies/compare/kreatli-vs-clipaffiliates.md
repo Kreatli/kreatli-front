@@ -29,7 +29,7 @@ It is a self-serve marketplace: the brand writes the brief, sets the rules, and 
 
 Joining and posting jobs is free. Clippers can boost visibility with an optional Premium subscription or points.
 
-## Side-by-side comparison
+## ClipAffiliates vs Kreatli side by side
 
 | Factor | ClipAffiliates | Kreatli Marketplace |
 | --- | --- | --- |

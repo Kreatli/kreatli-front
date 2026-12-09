@@ -123,7 +123,7 @@ When you are ready, [post a clipping job](/jobs/create). Posting is free, and yo
 
 ### Where can I hire a clipper?
 
-You can hire clippers on dedicated clipping marketplaces like Kreatli Marketplace, general freelance sites, or through referrals and creator communities. A clipping marketplace focuses on short-form clip editors, so applicants usually already understand vertical formats, hooks, and captions.
+If you're wondering how to find clippers, start with dedicated clipping marketplaces like Kreatli Marketplace, general freelance sites, referrals and creator communities. A clipping marketplace focuses on short-form clip editors, so applicants usually already understand vertical formats, hooks, and captions.
 
 ### How much does it cost to hire a clipper?
 

@@ -20,7 +20,7 @@ Typical responsibilities include:
 
 Some editors also help with thumbnails, title frames, or clip repurposing. If you need that, include it in the job post.
 
-## What to look for
+## What to look for in a faceless YouTube editor
 
 Faceless editing is easy to fake badly. A portfolio may look busy while still feeling generic. Look for samples where the visuals actually support the script.
 

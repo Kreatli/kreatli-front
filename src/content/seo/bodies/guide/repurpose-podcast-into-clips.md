@@ -20,7 +20,7 @@ Whether you clip it yourself or hand it off, good source files save hours. Prepa
 
 1. **A video export.** Even a static single-camera recording beats audio-only for short-form.
 2. **Episode title and guest name** for on-screen labels if you use them.
-3. **Timestamps** (optional but valuable), such as "32:10–33:45, strong take on pricing."
+3. **Timestamps** (optional but valuable), such as "32:10 to 33:45, strong take on pricing."
 4. **Brand assets:** logo, caption font and colors, and any intro or outro card.
 5. **A do-not-clip list:** sponsor reads, off-the-record sections, and unfinished thoughts.
 
@@ -43,8 +43,8 @@ Each clip should cover the basics:
 
 | Element | Guideline |
 | --- | --- |
-| **Hook** | Best line or visual in the first 2–3 seconds |
-| **Length** | 30–90 seconds for most niches |
+| **Hook** | Best line or visual in the first 2 to 3 seconds |
+| **Length** | 30 to 90 seconds for most niches |
 | **Framing** | 9:16 vertical, speaker centered, captions in the safe zone |
 | **Captions** | Burned-in, synced, with key words emphasized |
 | **Pacing** | Jump cuts on breaths and filler words, no dead air |
@@ -73,7 +73,18 @@ Clipping one episode a month yourself is manageable. Weekly episodes plus daily 
 
 The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) covers job posts, trials, and vetting in more detail.
 
-For budgeting, simple talking-head podcast clips typically cost **$15–$35 per clip**, and complex edits with motion graphics run **$50–$75+**. Weekly batches often bring the per-clip rate down. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for rate structures, or estimate a monthly spend with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+For budgeting, simple talking-head podcast clips typically cost **$15 to $35 per clip**, and complex edits with motion graphics run **$50 to $75+**. Weekly batches often bring the per-clip rate down. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for rate structures, or estimate a monthly spend with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+
+## Common mistakes to avoid
+
+Most podcast clips that flop fail for the same few reasons:
+
+- **Starting with the question.** Open on the answer. The host's setup can come later, or not at all.
+- **Clips that need the episode.** If a viewer has to know who "he" is or what "that deal" means, the clip won't land.
+- **Tiny or hidden captions.** Keep them large and away from the buttons at the bottom and right of the screen.
+- **Too long.** If the point lands at 40 seconds, end there.
+- **No path to the full episode.** Name the show and episode in the caption, and link it in your bio.
+- **Posting in bursts.** Ten clips in one day and nothing for two weeks teaches the feed nothing. A steady schedule works better.
 
 ## DIY vs AI vs a human clipper
 
@@ -101,4 +112,4 @@ Yes. Export one 9:16 master and make small caption or safe-zone tweaks per platf
 
 ### Is podcast clipping the same as a clipping campaign?
 
-No. In a clipping campaign, clippers post on their own accounts and earn per view, roughly $0.50–$3 per 1,000 views. Repurposing your podcast as described here means you publish on your own channels, usually after hiring a clipper for fixed pay.
+No. In a clipping campaign, clippers post on their own accounts and earn per view, roughly $0.50 to $3 per 1,000 views. Repurposing your podcast as described here means you publish on your own channels, usually after hiring a clipper for fixed pay.

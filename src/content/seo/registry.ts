@@ -9,7 +9,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'both',
     slug: 'clipping-marketplace-vs-video-editor-marketplace',
-    title: 'Clipping Marketplace vs. Video Editor Marketplace: What a Clipping Marketplace Is and How It Differs',
+    title: 'Clipping Marketplace vs. Video Editor Marketplace',
     seoTitle: 'Clipping Marketplace vs. Video Editor Marketplace',
     metaDescription: 'What is a clipping marketplace? How hiring and CPM campaign clipping marketplaces differ from video editor marketplaces, and which one fits your workflow.',
     primaryKeyword: 'clipping marketplace',
@@ -19,7 +19,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Already written — the disambiguation page',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-whop-clips'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'clipping marketplace', volume: 260 },
       secondary: [
@@ -94,9 +94,9 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'both',
     slug: 'kreatli-vs-upwork',
-    title: 'Upwork Alternative for Clippers: Kreatli Marketplace vs. Upwork for Clipping Jobs',
+    title: 'Upwork Alternative for Clippers: Kreatli vs. Upwork',
     seoTitle: 'Upwork Alternative for Clippers (2026)',
-    metaDescription: 'The best Upwork alternative for clippers: compare Kreatli vs. Upwork on Connects, fees, and finding clipping jobs, plus how creators hire clippers there.',
+    metaDescription: 'The best Upwork alternative for clippers: Kreatli vs. Upwork on Connects, fees and finding Upwork clipping jobs, plus how creators hire clippers there.',
     primaryKeyword: 'Upwork alternative for clippers',
     searchIntent: 'commercial',
     wave: 1,
@@ -104,7 +104,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Upwork\'s Connects system is the pain point to address',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-discord-clipping-communities'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'upwork alternative for clippers', volume: null },
       secondary: [
@@ -279,7 +279,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Smaller search volume — low effort, still worth it',
     relatedSlugs: ['kreatli-vs-vyro', 'kreatli-vs-whop-clips', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-11-27',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'clipaffiliates', variants: ['clipaffiliate', 'clipaffiliates.com'], volume: 1300 },
       secondary: [
@@ -1565,7 +1565,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['hire-a-tiktok-clipper', 'hire-an-instagram-reels-clipper', 'how-to-vet-a-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'find a tiktok clipper', variants: ['how to find a tiktok clipper'], volume: null },
       secondary: [
@@ -1617,7 +1617,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['hire-a-podcast-clipper', 'how-much-to-pay-clippers', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'repurpose podcast into clips',
@@ -1676,14 +1676,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'creator',
     slug: 'how-to-vet-a-clipper',
     title: 'How to Vet a Clipper Before Hiring',
-    metaDescription: 'How to vet a clipper before hiring: check portfolios, confirm samples are real, run a paid test clip, and spot the red flags that signal a bad hire.',
+    metaDescription: 'How to vet a clipper, or how to vet a video editor, before hiring: check portfolios, confirm samples are real, run a paid test clip and spot red flags.',
     primaryKeyword: 'vet a clipper',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-upwork', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'vet a clipper', variants: ['how to vet a clipper'], volume: null },
       secondary: [
@@ -1773,15 +1773,16 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'scale-youtube-shorts-production',
-    title: 'How to Scale Your YouTube Shorts Production Without Burning Out',
+    title: 'How to Scale YouTube Shorts Production',
     seoTitle: 'Scale YouTube Shorts Production',
-    metaDescription: 'Scale YouTube Shorts production without burning out: repurpose long-form, batch the work, use templates, and hand repeatable edits to a clipper.',
+    metaDescription: 'Scale YouTube Shorts production and make Shorts faster without burning out: repurpose long videos, batch the work, use templates and delegate edits.',
     primaryKeyword: 'scale YouTube Shorts production',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-hire-a-clipper', 'hire-a-youtube-clipper', 'repurpose-podcast-into-clips'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'scale youtube shorts production', volume: null },
       secondary: [
@@ -2047,13 +2048,14 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'video-editing-proposal-template',
     title: 'How to Write a Winning Proposal for Video Editing Gigs',
     seoTitle: 'Video Editing Proposal Template for Clipping Gigs',
-    metaDescription: 'How to write a video editing proposal that wins clipping gigs: what creators want to see, mistakes to avoid, and a proposal template to adapt.',
+    metaDescription: 'How to write a video editing proposal that wins clipping gigs: what creators want, mistakes to avoid, and a video editing proposal template to adapt.',
     primaryKeyword: 'video editing proposal',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['video-editing-portfolio-no-clients', 'find-first-video-editing-client', 'how-to-price-video-editing-services'],
     publishedAt: '2026-07-09',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'video editing proposal',
@@ -2099,13 +2101,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'clipper',
     slug: 'best-video-editing-software-for-clippers',
     title: 'Best Video Editing Software for Clippers in 2026',
-    metaDescription: 'The best video editing software for clippers in 2026: CapCut, Premiere Pro, DaVinci Resolve, Final Cut Pro and AI tools compared for short-form clips.',
+    metaDescription: 'Best video editing software for clippers in 2026: CapCut, Premiere Pro, DaVinci Resolve and more, plus the best free video editing software for clipping.',
     primaryKeyword: 'best video editing software for clippers',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'kreatli-vs-ai-clipping-tools', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'best video editing software for clippers', volume: null },
       secondary: [
@@ -2176,7 +2179,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-upwork', 'how-to-price-video-editing-services'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'fiverr vs upwork for clippers', volume: null },
       secondary: [
@@ -2221,7 +2224,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['repurpose-podcast-into-clips', 'how-much-to-pay-clippers', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a podcast clipper', volume: null },
       secondary: [
@@ -2264,6 +2267,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-18: short form video editor 210/mo MEDIUM; short form video editing 90, short form editor 50, short form content editor 50',
     relatedSlugs: ['how-to-hire-a-clipper', 'how-much-to-pay-clippers', 'freelance-clipper-vs-in-house-editor'],
     publishedAt: '2026-10-26',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'short form video editor', variants: ['short-form video editor'], volume: 720 },
       secondary: [
@@ -2357,7 +2361,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'creator',
     slug: 'hire-a-youtube-clipper',
     title: 'Hire a YouTube Clipper for Shorts',
-    metaDescription: 'Hire a YouTube clipper to cut your long-form videos into Shorts. Post a clipping job on Kreatli Marketplace and get hook-first clips every week.',
+    metaDescription: 'Hire a YouTube clipper to turn long videos into Shorts. Post a job on Kreatli Marketplace and find a YouTube Shorts clipper for hook-first weekly clips.',
     primaryKeyword: 'hire a YouTube clipper',
     searchIntent: 'transactional',
     wave: 2,
@@ -2365,7 +2369,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-tiktok-clipper', 'kreatli-vs-ai-clipping-tools', 'freelance-clipper-vs-in-house-editor'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a youtube clipper', volume: null },
       secondary: [{ query: 'youtube shorts clipper', variants: ['youtube shorts clippers'], volume: 210 }],
@@ -2527,7 +2531,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['what-is-b-roll', 'kreatli-vs-ai-clipping-tools', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a faceless channel editor', volume: null },
       secondary: [
@@ -3003,15 +3007,16 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'do-you-need-permission-to-clip-streams',
-    title: 'Do You Need Permission to Clip Streams? Rights, Copyright, and a Free Permission Template',
+    title: 'Do You Need Permission to Clip Streams?',
     seoTitle: 'Do You Need Permission to Clip Streams?',
-    metaDescription: 'Do you need permission to clip streams? Copyright basics for clippers, when clipping is allowed, and a free permission template to send streamers.',
+    metaDescription: 'Do you need permission to clip streams, and is it illegal to clip streamers? Copyright basics, when clipping is allowed, and a free permission template.',
     primaryKeyword: 'do you need permission to clip streams',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['is-clipping-legit', 'get-paid-to-clip-twitch-streams', 'royalty-free-music-for-clips'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'do you need permission to clip streams', volume: null },
       secondary: [
@@ -3120,13 +3125,14 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-to-hire-a-clipper',
     title: 'How to Hire a Clipper: A Step-by-Step Guide for Creators',
     seoTitle: 'How to Hire a Clipper for Your Videos (Step by Step)',
-    metaDescription: 'How to hire a clipper: choose a pay model, write the job post, vet portfolios, run a paid test clip and onboard a clipper who learns your style.',
+    metaDescription: 'How to hire a clipper and where to hire clippers: pick a pay model, write the job post, vet portfolios, run a paid test clip and onboard your pick.',
     primaryKeyword: 'how to hire a clipper',
     searchIntent: 'transactional',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-much-to-pay-clippers', 'how-to-write-a-clipper-job-post', 'how-to-vet-a-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'how to hire a clipper', variants: ['how to hire clippers'], volume: null },
       secondary: [
@@ -3212,15 +3218,16 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'how-to-run-a-clipping-campaign',
-    title: 'How to Run a Clipping Campaign: CPM Campaigns vs. Hired Clippers',
+    title: 'How to Run a Clipping Campaign (CPM or Hired)',
     seoTitle: 'How to Run a Clipping Campaign (CPM vs. Hired Clippers)',
-    metaDescription: 'How to run a clipping campaign: CPM campaigns vs. hiring clippers, setting rates, payout caps and view thresholds, and verifying results.',
+    metaDescription: 'How to run a clipping campaign: CPM campaigns vs. hired clippers, setting a clipping campaign budget, payout caps and view thresholds, and checking results.',
     primaryKeyword: 'how to run a clipping campaign',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'how-to-verify-clip-views', 'how-much-to-pay-clippers'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'how to run a clipping campaign', volume: null },
       secondary: [
@@ -4729,9 +4736,9 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'alternatives',
     funnelSide: 'creator',
     slug: 'submagic-alternatives',
-    title: 'Submagic Alternatives: Other Caption Apps, AI Clippers or a Human Clipper',
+    title: 'Submagic Alternatives: Apps or a Human Clipper',
     seoTitle: 'Submagic Alternatives and Pricing (2026)',
-    metaDescription: 'Submagic alternatives: what the AI caption app costs in 2026, free and paid apps like CapCut and OpusClip, and when hiring a human clipper is the better buy.',
+    metaDescription: 'Submagic alternatives and Submagic pricing in 2026: free and paid apps like CapCut and OpusClip, and when hiring a human clipper is the better buy.',
     primaryKeyword: 'submagic alternative',
     searchIntent: 'commercial',
     wave: 1,
@@ -4739,6 +4746,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-27: submagic alternative (70/mo), submagic free (10/mo). Prices from submagic.co/pricing, checked 2026-11-05',
     relatedSlugs: ['opus-clip-alternatives', 'kreatli-vs-ai-clipping-tools', 'how-much-to-pay-clippers'],
     publishedAt: '2026-11-05',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'submagic alternative', variants: ['submagic alternatives'], volume: 320 },
       secondary: [

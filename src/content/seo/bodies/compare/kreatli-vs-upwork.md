@@ -1,4 +1,4 @@
-# Upwork Alternative for Clippers: Kreatli Marketplace vs. Upwork for Clipping Jobs
+# Upwork Alternative for Clippers: Kreatli vs. Upwork
 
 You can find **clipping jobs on Upwork**, but they sit among every other kind of video editing work, and each proposal costs Connects. The main **Upwork alternative for clippers** is a clipping-focused marketplace like Kreatli, where creators post short-form jobs with the pay stated upfront and clippers sign up and apply for free.
 
