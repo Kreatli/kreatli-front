@@ -1019,6 +1019,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'talking-head-edit', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'l-cut and j-cut',
@@ -1067,6 +1068,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'what-is-b-roll', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'motion graphics', volume: 74000 },
       secondary: [
@@ -3677,6 +3679,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-vod', 'clip-channel-meaning', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'highlight reel', variants: ['highlight reels'], volume: 3600 },
       secondary: [
@@ -3717,6 +3720,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-clip-farming', 'what-is-a-vod', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'clip channel', variants: ['clip channels', 'clipping channel'], volume: 390 },
       secondary: [{ query: 'what is a clip channel', variants: ['what are clip channels'], volume: null }],
@@ -3906,6 +3910,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['payout-cap-meaning', 'verified-views-meaning', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'minimum view threshold',
@@ -3951,6 +3956,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['video-retention-rate-meaning', 'rpm-vs-cpm', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'watch time', volume: 33100 },
       secondary: [

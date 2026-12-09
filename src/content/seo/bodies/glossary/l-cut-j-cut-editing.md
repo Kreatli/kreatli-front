@@ -1,6 +1,6 @@
 # L-Cut and J-Cut Explained
 
-An **L-cut** and a **J-cut** are edits where the audio and video change at different times. In an L-cut, the audio from one shot keeps playing after the picture cuts to the next shot. In a J-cut, the audio from the next shot starts before its picture appears. **L-cut J-cut editing** makes conversations and transitions feel smoother because the sound bridges the cut.
+An **L-cut** and a **J-cut** are edits where the audio and video change at different times. In the first, the audio from one shot keeps playing after the picture cuts to the next shot. In the second, the audio from the next shot starts before its picture appears. **L-cut J-cut editing** makes conversations and transitions feel smoother because the sound bridges the cut.
 
 Both techniques show up constantly in podcast clips, interviews, and talking-head edits made by clippers on **Kreatli Marketplace**.
 
@@ -12,7 +12,7 @@ The names come from the shape the edit makes on a timeline, with video on the to
 - **J-cut:** the audio from clip B starts before the video cut, so the clip looks like the letter J.
 
 ```
-L-cut                         J-cut
+L shape                       J shape
 Video: [ A ][ B      ]        Video: [ A      ][ B ]
 Audio: [ A      ][ B ]        Audio: [ A ][ B      ]
 ```
@@ -32,7 +32,7 @@ They help with:
 
 ## How L-cuts are used
 
-An L-cut keeps the current audio running while the picture moves on. Common uses:
+This edit keeps the current audio running while the picture moves on. Common uses:
 
 - **Reaction shots.** The guest keeps talking while the picture cuts to the host nodding or laughing.
 - **B-roll over speech.** The speaker's sentence continues while the picture shows what they are describing.
@@ -40,7 +40,7 @@ An L-cut keeps the current audio running while the picture moves on. Common uses
 
 ## How J-cuts are used
 
-A J-cut lets viewers hear the next shot before they see it. Common uses:
+This edit lets viewers hear the next shot before they see it. Common uses:
 
 - **Introducing the next speaker.** The guest's answer starts while the picture still shows the host finishing the question.
 - **Pulling into a new scene.** Sound from the next segment, such as crowd noise or a game start, begins early to set it up.
@@ -55,7 +55,7 @@ A J-cut lets viewers hear the next shot before they see it. Common uses:
 | L-cut | Audio trails the video cut | Reactions, B-roll over speech |
 | J-cut | Audio leads the video cut | Speaker switches, scene changes |
 
-In short-form, editors often combine them. A podcast clip might use jump cuts to remove pauses, J-cuts to switch to the guest, and L-cuts to hold on a reaction.
+In short-form, editors often combine them. A podcast clip might use jump cuts to remove pauses, an audio-led cut to switch to the guest, and an audio-trailing cut to hold on a reaction.
 
 ## Examples
 
@@ -71,7 +71,7 @@ In short-form, editors often combine them. A podcast clip might use jump cuts to
 
 ## Related terms
 
-- [What is podcast clipping?](/glossary/podcast-clipping-meaning), the workflow where L-cuts and J-cuts are used most
+- [What is podcast clipping?](/glossary/podcast-clipping-meaning), the workflow where these edits are used most
 - [What is a talking-head edit?](/glossary/talking-head-edit), the format these edits often polish
 - [What is a jump cut?](/glossary/jump-cut-definition), the other core cut in short-form editing
 
@@ -85,6 +85,6 @@ In an L-cut, the audio from the first shot continues after the picture changes. 
 
 Yes, especially in podcast clips, interviews, and multi-speaker edits. They are less common in fast solo clips, where jump cuts do most of the work, but they help any clip with more than one person or angle.
 
-### Can you make L-cuts and J-cuts in CapCut or Premiere Pro?
+### Can you make these cuts in CapCut or Premiere Pro?
 
 Yes. Most editors let you unlink or split audio from video, then extend the audio past the cut or start it earlier. The exact steps vary by app, but the idea is the same everywhere.

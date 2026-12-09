@@ -6,7 +6,7 @@ They're one of the main things that separates a basic trimmed clip from a polish
 
 ## Why it matters for creators and clippers
 
-Short-form viewers decide quickly whether to keep watching. Motion graphics help a clip earn those seconds:
+Short-form viewers decide quickly whether to keep watching. They help a clip earn those seconds:
 
 - **Hook support:** an animated headline in the first frame tells viewers what the clip is about before the speaker finishes a sentence
 - **Retention:** on-screen movement breaks up a static talking-head shot
@@ -14,9 +14,9 @@ Short-form viewers decide quickly whether to keep watching. Motion graphics help
 - **Sound-off viewing:** text-based graphics carry the message when the phone is muted
 - **Brand consistency:** the same fonts, colors, and lower-thirds make a channel recognizable
 
-For creators, motion graphics are a scope decision. A clip with only captions and a few punch-in zooms is a much faster job than one with custom animated titles and data visualizations. Spell out which you want in your brief.
+For creators, they are a scope decision. A clip with only captions and a few punch-in zooms is a much faster job than one with custom animated titles and data visualizations. Spell out which you want in your brief.
 
-## Common types of motion graphics in clips
+## Common types of motion graphics for social media clips
 
 | Type | What it looks like | Typical use |
 | --- | --- | --- |
@@ -29,9 +29,9 @@ For creators, motion graphics are a scope decision. A clip with only captions an
 | Overlays and stickers | Emojis, reaction icons, meme elements | Gaming, commentary, comedy |
 | Transitions | Whips, glitches, swipes between shots | Fast-paced edits, montages |
 
-Captions are technically their own category. Many clippers treat styled [burned-in captions](/glossary/burned-in-captions-meaning) as the baseline and everything else as "motion graphics" on top.
+Captions are technically their own category. Many clippers treat styled [burned-in captions](/glossary/burned-in-captions-meaning) as the baseline and everything else as animation on top.
 
-## How motion graphics are made
+## How they are made
 
 Most short-form editors work in one of three ways:
 
@@ -41,9 +41,9 @@ Most short-form editors work in one of three ways:
 
 If you're a clipper choosing tools, our guide to [video editing software for clippers](/guides/best-video-editing-software-for-clippers) covers what each option handles well.
 
-## How motion graphics affect price and turnaround
+## How animation affects price and turnaround
 
-Motion graphics are one of the biggest variables in clip pricing. As a rough guide to typical market ranges:
+Animation is one of the biggest variables in clip pricing. As a rough guide to typical market ranges:
 
 - **Simple talking-head clips** with captions and basic zooms typically run about **$15–$35 per clip**
 - **Complex clips** with custom animation, sound design, and gameplay effects typically run **$50–$75+ per clip**
@@ -60,7 +60,7 @@ Heavy animation also adds time, so expect longer [turnaround times](/glossary/vi
 
 ## Related terms
 
-- [What is B-roll?](/glossary/what-is-b-roll): supporting footage that often works alongside motion graphics
+- [What is B-roll?](/glossary/what-is-b-roll): supporting footage that often works alongside animated graphics
 - [Burned-in captions](/glossary/burned-in-captions-meaning): the text layer most clips start with
 - [What is a clipper?](/glossary/what-is-a-clipper): the editor who builds them
 
@@ -80,4 +80,4 @@ Share two or three reference clips you like, your fonts and brand colors, and a 
 
 ### Are motion graphics the same as visual effects (VFX)?
 
-No. Motion graphics are designed graphic elements like text, shapes, and icons. VFX usually means altering or compositing the footage itself, like green screen keying or adding realistic effects. Short-form clips rely mostly on motion graphics, with occasional light effects such as shakes and glows.
+No. Motion graphics are designed graphic elements like text, shapes, and icons. VFX usually means altering or compositing the footage itself, like green screen keying or adding realistic effects. Short-form clips rely mostly on designed graphics, with occasional light effects such as shakes and glows.

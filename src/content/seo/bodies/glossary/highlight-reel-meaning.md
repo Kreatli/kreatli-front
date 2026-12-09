@@ -4,11 +4,11 @@ A **highlight reel** is a short video that strings together the best moments fro
 
 ## Why it matters
 
-For **creators**, a highlight reel gives new viewers a fast way to see what a channel is like without sitting through hours of footage. It also gives existing fans a recap of streams they missed.
+For **creators**, a reel gives new viewers a fast way to see what a channel is like without sitting through hours of footage. It also gives existing fans a recap of streams they missed.
 
-For **clippers and editors**, highlight reels are a common deliverable and a useful portfolio piece. A reel shows a client that you can find good moments, pace them, and keep attention across several minutes, not just a few seconds.
+For **clippers and editors**, reels are a common deliverable and a useful portfolio piece. A reel shows a client that you can find good moments, pace them, and keep attention across several minutes, not just a few seconds.
 
-Highlight reels show up in a few forms:
+They show up in a few forms:
 
 - **Stream highlights** that recap the best of a single stream
 - **Weekly or monthly compilations** that pull from several streams
@@ -23,11 +23,11 @@ Highlight reels show up in a few forms:
 | Highlight reel | Several best moments, edited together | YouTube uploads, recaps, channel trailers |
 | Clip | A single moment | TikTok, Shorts, Reels |
 
-A highlight reel is usually horizontal and several minutes long when it goes on YouTube as a regular video. A single clip is usually vertical and short. Many editors build both from the same VOD: individual vertical clips for short-form, then a longer compilation for the main channel.
+A reel is usually horizontal and several minutes long when it goes on YouTube as a regular video. A single clip is usually vertical and short. Many editors build both from the same VOD: individual vertical clips for short-form, then a longer compilation for the main channel.
 
 On Twitch, **Highlights** are also a specific feature. Streamers can save selected parts of a past broadcast as a Highlight so it stays on the channel after the full VOD is deleted. As of 2026, Twitch caps Highlights and uploads at 100 hours of storage per channel, so streamers tend to keep only the reels that matter most.
 
-## How editors build a highlight reel
+## How editors build one
 
 ### 1. Pick the moments
 
@@ -57,9 +57,9 @@ Music, game footage, and guests can all raise copyright or permission issues. Re
 
 **Editor showreel:** A clipper puts their strongest 60 seconds of work into one reel for their portfolio.
 
-## Highlight reels and hiring
+## Hiring an editor for reels
 
-Highlight reels take time, which is why streamers often hand them to an editor. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per project, hourly, monthly, or yearly), and hire a clipper who delivers finished files. If you need ongoing recaps from long streams, you can [hire a livestream editor](/hire/hire-a-stream-clipper).
+Reels take time, which is why streamers often hand them to an editor. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per project, hourly, monthly, or yearly), and hire a clipper who delivers finished files. If you need ongoing recaps from long streams, you can [hire a livestream editor](/hire/hire-a-stream-clipper).
 
 ## Related terms
 
@@ -80,4 +80,4 @@ It depends on where it goes. A YouTube recap might run several minutes, while a 
 
 ### Is a highlight reel the same as a clip?
 
-No. A clip is usually one moment, often vertical, posted on short-form platforms. A highlight reel combines several moments into one edited video, often horizontal and longer.
+No. A clip is usually one moment, often vertical, posted on short-form platforms. A reel combines several moments into one edited video, often horizontal and longer.

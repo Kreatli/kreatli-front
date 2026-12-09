@@ -1,6 +1,6 @@
 # What Is a Minimum View Threshold in Clipping Campaigns?
 
-A **minimum view threshold** is the number of views, or the minimum earnings amount, a clip must reach before a clipping campaign will review it or pay for it. In **minimum view threshold clipping** terms, it is the earnings floor: clips below it usually earn nothing, no matter how much work went into them. It pairs with the [payout cap](/glossary/payout-cap-meaning), which sets the ceiling.
+A **minimum view threshold** is the number of views, or the minimum earnings amount, a clip must reach before a clipping campaign will review it or pay for it. In clipping campaigns, it is the earnings floor: clips below it usually earn nothing, no matter how much work went into them. It pairs with the [payout cap](/glossary/payout-cap-meaning), which sets the ceiling.
 
 ## Why it matters
 
@@ -15,7 +15,7 @@ Before joining a campaign, check:
 - How long a clip has to reach it
 - What happens to a clip that crosses it late
 
-## How minimum view thresholds work
+## How thresholds work
 
 ### Stated as a view count
 
