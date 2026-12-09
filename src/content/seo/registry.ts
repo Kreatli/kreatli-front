@@ -759,7 +759,8 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'podcast-clipping-meaning',
     title: 'What Is Podcast Clipping?',
-    metaDescription: 'Podcast clipping means cutting standalone moments from episodes into vertical videos. How it works, what makes a good podcast clip, and who does it.',
+    seoTitle: 'What Are Podcast Clips? Podcast Clipping Explained',
+    metaDescription: 'Podcast clipping means cutting standalone moments from episodes into vertical videos. What makes good podcast clips, who makes them and what they cost.',
     primaryKeyword: 'podcast clipping',
     searchIntent: 'informational',
     wave: 1,
@@ -767,6 +768,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['talking-head-edit', 'repurposing-content-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'podcast clipping',
@@ -792,6 +794,11 @@ export const SEO_PAGES: SeoPage[] = [
           id: 'length',
           label: 'How long should a podcast clip be?',
           headingPhrases: ['how long should a podcast clip be'],
+        },
+        {
+          id: 'where-post',
+          label: 'Where should I post podcast clips?',
+          headingPhrases: ['where should i post podcast clips'],
         },
         {
           id: 'ai',

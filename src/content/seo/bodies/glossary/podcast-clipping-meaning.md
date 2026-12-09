@@ -1,8 +1,10 @@
 # What Is Podcast Clipping?
 
-**Podcast clipping** is the process of cutting short, standalone moments from a full podcast episode and editing them into vertical videos for TikTok, YouTube Shorts, Instagram Reels, and similar feeds. The podcast clipping meaning covers both the editing work itself and the strategy behind it: using a few strong 20 to 90 second moments to pull new listeners toward the full episode.
+**Podcast clipping** is the process of cutting short, standalone moments from a full podcast episode and editing them into vertical videos for TikTok, YouTube Shorts, Instagram Reels, and similar feeds. Those short videos are called podcast clips. The podcast clipping meaning covers both the editing work itself and the strategy behind it: using a few strong 20 to 90 second moments to pull new listeners toward the full episode.
 
 A video podcast of an hour or more can often produce several clips, depending on how many standalone moments it contains.
+
+One note on names: Spotify also uses the word "Clips" for short videos a show can attach to an episode inside the Spotify app (checked December 2026). This page is about clips made for short-form feeds, though the same files often work in both places.
 
 ## Why it matters
 
@@ -25,16 +27,30 @@ For **clippers**, podcasts are steady work. Shows publish on a schedule, so a po
 5. **Add captions and polish.** Burned-in captions, keyword highlights, light zooms, and a title card or guest name.
 6. **Deliver and post.** Clips go to the podcast's own channels, often batched weekly.
 
-### Who does the clipping
+## What makes good podcast clips
 
-| Option | How it works | Trade-off |
+The best podcast clips share a few traits:
+
+- **One idea per clip.** A viewer should get the whole point without the rest of the episode.
+- **A strong first line.** Start on the claim, the question, or the punchline. Skip the warm-up.
+- **Clear faces and clean audio.** Keep the speaker in frame and cut any crosstalk that muddies the words.
+- **Readable captions.** Most people watch with the sound off, so captions carry the clip.
+- **A clean ending.** Stop right after the point lands. A long fade-out loses viewers.
+
+## Who makes podcast clips
+
+There are four common ways to get clips made. Each one trades time for money in a different way.
+
+| Option | How it works | What it costs |
 | --- | --- | --- |
-| The host or team | Edit in-house | Time-consuming |
-| AI clipping tools | Software suggests and cuts clips | Fast, but needs human review for taste and context |
-| Freelance clipper | Hired editor delivers finished clips | Ongoing cost, consistent quality |
-| Clipping campaigns | Many clippers post on their own accounts for view-based pay | Reach without owning the posts |
+| The host or team | Edit in-house | Your own time, often hours per episode |
+| AI clipping tools | Software suggests and cuts clips | A monthly plan, plus time to review each clip |
+| Freelance clipper | A hired editor delivers finished clips | Usually $15 to $35 per simple clip |
+| Clipping campaigns | Many clippers post on their own accounts | Usually $0.50 to $3 per 1,000 views, with caps |
 
-See [Kreatli Marketplace vs. AI clipping tools](/compare/kreatli-vs-ai-clipping-tools) for how software and human editors compare.
+AI tools are quick, but they often pick the wrong moment or cut a sentence short. See [Kreatli Marketplace vs. AI clipping tools](/compare/kreatli-vs-ai-clipping-tools) for how software and human editors compare.
+
+A freelance clipper costs more per clip but picks better hooks and keeps one style across your channel. If that fits, you can [hire a podcast clipper](/hire/hire-a-podcast-clipper) on Kreatli Marketplace.
 
 ## Examples
 
@@ -46,9 +62,9 @@ See [Kreatli Marketplace vs. AI clipping tools](/compare/kreatli-vs-ai-clipping-
 
 ## What podcast clipping costs
 
-Podcast clips are usually talking-head edits, so they sit at the lower end of pricing. Freelance clips typically run **$15 to $35 per clip** for simple talking-head work, with more for heavy motion graphics or very fast turnaround. Many podcasters pay per clip, per episode, or a monthly rate for a set volume.
+Podcast clips are usually talking-head edits, so they sit at the lower end of pricing. Freelance clips typically run **$15 to $35 per clip** for simple talking-head work. Multi-cam clips with B-roll or motion graphics run **$50 to $75 or more**. Many podcasters pay per clip, per episode, or a monthly rate for a set volume. The [guide to how much to pay clippers](/guides/how-much-to-pay-clippers) breaks down each pay model.
 
-On **Kreatli Marketplace**, you can post a job with your episode schedule, clip volume, and pay type, or [hire a podcast clip editor](/hire/hire-a-podcast-clipper) directly. The clipper delivers finished files and you post them on your own channels. For a step-by-step workflow, see [how to repurpose a podcast into clips](/guides/repurpose-podcast-into-clips).
+On **Kreatli Marketplace**, you can post a job with your episode schedule, clip volume, and pay type. The clipper delivers finished files and you post them on your own channels. For a step-by-step workflow, see [how to repurpose a podcast into clips](/guides/repurpose-podcast-into-clips).
 
 ## Related terms
 
@@ -68,6 +84,10 @@ It depends on episode length and how many strong standalone moments it has. Many
 ### How long should a podcast clip be?
 
 Many podcast clips land between about 20 and 90 seconds. Short platforms now allow longer uploads, but a clip should end as soon as the point is made. Test lengths and check retention on your own channel.
+
+### Where should I post podcast clips?
+
+Start with TikTok, YouTube Shorts, and Instagram Reels, since one vertical file works on all three. Post the same clip to each, then track which platform brings the most listeners back to the full episode. Many shows also add one clip per episode in their Spotify show page.
 
 ### Should I use AI or a human editor for podcast clips?
 
