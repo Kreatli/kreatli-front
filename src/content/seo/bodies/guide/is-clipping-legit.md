@@ -1,6 +1,6 @@
 # Is Clipping Legit? How to Spot Clipping Scams Before You Start
 
-Yes, clipping is legit. Creators, streamers, podcasters, and brands really do pay people to turn long videos into short clips, either as **fixed-pay freelance work** or through **CPM campaigns** that pay per 1,000 views. But the boom in "get paid to clip" offers has also attracted scams and badly run programs. This guide explains how the legitimate models work and gives you a checklist to vet any opportunity before you spend time on it.
+Yes, clipping is legit. Creators, streamers, podcasters, and brands really do pay people to turn long videos into short clips. Some pay as **fixed-pay freelance work**. Others use **CPM campaigns** that pay per 1,000 views. But the boom in "get paid to clip" offers has also attracted scams and badly run programs. This guide explains how the legitimate models work and gives you a checklist to vet any opportunity before you spend time on it.
 
 ## Why clipping is a real job
 
@@ -8,11 +8,11 @@ Short-form video drives discovery on TikTok, YouTube Shorts, and Instagram Reels
 
 ### Fixed-pay freelance clipping
 
-A creator hires you to edit their content. You deliver finished clips, they post them on their own channels, and you get paid an agreed amount per clip, per batch, or per month. Typical freelance rates are **$15–$35 per simple clip** and **$50–$75+** for complex gaming or motion work. This is how clipping works on Kreatli Marketplace.
+A creator hires you to edit their content. You deliver finished clips, they post them on their own channels, and you get paid an agreed amount per clip, per batch, or per month. Typical freelance rates are **$15 to $35 per simple clip** and **$50 to $75+** for complex gaming or motion work. This is how clipping works on Kreatli Marketplace.
 
 ### CPM and campaign clipping
 
-A creator or brand funds a campaign, and clippers post clips on their own accounts. You get paid based on verified views, with commonly advertised rates of roughly **$0.50–$3 per 1,000 views**, plus view minimums and payout caps. It is a legitimate model, but income is volatile and depends heavily on the campaign's rules. Our guide to [clipping campaigns](/glossary/what-is-a-clipping-campaign) explains how they are structured.
+A creator or brand funds a campaign, and clippers post clips on their own accounts. You get paid based on verified views, with commonly advertised rates of roughly **$0.50 to $3 per 1,000 views**, plus view minimums and payout caps. It is a legitimate model, but income is volatile and depends heavily on the campaign's rules. Our guide to [clipping campaigns](/glossary/what-is-a-clipping-campaign) explains how they are structured.
 
 Neither model is a scam. Problems come from specific operators, unclear terms, or people pretending to offer one of these models.
 
@@ -20,7 +20,7 @@ Neither model is a scam. Problems come from specific operators, unclear terms, o
 
 ### 1. You are asked to pay upfront
 
-Real clients and campaigns pay you. Be very cautious of any "opportunity" that requires you to buy a course, pay a joining fee, purchase a "verified clipper" badge, or pay for software through the recruiter's link before you can work. Joining a clipping job board or campaign should not require a payment to the person offering work.
+Real clients and campaigns pay you. Be very careful with any "opportunity" that makes you pay before you can work. That includes buying a course, paying a joining fee, buying a "verified clipper" badge, or paying for software through the recruiter's link. Joining a clipping job board or campaign should not require a payment to the person offering work.
 
 ### 2. Unpaid tests that never end
 
@@ -39,7 +39,7 @@ One late payment can be a mistake. A pattern of them is a warning.
 
 ### 4. View-verification disputes with no clear rules
 
-Legitimate campaigns verify views to filter out bots, and that is reasonable. The problem is when the rules are vague. If a campaign rejects your views but cannot tell you which rule was broken, or the verification criteria are not written anywhere, you have no way to protect your work. Read how [verified views](/glossary/verified-views-meaning) and [payout caps](/glossary/payout-cap-meaning) usually work so you can spot unusual terms.
+Legitimate campaigns verify views to filter out bots, and that is reasonable. The problem is when the rules are vague. Say a campaign rejects your views but can't tell you which rule you broke, or its rules aren't written anywhere. Then you have no way to protect your work. Read how [verified views](/glossary/verified-views-meaning) and [payout caps](/glossary/payout-cap-meaning) usually work so you can spot unusual terms.
 
 ### 5. Impersonation
 
@@ -97,7 +97,7 @@ Yes. Creators pay clippers to edit short-form clips, either at fixed rates or th
 
 ### Are clipping Discord servers legit?
 
-Many are run by real creators or established campaign operators, but some are not. Verify the server through the creator's official links, read the payout and verification rules, and be cautious of any server that asks you to pay to join or download unknown software.
+Many are run by real creators or established campaign operators, but some are not. Find the server through the creator's official links, and read the payout and view rules. Be careful with any server that asks you to pay to join or to download unknown software.
 
 ### Why did a clipping campaign not pay me?
 

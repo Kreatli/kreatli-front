@@ -242,7 +242,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'CPM payout risk vs guaranteed project pay',
     relatedSlugs: ['kreatli-vs-whop-clips', 'kreatli-vs-clipaffiliates', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'vyro vs kreatli', variants: ['kreatli vs vyro'], volume: null },
       secondary: [{ query: 'is vyro legit', volume: 260 }, { query: 'vyro clipping', volume: 5400 }],
@@ -1176,7 +1176,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'repurposing-content-meaning',
     title: 'What Does "Repurposing Content" Mean?',
-    metaDescription: 'Repurposing content means turning one piece, like a podcast or stream, into many formats. How creators repurpose long videos into short clips.',
+    metaDescription: 'Repurposing content meaning: turning one piece, like a podcast or stream, into many formats. How creators repurpose long videos into short clips.',
     primaryKeyword: 'repurposing content',
     searchIntent: 'informational',
     wave: 1,
@@ -1184,7 +1184,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['podcast-clipping-meaning', 'vertical-video-9-16-aspect-ratio', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-10-26',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'repurposing content', variants: ['content repurposing'], volume: 1300 },
       secondary: [
@@ -1405,7 +1405,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'gig-vs-project-vs-retainer',
     title: 'Gig vs. Project vs. Retainer: What\'s the Difference?',
-    metaDescription: 'Gig, project or retainer? The three ways to structure freelance clipping and editing work, with the pros, cons and pricing of each.',
+    metaDescription: 'Gig, project or retainer? The three ways to set up freelance clipping work, how a freelance retainer works, and the pros, cons and pricing of each.',
     primaryKeyword: 'gig vs project vs retainer',
     searchIntent: 'informational',
     wave: 1,
@@ -1413,6 +1413,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'escrow-payment-freelance-meaning', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'gig vs project vs retainer',
@@ -2408,7 +2409,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-twitch-clipper', 'hire-a-stream-clipper', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a gaming clipper', volume: null },
       secondary: [{ query: 'gaming clipper', variants: ['gaming clippers'], volume: 260 }],
@@ -2447,7 +2448,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-youtube-clipper', 'kreatli-vs-fiverr', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a tiktok clipper', volume: null },
       secondary: [
@@ -2923,6 +2924,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['get-paid-to-clip-twitch-streams', 'is-clipping-legit', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'get paid to clip on kick',
@@ -3077,6 +3079,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'verified-views-meaning', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'is clipping legit', volume: 390 },
       secondary: [{ query: 'is clipping a scam', variants: ['clipping scams', 'clipping scam'], volume: 20 }],
@@ -3280,6 +3283,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['verified-views-meaning', 'how-to-run-a-clipping-campaign', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'how to verify clip views',

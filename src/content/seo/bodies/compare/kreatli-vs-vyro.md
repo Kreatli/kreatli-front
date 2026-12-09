@@ -46,7 +46,7 @@ Joining and posting jobs is free. Clippers can boost visibility with an optional
 
 ## The clipper's view
 
-Vyro is open: you do not need followers to start, and a clip that takes off on a campaign with budget left can pay well. The catches are structural, not about Vyro specifically:
+Vyro is open: you don't need followers to start. And a clip that takes off on a campaign with budget left can pay well. The catches are structural, not about Vyro specifically:
 
 - **Income tracks views, not effort.** A well-cut clip that lands in a slow week may barely clear the threshold.
 - **Timing matters.** Popular campaigns can spend their budget quickly, so late submissions earn less.
@@ -93,11 +93,11 @@ It depends on your accounts and your appetite for risk. Vyro can pay more on cli
 
 ### When does Vyro pay clippers?
 
-Per Vyro's site as of 2026, earnings stay pending while a campaign runs, then a final view verification happens after it ends and funds move to your available balance. You can withdraw once per week from a $10 minimum through Stripe or PayPal, depending on location.
+Per Vyro's site as of 2026, earnings stay pending while a campaign runs. After it ends, a final view check happens, and the money moves to your available balance. You can withdraw once per week from a $10 minimum through Stripe or PayPal, depending on location.
 
 ### Does Kreatli handle payments like Vyro does?
 
-No. Kreatli does not process payments or hold escrow. Creators list payment preferences such as PayPal, bank transfer, or crypto on the job, and creator and clipper agree amounts and timing directly before work starts.
+No. Kreatli does not process payments or hold escrow. Creators list how they can pay, such as PayPal, bank transfer, or crypto, on the job. The creator and clipper agree on amounts and timing directly before work starts.
 
 ### Can a creator use Vyro and hire a clipper on Kreatli?
 

@@ -1,102 +1,102 @@
 # Hire a TikTok Clipper
 
-TikTok rewards consistent posting, but native editing for trends, hooks, and caption culture takes hours most creators do not have. When you **hire clippers for TikTok** on **Kreatli Marketplace**, you get people who understand TikTok-first pacing: fast cuts, trend-aware framing, and vertical files built for **your** account, not a clipper's side channel.
+TikTok rewards posting often, but editing for trends, hooks, and on-screen text takes hours most creators don't have. When you **hire clippers for TikTok** on **Kreatli Marketplace**, you get people who know TikTok pacing: fast cuts, framing that fits trends, and vertical files made for **your** account, not a clipper's side channel.
 
-You agree **fixed pay** upfront (per project, hourly, or monthly). Your clipper ships finished MP4s, or project files if you ask for them, for **you** to post from your TikTok, and optionally cross-post to Reels and Shorts if your brief covers it.
+You agree the **pay upfront** (per project, hourly, monthly, or yearly). Your clipper sends finished MP4s, or project files if you ask for them. **You** post them from your TikTok. If your brief covers it, you can also post them to Reels and Shorts.
 
 ## What does a TikTok clipper do?
 
-A TikTok clipper turns your raw footage (UGC, podcast video, product demos, lifestyle B-roll, stream highlights) into platform-native short videos. TikTok-specialist clippers know:
+A TikTok clipper turns your raw footage into short videos that feel made for TikTok. That footage might be UGC, podcast video, product demos, lifestyle B-roll, or stream highlights. TikTok clippers know:
 
-- **Hook density**: a visual or verbal payoff in the first 1–2 seconds, not 5 ([more on hooks](/glossary/video-hook-first-3-seconds))
-- **Trend literacy**: when to use trending formats, text overlays, and stitch- or duet-friendly framing, without adding audio you cannot license
-- **Caption culture**: on-screen text that works muted, with line breaks that match TikTok norms ([burned-in captions explained](/glossary/burned-in-captions-meaning))
-- **Loop-friendly endings**: cuts that encourage rewatches
-- **Batch variation**: the same source cut with multiple hooks for testing
+- **Fast hooks:** something happens in the first 1 to 2 seconds, not 5 ([more on hooks](/glossary/video-hook-first-3-seconds))
+- **Trends:** when to use trending formats, text overlays, and framing that works for stitches or duets. They don't add audio you can't license
+- **On-screen text:** captions that work with the sound off, with line breaks that look right on TikTok ([burned-in captions explained](/glossary/burned-in-captions-meaning))
+- **Loop-friendly endings:** cuts that make people watch again
+- **Hook tests:** the same clip cut with a few different openings
 
-This role differs from a "TikTok manager" who might also handle strategy and posting. On Kreatli Marketplace, you are hiring **clipping and editing work**, so say clearly in your brief if you also need upload or scheduling help. (Looking for TikTok clipping work yourself? Read [TikTok clipping](/guides/tiktok-clipping).)
+This is not the same as a "TikTok manager," who might also plan and post. On Kreatli Marketplace, you are hiring **clipping and editing work**. Say clearly in your brief if you also need help with uploads or scheduling. (Looking for TikTok clipping work yourself? Read [TikTok clipping](/guides/tiktok-clipping).)
 
 ## What to expect from TikTok clipping
 
 | Deliverable | Typical spec |
 | --- | --- |
-| **Format** | 9:16 vertical, 15–60 seconds |
-| **Style** | Fast-cut UGC, talking-head repurposing, or product showcase, depending on niche |
-| **Volume** | 5–7 posts per week for growth-focused accounts; 15–30 for aggressive scale |
-| **Sound** | Royalty-free or your licensed audio; no unlicensed trending tracks without approval |
-| **Destination** | Your TikTok account (you publish and own analytics) |
-| **Turnaround** | 24–48 hours for weekly batches is standard |
+| **Format** | 9:16 vertical, 15 to 60 seconds |
+| **Style** | Fast-cut UGC, talking-head clips, or product showcase, by niche |
+| **Volume** | 5 to 7 posts a week to grow; 15 to 30 to scale fast |
+| **Sound** | Royalty-free or your licensed audio. No unlicensed trending tracks without your OK |
+| **Destination** | Your TikTok account (you post and own the analytics) |
+| **Turnaround** | 24 to 48 hours for weekly batches is standard |
 
 ## What to include in your TikTok clipping job post
 
-The fastest way to attract the right TikTok clippers is a specific job post. Include:
+A specific job post is the fastest way to find the right TikTok clippers. Include:
 
-- **Your niche**: coach, ecommerce brand, streamer, podcaster, local business, or creator
-- **Source footage**: long-form videos, raw phone footage, streams, or product shoots
-- **Posting frequency**: how many TikToks per week you want to publish
-- **Style references**: 2–3 TikTok accounts whose editing style you want to emulate, plus one you do not like
-- **Caption rules**: font, color, placement, and whether to use emoji
-- **Audio rules**: approved sound sources and whether the clipper may suggest trending sounds for you to add in-app
-- **Hook variants**: whether you want one version per clip or 2–3 alternate openings
-- **Deliverable format**: MP4 only, or project files too
-- **Pay and availability**: project-based, part-time, or full-time, and your pay type
+- **Your niche:** coach, online store, streamer, podcaster, local business, or creator
+- **Source footage:** long videos, raw phone footage, streams, or product shoots
+- **How often you post:** how many TikToks a week you want
+- **Style examples:** 2 or 3 TikTok accounts whose editing you like, plus one you don't
+- **Caption rules:** font, color, placement, and whether to use emoji
+- **Audio rules:** which sound sources are OK, and whether the clipper can suggest trending sounds for you to add in the app
+- **Hook versions:** one version per clip, or 2 to 3 different openings
+- **File format:** MP4 only, or project files too
+- **Pay and availability:** project-based, part-time, or full-time, and your pay type
 
-Kreatli job posts let you list required skills and your payment preferences, so applicants know upfront whether the job fits them. If you want a template, see [how to write a clipper job post](/guides/how-to-write-a-clipper-job-post).
+Kreatli job posts let you list the skills you need and how you can pay. Applicants know upfront if the job fits them. For a template, see [how to write a clipper job post](/guides/how-to-write-a-clipper-job-post).
 
 ## TikTok clipper pricing
 
-Pricing for TikTok clips depends on footage type, edit complexity, and how many hook variants you need.
+The price of TikTok clips depends on the footage, how complex the edit is, and how many hook versions you need.
 
 | Scope | Typical price |
 | --- | --- |
-| Simple repurposed talking-head clip | $15–$35 per clip |
-| UGC-style product edit with motion text | $35–$60 per clip |
-| Complex edit with motion graphics or gaming footage | $50–$75+ per clip |
-| Daily posting for a brand account | Monthly retainer, typically $800–$2,500+ by volume |
+| Simple talking-head clip from a longer video | $15 to $35 per clip |
+| UGC-style product edit with moving text | $35 to $60 per clip |
+| Complex edit with motion graphics or gaming footage | $50 to $75+ per clip |
+| Daily posting for a brand account | Monthly retainer, usually $800 to $2,500+ by volume |
 
-Ask for a quote on a batch rather than a single clip, since batches are faster to produce. To estimate a monthly budget, use the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator) or read [how much to pay clippers](/guides/how-much-to-pay-clippers).
+Ask for a quote on a batch, not a single clip. Batches are faster to make. To plan a monthly budget, use the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator) or read [how much to pay clippers](/guides/how-much-to-pay-clippers).
 
 ## How to hire a TikTok clipper
 
-1. **Post your job brief**: define your niche, posting frequency, and style references.
-2. **Review clipper profiles**: look for vertical samples with TikTok-native pacing, not horizontal YouTube compilations.
-3. **Run a paid test batch**: 3–5 clips from the same source footage you will use long term.
-4. **Agree scope and price**: move to a weekly batch or monthly rate once the style fits.
-5. **Receive finished clips**: approve, request revisions, and post from your account.
+1. **Post your job brief:** set your niche, how often you post, and style examples.
+2. **Review clipper profiles:** look for vertical samples with TikTok pacing, not horizontal YouTube compilations.
+3. **Run a paid test batch:** 3 to 5 clips from the same kind of footage you'll use long term.
+4. **Agree on scope and price:** move to a weekly batch or monthly rate once the style fits.
+5. **Get finished clips:** approve them, ask for changes, and post from your account.
 
-You can also browse clippers through the [hire clippers hub](/hire), or read the full [guide to hiring a clipper](/guides/how-to-hire-a-clipper).
+You can also browse the [hire clippers hub](/hire), or read the full [guide to hiring a clipper](/guides/how-to-hire-a-clipper).
 
 ## How to vet TikTok clippers
 
-TikTok portfolios can look impressive while hiding weak fundamentals. When reviewing samples and test batches, check:
+A TikTok portfolio can look great and still hide weak basics. When you review samples and test batches, check:
 
-- **Opening frame**: does something happen immediately, or does the clip warm up?
-- **Text on screen**: is it readable on a phone and clear of TikTok's buttons and caption area?
-- **Cut speed**: fast without being exhausting, with pauses removed but natural speech kept
-- **Audio choices**: did they stay within your licensing rules?
-- **Variation**: when asked for three hooks, are they genuinely different, or the same opening reworded?
-- **Brief adherence**: did they hit the length, caption style, and deadline you asked for?
+- **Opening frame:** does something happen right away, or does the clip warm up?
+- **Text on screen:** is it easy to read on a phone, and clear of TikTok's buttons and caption area?
+- **Cut speed:** fast but not tiring, with pauses cut and natural speech kept
+- **Audio:** did they stay inside your licensing rules?
+- **Variety:** when you asked for three hooks, are they really different, or the same opening reworded?
+- **Following the brief:** did they hit the length, caption style, and deadline you asked for?
 
-Ask each applicant which of their clips performed best and why they think it worked. Good clippers can explain their choices.
+Ask each applicant which of their clips did best and why they think it worked. Good clippers can explain their choices.
 
 ## FAQ
 
 ### Do I need a TikTok clipper if I already cross-post YouTube Shorts?
 
-Shorts and TikTok share a vertical format but have **different cultures**. TikTok clippers often push harder on hooks, on-screen text, and cut speed. If Shorts cross-posts underperform on TikTok, a TikTok-native clipper usually fixes pacing and caption style instead of re-exporting the same file.
+Shorts and TikTok share a vertical format, but the **style is different**. TikTok clippers often push harder on hooks, on-screen text, and cut speed. If your Shorts don't do well on TikTok, a TikTok clipper usually fixes the pacing and captions instead of exporting the same file again.
 
 ### Can clippers use trending sounds on my brand account?
 
-Trending audio can boost reach but often carries **licensing and regional restrictions** for business accounts. Specify in your brief which sound sources are approved, or ask the clipper to suggest sounds that you approve before posting. Responsible clippers flag this upfront.
+Trending audio can boost reach. But it often comes with **licensing and regional limits** for business accounts. Say in your brief which sound sources are OK. Or ask the clipper to suggest sounds that you approve before posting. Good clippers raise this upfront.
 
 ### How much does it cost to hire clippers for TikTok?
 
-Simple repurposed TikTok clips typically cost **$15–$35 each**, while product edits and complex motion work run higher. Brand accounts posting daily often use monthly retainers instead of per-clip pricing.
+Simple TikTok clips from longer videos usually cost **$15 to $35 each**. Product edits and complex motion work cost more. Brand accounts that post daily often pay a monthly retainer instead of a price per clip.
 
 ### Should I hire one TikTok clipper or a small team?
 
-Solo creators and small brands usually start with **one dedicated clipper** who learns your voice. Teams add more clippers only after a style guide exists. Kreatli Marketplace fits both: post one job for a trial, then expand scope.
+Solo creators and small brands usually start with **one clipper** who learns their voice. Add more clippers only after you have a style guide. Kreatli Marketplace works for both: post one job for a trial, then grow from there.
 
 ### Is hiring a TikTok clipper the same as joining a clipping rewards program?
 
-No. Content-rewards clipping pays per view on **clipper-owned accounts**. Kreatli Marketplace is **fixed-pay hiring** for clips on **your** TikTok. See [clipping marketplace vs. video editor marketplace](/compare/clipping-marketplace-vs-video-editor-marketplace) if search results have confused the two models.
+No. Content-rewards clipping pays per view on **accounts the clipper owns**. Kreatli Marketplace is **hiring at an agreed rate** for clips on **your** TikTok. See [clipping marketplace vs. video editor marketplace](/compare/clipping-marketplace-vs-video-editor-marketplace) if search results have mixed up the two.

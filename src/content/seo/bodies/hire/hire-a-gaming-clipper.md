@@ -1,6 +1,6 @@
 # Hire a Gaming Clipper
 
-Gaming highlights need timing. The best clippers know when to let gameplay breathe, when to add captions, when a meme makes the clip better, and when an effect gets in the way. To **hire a gaming clipper**, post a clipping job on **Kreatli Marketplace** and choose from clippers and highlight editors who cut stream moments, ranked matches, walkthroughs, challenge videos, and short-form clips.
+Gaming highlights need timing. The best clippers know when to let gameplay breathe and when to add captions. They know when a meme helps the clip, and when an effect gets in the way. To **hire a gaming clipper**, post a clipping job on **Kreatli Marketplace**. Then choose from clippers and highlight editors who cut stream moments, ranked matches, walkthroughs, challenge videos, and short clips.
 
 Use Kreatli when you want finished edits delivered to you for your own channels: YouTube, Shorts, TikTok, Reels, or community posts. You post the job, agree pay per project, hour, or month, and choose a clipper whose samples match your game and audience. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) covers the full process.
 
@@ -24,7 +24,7 @@ The editor's job is not just to make the footage louder. It is to make the momen
 
 Gaming content has genre-specific rules. A competitive FPS clip needs clarity around aim, minimap, audio cues, and payoff. A Minecraft build video needs progression and visual rhythm. A horror game clip needs tension. A variety streamer may need joke timing more than gameplay expertise.
 
-That is why niche fit matters. When hiring, ask clippers what games or creator styles they understand. You do not need an editor who plays your exact game at a high rank, but you do need someone who can recognise the moment.
+That is why niche fit matters. When hiring, ask clippers what games or creator styles they understand. Your editor doesn't need to play your game at a high rank. But they do need to spot the moment.
 
 ## What to look for in a portfolio
 
