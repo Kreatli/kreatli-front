@@ -79,7 +79,7 @@ It is the old name for Content Rewards, from when it ran inside Whop. Since Augu
 
 ### Are content rewards worth it for clippers?
 
-They can be, if you treat them as performance income rather than a wage. Read each campaign's threshold, cap, and rules before you edit. Many clippers pair content rewards with fixed-pay jobs so they have a steady baseline.
+Is Content Rewards legit? It's an established platform with published rules, but each campaign sets its own terms, so read them before you start. Content rewards can be worth it if you treat them as performance income rather than a wage. Our guide on [whether clipping is legit](/guides/is-clipping-legit) has a scam checklist. Read each campaign's threshold, cap, and rules before you edit. Many clippers pair content rewards with fixed-pay jobs so they have a steady baseline.
 
 ### Do content rewards pay for every view?
 

@@ -1,6 +1,6 @@
 # What Is Escrow Payment (Freelance Marketplace Term)?
 
-An **escrow payment** is money a client deposits with a neutral third party, which holds it until the agreed work is delivered and approved. In freelance marketplaces, the escrow payment freelance meaning is simple: the client funds the job up front, the platform or escrow service holds the funds, and the freelancer is paid when the milestone or project is accepted.
+An **escrow payment** is money a client deposits with a neutral third party, which holds it until the agreed work is delivered and approved. So what is escrow payment in freelancing? The escrow payment meaning is simple: the client funds the job up front, the platform or escrow service holds the funds, and the freelancer is paid when the milestone or project is accepted.
 
 Escrow aims to protect both sides. The freelancer knows the money exists, and the client knows it won't be released until the work arrives.
 

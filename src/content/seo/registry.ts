@@ -702,7 +702,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'talking-head-edit',
     title: 'What Is a Talking-Head Edit?',
-    metaDescription: 'A talking-head edit is built around people speaking on camera. What the edit involves for podcasts and streams, and what makes one hold attention.',
+    metaDescription: 'A talking-head edit is built around people speaking on camera. What is a talking head video, what the edit involves, and what keeps viewers watching.',
     primaryKeyword: 'talking head edit',
     searchIntent: 'informational',
     wave: 1,
@@ -710,6 +710,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'podcast-clipping-meaning', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'talking head edit', variants: ['talking-head edit'], volume: 50 },
       secondary: [
@@ -819,6 +820,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'video-hook-first-3-seconds', 'repurposing-content-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: '9:16 aspect ratio',
@@ -896,7 +898,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'video-retention-rate-meaning',
     title: 'What Is Retention Rate in Short-Form Video?',
-    metaDescription: 'Retention rate shows how much of a video people actually watch. How to read retention curves for short-form clips and the edits that improve them.',
+    metaDescription: 'Video retention rate, also called audience retention, shows how much of a clip people watch. How to read retention curves and the edits that improve them.',
     primaryKeyword: 'video retention rate',
     searchIntent: 'informational',
     wave: 1,
@@ -904,6 +906,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['video-hook-first-3-seconds', 'jump-cut-definition', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'video retention rate',
@@ -951,6 +954,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['vertical-video-9-16-aspect-ratio', 'motion-graphics-short-form-video', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'burned-in captions',
@@ -1114,6 +1118,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['repurposing-content-meaning', 'burned-in-captions-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'royalty free music for clips',
@@ -1247,7 +1252,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['what-is-b-roll', 'repurposing-content-meaning', 'motion-graphics-short-form-video'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-10-26',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'faceless channel', variants: ['faceless channels'], volume: 1300 },
       secondary: [
@@ -1290,7 +1295,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'escrow-payment-freelance-meaning',
     title: 'What Is Escrow Payment (Freelance Marketplace Term)?',
-    metaDescription: 'Escrow payment in freelancing: the client funds the job up front and a neutral party holds it until delivery is approved. How it protects both sides.',
+    metaDescription: 'What is escrow payment for freelancers? The client funds the job up front and a neutral party holds it until delivery is approved. How it protects both sides.',
     primaryKeyword: 'escrow payment',
     searchIntent: 'informational',
     wave: 1,
@@ -1298,6 +1303,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'gig-vs-project-vs-retainer', 'what-is-a-clipping-marketplace'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'escrow payment', variants: ['escrow payments'], volume: 3600 },
       secondary: [
@@ -1349,6 +1355,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['escrow-payment-freelance-meaning', 'gig-vs-project-vs-retainer', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'milestone payment', variants: ['milestone payments'], volume: 1300 },
       secondary: [
@@ -1446,7 +1453,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'video-editing-turnaround-time',
     title: 'What Is Turnaround Time in Video Editing?',
-    metaDescription: 'Turnaround time is how long an editor takes to deliver finished clips. Typical turnaround for short-form clipping and how to set it in a brief.',
+    metaDescription: 'What is turnaround time in video editing? How long an editor takes to deliver finished clips, typical ranges for short-form clipping and how to set it.',
     primaryKeyword: 'video editing turnaround time',
     searchIntent: 'informational',
     wave: 1,
@@ -1454,6 +1461,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['gig-vs-project-vs-retainer', 'milestone-payment-freelance', 'talking-head-edit'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'video editing turnaround time',
@@ -3748,6 +3756,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'minimum-view-threshold-meaning', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'content rewards clipping',
@@ -3851,6 +3860,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['cpm-meaning-clipping', 'watch-time-meaning', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'rpm vs cpm', variants: ['cpm vs rpm'], volume: 1000 },
       secondary: [

@@ -10,9 +10,9 @@ For **creators**, CPM tells you how much advertisers value your audience. RPM te
 
 For **clippers**, the word "CPM" in a campaign brief is not the same as YouTube's CPM. A campaign CPM is your pay rate, not an advertiser metric, and it is not affected by YouTube's revenue share at all.
 
-## YouTube RPM and CPM, defined
+## What is RPM on YouTube?
 
-As of 2026, YouTube's help center defines the terms like this:
+In short, the YouTube RPM meaning is what a creator keeps per 1,000 views. As of 2026, YouTube's help center defines both terms like this:
 
 - **CPM** is the cost per 1,000 ad impressions, measured before YouTube's revenue share. YouTube also reports **playback-based CPM**, which is what advertisers pay per 1,000 playbacks where an ad was shown.
 - **RPM** is how much a creator has earned per 1,000 video views. It includes revenue from several sources, including ads, channel memberships, YouTube Premium revenue, Super Chat, and Super Stickers.
@@ -49,7 +49,7 @@ See [CPM meaning in clipping](/glossary/cpm-meaning-clipping) for the full formu
 
 ## Example
 
-A podcast channel sees a $10 CPM on a long-form video in YouTube Analytics. Its RPM for the same video might be much lower, because YouTube's share comes out and some views had no ads.
+A podcast channel sees a $10 CPM on a long-form video in YouTube Analytics. Its RPM for the same video might be much lower, because YouTube's share comes out and some views had no ads. That gap is what YouTube RPM vs. CPM looks like in practice.
 
 Separately, the podcast funds a clipping campaign at $2 CPM. A clipper whose clip earns 50,000 counted views is paid $100, regardless of the podcast's YouTube RPM. The two numbers have no direct connection.
 

@@ -1,6 +1,6 @@
 # Vertical Video / 9:16 Aspect Ratio Explained
 
-**Vertical video** is video shot or edited to be taller than it is wide, and the standard shape is a **9:16 aspect ratio video**: 9 units wide for every 16 units tall. The most common resolution is **1080×1920 pixels**, which fills a phone screen held upright. TikTok, YouTube Shorts, and Instagram Reels are all built around 9:16, so it is the default format for short-form clips.
+**Vertical video** is video shot or edited to be taller than it is wide, and the standard vertical video aspect ratio is a **9:16 aspect ratio**: 9 units wide for every 16 units tall. The most common resolution is **1080×1920 pixels**, which fills a phone screen held upright. TikTok, YouTube Shorts, and Instagram Reels are all built around 9:16, so it is the default format for short-form clips.
 
 It is simply 16:9 widescreen turned on its side.
 

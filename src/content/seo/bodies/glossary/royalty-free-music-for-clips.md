@@ -16,6 +16,8 @@ Because a clipper on Kreatli Marketplace delivers finished files to the creator,
 
 ## Key licensing terms to know
 
+Royalty-free music licensing uses a few terms that are easy to mix up:
+
 | Term | What it means |
 | --- | --- |
 | Royalty-free | Pay once or subscribe; no per-play royalties. Still licensed, with terms. |

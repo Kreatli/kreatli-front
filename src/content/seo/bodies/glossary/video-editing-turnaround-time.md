@@ -14,7 +14,7 @@ Short-form content is time-sensitive. A stream highlight or podcast hot take oft
 
 ## What turnaround time includes
 
-Turnaround should be defined precisely. Agree on:
+Turnaround should be defined precisely, because the turnaround time meaning changes with what you count. Agree on:
 
 1. **Start point:** when the clock starts, such as when footage is uploaded, when the brief is confirmed, or when the stream ends
 2. **End point:** first draft delivered, or final approved files
@@ -51,7 +51,7 @@ A clear brief is the easiest way to shorten turnaround. Our guide on [how to bri
 
 ## How turnaround affects price
 
-Faster delivery usually costs more. Rush work means the editor has to reshuffle other clients or work outside normal hours. Retainers often include a guaranteed turnaround, such as "within 24 hours of each episode," priced into the monthly fee. If you're setting rates, see [how to price video editing services](/guides/how-to-price-video-editing-services).
+Fast video editing turnaround usually costs more. Rush work means the editor has to reshuffle other clients or work outside normal hours. Retainers often include a guaranteed turnaround, such as "within 24 hours of each episode," priced into the monthly fee. If you're setting rates, see [how to price video editing services](/guides/how-to-price-video-editing-services).
 
 ## Examples
 

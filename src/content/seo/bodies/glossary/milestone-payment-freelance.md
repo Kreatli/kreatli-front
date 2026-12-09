@@ -2,7 +2,7 @@
 
 A **milestone payment** is a partial payment made when a freelancer completes a defined stage of a project, instead of paying everything up front or everything at the end. In milestone payment freelance arrangements, the project is split into checkpoints, each with its own deliverable, deadline, and amount.
 
-For clip editing, a milestone is usually a batch of finished clips, a week of output, or a specific phase like a test clip followed by the full order.
+In practice, the milestone payment meaning for clip editing is simple: a milestone is usually a batch of finished clips, a week of output, or a specific phase like a test clip followed by the full order.
 
 ## Why it matters for creators and clippers
 

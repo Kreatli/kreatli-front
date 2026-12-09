@@ -24,9 +24,9 @@ Retention is also why platforms push some clips further. Short-form algorithms g
 | Rewatch or loop | Viewers watching again, which can push percentage viewed above 100% |
 | Swipe-away rate | Share of viewers who leave almost immediately |
 
-Names differ between platforms. YouTube Studio, TikTok analytics, and Instagram insights each label these slightly differently, so check what each metric measures in that platform's help pages.
+Names differ between platforms. YouTube Studio shows several of these in its audience retention report, while TikTok analytics and Instagram insights label them slightly differently, so check what each metric measures in that platform's help pages.
 
-## How to read a retention curve
+## How to read an audience retention curve
 
 ### The opening
 

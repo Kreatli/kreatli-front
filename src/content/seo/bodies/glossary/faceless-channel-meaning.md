@@ -6,16 +6,18 @@ Common examples include explainer channels, history and true crime stories, fina
 
 ## Why it matters for creators and clippers
 
-Faceless channels are popular because the channel doesn't depend on one person being on camera:
+They are popular because the channel doesn't depend on one person being on camera:
 
 - **Privacy:** creators can build an audience without people knowing who they are
 - **Easy to grow a team:** writers, voice artists and editors can each take a part of the work
 - **Steady output:** there are no filming days, so output depends on the editing, not the host's schedule
 - **More than one channel:** some owners run several niche channels with one shared team
 
-The catch is that the editing has to carry the whole video. There is no face to connect with, so viewers stay because of the pacing, visuals, sound and on-screen text. That makes faceless channels a big source of steady work for editors. It's also why many owners [hire a faceless channel editor](/hire/hire-a-faceless-channel-editor) instead of editing everything themselves.
+The catch is that the editing has to carry the whole video. There is no face to connect with, so viewers stay because of the pacing, visuals, sound and on-screen text. That makes them a big source of steady work for editors. It's also why many owners [hire a faceless channel editor](/hire/hire-a-faceless-channel-editor) instead of editing everything themselves.
 
 ## Common faceless formats
+
+So what is a faceless YouTube channel in practice? Usually one of these formats:
 
 | Format | What's on screen | Skills needed |
 | --- | --- | --- |
@@ -77,4 +79,4 @@ Not always, but editing does more of the work than it does on channels with a ho
 
 ### What niches work well for faceless channels?
 
-Popular faceless niches include finance, history, science, true crime, gaming, tech tutorials and story readings. The best niche is one where visuals can carry the topic without a presenter, and where you can keep writing original scripts.
+Good faceless channel ideas come from finance, history, science, true crime, gaming, tech tutorials and story readings. The best niche is one where visuals can carry the topic without a presenter, and where you can keep writing original scripts.

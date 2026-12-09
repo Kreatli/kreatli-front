@@ -12,7 +12,7 @@ Burned-in captions also give editors control. You choose the font, size, color, 
 
 For **creators**, captions are one of the simplest ways to improve accessibility and retention. For **clippers**, caption style is often one of the first things clients judge in a portfolio.
 
-## Burned-in captions vs. closed captions
+## Open captions vs. closed captions
 
 | Factor | Burned-in (open) captions | Closed captions |
 | --- | --- | --- |
@@ -23,9 +23,9 @@ For **creators**, captions are one of the simplest ways to improve accessibility
 | Editable after export | No, requires a re-export | Yes, edit the file |
 | Search and indexing | Text is not machine-readable as captions | Platforms can read the text |
 
-Many creators use both: burned-in captions for style and muted viewing, and an uploaded caption file or platform auto-captions where supported for accessibility and search. Check each platform's current caption features.
+Many creators use both: open captions for style and muted viewing, and an uploaded caption file or platform auto-captions where supported for accessibility and search. Check each platform's current caption features.
 
-## How burned-in captions are made
+## How they are made
 
 1. **Transcribe the audio.** Most editing apps can auto-transcribe, but the text needs a human check for names, slang, and errors.
 2. **Split into short lines.** Short-form captions usually show a few words at a time, sometimes one word, so they are easy to read on a phone.
@@ -59,7 +59,7 @@ On **Kreatli Marketplace**, you can describe your caption style in the job post 
 
 ### What is the difference between burned-in captions and subtitles?
 
-Subtitles is a general term for on-screen text of speech. Burned-in captions are subtitles that are permanently part of the video image. Subtitles can also be delivered as a separate file that viewers toggle on or off.
+Subtitles is a general term for on-screen text of speech. Captions that are burned in are subtitles that are permanently part of the video image. Subtitles can also be delivered as a separate file that viewers toggle on or off.
 
 ### Are burned-in captions good for accessibility?
 
