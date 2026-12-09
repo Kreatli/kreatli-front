@@ -4,7 +4,7 @@
 
 This page is general information, not legal advice.
 
-## Quick answer: the safest places to get clips
+## Where to find clips for edits: the safest places
 
 | Source | Cost | Can you post it? | Best for |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ This page is general information, not legal advice.
 | Clipping campaign content kits | Free to join | Yes, under the campaign rules | View-based clipping |
 | Movie, TV and anime clips | Free to find | Risky, often claimed | Private practice only |
 
-The first six give you a clear right to use the footage. The last one usually doesn't.
+The first six give you a clear right to use the footage. The last one usually doesn't. That is the short version of how to get clips for edits without copyright trouble.
 
 ## Free stock footage sites
 
@@ -54,7 +54,7 @@ Plenty of fan editors post edits anyway, and some never get a claim. That's luck
 
 ## Getting clips as a clipper
 
-If you want to edit for money, you rarely have to hunt for footage. Clippers work in one of three ways:
+If you edit for money, you rarely have to work out how to find clips for edits. Clippers work in one of three ways:
 
 1. **The creator sends you the files.** When a streamer, podcaster or YouTuber hires you, they share their raw videos or VODs through a link or cloud folder. You edit, deliver the clips, and they post them on their own channels. This is how fixed-pay clipping works on Kreatli Marketplace, and you can browse open [clipping jobs](/clipping-jobs) to see what creators ask for.
 2. **A clipping campaign gives you a content kit.** Some creators and brands run [clipping campaigns](/glossary/what-is-a-clipping-campaign) that invite people to clip approved footage and post it on their own accounts. They usually pay per 1,000 views. Follow the campaign rules on which footage you can use.

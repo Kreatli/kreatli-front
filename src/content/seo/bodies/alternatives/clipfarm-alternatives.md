@@ -6,7 +6,7 @@ This page explains how ClipFarm works as of 2026, why clippers look elsewhere, a
 
 ## What ClipFarm is and how it works
 
-ClipFarm is the clipping community YouTuber **Airrack** (Eric Decker) launched with Whop. Whop's blog announced it in August 2025 and describes it as a clipping agency: clippers take a creator's long videos and cut them into short clips for TikTok, Reels, and YouTube Shorts.
+ClipFarm, sometimes written Clip Farm, is the clipping community YouTuber **Airrack** (Eric Decker) launched with Whop. Whop's blog announced it in August 2025 and describes it as a clipping agency: clippers take a creator's long videos and cut them into short clips for TikTok, Reels, and YouTube Shorts.
 
 Under the hood, ClipFarm's campaigns run on **Content Rewards**, which started on Whop and moved to its own site, contentrewards.com, in August 2026 (Whop still handles payouts). Per Whop's earlier documentation, that means:
 

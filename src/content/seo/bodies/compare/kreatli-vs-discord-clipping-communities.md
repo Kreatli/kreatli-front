@@ -1,8 +1,8 @@
-# Clipping Discord Servers vs. Kreatli Marketplace: Where to Find Clippers and Clipping Work
+# Clipping Discord Servers vs. Kreatli Marketplace
 
 **Clipping Discord servers** are where a lot of clipping work starts: streamers recruit clippers in their own communities, campaign servers pay per view, and editor hubs swap leads and feedback. They are free and fast, but job terms, payment, and trust vary from server to server. Kreatli Marketplace keeps the clipping focus and adds structured job posts, reviewed profiles, and pay stated upfront.
 
-This page explains how clipping Discords work, what to watch for, and when a marketplace is the better tool.
+This page explains how these servers work, what to watch for, and when a marketplace is the better tool.
 
 ## What is a clipping Discord?
 
@@ -10,11 +10,11 @@ This page explains how clipping Discords work, what to watch for, and when a mar
 
 ### Campaign servers
 
-These servers run [clipping campaigns](/glossary/what-is-a-clipping-campaign). A creator, brand, or clipping group shares footage, clippers edit it and **post it on their own accounts**, then submit links. Pay is usually per 1,000 views (see [CPM meaning in clipping](/glossary/cpm-meaning-clipping)) or per accepted clip, under rules the server sets.
+A clipping campaign Discord runs [clipping campaigns](/glossary/what-is-a-clipping-campaign). A creator, brand, or clipping group shares footage, clippers edit it and **post it on their own accounts**, then submit links. Pay is usually per 1,000 views (see [CPM meaning in clipping](/glossary/cpm-meaning-clipping)) or per accepted clip, under rules the server sets.
 
 ### Creator community servers
 
-Many streamers and podcasters have their own Discord with a clips channel. Fans post clips, and some creators recruit their best community clippers into paid roles.
+Many streamers and podcasters have their own Discord with a clips channel. Kick streamers often have one too. A Kick clipping Discord can be the streamer's own server or a campaign server that pays for clips of Kick streams. Fans post clips, and some creators recruit their best community clippers into paid roles.
 
 ### Editor and networking hubs
 
@@ -32,7 +32,7 @@ Discord clipping communities are popular for good reasons:
 
 For someone testing whether clipping is for them, a Discord server is often the easiest first step.
 
-## Common problems with clipping Discord servers
+## Common problems with Discord clipping servers
 
 The same informality that makes Discord easy also causes most of its problems.
 
@@ -99,7 +99,7 @@ Creators often use Discord to spot talent in their own community, then move the 
 
 ### What is a clipping Discord server?
 
-A clipping Discord server is a Discord community built around short-form clipping. Some run campaigns that pay clippers per view for clips posted on their own accounts, some are a creator's own community with a clips channel, and some are hubs where clippers network and find work.
+It is a Discord community built around short-form clipping. Some run campaigns that pay clippers per view for clips posted on their own accounts, some are a creator's own community with a clips channel, and some are hubs where clippers network and find work.
 
 ### How do I find clipping Discord servers?
 

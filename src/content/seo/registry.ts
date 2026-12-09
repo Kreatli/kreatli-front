@@ -140,7 +140,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'both',
     slug: 'kreatli-vs-discord-clipping-communities',
-    title: 'Clipping Discord Servers vs. Kreatli Marketplace: Where to Find Clippers and Clipping Work',
+    title: 'Clipping Discord Servers vs. Kreatli Marketplace',
     seoTitle: 'Clipping Discord Servers vs. Kreatli',
     metaDescription: 'How clipping Discord servers work, how to vet them, and when Kreatli Marketplace is better for finding clippers or fixed-pay clipping work in 2026.',
     primaryKeyword: 'clipping Discord',
@@ -150,7 +150,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Trust/accountability angle — no ghosting, no scams',
     relatedSlugs: ['kreatli-vs-upwork', 'kreatli-vs-whop-clips'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'clipping discord', variants: ['discord clipping'], volume: 1300 },
       secondary: [
@@ -4052,6 +4052,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['whop-content-rewards-alternatives', 'vyro-alternatives', 'best-clipping-platforms'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'clipfarm alternatives', variants: ['clipfarm alternative'], volume: null },
       secondary: [
@@ -4554,6 +4555,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-26: how to get clips for edits (1,300/mo), where to get clips for edits (590/mo), free clips for edits (390/mo). Pexels/Pixabay license pages and YouTube CC BY help checked 2026-11-03',
     relatedSlugs: ['do-you-need-permission-to-clip-streams', 'video-editing-portfolio-no-clients', 'how-to-become-a-clipper'],
     publishedAt: '2026-11-03',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'how to get clips for edits',
