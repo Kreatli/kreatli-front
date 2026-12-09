@@ -1,104 +1,124 @@
 # How to Find Video Editing Clients as a Beginner
 
-How to find video editing clients when you have none yet: your first clip editing client usually comes from a **narrow niche, visible samples, and direct outreach**, not from waiting on a profile to rank. Clip editing is competitive, but creators with weekly podcast or Shorts pipelines constantly need editors who understand hooks, captions, and 9:16 delivery.
+How to find video editing clients when you have none yet: pick a **narrow niche**, make **samples that match it**, and **reach out to creators directly**. Don't wait for a profile to rank. Clip editing is crowded, but creators with weekly podcasts or Shorts schedules always need editors who know hooks, captions, and 9:16 video.
 
-On **Kreatli Marketplace**, you join as a clipper, apply to posted jobs, and earn **fixed project pay** for deliverables, not per-view gambling on content-rewards campaigns.
+On **Kreatli Marketplace**, you join as a clipper for free and apply to jobs that creators post. The creator sets the pay in the job post, per project, hourly, monthly, or yearly. You get paid for the edit, not for views.
 
 ## Why the first client is the hardest
 
-Before anyone pays you, they risk:
+Before anyone pays you, they take a risk:
 
-- Wasted ad spend on bad hooks
-- Missed publishing deadlines
-- Revision loops with an untested editor
+- Clips with weak hooks that nobody watches
+- Missed posting deadlines
+- Rounds of changes with an editor they don't know yet
 
-Your job is to **reduce that risk** with niche-specific samples and a small paid trial mindset, even if your first gig is modestly priced.
+Your job is to **lower that risk**. Show samples from their niche, offer a small paid test, and make the first job easy to say yes to.
 
 ## Step 1: Pick a clipping niche (not "all video editing")
 
-Generalist editors compete with thousands of low-cost gigs. Clip specialists win by saying:
+All-round editors compete with thousands of cheap gigs. Clip editors win by being specific:
 
-- "I edit podcast talking-head clips for B2B interview shows"
-- "I cut Twitch highlights with meme timing and SFX"
-- "I repurpose coaching webinars into TikTok hooks"
+- "I edit podcast clips for business interview shows"
+- "I cut Twitch highlights with meme timing and sound effects"
+- "I turn coaching webinars into TikTok clips with strong hooks"
 
-One niche → faster portfolio → clearer job applications. See [niche specialization](/guides/become-a-freelance-video-editor) paths in our companion guide, or start from scratch with [how to become a clipper](/guides/how-to-become-a-clipper).
+One niche means a faster portfolio and clearer job applications. Our guide on how to [become a freelance video editor](/guides/become-a-freelance-video-editor) covers niche paths. If you're brand new, start with [how to become a clipper](/guides/how-to-become-a-clipper).
 
-## Step 2: Build 3–5 vertical samples before pitching
+## Step 2: Build 3 to 5 vertical samples before you pitch
 
-You do not need paying clients to show skill:
+You don't need paying clients to show your skill:
 
-1. **Clip public domain or Creative Commons** long-form (documentaries, talks) and label it as spec work in your portfolio
-2. **Offer one free or discounted batch** to a micro-creator friend in exchange for a testimonial
-3. **Re-edit your own old projects** into 9:16 with modern caption style
+1. **Clip public-domain or Creative Commons videos**, like talks or documentaries. Label them as practice work.
+2. **Edit one small batch for a friend** with a podcast or channel, in return for a short review.
+3. **Re-cut your own old projects** into 9:16 with modern captions.
 
-Every sample should show **hook in first 2 seconds**, burned-in captions, and clean 9:16 framing.
+Every sample should open with a **hook in the first 2 seconds**, use burned-in captions, and have clean 9:16 framing. For what to make and where to host it, see [how to build a video editing portfolio with no clients](/guides/video-editing-portfolio-no-clients).
 
 ## Step 3: Set a starter rate (then raise it)
 
-First-client pricing is about **proof**, not maximum margin:
+Your first price is about **proof**, not profit:
 
 | Deliverable | Starter range | After 3 happy clients |
 | --- | --- | --- |
-| Simple talking-head clip | $12–$20 | $20–$35 |
-| Gaming highlight | $20–$35 | $35–$55 |
-| Weekly retainer (15 clips) | $400–$700 | $800–$1,400 |
+| Simple talking-head clip | $12 to $20 | $20 to $35 |
+| Gaming highlight | $20 to $35 | $35 to $55 |
+| Weekly batch (15 clips) | $400 to $700 | $800 to $1,400 |
 
-Underpricing forever burns you out. Plan a **rate review after 30 days** once delivery is smooth. For income benchmarks, see [how much clippers make](/guides/how-much-do-clippers-make).
+Low prices forever will burn you out. Plan a **rate check after 30 days**, once delivery runs smoothly. For how to set and explain your prices, read [how to price video editing services](/guides/how-to-price-video-editing-services). For income ranges, see [how much clippers make](/guides/how-much-do-clippers-make).
 
-## Step 4: Hunt where creators post jobs
+## Step 4: Where to find clients for video editing
 
-| Channel | Approach |
+Most first clients come from one of these places:
+
+| Where | How to approach it |
 | --- | --- |
-| **Kreatli Marketplace** | Complete profile, apply to [open clipping jobs](/clipping-jobs) matching your niche |
-| **Creator DMs** | Short pitch + 1 relevant sample link, no walls of text |
-| **Communities** | Help first in Discord/Reddit threads; pitch when someone asks for editors |
-| **Referrals** | Ask first client for intro to another podcaster |
+| **Kreatli Marketplace** | Finish your profile, then apply to [open clipping jobs](/clipping-jobs) in your niche |
+| **Creator DMs** | A short pitch and one sample that fits their content. No long messages |
+| **Communities** | Help first in Discord or Reddit threads. Pitch when someone asks for an editor |
+| **Referrals** | Ask your first client to introduce you to another creator |
+| **Your own network** | Tell friends, old coworkers, and local businesses that you edit short clips |
 
-Avoid spamming "hire me" posts without samples. Creators ignore them.
+Skip posting "hire me" with no samples. Creators scroll past it.
+
+### Who to pitch first
+
+Look for creators who already post long videos every week but post few or no Shorts. They have the raw footage and a clear gap. Podcasts with 5,000 to 50,000 subscribers are a good start. They're big enough to pay, and small enough that the host often reads their own messages.
 
 ## Step 5: Write proposals that sound like a clipper
 
-Bad: "I am a professional video editor with 5 years experience."
+Weak: "I am a professional video editor with 5 years of experience."
 
-Good: "I clipped 3 samples from your latest episode style: hook-first, keyword captions, 45 sec vertical. I can deliver 10 clips per episode every Friday at $28/clip."
+Strong: "I cut 3 sample clips from your latest episode: hook first, keyword captions, 45 seconds, vertical. I can deliver 10 clips per episode every Friday at $28 a clip."
 
-Reference their **content**, **cadence**, and **deliverable format**.
+Mention their **content**, how **often** they post, and the **format** you'll deliver. Our [video editing proposal template](/guides/video-editing-proposal-template) has ready-made versions for podcasts, gaming, and more.
 
-## Step 6: Deliver flawlessly on client #1
+### A sample DM you can adapt
 
-Your first client is marketing:
+> Hi [name], I edit short clips for podcasts like yours. I made two from episode [number] so you can see my style: [link]. If you like them, I can do 8 clips a week for a set price. Happy to start with a small paid batch.
 
-1. Hit deadline early if possible
-2. Name files clearly (`Episode42_Clip03_9x16.mp4`)
-3. Include 1 revision round without attitude
-4. Ask what to repeat next batch
+Keep it short, send real clips, and follow up once after a week. Then move on.
 
-Repeat hires come from reliability more than cinematic flair.
+## Step 6: Deliver well on client #1
 
-## Kreatli Marketplace workflow for clippers
+Your first client is your best ad:
 
-1. **Join as a clipper**: build a profile with vertical samples
-2. **Browse clipping jobs**: podcast, Shorts, TikTok, gaming niches
-3. **Apply with niche proof**: link samples, confirm turnaround
-4. **Deliver milestones**: fixed project pay, predictable scope
+1. Hit the deadline, or beat it if you can
+2. Name files clearly, like `Episode42_Clip03_9x16.mp4`
+3. Include one round of changes, and handle it with a good attitude
+4. Ask what they want more of in the next batch
 
-This is **labour hire**: you edit, they publish. Different from CPM clipping where you post on your account for views. Read [what is a clipper](/glossary/what-is-a-clipper) if models blur together.
+Repeat work comes from being reliable more than from fancy effects. A happy first client is also how to get clients for video editing without cold outreach, because they refer you.
+
+## Mistakes that cost beginners their first client
+
+- **Sending a showreel instead of clips.** Creators want to see a 30-second vertical clip, not a 3-minute montage.
+- **Pitching every creator the same way.** Name their show and one recent episode, or your message looks like spam.
+- **Quoting a price with no scope.** Say how many clips, how long each one runs, and when you deliver.
+- **Going quiet after the first batch.** Ask for feedback the same day, and offer the next batch before they have to ask.
+
+## The Kreatli Marketplace workflow for clippers
+
+1. **Join as a clipper** and build a profile with vertical samples
+2. **Browse clipping jobs** in podcast, Shorts, TikTok, and gaming niches
+3. **Apply with proof from your niche**: link samples and confirm your turnaround
+4. **Agree on scope and payment** with the creator. Kreatli doesn't process payments, so get the terms in writing
+
+This is paid editing work: you edit, they post. It's different from CPM clipping, where you post on your own account and earn by views. Read [what is a clipper](/glossary/what-is-a-clipper) if the two models blur together.
 
 ## FAQ
 
 ### How long until I land client #1?
 
-With a tight niche and 5 good samples, **2–6 weeks** of consistent applications is realistic. No samples → months of silence.
+With a tight niche and 5 good samples, **2 to 6 weeks** of steady applications is realistic. With no samples, expect months of silence.
 
 ### Should I work for free?
 
-One **small** spec or friend batch is fine for a testimonial. Repeated free work trains clients to devalue editors.
+One **small** practice or friend batch is fine, if you get a review out of it. Doing free work again and again teaches clients that editing is cheap.
 
 ### Is content-rewards clipping easier than finding editing clients?
 
-Content-rewards programs (view-based pay) have lower **sales** friction but unpredictable **income**. Project-based clipping on Kreatli trades outreach effort for **stable per-deliverable pay**.
+Content-rewards programs pay by views. They're easier to start because you don't need to sell anyone, but your income is hard to predict. Project work on Kreatli takes more outreach but pays a **steady rate for each job**.
 
 ### What if I only have horizontal edits in my portfolio?
 
-Re-cut 3 pieces into vertical shorts before applying. Creators hiring clippers need 9:16 proof. Horizontal reels alone rarely convert.
+Re-cut 3 of them into vertical clips before you apply. Creators hiring clippers want to see 9:16 work. Horizontal reels alone rarely win the job.

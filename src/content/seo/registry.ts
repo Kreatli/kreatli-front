@@ -1995,14 +1995,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'clipper',
     slug: 'find-first-video-editing-client',
     title: 'How to Find Video Editing Clients as a Beginner',
-    metaDescription: 'How to find video editing clients as a beginner: pick a clipping niche, make targeted samples and reach out to creators who post every week.',
+    metaDescription: 'How to find video editing clients as a beginner, and how to get clients for video editing: pick a niche, make samples and pitch creators who post weekly.',
     primaryKeyword: 'how to find video editing clients',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['become-a-freelance-video-editor', 'how-to-price-video-editing-services', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'how to find video editing clients',
