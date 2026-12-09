@@ -347,9 +347,9 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'creator',
     slug: 'freelance-clipper-vs-in-house-editor',
-    title: 'Freelance Clipper vs. In-House Editor: Which Should You Hire for Short-Form Clips?',
+    title: 'Freelance Clipper vs. In-House Editor: Which to Hire?',
     seoTitle: 'Freelance Clipper vs. In-House Editor',
-    metaDescription: 'Freelance clipper vs. in-house editor: compare cost, flexibility, and output to decide whether to hire a freelance clipper or a full-time video editor.',
+    metaDescription: 'Freelance clipper vs. in-house editor: compare cost, flexibility and output, and see when an in-house video editor vs. freelance clipper fits your channel.',
     primaryKeyword: 'freelance clipper vs in-house editor',
     searchIntent: 'commercial',
     wave: 1,
@@ -357,7 +357,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Cost/flexibility framing for growing channels',
     relatedSlugs: ['clipping-agency-vs-clipping-marketplace', 'kreatli-vs-ai-clipping-tools', 'kreatli-vs-fiverr'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-09',
     targets: {
       primary: {
         query: 'freelance clipper vs in-house editor',
