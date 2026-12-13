@@ -194,3 +194,7 @@ pinned account fails, report it and skip the step rather than trying another acc
   pages we already have, so they became rewrites, not new pages: "streamer clipper" (SEO-86, done), "clipping instagram" 1,600
   (SEO-87), "best streamers to clip" (SEO-88), and "clipping guide/tutorial/course" added to SEO-69. Before filing a new page,
   grep the bodies for the phrase as a heading. "best streamers to clip" was already an H2.
+- 2026-12-13: read the "Accounts" section of this file before filing any ticket from a keyword run. The 13 Dec run proposed
+  pages for "tiktok safe zone" and "instagram reels safe zone" (9,900/mo each), which kreatli.com owns (KRE-104), and
+  SEO-89/90 were canceled. Also check the page's last change date for the 28-day hold before saying a ticket has no hold
+  (SEO-91 was filed as "no hold" for /clipping-jobs, changed 27 Nov). Drop any keyword containing "safe zone" from `seo:keywords` output.
