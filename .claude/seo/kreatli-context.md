@@ -198,3 +198,7 @@ pinned account fails, report it and skip the step rather than trying another acc
   pages for "tiktok safe zone" and "instagram reels safe zone" (9,900/mo each), which kreatli.com owns (KRE-104), and
   SEO-89/90 were canceled. Also check the page's last change date for the 28-day hold before saying a ticket has no hold
   (SEO-91 was filed as "no hold" for /clipping-jobs, changed 27 Nov). Drop any keyword containing "safe zone" from `seo:keywords` output.
+- 2026-12-16: the 14 Dec audit filed SEO-93 and SEO-94 as "not in hold" because it read the registry `updatedAt`,
+  which body-only edits don't bump (kreatli-vs-whop-clips body changed 3 Dec, registry said 21 Oct). `seo:audit` now
+  takes the later of the registry date and the body file's last commit. When judging a hold by hand, use
+  `git log -1 --format=%cs -- src/content/seo/bodies/<type>/<slug>.md`, not the registry date alone.

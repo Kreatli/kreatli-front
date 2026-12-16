@@ -15,6 +15,7 @@
  * Pages changed in the last 28 days are listed as "held" instead: their data reflects old content.
  */
 
+import { execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 
@@ -64,6 +65,27 @@ interface Finding {
 const daysSince = (isoDate: string | undefined, from: Date) => {
   if (!isoDate) return Infinity;
   return Math.floor((from.getTime() - new Date(`${isoDate}T00:00:00Z`).getTime()) / 86_400_000);
+};
+
+/**
+ * The page's last change: the later of the registry dates and the body file's last commit. Body-only edits
+ * (link-backs, small fixes) often don't bump `updatedAt`, and the 28-day hold has to count them too.
+ */
+const lastChanged = (page: SeoPage) => {
+  const registryDate = page.updatedAt ?? page.publishedAt;
+  let bodyDate = '';
+  try {
+    bodyDate = execFileSync(
+      'git',
+      ['log', '-1', '--format=%cs', '--', `src/content/seo/bodies/${page.type}/${page.slug}.md`],
+      { encoding: 'utf8' },
+    ).trim();
+  } catch {
+    bodyDate = '';
+  }
+  if (!bodyDate) return registryDate;
+  if (!registryDate) return bodyDate;
+  return bodyDate > registryDate ? bodyDate : registryDate;
 };
 
 /** Sums rows per page path, following redirects so old URLs count toward the page that replaced them. */
@@ -224,7 +246,7 @@ const run = async () => {
     const last28 = by28.get(pagePath) ?? null;
     const prev28 = byPrev.get(pagePath) ?? null;
     const last90 = by90.get(pagePath) ?? null;
-    const changedDaysAgo = daysSince(page.updatedAt ?? page.publishedAt, today);
+    const changedDaysAgo = daysSince(lastChanged(page), today);
     const base = {
       page: `${page.type}/${page.slug}`,
       url: getAbsoluteUrl(pagePath),
