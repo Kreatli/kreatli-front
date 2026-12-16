@@ -245,7 +245,7 @@ export const SEO_PAGES: SeoPage[] = [
     updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'vyro vs kreatli', variants: ['kreatli vs vyro'], volume: null },
-      secondary: [{ query: 'is vyro legit', volume: 260 }, { query: 'vyro clipping', volume: 5400 }],
+      secondary: [{ query: 'is vyro legit', volume: 320 }],
       questions: [
         {
           id: 'better',
@@ -259,7 +259,10 @@ export const SEO_PAGES: SeoPage[] = [
         },
         { id: 'legit', label: 'Is Vyro legit?', headingPhrases: ['is vyro legit'] },
       ],
-      ownedElsewhere: [{ query: 'vyro alternatives', owner: '/alternatives/vyro-alternatives' }],
+      ownedElsewhere: [
+        { query: 'vyro alternatives', owner: '/alternatives/vyro-alternatives' },
+        { query: 'vyro clipping', owner: '/guides/vyro-clipping' },
+      ],
       exceptions: [],
     },
   },
@@ -4876,6 +4879,43 @@ export const SEO_PAGES: SeoPage[] = [
         { query: 'opus clip alternatives', owner: '/alternatives/opus-clip-alternatives' },
         { query: 'opus clip pricing', owner: '/alternatives/opus-clip-alternatives' },
         { query: 'submagic alternative', owner: '/alternatives/submagic-alternatives' },
+      ],
+      exceptions: [],
+    },
+  },
+  {
+    id: 112,
+    type: 'guide',
+    funnelSide: 'clipper',
+    slug: 'vyro-clipping',
+    title: 'Vyro Clipping: How It Works and What It Pays',
+    metaDescription:
+      'Vyro clipping explained: how MrBeast\'s clipping platform pays per 1,000 verified views, what rates look like, and what Vyro\'s site does not say.',
+    primaryKeyword: 'Vyro clipping',
+    searchIntent: 'informational',
+    wave: 1,
+    status: 'published',
+    notes: 'SEO-100: vyro clipping 12,100/mo worldwide LOW. Vyro facts from vyro.com (brand FAQ) checked 2026-12-16; clipper rates only from dated third-party checks',
+    relatedSlugs: ['kreatli-vs-vyro', 'vyro-alternatives', 'whop-clipping'],
+    publishedAt: '2026-12-16',
+    targets: {
+      primary: { query: 'vyro clipping', volume: 12100 },
+      secondary: [
+        { query: 'vyro mrbeast', variants: ['mrbeast vyro'], volume: 2400 },
+        { query: 'what is vyro', volume: 320 },
+        { query: 'vyro clipper', variants: ['vyro clippers'], volume: 210 },
+        { query: 'how does vyro work', variants: ['how vyro clipping works'], volume: 50 },
+      ],
+      questions: [
+        { id: 'what', label: 'What is Vyro clipping?', headingPhrases: ['what is vyro clipping'] },
+        { id: 'pay', label: 'How much does Vyro pay?', headingPhrases: ['how much does vyro pay'] },
+        { id: 'legit', label: 'Is Vyro clipping legit?', headingPhrases: ['is vyro clipping legit'] },
+        { id: 'followers', label: 'Do you need followers to clip for Vyro?', headingPhrases: ['do you need followers'] },
+      ],
+      ownedElsewhere: [
+        { query: 'is vyro legit', owner: '/compare/kreatli-vs-vyro' },
+        { query: 'vyro alternatives', owner: '/alternatives/vyro-alternatives' },
+        { query: 'vyro vs kreatli', owner: '/compare/kreatli-vs-vyro' },
       ],
       exceptions: [],
     },
