@@ -234,7 +234,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'kreatli-vs-vyro',
     title: 'Vyro vs Kreatli: Clipping Campaigns or Hiring a Clipper?',
     seoTitle: 'Vyro vs Kreatli: CPM Campaigns or Hiring',
-    metaDescription: 'Vyro vs Kreatli compared: how Vyro\'s per-view clipping payouts work as of 2026 versus hiring a clipper for agreed pay and clips on your channel.',
+    metaDescription: 'Vyro vs Kreatli compared: how Vyro\'s per-view clipping works, is Vyro legit, and hiring a clipper for agreed pay with clips on your own channel.',
     primaryKeyword: 'Vyro vs Kreatli',
     searchIntent: 'commercial',
     wave: 1,
@@ -242,7 +242,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'CPM payout risk vs guaranteed project pay',
     relatedSlugs: ['kreatli-vs-whop-clips', 'kreatli-vs-clipaffiliates', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-16',
     targets: {
       primary: { query: 'vyro vs kreatli', variants: ['kreatli vs vyro'], volume: null },
       secondary: [{ query: 'is vyro legit', volume: 320 }],
@@ -3584,11 +3584,11 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['whop-content-rewards-alternatives', 'kreatli-vs-vyro', 'how-much-do-clippers-make'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-15',
+    updatedAt: '2026-12-16',
     targets: {
       primary: {
         query: 'vyro alternatives',
-        variants: ['vyro alternative', 'my-vyro.com alternatives', 'vyroclips alternatives'],
+        variants: ['vyro alternative', 'vyroclips alternatives'],
         volume: null,
       },
       secondary: [{ query: 'websites like vyro', volume: 10 }],
