@@ -6,12 +6,12 @@ This is for streamers who want the finished clips delivered to them for their ow
 
 ## What does a Twitch clipper do?
 
-A Twitch clipper (often called a VOD editor) watches or scans stream recordings, finds moments with standalone value, and edits them into content for other platforms. The job blends editing skill with stream literacy. The editor needs to understand chat context, gameplay pacing, jokes, reactions, and the difference between a funny live moment and a clip that works for a cold viewer.
+A Twitch clipper (often called a VOD editor or Twitch clip editor) watches or scans stream recordings, finds moments with standalone value, and edits them into content for other platforms. The job blends editing skill with stream literacy. The editor needs to understand chat context, gameplay pacing, jokes, reactions, and the difference between a funny live moment and a clip that works for a cold viewer.
 
 Common deliverables include:
 
-- 15-60 second vertical clips for TikTok, Reels, and Shorts
-- 3-10 minute YouTube highlight videos
+- 15 to 60 second vertical clips for TikTok, Reels, and Shorts
+- 3 to 10 minute YouTube highlight videos
 - Stream recaps or "best moments" compilations
 - Captioned reaction clips
 - Gaming or Just Chatting moments
@@ -60,7 +60,7 @@ Twitch VOD editing is usually priced by the batch because review time matters. A
 | YouTube highlight video | Priced by finished length and complexity |
 | Weekly stream package | Retainer or recurring milestone |
 
-Simple vertical clips from timestamped moments may land around **$20-$45 per clip**. Full VOD review, gaming SFX, meme edits, and YouTube highlight packages can move higher quickly. Start with one stream or a small trial batch before committing to a weekly pipeline. For rate benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers), or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+Simple vertical clips from timestamped moments typically cost **$15 to $35 per clip**. Gaming edits with SFX and memes, full VOD review, and YouTube highlight packages often run **$50 to $75 or more**. Start with one stream or a small trial batch before committing to a weekly pipeline. For rate benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers), or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 
 ## How to evaluate Twitch clipper samples
 
@@ -71,7 +71,7 @@ Look for:
 - Clean audio during loud moments
 - Context preserved before the payoff
 - Captions that do not cover gameplay UI
-- Edits that match the streamer's humour
+- Edits that match the streamer's humor
 - Good moment selection, not just good effects
 - Consistent exports for Shorts, TikTok, and Reels
 
@@ -110,6 +110,16 @@ Avoid these common mistakes:
 
 Your first job post should feel like the start of a production system, not a one-off rescue mission.
 
+## Twitch clipper vs. Twitch clip maker tools
+
+Many people searching for a Twitch clipper want a tool, not a person. There are three options:
+
+- **Twitch's Clip button** saves a short moment from a live stream or VOD. Viewers and mods can use it too. The result is a raw horizontal clip on Twitch, not an edited Short.
+- **AI Twitch clip makers** scan a VOD, guess the best moments, and export vertical clips with captions. They are fast and cheap, but they miss context, inside jokes and setup.
+- **A Twitch clip editor (a person)** picks the moments, keeps the setup that makes them funny, and edits each clip for TikTok, Reels and Shorts.
+
+Tools work well for volume or a first pass. Hire a person when the clips carry your personality and you want each one to make sense to a new viewer. Some clippers use AI tools for the first pass and then edit by hand. For a full comparison, see [Kreatli vs. AI clipping tools](/compare/kreatli-vs-ai-clipping-tools).
+
 ## Twitch clipper vs livestream editor
 
 The terms overlap. "Twitch clipper" or "Twitch VOD editor" usually implies Twitch-native culture, chat context, emotes, stream categories, and gaming or creator personality. "Livestream editor" can include webinars, events, podcasts, YouTube Live, LinkedIn Live, or course sessions.
@@ -128,11 +138,11 @@ Often, yes. Clarify whether you want vertical clips, horizontal highlights, or b
 
 ### How fast should VOD clips be delivered?
 
-For streamers, speed matters. Many creators aim to post clips within 24-72 hours while moments still feel current. Rush timelines cost more.
+For streamers, speed matters. Many creators aim to post clips within 24 to 72 hours while moments still feel current. Rush timelines cost more.
 
 ### How much does it cost to hire a Twitch clipper?
 
-Simple vertical clips from timestamped moments typically cost **$20-$45 per clip**. Full VOD review, meme-heavy gaming edits, and YouTube highlight packages cost more, and many streamers move to a weekly or monthly rate once the workflow is stable.
+Simple vertical clips from timestamped moments typically cost **$15 to $35 per clip**. Full VOD review, meme-heavy gaming edits, and YouTube highlight packages often cost **$50 to $75 or more** per clip, and many streamers move to a weekly or monthly rate once the workflow is stable.
 
 ### How do I start?
 

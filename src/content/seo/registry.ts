@@ -2319,7 +2319,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'creator',
     slug: 'hire-a-twitch-clipper',
     title: 'Hire a Twitch Clipper',
-    metaDescription: 'Hire a Twitch clipper to turn stream VODs into Shorts, TikToks and highlights. Post a clipping job on Kreatli and pick from vetted stream clippers.',
+    metaDescription: 'Hire a Twitch clipper to turn stream VODs into Shorts, TikToks and highlights. What a Twitch clip editor does, what it costs and how to post the job.',
     primaryKeyword: 'hire a Twitch clipper',
     searchIntent: 'transactional',
     wave: 2,
@@ -2327,12 +2327,14 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-stream-clipper', 'hire-a-kick-clipper', 'hire-a-gaming-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-16',
     targets: {
       primary: { query: 'hire a twitch clipper', volume: null },
       secondary: [
         { query: 'twitch clipper', variants: ['twitch clippers'], volume: 480 },
         { query: 'twitch vod editor', variants: ['twitch vod clipper'], volume: 70 },
+        { query: 'twitch clip editor', variants: ['twitch clips editor'], volume: 210 },
+        { query: 'twitch clip maker', volume: 320 },
       ],
       questions: [
         {

@@ -8,7 +8,7 @@ This guide covers how to find streamers who need clippers, a VOD workflow that d
 
 ### Streamers who want growth off Twitch
 
-Twitch discovery is hard. Many streamers rely on TikTok, YouTube Shorts, and Reels to bring new viewers to their channel. Those who stream several times a week rarely have time to edit, so they hire clippers. These are your best fixed-pay clients.
+Twitch discovery is hard. Many streamers rely on TikTok, YouTube Shorts, and Reels to bring new viewers to their channel. Those who stream several times a week rarely have time to edit, so they hire clippers. These are your best fixed-pay clients. To see what streamers look for when they [hire a Twitch clipper](/hire/hire-a-twitch-clipper), read the hiring side.
 
 ### Clipping campaigns
 
