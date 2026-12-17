@@ -4972,4 +4972,58 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 114,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'youtube-automation',
+    title: 'How YouTube Automation Works',
+    metaDescription:
+      'YouTube automation is a repeatable system for videos you do not host on camera. See what it is, how AI YouTube automation fits, and what a person finishes.',
+    primaryKeyword: 'youtube automation',
+    searchIntent: 'informational',
+    wave: 1,
+    status: 'published',
+    notes:
+      'SEO-104: youtube automation 27,100/mo worldwide LOW. AI YouTube automation averaged 1,300 and hit 8,100 in November 2026. Owner approved the localhost preview on 17 Dec 2026.',
+    relatedSlugs: ['faceless-channel-meaning', 'how-to-make-ai-shorts', 'hire-a-faceless-channel-editor'],
+    publishedAt: '2026-12-17',
+    targets: {
+      primary: { query: 'youtube automation', volume: 27100 },
+      secondary: [
+        { query: 'what is youtube automation', volume: 5400 },
+        { query: 'ai youtube automation', volume: 1300 },
+        { query: 'how to start youtube automation', volume: 720 },
+        { query: 'faceless youtube automation', volume: 880 },
+        { query: 'youtube automation channel', volume: 260 },
+      ],
+      questions: [
+        { id: 'what', label: 'What is YouTube automation?', headingPhrases: ['what is youtube automation'] },
+        { id: 'ai', label: 'What is AI YouTube automation?', headingPhrases: ['ai youtube automation'] },
+        {
+          id: 'start',
+          label: 'How do I start YouTube automation?',
+          headingPhrases: ['how to start youtube automation'],
+        },
+        {
+          id: 'channel',
+          label: 'What is a YouTube automation channel?',
+          headingPhrases: ['youtube automation channel'],
+        },
+        {
+          id: 'money',
+          label: 'Does YouTube automation make money?',
+          headingPhrases: ['youtube automation make money'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'faceless channel', owner: '/glossary/faceless-channel-meaning' },
+        { query: 'faceless youtube channel', owner: '/glossary/faceless-channel-meaning' },
+        { query: 'faceless youtube channel editor', owner: '/hire/hire-a-faceless-channel-editor' },
+        { query: 'ai shorts', owner: '/guides/how-to-make-ai-shorts' },
+        { query: 'youtube reused content policy', owner: '/guides/youtube-reused-content-policy-for-clips' },
+      ],
+      exceptions: [],
+    },
+  },
 ];
