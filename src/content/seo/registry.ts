@@ -4920,4 +4920,56 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 113,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'how-to-make-ai-shorts',
+    title: 'How to Make AI Shorts',
+    metaDescription:
+      'AI shorts are vertical videos for TikTok, YouTube Shorts and Reels, made with an AI tool. Learn both workflows, and where an AI shorts generator stops.',
+    primaryKeyword: 'ai shorts',
+    searchIntent: 'informational',
+    wave: 1,
+    status: 'published',
+    notes:
+      'SEO-103: ai shorts 12,100/mo worldwide LOW (latest month 14,800). Kling 4.5 Preview facts from kling.ai, December 14, 2026. Pay ranges from the clipper pay guide.',
+    relatedSlugs: ['best-ai-clipping-tools', 'scale-youtube-shorts-production', 'hire-a-youtube-clipper'],
+    publishedAt: '2026-12-17',
+    targets: {
+      primary: { query: 'ai shorts', volume: 12100 },
+      secondary: [
+        { query: 'ai shorts generator', variants: ['ai short generator'], volume: 2400 },
+        { query: 'ai youtube shorts', variants: ['ai youtube short'], volume: 590 },
+        { query: 'how to make ai shorts', volume: 170 },
+      ],
+      questions: [
+        { id: 'youtube', label: 'What is an AI YouTube Short?', headingPhrases: ['what is an ai youtube short'] },
+        { id: 'generator', label: 'What does an AI shorts generator do?', headingPhrases: ['ai shorts generator'] },
+        {
+          id: 'long',
+          label: 'How do I make AI shorts from a long video?',
+          headingPhrases: ['make ai shorts from a long video'],
+        },
+        {
+          id: 'pay',
+          label: 'What should I pay to finish AI shorts?',
+          headingPhrases: ['pay to finish ai shorts'],
+        },
+        {
+          id: 'anime',
+          label: 'Can I post AI shorts of an existing anime?',
+          headingPhrases: ['ai shorts of an existing anime'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'ai clip generator', owner: '/guides/best-ai-clipping-tools' },
+        { query: 'scale youtube shorts production', owner: '/guides/scale-youtube-shorts-production' },
+        { query: 'youtube shorts clipper', owner: '/hire/hire-a-youtube-clipper' },
+        { query: 'faceless youtube channel', owner: '/glossary/faceless-channel-meaning' },
+        { query: 'youtube reused content policy', owner: '/guides/youtube-reused-content-policy-for-clips' },
+      ],
+      exceptions: [],
+    },
+  },
 ];

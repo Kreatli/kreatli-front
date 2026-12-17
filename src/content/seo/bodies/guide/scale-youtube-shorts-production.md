@@ -19,7 +19,7 @@ The fix is to reduce decisions and handoffs per Short, and to move work that doe
 
 ## Step 1: Source Shorts from content you already make
 
-The cheapest Short to produce is one cut from footage that already exists. If you make long-form videos, podcasts, or streams, most of your Shorts can come from there. This is the core of repurposing content.
+The cheapest Short to produce is one cut from footage that already exists. If you make long-form videos, podcasts, or streams, most of your Shorts can come from there. This is the core of repurposing content. For a short that starts as a prompt, including an original AI anime scene, see [how to make AI shorts](/guides/how-to-make-ai-shorts).
 
 Good source moments include:
 
