@@ -5026,4 +5026,53 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 115,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'kling-vs-seedance',
+    title: 'Kling vs Seedance',
+    metaDescription:
+      'Kling vs Seedance: Kling 4.5 Preview holds a longer scene and Seedance 2.5 follows your references. Kling vs Higgsfield is about the app.',
+    primaryKeyword: 'kling vs seedance',
+    searchIntent: 'commercial',
+    wave: 1,
+    status: 'published',
+    notes:
+      'SEO-105: kling vs seedance 880/mo worldwide (1,600 in November 2026). Kling facts from kling.ai, December 14, 2026. Seedance facts from ByteDance launch post and seed.bytedance.com/seedance2_5. Owner approved the localhost preview on 18 Dec 2026.',
+    relatedSlugs: ['how-to-make-ai-shorts', 'youtube-automation', 'clipper-pay-rates'],
+    publishedAt: '2026-12-18',
+    targets: {
+      primary: { query: 'kling vs seedance', volume: 880 },
+      secondary: [
+        { query: 'kling vs higgsfield', volume: 390 },
+        { query: 'wan vs seedance', volume: 140 },
+        { query: 'kling vs runway', volume: 260 },
+      ],
+      questions: [
+        {
+          id: 'anime',
+          label: 'How do Kling and Seedance compare for an anime short?',
+          headingPhrases: ['kling vs seedance for an anime short'],
+        },
+        {
+          id: 'length',
+          label: 'How long can Kling and Seedance run?',
+          headingPhrases: ['how long kling and seedance run'],
+        },
+        { id: 'higgsfield', label: 'What is Kling vs Higgsfield?', headingPhrases: ['kling vs higgsfield'] },
+        {
+          id: 'dialogue',
+          label: 'Which model is better for dialogue?',
+          headingPhrases: ['which model is better for dialogue'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'ai shorts', owner: '/guides/how-to-make-ai-shorts' },
+        { query: 'youtube automation', owner: '/guides/youtube-automation' },
+        { query: 'clipper pay rates', owner: '/guides/clipper-pay-rates' },
+      ],
+      exceptions: [],
+    },
+  },
 ];
