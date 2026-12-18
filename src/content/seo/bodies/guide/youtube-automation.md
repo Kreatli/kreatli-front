@@ -27,7 +27,7 @@ One finished video teaches you the slow step. That slow step is what you hand to
 
 ## AI YouTube automation
 
-**AI YouTube automation** is the same checklist with AI on the early steps. A tool can draft the script, read it aloud, or generate the pictures. People set it up when they want those first drafts done for them, then still want a person on the cut.
+**AI YouTube automation** is the same checklist with AI on the early steps. The channel you are starting is covered in [AI YouTube channel](/guides/ai-youtube-channel). A tool can draft the script, read it aloud, or generate the pictures. People set it up when they want those first drafts done for them, then still want a person on the cut.
 
 AI helps most in three places:
 

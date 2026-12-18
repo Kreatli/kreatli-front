@@ -5075,4 +5075,55 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 116,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'ai-youtube-channel',
+    title: 'AI YouTube Channel',
+    metaDescription:
+      'An AI YouTube channel is often a faceless AI channel: AI drafts the video, and a person still edits and posts it. Here is the first week.',
+    primaryKeyword: 'ai youtube channel',
+    searchIntent: 'informational',
+    wave: 1,
+    status: 'published',
+    notes:
+      'SEO-106: ai youtube channel 1,300/mo worldwide (1,600 in November 2026), LOW. Same volume series as the plural. Google results checked 18 Dec 2026: Reddit and YouTube on top, thin written results under them. Owner asked to publish after the localhost preview.',
+    relatedSlugs: ['youtube-automation', 'how-to-make-ai-shorts', 'clipper-pay-rates'],
+    publishedAt: '2026-12-18',
+    targets: {
+      primary: { query: 'ai youtube channel', variants: ['ai youtube channels'], volume: 1300 },
+      secondary: [
+        { query: 'faceless ai channel', volume: 140 },
+        { query: 'ai generated youtube channel', volume: 140 },
+        { query: 'how to start an ai youtube channel', volume: 90 },
+      ],
+      questions: [
+        {
+          id: 'kinds',
+          label: 'What are the two kinds of AI YouTube channel?',
+          headingPhrases: ['two kinds of ai youtube channel'],
+        },
+        { id: 'faceless', label: 'What is a faceless AI channel?', headingPhrases: ['faceless ai channel'] },
+        {
+          id: 'generated',
+          label: 'What is an AI generated YouTube channel?',
+          headingPhrases: ['ai generated youtube channel'],
+        },
+        {
+          id: 'start',
+          label: 'How to start an AI YouTube channel?',
+          headingPhrases: ['how to start an ai youtube channel'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'youtube automation', owner: '/guides/youtube-automation' },
+        { query: 'ai youtube automation', owner: '/guides/youtube-automation' },
+        { query: 'faceless channel', owner: '/glossary/faceless-channel-meaning' },
+        { query: 'faceless youtube channel', owner: '/glossary/faceless-channel-meaning' },
+        { query: 'ai shorts', owner: '/guides/how-to-make-ai-shorts' },
+      ],
+      exceptions: [],
+    },
+  },
 ];
