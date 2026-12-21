@@ -12,6 +12,7 @@ import { trackConversion } from '../../../lib/analytics';
 import { requestJobOfferCreation } from '../../../services/job';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { clearJobDraft, getJobDraft, saveJobDraft } from '../../../utils/jobDraft';
+import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
 import { CLIPPING_JOB_TEMPLATE, DEFAULT_VALUES, DefaultValues } from './constants';
 import { ActionNotice, ReviewNotice } from './JobsCreationNotices';
@@ -239,29 +240,31 @@ export const JobsCreation = () => {
               startContent={!isValidByStep[index] && <Icon className="fill-danger" icon="error" />}
               onKeyDown={(e) => e.stopPropagation()}
             >
-              {render}
-              <div className="flex gap-2 mt-6">
-                {index > 0 && (
-                  <Button variant="light" color="secondary" onClick={handleBack}>
-                    {t('common:back')}
-                  </Button>
-                )}
-                {index !== steps.length - 1 && (
-                  <Button variant="flat" color="secondary" onClick={handleNext}>
-                    {t('common:next')}
-                  </Button>
-                )}
-                {index === steps.length - 1 && (
-                  <Button
-                    type="submit"
-                    color="secondary"
-                    isDisabled={currentUser?.role === 'admin' || isUnderReview}
-                    isLoading={isPending}
-                  >
-                    {isUnderReview ? 'Waiting for approval' : 'Create job posting'}
-                  </Button>
-                )}
-              </div>
+              <AccordionContent>
+                {render}
+                <div className="flex gap-2 mt-6">
+                  {index > 0 && (
+                    <Button variant="light" color="secondary" onClick={handleBack}>
+                      {t('common:back')}
+                    </Button>
+                  )}
+                  {index !== steps.length - 1 && (
+                    <Button variant="flat" color="secondary" onClick={handleNext}>
+                      {t('common:next')}
+                    </Button>
+                  )}
+                  {index === steps.length - 1 && (
+                    <Button
+                      type="submit"
+                      color="secondary"
+                      isDisabled={currentUser?.role === 'admin' || isUnderReview}
+                      isLoading={isPending}
+                    >
+                      {isUnderReview ? 'Waiting for approval' : 'Create job posting'}
+                    </Button>
+                  )}
+                </div>
+              </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
