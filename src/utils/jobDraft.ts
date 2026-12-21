@@ -1,7 +1,7 @@
 import { DEFAULT_VALUES, DefaultValues } from '../components/jobs/JobCreation/constants';
 
-// Keeps an unfinished job posting on this device, so creators who are still waiting for approval
-// (or who close the tab) don't lose what they wrote.
+// Keeps an unfinished job posting on this device, so creators who close the tab or can't post yet
+// don't lose what they wrote.
 
 const getStorageKey = (userId: string) => `jobDraft:${userId}`;
 

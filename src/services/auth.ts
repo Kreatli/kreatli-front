@@ -40,3 +40,15 @@ export const requestChangePassword = async (
 ) => {
   return api.post('/auth/change-password', data).then((res) => res.data);
 };
+
+export const requestGoogleSignIn = async (data: Api.PostPayload['/auth/google']) => {
+  return api.post('/auth/google', data).then((res) => res.data);
+};
+
+export const requestGoogleSignUpCreator = async (data: Api.PostPayload['/auth/google/signup-creator']) => {
+  return api.post('/auth/google/signup-creator', data).then((res) => res.data);
+};
+
+export const requestGoogleSignUpProfessional = async (data: Api.PostPayload['/auth/google/signup-professional']) => {
+  return api.post('/auth/google/signup-professional', data).then((res) => res.data);
+};

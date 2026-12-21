@@ -2,25 +2,17 @@ import { Button, Card, CardBody, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
-interface ReviewNoticeProps {
-  userId?: string;
-}
-
-/** Shown to creators we haven't approved yet: the API refuses their job postings until we do. */
-export const ReviewNotice = ({ userId }: ReviewNoticeProps) => (
+/** Shown to creators whose account we turned down: the API refuses their job postings. */
+export const RejectedNotice = () => (
   <Card shadow="none" className="mb-6 bg-warning-50" role="status">
     <CardBody className="p-5">
-      <p className="font-semibold mb-1">We&apos;re still reviewing your account</p>
+      <p className="font-semibold mb-1">You can&apos;t post jobs with this account yet</p>
       <p>
-        We check every new account by hand, and you can post as soon as yours is approved. We&apos;ll email you when it
-        is. You can write your job now: it&apos;s saved as a draft in this browser.
-      </p>
-      <p className="mt-2">
-        To help us review it,{' '}
-        <Link as={NextLink} href={`/profile/${userId}`} color="secondary" underline="always">
-          write a short introduction post on your profile
+        We emailed you what we need from you. If you can&apos;t find it,{' '}
+        <Link as={NextLink} href="/contact" color="secondary" underline="always">
+          contact us
         </Link>
-        .
+        . Anything you write here is saved as a draft in this browser.
       </p>
     </CardBody>
   </Card>

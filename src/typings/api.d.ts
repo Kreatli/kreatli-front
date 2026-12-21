@@ -67,6 +67,9 @@ export namespace Api {
   export type Post =
     | '/auth/activate'
     | '/auth/change-password'
+    | '/auth/google'
+    | '/auth/google/signup-creator'
+    | '/auth/google/signup-professional'
     | '/auth/reset-password'
     | '/auth/signin'
     | '/auth/signup-creator'
@@ -250,6 +253,9 @@ export namespace Api {
       youtubeUrl: string;
     };
     '/auth/signup-professional': any; // TODO: change to payload type
+    '/auth/google': { access_token: string };
+    '/auth/google/signup-creator': { signUpToken: string; youtubeUrl: string };
+    '/auth/google/signup-professional': any; // TODO: change to payload type
     '/auth/sso-creator': any; // TODO: change to payload type
     '/auth/signin': {
       email: string;
@@ -320,6 +326,9 @@ export namespace Api {
   export interface PostResponse {
     '/auth/signup-creator': User.Creator;
     '/auth/signup-professional': User.Professional;
+    '/auth/google': { user: User.Type; token: string } | { signUpToken: string; email: string; name?: string };
+    '/auth/google/signup-creator': { user: User.Creator; token: string };
+    '/auth/google/signup-professional': { user: User.Professional; token: string };
     '/auth/sso-creator': {
       user: User.Creator;
       token: string;

@@ -5,13 +5,15 @@ import { useSession } from '../../../hooks/useSession';
 
 interface Props {
   children: React.ReactNode;
+  /** Set when this action doesn't need an approved profile. */
+  isAllowed?: boolean;
 }
 
-export const ProfileUnverifiedTooltip = ({ children }: Props) => {
+export const ProfileUnverifiedTooltip = ({ children, isAllowed = false }: Props) => {
   const { currentUser } = useSession();
   const isVerified = currentUser?.isVerified ?? false;
 
-  if (isVerified) {
+  if (isVerified || isAllowed) {
     // eslint-disable-next-line react/jsx-no-useless-fragment
     return children;
   }

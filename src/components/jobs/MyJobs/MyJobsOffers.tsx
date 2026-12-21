@@ -10,6 +10,7 @@ import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
 import { requestCurrentCreatorJobs } from '../../../services/creator';
 import { Job } from '../../../typings/job';
+import { canPostJobs } from '../../../utils/canPostJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
@@ -77,7 +78,7 @@ export const MyJobsOffers = () => {
         title: 'No ongoing job postings',
         text: "You don't have any ongoing job postings yet. Let's fix this!",
         ...(!isExceededLimits &&
-          currentUser?.isVerified && {
+          canPostJobs(currentUser) && {
             link: {
               href: '/jobs/create',
               label: 'Create a job posting',
@@ -103,7 +104,7 @@ export const MyJobsOffers = () => {
       title: 'No job posting',
       text: "You don't have any job postings yet. Let's fix this!",
       ...(!isExceededLimits &&
-        currentUser?.isVerified && {
+        canPostJobs(currentUser) && {
           link: {
             href: '/jobs/create',
             label: 'Create a job posting',
@@ -111,7 +112,7 @@ export const MyJobsOffers = () => {
           },
         }),
     };
-  }, [currentUser?.isVerified, isExceededLimits, onCreateJobPostingClicked, selectedTab]);
+  }, [currentUser, isExceededLimits, onCreateJobPostingClicked, selectedTab]);
 
   const totalPages = Math.ceil((data?.jobOffersCount ?? 0) / PAGE_LIMIT);
   const shouldShowSkeleton = (!data || data.jobOffers.length === 0) && isFetching;
@@ -127,10 +128,10 @@ export const MyJobsOffers = () => {
           content="You've reached your job posting limit. Get to the next tier to increase the limit"
         >
           <div>
-            <ProfileUnverifiedTooltip>
+            <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
               <Button
                 as={NextLink}
-                isDisabled={isExceededLimits || !currentUser?.isVerified}
+                isDisabled={isExceededLimits || !canPostJobs(currentUser)}
                 isIconOnly={isMobile}
                 startContent={<Icon icon="plus" size={18} />}
                 radius="full"

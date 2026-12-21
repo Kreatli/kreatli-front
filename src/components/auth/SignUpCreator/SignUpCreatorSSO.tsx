@@ -57,7 +57,7 @@ export const SignUpCreatorSSO = ({ onSuccess }: Props) => {
   });
 
   return (
-    <Button size="lg" color="danger" variant="faded" isLoading={isPending} onClick={() => login()}>
+    <Button color="danger" variant="faded" fullWidth isLoading={isPending} onClick={() => login()}>
       <Icon icon="youtube" />
       {t('signUp:sign_up_with_youtube')}
     </Button>

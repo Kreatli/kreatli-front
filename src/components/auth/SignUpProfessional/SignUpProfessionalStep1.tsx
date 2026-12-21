@@ -11,27 +11,33 @@ import { DefaultValues } from './constants';
 interface Props {
   register: UseFormRegister<DefaultValues>;
   errors: FieldErrors<DefaultValues>;
+  /** Google already confirmed the email, so there's nothing to type and no password to choose. */
+  isGoogle?: boolean;
 }
 
-export const SignUpProfessionalStep1 = ({ errors, register }: Props) => {
+export const SignUpProfessionalStep1 = ({ errors, isGoogle, register }: Props) => {
   const { t } = useTranslation(['common']);
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 items-start gap-4">
-      <Input
-        type="email"
-        label={t('common:email')}
-        placeholder="john.doe@domain.com"
-        isInvalid={!!errors.email}
-        errorMessage={errors.email?.message}
-        {...register('email', VALIDATION_RULES.EMAIL)}
-      />
-      <InputPassword
-        label="Password"
-        isInvalid={!!errors.password}
-        errorMessage={errors.password?.message}
-        {...register('password', VALIDATION_RULES.PASSWORD)}
-      />
+      {!isGoogle && (
+        <>
+          <Input
+            type="email"
+            label={t('common:email')}
+            placeholder="john.doe@domain.com"
+            isInvalid={!!errors.email}
+            errorMessage={errors.email?.message}
+            {...register('email', VALIDATION_RULES.EMAIL)}
+          />
+          <InputPassword
+            label="Password"
+            isInvalid={!!errors.password}
+            errorMessage={errors.password?.message}
+            {...register('password', VALIDATION_RULES.PASSWORD)}
+          />
+        </>
+      )}
       <Input
         label="Name"
         placeholder="John Doe"

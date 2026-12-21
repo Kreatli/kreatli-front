@@ -14,6 +14,7 @@ import { requestPublicJobOffers } from '../../../services/public';
 import { Api } from '../../../typings/api';
 import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
+import { canPostJobs } from '../../../utils/canPostJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
@@ -158,11 +159,11 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
                 content="You've reached your job posting limit. Get to the next tier to increase the limit"
               >
                 <div>
-                  <ProfileUnverifiedTooltip>
+                  <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
                     <Button
                       as={NextLink}
                       isIconOnly={isMobile}
-                      isDisabled={isExceededLimits || !currentUser?.isVerified}
+                      isDisabled={isExceededLimits || !canPostJobs(currentUser)}
                       href="/jobs/create"
                       color="secondary"
                       radius="full"

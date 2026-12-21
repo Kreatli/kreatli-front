@@ -36,6 +36,7 @@ export namespace User {
     registrationDate: Date;
     connections: Common.Id[];
     isEmailVerified: boolean;
+    isRejected?: boolean;
     isActive: boolean;
     tier: number;
     tierPoints: number;

@@ -39,6 +39,7 @@ import FilePdfIcon from '../../../assets/icons/file-pdf.svg';
 import FilePngIcon from '../../../assets/icons/file-png.svg';
 import FileSolidIcon from '../../../assets/icons/file-solid.svg';
 import FilterIcon from '../../../assets/icons/filter.svg';
+import GoogleIcon from '../../../assets/icons/google.svg';
 import GroupIcon from '../../../assets/icons/group.svg';
 import HeartIcon from '../../../assets/icons/heart.svg';
 import HelpCircleIcon from '../../../assets/icons/help-circle.svg';
@@ -121,6 +122,7 @@ const ICONS = {
   filePng: FilePngIcon,
   fileSolid: FileSolidIcon,
   filter: FilterIcon,
+  google: GoogleIcon,
   group: GroupIcon,
   helpCircle: HelpCircleIcon,
   heart: HeartIcon,
