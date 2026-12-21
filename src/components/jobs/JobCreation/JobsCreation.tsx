@@ -11,8 +11,10 @@ import { useSession } from '../../../hooks/useSession';
 import { trackConversion } from '../../../lib/analytics';
 import { requestJobOfferCreation } from '../../../services/job';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { clearJobDraft, getJobDraft, saveJobDraft } from '../../../utils/jobDraft';
 import { Icon } from '../../various/Icon';
-import { DEFAULT_VALUES, DefaultValues } from './constants';
+import { CLIPPING_JOB_TEMPLATE, DEFAULT_VALUES, DefaultValues } from './constants';
+import { ActionNotice, ReviewNotice } from './JobsCreationNotices';
 import { JobsCreationStep1 } from './JobsCreationStep1';
 import { JobsCreationStep2 } from './JobsCreationStep2';
 import { JobsCreationStep3 } from './JobsCreationStep3';
@@ -30,9 +32,13 @@ const FIELDS_BY_STEP = [
 export const JobsCreation = () => {
   const { t } = useTranslation(['common']);
   const [selectedKeys, setSelectedKeys] = React.useState(['0']);
-  const [isFilledByStep, setIsFilledByStep] = React.useState([false, false, false]);
+  const [isFilledByStep, setIsFilledByStep] = React.useState<boolean[]>([]);
 
   const { currentUser, currentUserId } = useSession();
+  const isUnderReview = currentUser?.role === 'creator' && !currentUser.isVerified;
+  const [draft, setDraft] = React.useState(() => (currentUserId ? getJobDraft(currentUserId) : null));
+  // The selects and skill tags only read their value when they mount, so remount them after a reset.
+  const [formKey, setFormKey] = React.useState(0);
   const router = useRouter();
   const queryClient = useQueryClient();
   const pushNotification = useNotifications((state) => state.pushNotification);
@@ -40,10 +46,57 @@ export const JobsCreation = () => {
   const {
     control,
     formState: { errors },
+    getValues,
     handleSubmit,
     register,
+    reset,
     trigger,
-  } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onTouched' });
+    watch,
+  } = useForm<DefaultValues>({ defaultValues: draft ?? DEFAULT_VALUES, mode: 'onTouched' });
+
+  const isTextEmpty = !watch(['title', 'shortDescription', 'description']).some((value) => value.trim());
+
+  React.useEffect(() => {
+    trackConversion('job_form_started', { is_approved: !isUnderReview, has_draft: !!draft });
+    // Once per visit to the form.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  React.useEffect(() => {
+    if (!currentUserId) {
+      return undefined;
+    }
+
+    const subscription = watch((values) => saveJobDraft(currentUserId, values as DefaultValues));
+
+    return () => subscription.unsubscribe();
+  }, [currentUserId, watch]);
+
+  const resetForm = (values: DefaultValues) => {
+    reset(values);
+    setDraft(null);
+    setSelectedKeys(['0']);
+    setIsFilledByStep([]);
+    setFormKey((key) => key + 1);
+  };
+
+  const handleUseTemplate = () => {
+    const values = { ...getValues(), ...CLIPPING_JOB_TEMPLATE };
+
+    resetForm(values);
+
+    if (currentUserId) {
+      saveJobDraft(currentUserId, values);
+    }
+  };
+
+  const handleStartOver = () => {
+    resetForm(DEFAULT_VALUES);
+
+    if (currentUserId) {
+      clearJobDraft(currentUserId);
+    }
+  };
 
   const isValidByStep = FIELDS_BY_STEP.map((fields) => !fields.some((field) => errors[field]));
 
@@ -60,6 +113,7 @@ export const JobsCreation = () => {
       if (isValid) {
         setSelectedKeys([(index + 1).toString()]);
         setIsFilledByStep(Object.assign([], isFilledByStep, { [index]: true }));
+        trackConversion('job_form_step_completed', { step: index + 1 });
       }
     });
   };
@@ -79,10 +133,16 @@ export const JobsCreation = () => {
         icon: 'success',
       });
       trackConversion('job_created');
+
+      if (currentUserId) {
+        clearJobDraft(currentUserId);
+      }
+
       queryClient.refetchQueries({ queryKey: ['user'] });
       router.push(`/profile/${currentUserId}/jobs`);
     },
     onError: (error) => {
+      trackConversion('job_create_failed', { reason: getErrorMessage(error) });
       pushNotification({
         message: getErrorMessage(error),
         color: 'danger',
@@ -98,7 +158,7 @@ export const JobsCreation = () => {
   const progressValue = React.useMemo(() => {
     const filledStepsLength = isFilledByStep.reduce((acc, isFilled) => acc + Number(isFilled), 0);
 
-    return ((filledStepsLength + 1) / 4) * 100;
+    return (filledStepsLength / FIELDS_BY_STEP.length) * 100;
   }, [isFilledByStep]);
 
   const steps = [
@@ -142,8 +202,25 @@ export const JobsCreation = () => {
     <>
       <h2 className="text-3xl text-secondary font-bold mb-4">Create job posting</h2>
       <p className="mb-6">{description}</p>
-      <Progress className="mb-10" value={progressValue} color="secondary" />
-      <form noValidate onSubmit={handleSubmit(onSubmit)}>
+      {isUnderReview && <ReviewNotice userId={currentUserId} />}
+      {draft && (
+        <ActionNotice
+          title="We kept your draft"
+          text="Pick up where you left off, or start with an empty form."
+          buttonLabel="Start over"
+          onClick={handleStartOver}
+        />
+      )}
+      {isTextEmpty && (
+        <ActionNotice
+          title="Hiring a clipper?"
+          text="Start from a ready-made clipping job, change what you like and add your budget."
+          buttonLabel="Use the clipping template"
+          onClick={handleUseTemplate}
+        />
+      )}
+      <Progress className="mb-10" aria-label="Job posting progress" value={progressValue} color="secondary" />
+      <form key={formKey} noValidate onSubmit={handleSubmit(onSubmit)}>
         <Accordion
           className="gap-4 p-0"
           itemClasses={{ title: 'font-semibold', subtitle: 'text-gray-400' }}
@@ -178,10 +255,10 @@ export const JobsCreation = () => {
                   <Button
                     type="submit"
                     color="secondary"
-                    disabled={currentUser?.role === 'admin'}
+                    isDisabled={currentUser?.role === 'admin' || isUnderReview}
                     isLoading={isPending}
                   >
-                    Create job posting
+                    {isUnderReview ? 'Waiting for approval' : 'Create job posting'}
                   </Button>
                 )}
               </div>

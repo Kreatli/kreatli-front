@@ -1,4 +1,4 @@
-import { Input, Select, SelectItem } from '@nextui-org/react';
+import { Input, Select, Selection, SelectItem } from '@nextui-org/react';
 import React from 'react';
 import { Control, Controller, FieldErrors, useController, UseFormRegister } from 'react-hook-form';
 import { NumericFormat } from 'react-number-format';
@@ -17,8 +17,8 @@ export const JobsCreationStep3 = ({ control, errors, register }: Props) => {
   const { field: paymentTypeField } = useController({ control, name: 'paymentType' });
   const { field: paymentPreferencesField } = useController({ control, name: 'paymentPreferences' });
 
-  const handlePaymentPreferencesChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
-    paymentPreferencesField.onChange(event.target.value.split(','));
+  const handlePaymentPreferencesChange = (keys: Selection) => {
+    paymentPreferencesField.onChange(Array.from(keys));
     paymentPreferencesField.onBlur();
   };
 
@@ -41,8 +41,9 @@ export const JobsCreationStep3 = ({ control, errors, register }: Props) => {
         label="Payment preferences (optional)"
         placeholder="Select payment preferences"
         selectionMode="multiple"
+        selectedKeys={paymentPreferencesField.value}
         isInvalid={!!errors.paymentPreferences}
-        onChange={handlePaymentPreferencesChange}
+        onSelectionChange={handlePaymentPreferencesChange}
       >
         {PAYMENT_PREFERENCE_OPTIONS.map((paymentPreference) => (
           <SelectItem key={paymentPreference.value} value={paymentPreference.value}>
