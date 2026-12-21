@@ -11,6 +11,7 @@ import { useStartSession } from '../../../hooks/useStartSession';
 import { trackConversion } from '../../../lib/analytics';
 import { requestGoogleSignUpProfessional, requestSignUpProfessional } from '../../../services/auth';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
 import { TextDivider } from '../../various/TextDivider';
 import { GoogleAccountNote, GoogleButton } from '../GoogleSignIn';
@@ -228,24 +229,26 @@ export const SignUpProfessional = () => {
               startContent={!isValidByStep[index] && <Icon className="fill-danger" icon="error" />}
               onKeyDown={(e) => e.stopPropagation()}
             >
-              {render}
-              <div className="flex gap-2 mt-6">
-                {index > 0 && (
-                  <Button variant="light" color="secondary" onClick={handleBack}>
-                    {t('common:back')}
-                  </Button>
-                )}
-                {index !== steps.length - 1 && (
-                  <Button variant="flat" color="secondary" onClick={handleNext}>
-                    {t('common:next')}
-                  </Button>
-                )}
-                {index === steps.length - 1 && (
-                  <Button type="submit" color="secondary" isLoading={isPending || isGooglePending}>
-                    Create profile
-                  </Button>
-                )}
-              </div>
+              <AccordionContent>
+                {render}
+                <div className="flex gap-2 mt-6">
+                  {index > 0 && (
+                    <Button variant="light" color="secondary" onClick={handleBack}>
+                      {t('common:back')}
+                    </Button>
+                  )}
+                  {index !== steps.length - 1 && (
+                    <Button variant="flat" color="secondary" onClick={handleNext}>
+                      {t('common:next')}
+                    </Button>
+                  )}
+                  {index === steps.length - 1 && (
+                    <Button type="submit" color="secondary" isLoading={isPending || isGooglePending}>
+                      Create profile
+                    </Button>
+                  )}
+                </div>
+              </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
