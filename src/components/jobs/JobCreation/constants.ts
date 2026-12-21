@@ -1,14 +1,15 @@
 /* eslint-disable max-len */
 import { Availability } from '../../../typings/availability';
 import { Payment } from '../../../typings/payment';
+import { Skill } from '../../../typings/skill';
 
 export const DEFAULT_VALUES = {
   title: '',
   shortDescription: '',
   description: '',
-  skills: [],
+  skills: [] as Skill[],
   paymentType: '' as Payment.Type,
-  paymentPreferences: [],
+  paymentPreferences: [] as Payment.Preference[],
   paymentValue: 0,
   paymentValueTo: 0,
   availability: '' as Availability.Type,
@@ -18,6 +19,25 @@ export const DEFAULT_VALUES = {
 };
 
 export type DefaultValues = typeof DEFAULT_VALUES;
+
+// Reads as a complete job even if nobody edits it; the budget is left for the creator to fill in.
+export const CLIPPING_JOB_TEMPLATE: Partial<DefaultValues> = {
+  title: 'Clipper for my YouTube channel',
+  shortDescription: 'Find the best moments in my long videos and turn them into short vertical clips.',
+  description: `I publish long videos and want to turn the best moments into short vertical clips for TikTok, YouTube Shorts and Instagram Reels.
+
+What you'll do:
+- Pick the strongest moments from each video
+- Cut them into vertical (9:16) clips that hook people in the first few seconds
+- Add clean, easy-to-read captions
+- Send me the clips to review before they're posted
+
+When you apply, please share links to two or three clips you've made.`,
+  skills: ['video-editing'],
+  paymentType: 'per-project' as Payment.Type,
+  availability: 'part-time' as Availability.Type,
+  location: 'remote',
+};
 
 export const SHORT_DESCRIPTION_PLACEHOLDER =
   "Briefly describe the job you're hiring for. This information is going to be shown on your Job Posting Preview.";

@@ -7,6 +7,9 @@ import { initAmplitude } from './amplitude';
 export type ConversionEvent =
   | 'signup_completed'
   | 'account_activated'
+  | 'job_form_started'
+  | 'job_form_step_completed'
+  | 'job_create_failed'
   | 'job_created'
   | 'clipper_applied';
 
