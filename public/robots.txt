@@ -1,5 +1,5 @@
 # robots.txt for marketplace.kreatli.com
-# Private app pages (dashboard, chat, profiles, jobs) send a noindex meta tag instead of being
+# Private app pages (dashboard, chat, profiles) send a noindex meta tag instead of being
 # blocked here, so crawlers can still see the noindex.
 
 User-agent: *

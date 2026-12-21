@@ -7,8 +7,12 @@ import { useBodyScroll } from '../../../hooks/useBodyScroll';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useDebounce } from '../../../hooks/useDebounce';
 import { useSearchParams } from '../../../hooks/useSearchParams';
+import { useSession } from '../../../hooks/useSession';
+import { requestPublicProfessionals } from '../../../services/public';
 import { requestProfessionals } from '../../../services/users';
 import { Api } from '../../../typings/api';
+import { Public } from '../../../typings/public';
+import { User } from '../../../typings/user';
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
 import { LazyList } from '../../various/LazyList';
@@ -19,7 +23,18 @@ import { ProfessionalListingSkeleton } from './ProfessionalListingSkeleton';
 
 const LIMIT = 12;
 
-export const ProfessionalListing = () => {
+interface Props {
+  /** First page of public profiles, rendered on the server for visitors and search engines. */
+  initialProfessionals?: Public.Professionals | null;
+}
+
+interface ProfessionalsPage {
+  professionals: (User.Professional | Public.Professional)[];
+  professionalsCount: number;
+}
+
+export const ProfessionalListing = ({ initialProfessionals }: Props) => {
+  const { isSignedIn, isLoading: isSessionLoading } = useSession();
   const { searchParamsAsObject, setSearchParams } = useSearchParams<Api.GetParams['/professionals']>();
 
   const [search, setSearch] = React.useState('');
@@ -34,9 +49,17 @@ export const ProfessionalListing = () => {
 
   const { data, isFetching, isLoading, isFetchingNextPage, hasNextPage, fetchNextPage } = useInfiniteQuery({
     initialPageParam: 1,
-    queryKey: ['professionals', requestProfessionalsQuery],
-    queryFn: ({ pageParam = 1 }) =>
-      requestProfessionals({ ...requestProfessionalsQuery, offset: (pageParam - 1) * LIMIT }),
+    enabled: !isSessionLoading,
+    queryKey: ['professionals', requestProfessionalsQuery, { isSignedIn }],
+    queryFn: ({ pageParam }): Promise<ProfessionalsPage> => {
+      const params = { ...requestProfessionalsQuery, offset: (pageParam - 1) * LIMIT };
+
+      return isSignedIn ? requestProfessionals(params) : requestPublicProfessionals(params);
+    },
+    initialData:
+      initialProfessionals && !isSignedIn && Object.keys(requestProfessionalsQuery).length === 0
+        ? { pages: [initialProfessionals], pageParams: [1] }
+        : undefined,
     getNextPageParam: (lastPage, allPages) =>
       lastPage.professionalsCount > allPages.length * LIMIT ? allPages.length + 1 : undefined,
   });
@@ -86,7 +109,7 @@ export const ProfessionalListing = () => {
     }
   }, [handleCloseFilters, isMobile]);
 
-  const shouldShowEmptyState = !isFetching && !cards.length;
+  const shouldShowEmptyState = !isSessionLoading && !isFetching && !cards.length;
 
   return (
     <div className={styles.wrapper}>
@@ -98,33 +121,46 @@ export const ProfessionalListing = () => {
         onChange={handleFiltersChange}
       />
       <div className={styles.cardsWrapper}>
-        <div className="flex gap-6 mb-6">
-          <div className="flex-1">
-            <Input
-              value={search}
-              startContent={<Icon icon="search" size={20} />}
-              aria-label="Search"
-              fullWidth
-              isClearable
-              labelPlacement="outside"
-              placeholder="Type here to search..."
-              onClear={handleClear}
-              onChange={handleSearchChange}
-            />
+        {!isSignedIn && (
+          <div className="mb-6">
+            <h1 className="text-3xl font-semibold mb-2">Browse clippers and editors</h1>
+            <p className="text-foreground-500">
+              See skills and experience without an account. Sign up free to message someone.
+            </p>
           </div>
-          {isMobile && (
-            <Button
-              isIconOnly
-              radius="full"
-              variant="flat"
-              color="secondary"
-              aria-label="Filters"
-              onClick={handleOpenFilters}
-            >
-              <Icon icon="filter" />
-            </Button>
-          )}
-        </div>
+        )}
+        {/* The public API has no text search, so visitors filter by skill, level and location. */}
+        {(isSignedIn || isMobile) && (
+          <div className="flex gap-6 mb-6">
+            <div className="flex-1">
+              {isSignedIn && (
+                <Input
+                  value={search}
+                  startContent={<Icon icon="search" size={20} />}
+                  aria-label="Search"
+                  fullWidth
+                  isClearable
+                  labelPlacement="outside"
+                  placeholder="Type here to search..."
+                  onClear={handleClear}
+                  onChange={handleSearchChange}
+                />
+              )}
+            </div>
+            {isMobile && (
+              <Button
+                isIconOnly
+                radius="full"
+                variant="flat"
+                color="secondary"
+                aria-label="Filters"
+                onClick={handleOpenFilters}
+              >
+                <Icon icon="filter" />
+              </Button>
+            )}
+          </div>
+        )}
         {shouldShowEmptyState ? (
           <EmptyState
             title="No results"

@@ -1,4 +1,4 @@
-import { Button, Card, CardBody, CardFooter, Divider, Link, User } from '@nextui-org/react';
+import { Button, Card, CardBody, CardFooter, Divider, Link, User as UserInfo } from '@nextui-org/react';
 import cx from 'classnames';
 import NextLink from 'next/link';
 import React from 'react';
@@ -7,12 +7,14 @@ import { SKILL_EMOJIS } from '../../../constants/skills';
 import { useSession } from '../../../hooks/useSession';
 import { Common } from '../../../typings/common';
 import { Job } from '../../../typings/job';
+import { Public } from '../../../typings/public';
+import { User } from '../../../typings/user';
 import { formatRelativeTime } from '../../../utils/dates';
 import { JobFeatures } from '../JobFeatures';
 import styles from './JobCard.module.scss';
 
 interface Props {
-  jobOffer: Omit<Job.Offer, '_id' | 'applications'> & { _id?: Common.Id };
+  jobOffer: (Omit<Job.Offer, '_id' | 'applications'> | Omit<Public.JobOffer, '_id'>) & { _id?: Common.Id };
   className?: string;
   header?: React.ReactNode;
   footer?: React.ReactNode;
@@ -28,7 +30,6 @@ export const JobCard = (props: Props) => {
     availabilityDuration,
     creationDate,
     creator,
-    hasApplied,
     location,
     paymentType,
     paymentValue,
@@ -37,6 +38,10 @@ export const JobCard = (props: Props) => {
     skills,
     title,
   } = jobOffer;
+
+  // Signed-out visitors get the job without the creator's id, channel handle or application state.
+  const { _id: creatorId, youtube } = creator as Partial<User.ShortInfoCreator>;
+  const hasApplied = 'hasApplied' in jobOffer && jobOffer.hasApplied;
 
   const isCompleted = jobOffer.status === 'completed';
   const hasFooter = !!footer;
@@ -53,17 +58,17 @@ export const JobCard = (props: Props) => {
   }, [skills]);
 
   const cardTitle = (
-    <h4 className="text-xl font-semibold">
+    <h3 className="text-xl font-semibold">
       {title} {skillEmojis}
-    </h4>
+    </h3>
   );
 
   const creatorBlock = !hideCreator && (
-    <User
+    <UserInfo
       name={creator.name}
       classNames={{ name: 'font-medium' }}
       avatarProps={{ src: creator.avatarUrl }}
-      description={creator.youtube.customUrl}
+      description={youtube?.customUrl}
     />
   );
 
@@ -76,8 +81,8 @@ export const JobCard = (props: Props) => {
         {header}
         {!hideCreator && (
           <div className="flex items-center justify-between mb-2">
-            {!shouldWrapInLink ? (
-              <NextLink href={`/profile/${creator._id}`} className="flex">
+            {!shouldWrapInLink && creatorId ? (
+              <NextLink href={`/profile/${creatorId}`} className="flex">
                 {creatorBlock}
               </NextLink>
             ) : (
@@ -109,7 +114,9 @@ export const JobCard = (props: Props) => {
             paymentValue={paymentValue}
             paymentValueTo={paymentValueTo}
           />
-          <p className="text-sm text-gray-400">Posted {relativeCreationDate}</p>
+          <p className="text-sm text-gray-400" suppressHydrationWarning>
+            Posted {relativeCreationDate}
+          </p>
         </div>
       </CardBody>
       {hasFooter && (

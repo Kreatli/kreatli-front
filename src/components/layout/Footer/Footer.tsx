@@ -4,12 +4,15 @@ import React from 'react';
 
 import LogoIcon from '../../../assets/images/logo.svg';
 import { BRAND_NAME } from '../../../constants/brand';
+import { ARE_PROFILES_PUBLIC } from '../../../constants/publicProfiles';
 import { getPageUrl, SEO_PAGE_TYPES, SEO_SECTION_PATHS } from '../../../content/seo/paths';
 import { SEO_SECTION_LABELS, SeoPageType } from '../../../content/seo/types';
 import { useSession } from '../../../hooks/useSession';
 
 const miscLinks = [
   { href: '/clipping-jobs', label: 'Clipping jobs' },
+  { href: '/jobs', label: 'Open jobs' },
+  ...(ARE_PROFILES_PUBLIC ? [{ href: '/professionals', label: 'Browse clippers' }] : []),
   { href: '/tools', label: 'Free tools' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },

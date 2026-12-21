@@ -10,7 +10,10 @@ import { useDebounce } from '../../../hooks/useDebounce';
 import { useSearchParams } from '../../../hooks/useSearchParams';
 import { useSession } from '../../../hooks/useSession';
 import { requestJobOffers } from '../../../services/job';
+import { requestPublicJobOffers } from '../../../services/public';
 import { Api } from '../../../typings/api';
+import { Job } from '../../../typings/job';
+import { Public } from '../../../typings/public';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
@@ -22,7 +25,18 @@ import { JobsListingSkeleton } from './JobsListingSkeleton';
 
 const LIMIT = 10;
 
-export const JobsListing = () => {
+interface Props {
+  /** First page of public jobs, rendered on the server for visitors and search engines. */
+  initialJobOffers?: Public.JobOffers | null;
+}
+
+interface JobOffersPage {
+  jobOffers: (Job.Offer | Public.JobOffer)[];
+  jobOffersCount: number;
+}
+
+export const JobsListing = ({ initialJobOffers }: Props) => {
+  const { currentUser, currentUserId, isSignedIn, isLoading: isSessionLoading } = useSession();
   const { searchParamsAsObject, setSearchParams } = useSearchParams<Api.GetParams['/job-offers']>();
 
   const [search, setSearch] = React.useState('');
@@ -37,8 +51,17 @@ export const JobsListing = () => {
 
   const { data, isFetching, isLoading, isFetchingNextPage, hasNextPage, fetchNextPage } = useInfiniteQuery({
     initialPageParam: 1,
-    queryKey: ['job-offers', requestJobOffersQuery],
-    queryFn: ({ pageParam = 1 }) => requestJobOffers({ ...requestJobOffersQuery, offset: (pageParam - 1) * LIMIT }),
+    enabled: !isSessionLoading,
+    queryKey: ['job-offers', requestJobOffersQuery, { isSignedIn }],
+    queryFn: ({ pageParam }): Promise<JobOffersPage> => {
+      const params = { ...requestJobOffersQuery, offset: (pageParam - 1) * LIMIT };
+
+      return isSignedIn ? requestJobOffers(params) : requestPublicJobOffers(params);
+    },
+    initialData:
+      initialJobOffers && !isSignedIn && Object.keys(requestJobOffersQuery).length === 0
+        ? { pages: [initialJobOffers], pageParams: [1] }
+        : undefined,
     getNextPageParam: (lastPage, allPages) =>
       (lastPage.jobOffersCount > allPages.length * LIMIT ? allPages.length + 1 : undefined), // prettier-ignore
   });
@@ -48,7 +71,6 @@ export const JobsListing = () => {
   }, [data?.pages]);
 
   const { setIsScrollDisabled } = useBodyScroll();
-  const { currentUser, currentUserId } = useSession();
   const isCreator = currentUser?.role === 'creator';
   const isMobile = useBreakpointValue({ LG: false }, true);
 
@@ -97,7 +119,7 @@ export const JobsListing = () => {
     }
   }, [handleCloseFilters, isMobile]);
 
-  const shouldShowEmptyState = !isFetching && !cards.length;
+  const shouldShowEmptyState = !isSessionLoading && !isFetching && !cards.length;
 
   const isExceededLimits = currentUser?.role === 'creator' && currentUser?.exceededLimits.jobOffers;
 
@@ -111,6 +133,12 @@ export const JobsListing = () => {
         onChange={handleFiltersChange}
       />
       <div className={styles.cardsWrapper}>
+        {!currentUser && (
+          <div className="mb-6">
+            <h1 className="text-3xl font-semibold mb-2">Open jobs from creators</h1>
+            <p className="text-foreground-500">Browse without an account. Sign up free when you want to apply.</p>
+          </div>
+        )}
         <div className="flex gap-4 mb-6">
           <Input
             value={search}
