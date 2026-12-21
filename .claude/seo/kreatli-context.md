@@ -202,3 +202,8 @@ pinned account fails, report it and skip the step rather than trying another acc
   which body-only edits don't bump (kreatli-vs-whop-clips body changed 3 Dec, registry said 21 Oct). `seo:audit` now
   takes the later of the registry date and the body file's last commit. When judging a hold by hand, use
   `git log -1 --format=%cs -- src/content/seo/bodies/<type>/<slug>.md`, not the registry date alone.
+- 2026-12-21: `seo:audit -- --inspect` can die on a `GOOGLE_SEARCH_CONSOLE_INSPECT_URL` "Request timed out." and write no report
+  (exit code 0, no `audit-<date>.md`). Check the file exists; a second run succeeded. Amplitude 23 Nov to 20 Dec: 87 of 187
+  `signup_completed` landed on /clipping-jobs, 60 on home, 12 on guides, 8 on hire; `job_created` 1 (home); `clipper_applied` 28
+  (home 17, clipping-jobs 11). Only 2 of 20 keyword candidates were new pages; the rest were already targets, ticketed or off-funnel
+  (clipping path, news clipping, UGC, software subscriptions).
