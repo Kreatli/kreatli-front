@@ -5163,4 +5163,37 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 118,
+    type: 'compare',
+    funnelSide: 'creator',
+    slug: 'video-editing-subscription-vs-freelancer',
+    title: 'Video Editing Subscription vs Freelancer',
+    metaDescription:
+      'Video editing subscription vs freelancer: what unlimited video editing really includes, what each costs per month, and which fits short clips or long videos.',
+    primaryKeyword: 'video editing subscription vs freelancer',
+    searchIntent: 'commercial',
+    wave: 1,
+    status: 'published',
+    ctaHref: '/jobs/create',
+    notes: 'SEO-111: 126 impressions on /compare for the primary (90d to 2026-12-18), no volume data. Subscription entry prices summarized from published plans found 2026-12-21; no vendor named',
+    relatedSlugs: ['freelance-clipper-vs-in-house-editor', 'clipping-marketplace-vs-video-editor-marketplace', 'cost-to-hire-a-video-editor'],
+    publishedAt: '2026-12-21',
+    targets: {
+      primary: { query: 'video editing subscription vs freelancer', variants: ['subscription video editing vs freelancer'], volume: null },
+      secondary: [
+        { query: 'unlimited video editing', variants: ['unlimited video editing service', 'unlimited video editing services'], volume: 110 },
+        { query: 'video editing subscription service', volume: 50 },
+      ],
+      questions: [
+        { id: 'cheaper', label: 'Is a video editing subscription cheaper than a freelancer?', headingPhrases: ['cheaper than a freelancer'] },
+        { id: 'unlimited', label: 'Are unlimited video editing services really unlimited?', headingPhrases: ['really unlimited'] },
+        { id: 'short', label: 'Should I hire a freelancer or a subscription for short-form clips?', headingPhrases: ['for short-form clips'] },
+      ],
+      ownedElsewhere: [
+        { query: 'video editor job description', owner: '/guides/video-editor-job-description' },
+      ],
+      exceptions: [],
+    },
+  },
 ];
