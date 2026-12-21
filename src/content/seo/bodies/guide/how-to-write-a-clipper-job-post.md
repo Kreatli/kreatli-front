@@ -2,7 +2,7 @@
 
 Good clippers skip vague job posts. If your post says "need video editor for TikTok, DM rates," qualified clippers cannot tell whether the job is a quick caption pass, full VOD review, a weekly retainer, or a chaotic revision loop. A strong **clipper job description** states the content type, source footage, deliverables, style, volume, and budget. **Kreatli Marketplace** works best when creators post clear clipping jobs like that.
 
-Use this guide, and the copy-paste template near the end, to write a job post that attracts clippers who can actually do the work. For the wider hiring process, see [how to hire a clipper](/guides/how-to-hire-a-clipper).
+Use this guide, and the copy-paste template near the end, to write a job post that attracts clippers who can actually do the work. For the wider hiring process, see [how to hire a clipper](/guides/how-to-hire-a-clipper). Hiring a long-form or general editor instead? Use our [video editor job description](/guides/video-editor-job-description) template.
 
 ## The core clipper job post formula
 

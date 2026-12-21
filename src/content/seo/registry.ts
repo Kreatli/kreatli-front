@@ -5126,4 +5126,41 @@ export const SEO_PAGES: SeoPage[] = [
       exceptions: [],
     },
   },
+  {
+    id: 117,
+    type: 'guide',
+    funnelSide: 'creator',
+    slug: 'video-editor-job-description',
+    title: 'Video Editor Job Description: Free Template for Creators',
+    seoTitle: 'Video Editor Job Description: Free Template',
+    metaDescription:
+      'Video editor job description template for creators: video editor duties, requirements and pay, plus short-form, YouTube and faceless versions.',
+    primaryKeyword: 'video editor job description',
+    searchIntent: 'commercial',
+    wave: 1,
+    status: 'published',
+    ctaHref: '/jobs/create',
+    notes: 'SEO-110: video editor job description 720/mo worldwide LOW. SERP 2026-12-21: HR template sites (Glassdoor, Indeed, LinkedIn, Workable) written for studios; this page is for creators hiring one freelance editor',
+    relatedSlugs: ['how-to-write-a-clipper-job-post', 'cost-to-hire-a-video-editor', 'how-to-brief-a-clipper'],
+    publishedAt: '2026-12-21',
+    targets: {
+      primary: { query: 'video editor job description', variants: ['video editor job description template'], volume: 720 },
+      secondary: [
+        { query: 'video editor duties', variants: ['video editor responsibilities', 'video editor job responsibilities'], volume: 720 },
+        { query: 'video editor job requirements', volume: 720 },
+        { query: 'video editor skills', volume: 1600 },
+      ],
+      questions: [
+        { id: 'include', label: 'What should a video editor job description include?', headingPhrases: ['what should a video editor job description include'] },
+        { id: 'duties', label: "What are a video editor's main duties?", headingPhrases: ['main duties'] },
+        { id: 'skills', label: 'What skills should I ask for in a video editor?', headingPhrases: ['what skills should i ask for'] },
+        { id: 'pay', label: 'Should I put the pay in a video editor job post?', headingPhrases: ['put the pay'] },
+      ],
+      ownedElsewhere: [
+        { query: 'clipper job post', owner: '/guides/how-to-write-a-clipper-job-post' },
+        { query: 'video editor job post', owner: '/guides/how-to-write-a-clipper-job-post' },
+      ],
+      exceptions: [],
+    },
+  },
 ];
