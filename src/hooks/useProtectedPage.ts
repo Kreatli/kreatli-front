@@ -3,15 +3,15 @@ import React from 'react';
 
 import { useSession } from './useSession';
 
-export const useProtectedPage = () => {
+export const useProtectedPage = (isProtected = true) => {
   const router = useRouter();
   const { isSignedIn, isLoading } = useSession();
 
   React.useEffect(() => {
-    if (!isLoading && !isSignedIn) {
+    if (isProtected && !isLoading && !isSignedIn) {
       router.replace('/');
     }
-  }, [isLoading, isSignedIn, router]);
+  }, [isLoading, isProtected, isSignedIn, router]);
 
   return {
     isSignedIn,

@@ -6,6 +6,7 @@ import React from 'react';
 
 import { PageHead } from '../../components/seo/PageHead';
 import { StaticPageLayout } from '../../components/tools/StaticPageLayout';
+import { ARE_PROFILES_PUBLIC } from '../../constants/publicProfiles';
 import { breadcrumbSchema, faqSchema, organizationRef } from '../../content/seo/schema';
 import { SeoPage } from '../../content/seo/types';
 import { getAbsoluteUrl, getPageUrl, getPublishedPagesByType } from '../../content/seo/utils';
@@ -115,6 +116,11 @@ const HireClippersPage = ({ pages }: Props) => (
             <Button as={NextLink} href="/guides/how-to-hire-a-clipper" variant="bordered" size="lg">
               How hiring works
             </Button>
+            {ARE_PROFILES_PUBLIC && (
+              <Button as={NextLink} href="/professionals" variant="light" color="secondary" size="lg">
+                Browse clippers
+              </Button>
+            )}
           </div>
         </>
       }

@@ -3,13 +3,14 @@ import NextLink from 'next/link';
 import React from 'react';
 
 import { COUNTRY_LABELS } from '../../../constants/countries';
+import { Public } from '../../../typings/public';
 import { User } from '../../../typings/user';
 import { getUserSkills } from '../../../utils/user';
 import { TierImage } from '../../various/TierImage';
 import styles from './ProfessionalListing.module.scss';
 
 interface Props {
-  cards: User.Professional[];
+  cards: (User.Professional | Public.Professional)[];
 }
 
 export const ProfessionalListingCards = ({ cards }: Props) => {

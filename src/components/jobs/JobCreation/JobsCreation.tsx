@@ -10,12 +10,13 @@ import { useNotifications } from '../../../hooks/useNotifications';
 import { useSession } from '../../../hooks/useSession';
 import { trackConversion } from '../../../lib/analytics';
 import { requestJobOfferCreation } from '../../../services/job';
+import { canPostJobs } from '../../../utils/canPostJobs';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { clearJobDraft, getJobDraft, saveJobDraft } from '../../../utils/jobDraft';
 import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
 import { CLIPPING_JOB_TEMPLATE, DEFAULT_VALUES, DefaultValues } from './constants';
-import { ActionNotice, ReviewNotice } from './JobsCreationNotices';
+import { ActionNotice, RejectedNotice } from './JobsCreationNotices';
 import { JobsCreationStep1 } from './JobsCreationStep1';
 import { JobsCreationStep2 } from './JobsCreationStep2';
 import { JobsCreationStep3 } from './JobsCreationStep3';
@@ -36,7 +37,7 @@ export const JobsCreation = () => {
   const [isFilledByStep, setIsFilledByStep] = React.useState<boolean[]>([]);
 
   const { currentUser, currentUserId } = useSession();
-  const isUnderReview = currentUser?.role === 'creator' && !currentUser.isVerified;
+  const isRejected = currentUser?.role === 'creator' && !canPostJobs(currentUser);
   const [draft, setDraft] = React.useState(() => (currentUserId ? getJobDraft(currentUserId) : null));
   // The selects and skill tags only read their value when they mount, so remount them after a reset.
   const [formKey, setFormKey] = React.useState(0);
@@ -58,7 +59,7 @@ export const JobsCreation = () => {
   const isTextEmpty = !watch(['title', 'shortDescription', 'description']).some((value) => value.trim());
 
   React.useEffect(() => {
-    trackConversion('job_form_started', { is_approved: !isUnderReview, has_draft: !!draft });
+    trackConversion('job_form_started', { is_approved: !!currentUser?.isVerified, has_draft: !!draft });
     // Once per visit to the form.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -203,7 +204,7 @@ export const JobsCreation = () => {
     <>
       <h2 className="text-3xl text-secondary font-bold mb-4">Create job posting</h2>
       <p className="mb-6">{description}</p>
-      {isUnderReview && <ReviewNotice userId={currentUserId} />}
+      {isRejected && <RejectedNotice />}
       {draft && (
         <ActionNotice
           title="We kept your draft"
@@ -257,10 +258,10 @@ export const JobsCreation = () => {
                     <Button
                       type="submit"
                       color="secondary"
-                      isDisabled={currentUser?.role === 'admin' || isUnderReview}
+                      isDisabled={currentUser?.role === 'admin' || isRejected}
                       isLoading={isPending}
                     >
-                      {isUnderReview ? 'Waiting for approval' : 'Create job posting'}
+                      {isRejected ? 'Posting is off' : 'Create job posting'}
                     </Button>
                   )}
                 </div>

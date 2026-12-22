@@ -1,67 +1,80 @@
 import { useQuery } from '@tanstack/react-query';
-import Head from 'next/head';
+import { GetStaticPaths, GetStaticProps } from 'next';
 import { useRouter } from 'next/router';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
 import { JobPage } from '../../components/jobs/JobPage';
-import { useProtectedPage } from '../../hooks/useProtectedPage';
+import { PageHead } from '../../components/seo/PageHead';
+import { EmptyState } from '../../components/various/EmptyState';
+import { breadcrumbSchema } from '../../content/seo/schema';
+import { useSession } from '../../hooks/useSession';
 import { requestJobOffer } from '../../services/job';
+import { requestPublicJobOffer } from '../../services/public';
 import { Common } from '../../typings/common';
+import { Public } from '../../typings/public';
+import { getMetaDescription, getPublicData, PUBLIC_PAGE_REVALIDATE_SECONDS } from '../../utils/publicPage';
 
-const JobOffer = () => {
-  const { isSignedIn } = useProtectedPage();
+interface Props {
+  publicJobOffer: Public.JobOffer | null;
+}
+
+const JobOffer = ({ publicJobOffer }: Props) => {
+  const { isSignedIn, isLoading: isSessionLoading } = useSession();
   const router = useRouter();
-  const jobOfferId = router.query.id as Common.MaybeId;
+  const jobOfferId = router.query.id as Common.Id;
 
-  const fetchJobOffer = () => {
-    if (jobOfferId) {
-      return requestJobOffer(jobOfferId);
-    }
-
-    return undefined;
-  };
-
-  const { data } = useQuery({
+  const { data: memberJobOffer } = useQuery({
     meta: {
       showNotificationError: true,
     },
+    enabled: isSignedIn,
     queryKey: ['job-offer', jobOfferId],
-    queryFn: fetchJobOffer,
+    queryFn: () => requestJobOffer(jobOfferId),
   });
 
-  if (!isSignedIn) {
-    return null;
-  }
-
-  const pageTitle = `${data?.title ?? ''} | Kreatli Marketplace`;
+  const jobOffer = (isSignedIn && memberJobOffer) || publicJobOffer;
+  const path = `/jobs/${jobOfferId}`;
 
   return (
     <>
-      <Head>
-        <title>{pageTitle}</title>
-        <meta name="description" content="Kreatli Marketplace" />
-      </Head>
+      <PageHead
+        title={`${jobOffer?.title ?? 'Job'} | Kreatli Marketplace`}
+        description={
+          publicJobOffer ? getMetaDescription(publicJobOffer.shortDescription) : 'This job is not open to the public.'
+        }
+        path={path}
+        noindex={!publicJobOffer}
+        jsonLd={breadcrumbSchema([
+          { name: 'Open jobs', path: '/jobs' },
+          { name: jobOffer?.title ?? 'Job', path },
+        ])}
+      />
       <div className="container max-w-screen-lg mx-auto px-6 flex-1 flex flex-col justify-between">
-        {data && <JobPage {...data} />}
+        {jobOffer && <JobPage {...jobOffer} />}
+        {!jobOffer && !isSessionLoading && !isSignedIn && (
+          <EmptyState
+            title="This job is no longer open"
+            text="It may have been filled or closed. If you applied to it, sign in to see it."
+            link={{ href: '/jobs', label: 'See open jobs' }}
+          />
+        )}
       </div>
     </>
   );
 };
 
-export const getStaticPaths = async () => {
-  return {
-    paths: [],
-    fallback: true,
-  };
-};
+export const getStaticPaths: GetStaticPaths = async () => ({
+  paths: [],
+  fallback: 'blocking',
+});
 
-export async function getStaticProps({ locale }: { locale: string }) {
-  return {
-    props: {
-      ...(await serverSideTranslations(locale, ['common'])),
-    },
-  };
-}
+export const getStaticProps: GetStaticProps<Props> = async ({ locale, params }) => ({
+  props: {
+    publicJobOffer: await getPublicData(() => requestPublicJobOffer(params?.id as Common.Id)),
+    ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
+  },
+  revalidate: PUBLIC_PAGE_REVALIDATE_SECONDS,
+});
 
 export default JobOffer;

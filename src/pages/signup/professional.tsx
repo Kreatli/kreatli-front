@@ -5,16 +5,20 @@ import React from 'react';
 
 import { SignUpProfessional } from '../../components/auth/SignUpProfessional';
 import { useSession } from '../../hooks/useSession';
+import { consumePostAuthRedirect } from '../../utils/postAuthRedirect';
 
 const Professional = () => {
-  const { isSignedIn, isLoading } = useSession();
+  const { currentUser, isSignedIn, isLoading } = useSession();
   const router = useRouter();
 
+  const hasRedirected = React.useRef(false);
+
   React.useLayoutEffect(() => {
-    if (!isLoading && isSignedIn) {
-      router.replace('/');
+    if (!isLoading && isSignedIn && !hasRedirected.current) {
+      hasRedirected.current = true;
+      router.replace(consumePostAuthRedirect(currentUser?.role, '/jobs'));
     }
-  }, [isLoading, isSignedIn, router]);
+  }, [currentUser?.role, isLoading, isSignedIn, router]);
 
   if (isSignedIn) {
     return null;

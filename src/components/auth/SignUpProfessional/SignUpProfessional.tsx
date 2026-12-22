@@ -1,15 +1,20 @@
 import { Accordion, AccordionItem, Button, Progress, Selection } from '@nextui-org/react';
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next';
+import { omit } from 'ramda';
 import React from 'react';
 import { useForm } from 'react-hook-form';
 
+import { useGoogleSignUp } from '../../../hooks/useGoogleSignUp';
 import { useNotifications } from '../../../hooks/useNotifications';
+import { useStartSession } from '../../../hooks/useStartSession';
 import { trackConversion } from '../../../lib/analytics';
-import { requestSignUpProfessional } from '../../../services/auth';
+import { requestGoogleSignUpProfessional, requestSignUpProfessional } from '../../../services/auth';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
+import { TextDivider } from '../../various/TextDivider';
+import { GoogleAccountNote, GoogleButton } from '../GoogleSignIn';
 import { DEFAULT_VALUES, DefaultValues } from './constants';
 import { SignUpProfessionalStep1 } from './SignUpProfessionalStep1';
 import { SignUpProfessionalStep2 } from './SignUpProfessionalStep2';
@@ -30,14 +35,28 @@ export const SignUpProfessional = () => {
   const [selectedKeys, setSelectedKeys] = React.useState<Set<string | number>>(new Set(['0']));
   const [isFilledByStep, setIsFilledByStep] = React.useState([false, false, false]);
 
+  const { signUp: googleSignUp, setSignUp: setGoogleSignUp } = useGoogleSignUp();
   const pushNotification = useNotifications((state) => state.pushNotification);
   const {
     control,
     formState: { errors },
     handleSubmit,
+    getValues,
     register,
+    setValue,
     trigger,
-  } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onBlur' });
+  } = useForm({ defaultValues: { ...DEFAULT_VALUES, name: googleSignUp?.name ?? '' }, mode: 'onBlur' });
+
+  const startSession = useStartSession();
+  // The inputs only read a value set from code when they mount, so remount them after filling in the name.
+  const [step1Key, setStep1Key] = React.useState(0);
+
+  React.useEffect(() => {
+    if (googleSignUp?.name && !getValues('name')) {
+      setValue('name', googleSignUp.name);
+      setStep1Key((key) => key + 1);
+    }
+  }, [getValues, googleSignUp, setValue]);
 
   const isValidByStep = FIELDS_BY_STEP.map((fields) => !fields.some((field) => errors[field]));
 
@@ -91,6 +110,31 @@ export const SignUpProfessional = () => {
     },
   });
 
+  const { mutate: mutateWithGoogle, isPending: isGooglePending } = useMutation({
+    mutationFn: requestGoogleSignUpProfessional,
+    onSuccess: (data) => {
+      window.rdt?.('track', 'SignUp');
+      trackConversion('signup_completed', { role: 'professional', method: 'google' });
+      pushNotification({
+        message: "Welcome! We're reviewing your profile. You can apply for jobs once it's approved.",
+        color: 'success',
+        icon: 'success',
+      });
+      // The page moves signed-in people on.
+      startSession(data);
+      setGoogleSignUp(null);
+    },
+    onError: (error: any) => {
+      // The Google confirmation expired. What they typed stays in the form.
+      if (error?.response?.status === 401) {
+        setGoogleSignUp(null);
+        setSelectedKeys(new Set(['0']));
+      }
+
+      pushNotification({ message: getErrorMessage(error), color: 'danger', icon: 'error' });
+    },
+  });
+
   const onSubmit = (data: DefaultValues) => {
     const dataWithoutIds = {
       ...data,
@@ -98,15 +142,24 @@ export const SignUpProfessional = () => {
       experiences: data.experiences.map(({ id: _, ...rest }) => rest),
     };
 
+    if (googleSignUp) {
+      mutateWithGoogle({ ...omit(['email', 'password'], dataWithoutIds), signUpToken: googleSignUp.signUpToken });
+
+      return;
+    }
+
     mutate(dataWithoutIds);
   };
 
   const steps = [
     {
       title: 'Step 1 - Basic Information',
-      subtitle:
-        'Fill out a form that includes i.a. your name, email, and password to create an account on the platform',
-      render: <SignUpProfessionalStep1 register={register} errors={errors} />,
+      subtitle: googleSignUp
+        ? 'Check your name and choose your country'
+        : 'Fill out a form that includes i.a. your name, email, and password to create an account on the platform',
+      render: (
+        <SignUpProfessionalStep1 key={step1Key} register={register} errors={errors} isGoogle={!!googleSignUp} />
+      ),
     },
     {
       title: 'Step 2 - Creating a Profile',
@@ -139,7 +192,7 @@ export const SignUpProfessional = () => {
   const disabledKeys = new Set(
     steps
       .map((_, index) => index)
-      .filter((index) => isSuccess || isPending || (index > 0 && !isFilledByStep[index - 1]))
+      .filter((index) => isSuccess || isPending || isGooglePending || (index > 0 && !isFilledByStep[index - 1]))
       .map((index) => index.toString()),
   );
 
@@ -147,6 +200,16 @@ export const SignUpProfessional = () => {
     <div className="container max-w-screen-lg mx-auto px-6">
       <h2 className="text-3xl text-secondary font-bold mb-4">Sign up</h2>
       <p className="mb-6">{description}</p>
+      <div className="mb-8">
+        {googleSignUp ? (
+          <GoogleAccountNote />
+        ) : (
+          <div className="max-w-sm flex flex-col gap-4">
+            <GoogleButton />
+            <TextDivider>or fill in the form with your email</TextDivider>
+          </div>
+        )}
+      </div>
       <Progress className="mb-10" value={progressValue} color="secondary" />
       <form noValidate onSubmit={handleSubmit(onSubmit)}>
         <Accordion
@@ -180,7 +243,7 @@ export const SignUpProfessional = () => {
                     </Button>
                   )}
                   {index === steps.length - 1 && (
-                    <Button type="submit" color="secondary" isLoading={isPending}>
+                    <Button type="submit" color="secondary" isLoading={isPending || isGooglePending}>
                       Create profile
                     </Button>
                   )}

@@ -5,7 +5,9 @@ import React from 'react';
 
 import { AVAILABILITY_OPTIONS, DURATION_OPTIONS } from '../../../constants/availability';
 import { LOCATION_OPTIONS } from '../../../constants/location';
+import { ARE_PROFILES_PUBLIC } from '../../../constants/publicProfiles';
 import { SKILL_DESCRIPTIONS, SKILL_EMOJIS, SKILL_LABELS, SKILLS } from '../../../constants/skills';
+import { useSession } from '../../../hooks/useSession';
 import { Api } from '../../../typings/api';
 import { Skill } from '../../../typings/skill';
 import { Menu } from '../../various/Menu';
@@ -20,6 +22,7 @@ interface Props {
 }
 
 export const JobsListingFilters = ({ filters, isOpen, isMobile, onChange, onClose }: Props) => {
+  const { isSignedIn } = useSession();
   const ref = React.useRef<HTMLDivElement>(null);
 
   const handleFilterSelect = (key: any) => (values: string[]) => {
@@ -97,12 +100,14 @@ export const JobsListingFilters = ({ filters, isOpen, isMobile, onChange, onClos
                 label="Job postings"
                 description="Find YouTube creators to work with"
               />
-              <Menu.Item
-                href="/professionals"
-                icon="group"
-                label="Professionals"
-                description="Look for professionals to connect and work with"
-              />
+              {(isSignedIn || ARE_PROFILES_PUBLIC) && (
+                <Menu.Item
+                  href="/professionals"
+                  icon="group"
+                  label="Professionals"
+                  description="Look for professionals to connect and work with"
+                />
+              )}
             </Menu.Group>
             <Menu.Group title="Qualifications">
               {Object.values(SKILLS).map((key) => (

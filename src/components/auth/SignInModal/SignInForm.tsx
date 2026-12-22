@@ -10,6 +10,8 @@ import { useSession } from '../../../hooks/useSession';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { consumePostAuthRedirect } from '../../../utils/postAuthRedirect';
 import { InputPassword } from '../../various/InputPassword';
+import { TextDivider } from '../../various/TextDivider';
+import { GoogleButton } from '../GoogleSignIn';
 import { SignInCreatorSSO } from './SignInCreatorSSO';
 
 interface Props {
@@ -95,10 +97,11 @@ export const SignInForm = ({ onClick, onSuccess }: Props) => {
           Sign in
         </Button>
       </div>
-      <div className="flex items-center mb-6 text-sm text-foreground-500 after:flex-1 after:content-[''] after:p-[0.5px] after:bg-foreground-200 after:m-2 before:flex-1 before:content-[''] before:p-[0.5px] before:bg-foreground-200 before:m-2">
-        YouTube creator?
+      <div className="flex flex-col gap-4">
+        <TextDivider>or</TextDivider>
+        <GoogleButton onSignedIn={onSuccess} />
+        <SignInCreatorSSO onSuccess={onSuccess} />
       </div>
-      <SignInCreatorSSO onSuccess={onSuccess} />
     </form>
   );
 };

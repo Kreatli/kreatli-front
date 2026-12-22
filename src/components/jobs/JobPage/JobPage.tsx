@@ -7,9 +7,12 @@ import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
 import { Common } from '../../../typings/common';
 import { Job } from '../../../typings/job';
+import { Public } from '../../../typings/public';
+import { User } from '../../../typings/user';
 import { formatRelativeTime } from '../../../utils/dates';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { BottomBar } from '../../various/BottomBar';
+import { GuestActions } from '../../various/GuestActions';
 import { PaymentMethods } from '../../various/PaymentMethods';
 import { Tag } from '../../various/Tag';
 import { TierImage } from '../../various/TierImage';
@@ -18,21 +21,17 @@ import { JobFeatures } from '../JobFeatures';
 import { JobOthers } from '../JobOthers';
 import styles from './JobPage.module.scss';
 
-interface Props extends Omit<Job.Offer, '_id' | 'applications'> {
-  _id?: Common.Id;
-}
+type Props = (Omit<Job.Offer, '_id' | 'applications'> | Omit<Public.JobOffer, '_id'>) & { _id?: Common.Id };
 
 export const JobPage = (props: Props) => {
   const {
     _id: id,
-    additionalInformation,
     applicationsCount,
     availability,
     availabilityDuration,
     creationDate,
     creator,
     description,
-    hasApplied,
     location,
     paymentPreferences,
     paymentType,
@@ -42,7 +41,14 @@ export const JobPage = (props: Props) => {
     skills,
     status,
     title,
+    ...memberDetails
   } = props;
+
+  // Signed-out visitors get the job without these member-only details.
+  const { _id: creatorId, youtube } = creator as Partial<User.ShortInfoCreator>;
+  const additionalInformation =
+    'additionalInformation' in memberDetails ? memberDetails.additionalInformation : undefined;
+  const hasApplied = 'hasApplied' in memberDetails && memberDetails.hasApplied;
 
   const isMobile = useBreakpointValue({ SM: false }, true);
   const { isOpen, onOpen, onClose } = useDisclosure();
@@ -55,26 +61,37 @@ export const JobPage = (props: Props) => {
     return formatRelativeTime(creationDate);
   }, [creationDate]);
 
+  const creatorContent = (
+    <>
+      <Avatar
+        src={creator.avatarUrl}
+        name={creator.name}
+        className="w-14 h-14 sm:w-20 sm:h-20"
+        radius="full"
+        isBordered
+      />
+      <div>
+        <p className="text-lg font-semibold leading-6">
+          {creator.name}
+          <TierImage tier={creator.tier} className="w-6 h-6" isInline />
+        </p>
+        {youtube && <p className="text-sm text-gray-400">{youtube.customUrl}</p>}
+      </div>
+    </>
+  );
+
   const userCardContent = (
     <>
-      <NextLink href={`/profile/${creator._id}`} className="flex sm:flex-col items-center gap-4">
-        <Avatar
-          src={creator.avatarUrl}
-          name={creator.name}
-          className="w-14 h-14 sm:w-20 sm:h-20"
-          radius="full"
-          isBordered
-        />
-        <div>
-          <p className="text-lg font-semibold leading-6">
-            {creator.name}
-            <TierImage tier={creator.tier} className="w-6 h-6" isInline />
-          </p>
-          <p className="text-sm text-gray-400">{creator.youtube.customUrl}</p>
-        </div>
-      </NextLink>
+      {creatorId ? (
+        <NextLink href={`/profile/${creatorId}`} className="flex sm:flex-col items-center gap-4">
+          {creatorContent}
+        </NextLink>
+      ) : (
+        <div className="flex sm:flex-col items-center gap-4">{creatorContent}</div>
+      )}
       {!isMobile && <PaymentMethods methods={paymentPreferences} />}
       <div className="flex flex-col items-center gap-1">
+        {!currentUser && <GuestActions label="Sign up free to apply" accountType="professional" />}
         {isProfessional &&
           (!isPosted || hasApplied ? (
             <Button isDisabled color="secondary" onClick={onOpen}>
@@ -105,8 +122,10 @@ export const JobPage = (props: Props) => {
     <>
       <div className={styles.wrapper}>
         <div className="flex-1">
-          <p className="text-sm text-gray-400">Posted {relativeCreationDate}</p>
-          <h3 className="text-2xl font-semibold mb-2">{title}</h3>
+          <p className="text-sm text-gray-400" suppressHydrationWarning>
+            Posted {relativeCreationDate}
+          </p>
+          <h1 className="text-2xl font-semibold mb-2">{title}</h1>
           <JobFeatures
             location={location}
             availability={availability}
@@ -132,9 +151,9 @@ export const JobPage = (props: Props) => {
         </div>
         {!isMobile && <div className={styles.userCard}>{userCardContent}</div>}
       </div>
-      <JobOthers id={id} creatorName={creator.name} />
+      {currentUser && <JobOthers id={id} creatorName={creator.name} />}
       {isMobile && <BottomBar className="flex items-center justify-between gap-4">{userCardContent}</BottomBar>}
-      {id && (
+      {id && currentUser && (
         <JobApplicationModal
           isOpen={isOpen}
           jobOfferId={id}

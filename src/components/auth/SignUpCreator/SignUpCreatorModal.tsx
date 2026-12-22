@@ -4,11 +4,10 @@ import React from 'react';
 
 import { useSession } from '../../../hooks/useSession';
 import { useSignUpCreatorModal } from '../../../hooks/useSignUpCreatorModal';
-import { SignUpCreatorForm } from './SignUpCreatorForm';
-import { SignUpCreatorSSO } from './SignUpCreatorSSO';
+import { SignUpCreatorOptions } from './SignUpCreatorOptions';
 
 export const SignUpCreatorModal = () => {
-  const { t } = useTranslation(['common', 'signUp']);
+  const { t } = useTranslation(['signUp']);
   const { isSignedIn } = useSession();
   const { isOpen, close } = useSignUpCreatorModal();
 
@@ -21,11 +20,7 @@ export const SignUpCreatorModal = () => {
       <ModalContent>
         <ModalHeader>{t('signUp:join_as_creator')}</ModalHeader>
         <ModalBody className="gap-6">
-          <SignUpCreatorForm onSuccess={close} />
-          <div className="flex items-center text-foreground-500 after:flex-1 after:content-[''] after:p-[0.5px] after:bg-foreground-200 after:m-2 before:flex-1 before:content-[''] before:p-[0.5px] before:bg-foreground-200 before:m-2">
-            {t('common:or')}
-          </div>
-          <SignUpCreatorSSO onSuccess={close} />
+          <SignUpCreatorOptions onSignedIn={close} onEmailSent={close} />
         </ModalBody>
         <ModalFooter />
       </ModalContent>

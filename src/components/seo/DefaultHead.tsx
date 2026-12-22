@@ -13,9 +13,9 @@ const PRIVATE_ROUTE_PREFIXES = [
   '/admin',
   '/chat',
   '/dashboard',
-  '/jobs',
-  '/professionals',
-  '/profile',
+  '/jobs/create',
+  '/profile/[id]/connections',
+  '/profile/[id]/jobs',
   '/reset-password',
   '/signup',
 ];

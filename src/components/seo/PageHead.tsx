@@ -48,8 +48,9 @@ export const PageHead = ({ title, description, path, ogType = 'website', ogImage
           // eslint-disable-next-line react/no-array-index-key
           key={`jsonld-${index}`}
           type="application/ld+json"
+          // Job titles and profile names are written by users, so "<" is escaped to keep them inside the script tag.
           // eslint-disable-next-line react/no-danger
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
         />
       ))}
     </Head>
