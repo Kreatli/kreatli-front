@@ -75,17 +75,17 @@ export const JobReviewForm = ({ jobOfferId, jobOfferStatus, onCancel, onSuccess 
     <form noValidate onSubmit={handleSubmit(onSubmit)}>
       <div className="flex flex-col justify-center gap-4">
         {!isCompleted && (
+          // Radio passes its ref to the label, so register() can't read the choice and it was saved empty.
           <Controller
-            control={control}
             name="reason"
+            control={control}
             rules={VALIDATION_RULES.REQUIRED}
-            render={({ field: { ref, value, onBlur, onChange } }) => (
+            render={({ field: { value, onBlur, onChange } }) => (
               <RadioGroup
-                ref={ref}
                 label="Reason"
                 color="secondary"
-                value={value}
                 isInvalid={!!errors.reason}
+                value={value}
                 onBlur={onBlur}
                 onValueChange={onChange}
               >

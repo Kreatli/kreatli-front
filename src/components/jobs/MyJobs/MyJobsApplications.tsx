@@ -66,7 +66,7 @@ export const MyJobsApplications = () => {
 
     return {
       title: 'No pending applications',
-      text: 'You haven\'t applied for any job yet. Let\'s fix this',
+      text: 'Applications waiting for an answer show up here.',
       link: { href: '/jobs', label: 'Browse jobs' },
     };
   }, [selectedTab]);
