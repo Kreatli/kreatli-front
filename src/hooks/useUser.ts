@@ -13,7 +13,7 @@ export const useUser = <T extends User.Type = User.Type>(userId: Common.MaybeId,
     return undefined;
   };
 
-  const { data } = useQuery({
+  const { data, isError } = useQuery({
     meta: {
       showErrorNotification: refetch,
     },
@@ -24,5 +24,6 @@ export const useUser = <T extends User.Type = User.Type>(userId: Common.MaybeId,
 
   return {
     user: data as T | undefined,
+    isError,
   };
 };

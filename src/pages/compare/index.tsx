@@ -29,7 +29,7 @@ const CompareIndexPage = ({ pages }: Props) => (
 export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
   props: {
     pages: getPublishedPagesByType('compare'),
-    ...(await serverSideTranslations(locale ?? 'en', ['common'])),
+    ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
   },
 });
 

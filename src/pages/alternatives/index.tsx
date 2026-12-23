@@ -44,7 +44,7 @@ const AlternativesIndexPage = ({ pages }: Props) => (
 export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
   props: {
     pages: getPublishedPagesByType('alternatives'),
-    ...(await serverSideTranslations(locale ?? 'en', ['common'])),
+    ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
   },
 });
 

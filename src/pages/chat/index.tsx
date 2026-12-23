@@ -30,7 +30,7 @@ Chat.getLayout = (page: any) => <ChatLayout>{page}</ChatLayout>;
 export async function getStaticProps({ locale }: { locale: string }) {
   return {
     props: {
-      ...(await serverSideTranslations(locale, ['common'])),
+      ...(await serverSideTranslations(locale, ['common', 'signIn', 'signUp'])),
     },
   };
 }

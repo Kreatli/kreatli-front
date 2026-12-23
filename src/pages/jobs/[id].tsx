@@ -24,9 +24,9 @@ const JobOffer = ({ publicJobOffer }: Props) => {
   const router = useRouter();
   const jobOfferId = router.query.id as Common.Id;
 
-  const { data: memberJobOffer } = useQuery({
+  const { data: memberJobOffer, isError: isMemberJobMissing } = useQuery({
     meta: {
-      showNotificationError: true,
+      showErrorNotification: true,
     },
     enabled: isSignedIn,
     queryKey: ['job-offer', jobOfferId],
@@ -56,6 +56,13 @@ const JobOffer = ({ publicJobOffer }: Props) => {
           <EmptyState
             title="This job is no longer open"
             text="It may have been filled or closed. If you applied to it, sign in to see it."
+            link={{ href: '/jobs', label: 'See open jobs' }}
+          />
+        )}
+        {!jobOffer && isSignedIn && isMemberJobMissing && (
+          <EmptyState
+            title="We couldn't open this job"
+            text="It may have been removed, or the link is wrong."
             link={{ href: '/jobs', label: 'See open jobs' }}
           />
         )}

@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { isAxiosError } from 'axios';
 import { useRouter } from 'next/router';
 import React from 'react';
 
@@ -6,6 +7,11 @@ import { identifyUser } from '../lib/analytics';
 import { requestSignIn } from '../services/auth';
 import { requestCurrentUser } from '../services/user';
 import { useApplicationLoader } from './useApplicationLoader';
+
+/** The API turned the login itself down. Outages and dropped connections must not sign people out. */
+const isLoginRejected = (error: unknown) => isAxiosError(error) && [401, 403].includes(error.response?.status ?? 0);
+
+const MAX_RETRIES = 2;
 
 export const useSession = () => {
   const queryClient = useQueryClient();
@@ -26,12 +32,13 @@ export const useSession = () => {
     router.push('/');
   }, [queryClient, router]);
 
-  const { data, isLoading, isError } = useQuery({
+  const { data, error, isLoading, isError } = useQuery({
     queryKey: ['user'],
     queryFn: requestCurrentUser,
     refetchOnMount: false,
     // For visitors this request always fails. Asking again whenever a component mounts sends the page back to loading.
     retryOnMount: false,
+    retry: (failureCount, requestError) => !isLoginRejected(requestError) && failureCount < MAX_RETRIES,
   });
 
   React.useEffect(() => {
@@ -46,10 +53,13 @@ export const useSession = () => {
 
   React.useEffect(() => {
     if (isError) {
-      localStorage.removeItem('token');
+      if (isLoginRejected(error)) {
+        localStorage.removeItem('token');
+      }
+
       setIsLoading(false);
     }
-  }, [isError, setIsLoading]);
+  }, [error, isError, setIsLoading]);
 
   return {
     isSignedIn: !!data,

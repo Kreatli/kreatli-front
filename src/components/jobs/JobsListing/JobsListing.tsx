@@ -62,7 +62,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
     ...(searchDebounced && { search: searchDebounced }),
   };
 
-  const { data, isFetching, isLoading, isFetchingNextPage, hasNextPage, fetchNextPage } = useInfiniteQuery({
+  const { data, isError, isFetching, isLoading, isFetchingNextPage, hasNextPage, fetchNextPage } = useInfiniteQuery({
     initialPageParam: 1,
     enabled: !isSessionLoading,
     queryKey: ['job-offers', requestJobOffersQuery, { isSignedIn }],
@@ -211,8 +211,12 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         </div>
         {shouldShowEmptyState ? (
           <EmptyState
-            title="No open jobs match"
-            text="Try fewer filters, or get an email when a new job is posted."
+            title={isError ? "We couldn't load the jobs" : 'No open jobs match'}
+            text={
+              isError
+                ? 'Refresh the page to try again.'
+                : 'Try fewer filters, or get an email when a new job is posted.'
+            }
           />
         ) : (
           <LazyList isLoading={isFetchingNextPage} hasMore={isSignedIn && hasNextPage} onLoadMore={fetchNextPage}>

@@ -28,7 +28,7 @@ const Profile = ({ publicProfessional }: Props) => {
 
   const { isSignedIn, isLoading: isSessionLoading } = useSession();
   useProtectedPage(!ARE_PROFILES_PUBLIC);
-  const { user } = useUser(isSignedIn ? userId : undefined, true);
+  const { user, isError: isUserMissing } = useUser(isSignedIn ? userId : undefined, true);
 
   const name = user?.name ?? publicProfessional?.name ?? 'Profile';
   const path = `/profile/${userId}`;
@@ -55,6 +55,13 @@ const Profile = ({ publicProfessional }: Props) => {
           title="This profile is for members only"
           text="Sign in to see it, or browse public clipper profiles."
           link={{ href: '/professionals', label: 'Browse clippers' }}
+        />
+      )}
+      {isSignedIn && !user && isUserMissing && (
+        <EmptyState
+          title="We couldn't open this profile"
+          text="The account may have been removed, or the link is wrong."
+          link={{ href: '/', label: 'Go to home page' }}
         />
       )}
       {user?.role === 'creator' && <CreatorProfile userId={userId} />}

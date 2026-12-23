@@ -40,7 +40,7 @@ const GuidesIndexPage = ({ pages }: Props) => (
 export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
   props: {
     pages: getPublishedPagesByType('guide'),
-    ...(await serverSideTranslations(locale ?? 'en', ['common'])),
+    ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
   },
 });
 
