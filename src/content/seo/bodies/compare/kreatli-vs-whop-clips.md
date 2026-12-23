@@ -28,7 +28,7 @@ In short, the business buys **views on other people's accounts**, with Content R
 - Pay is agreed upfront and **does not depend on views**.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and creator and clipper settle terms directly.
 
-Joining and posting jobs is free. Clippers can use an optional Premium subscription or points to boost their visibility.
+Joining and posting jobs is free. Clippers earn points by being active, which can make their profile more visible.
 
 ## Side-by-side comparison
 

@@ -79,7 +79,7 @@ Some creators use both: a Fiverr gig to test short-form, then a Kreatli job post
 
 ## For clippers comparing Fiverr and Kreatli
 
-If you are a clipper, Fiverr asks you to build gigs and wait for buyers to find them, and it keeps a share of every order. On Kreatli, signing up is free, creators post jobs with the pay already stated, and you apply to the ones that fit your niche. Optional Premium and points can boost your visibility. Browse open [clipping jobs](/clipping-jobs) to see what creators are posting.
+If you are a clipper, Fiverr asks you to build gigs and wait for buyers to find them, and it keeps a share of every order. On Kreatli, signing up is free, creators post jobs with the pay already stated, and you apply to the ones that fit your niche. You also earn points by being active, which can make your profile more visible. Browse open [clipping jobs](/clipping-jobs) to see what creators are posting.
 
 When you are ready to hire, [post a clipping job](/jobs/create). Posting is free, and you can review applications before you commit.
 
@@ -99,7 +99,7 @@ As of 2026, Fiverr keeps 20% of each order from the seller, and buyers pay a sep
 
 ### Does Kreatli take a cut of what I pay my clipper?
 
-No. Kreatli does not process payments, so payment goes directly from the creator to the clipper using the methods you agree on. Clippers can optionally pay for Premium to boost their visibility.
+No. Kreatli does not process payments, so payment goes directly from the creator to the clipper using the methods you agree on. Clippers do not pay to apply or to be seen.
 
 ### Is it safe to pay a clipper outside a platform?
 

@@ -110,7 +110,7 @@ const FAQS = [
   {
     question: 'Is it free to join Kreatli Marketplace as a clipper?',
     answer:
-      'Yes. Creating a clipper profile and applying to jobs is free. You can buy points to raise your monthly limits, but you do not have to.',
+      'Yes. Creating a clipper profile and applying to jobs is free. There is a monthly limit on applications, which grows as you earn points by being active.',
   },
   {
     question: 'What is the difference between clipping jobs and clipping campaigns?',

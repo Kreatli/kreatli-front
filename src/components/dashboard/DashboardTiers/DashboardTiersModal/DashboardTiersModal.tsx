@@ -6,7 +6,6 @@ import { useBreakpointValue } from '../../../../hooks/useBreakpointValue';
 import { useTiersModal } from '../../../../hooks/useTiersModal';
 import { EarningPoints } from './EarningPoints';
 import { KreatliPremium } from './KreatliPremium';
-import { PointsPurchase } from './PointsPurchase';
 import { TierLegend } from './TierLegend';
 import { TierStructure } from './TierStructure';
 
@@ -33,10 +32,7 @@ export const DashboardTiersModal = () => {
             <div className="md:flex-[4] lg:flex-[7] flex flex-col gap-5">
               <div className="flex flex-col lg:flex-row gap-5">
                 <EarningPoints />
-                <div className="flex flex-col gap-5">
-                  <KreatliPremium />
-                  <PointsPurchase />
-                </div>
+                <KreatliPremium />
               </div>
               <TierLegend />
             </div>

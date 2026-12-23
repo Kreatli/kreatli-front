@@ -151,8 +151,8 @@ export const NotificationText = ({ notification }: Props) => {
   if (type === NOTIFICATION_TYPE.JOB_APPLICATION_LIMIT) {
     return (
       <>
-        You&apos;ve run out of Job Application Credits. Want more? Explore the benefits of moving up a tier or
-        buying points for more Job Application Credits.
+        You&apos;ve run out of Job Application Credits. Want more? Earn points to move up a tier and
+        get more Job Application Credits.
       </>
     );
   }
@@ -160,23 +160,23 @@ export const NotificationText = ({ notification }: Props) => {
   if (type === NOTIFICATION_TYPE.JOB_OFFER_LIMIT) {
     return (
       <>
-        You&apos;ve run out of job posts. Want more? Explore the benefits of moving up a tier or
-        buying points for more job posts.
+        You&apos;ve run out of job posts. Want more? Earn points to move up a tier and
+        get more job posts.
       </>
     );
   }
 
   if (type === NOTIFICATION_TYPE.INVITATION_LIMIT) {
     return (
-      <>You&apos;ve run out of Connection Requests. Need more? Move up a tier or buy points.</>
+      <>You&apos;ve run out of Connection Requests. Need more? Move up a tier by earning points.</>
     );
   }
 
   if (type === NOTIFICATION_TYPE.DAILY_POINTS_LIMIT) {
     return (
       <>
-        You&apos;ve reached your daily points limit. Progress on tasks is not being tracked. Want more points? Consider
-        buying points.
+        You&apos;ve reached your daily points limit. Progress on tasks is not being tracked until
+        the next day.
       </>
     );
   }

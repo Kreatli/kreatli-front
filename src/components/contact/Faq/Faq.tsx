@@ -12,7 +12,7 @@ export const faqItems = [
   },
   {
     question: 'Does it cost anything to post a job or apply?',
-    answer: 'No. Posting a job, applying and chatting are free. There is a monthly limit on jobs, applications and connection requests, which grows as you move up the tiers. You can buy points to move up faster, but you do not have to.',
+    answer: 'No. Posting a job, applying and chatting are free. There is a monthly limit on jobs, applications and connection requests, which grows as you move up the tiers.',
   },
   {
     question: 'How do I find work as a clipper?',
@@ -28,7 +28,7 @@ export const faqItems = [
   },
   {
     question: 'Can I buy points?',
-    answer: 'Yes. Points move you up the tiers faster, which raises your monthly limits. They are optional.',
+    answer: 'No. You earn points by being active: posting jobs, applying, getting hired and completing work.',
   },
   {
     question: 'Is my personal information safe on Kreatli Marketplace?',

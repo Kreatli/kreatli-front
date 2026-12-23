@@ -77,7 +77,6 @@ export namespace Api {
     | '/auth/signup-creator'
     | '/auth/signup-professional'
     | '/auth/sso-creator'
-    | '/buy-points'
     | '/chat/:id/messages/read'
     | '/contact'
     | '/job-alerts'
@@ -313,9 +312,6 @@ export namespace Api {
       ids: Common.Id[];
     };
     '/notifications/mark-all-read': {};
-    '/buy-points': {
-      points: number;
-    };
     '/contact': {
       email: string;
       name: string;
@@ -388,7 +384,6 @@ export namespace Api {
     '/post/:id/comment': Feed.Post;
     '/post/:id/comment/:id/like': Feed.Post;
     '/chat/:id/messages/read': undefined;
-    '/buy-points': { paymentLink: string };
     '/unverified-users/:id/accept': User.Type;
     '/unverified-users/:id/reject': { message: string };
     '/unverified-users/reject': { message: string };

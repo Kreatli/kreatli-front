@@ -17,7 +17,7 @@ export const KreatliPremium = () => {
           </Tooltip>
         </div>
         <p className="text-sm text-default-500">
-          Elevate your Kreatli Marketplace journey with our premium subscription and point purchase options, designed to provide you with more opportunities, rewards, and growth.
+          Elevate your Kreatli Marketplace journey with our premium subscription, designed to provide you with more opportunities, rewards, and growth.
         </p>
         <ul className="text-sm list-disc pl-4 mt-2 marker:text-secondary text-default-500">
           <li><span className="font-semibold">Increased limit:</span> Enjoy an increased daily limit of 500 points</li>

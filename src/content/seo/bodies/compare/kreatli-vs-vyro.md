@@ -28,7 +28,7 @@ The public site doesn't list clipper rates, payout timing, withdrawal minimums o
 - Pay is agreed before work starts and **does not depend on views**.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and the two sides settle directly.
 
-Joining and posting jobs is free. Clippers can boost visibility with an optional Premium subscription or points.
+Joining and posting jobs is free. Clippers earn points by being active, which can make their profile more visible.
 
 ## Vyro vs Kreatli at a glance
 
