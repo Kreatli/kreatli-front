@@ -23,6 +23,7 @@ const JobAlertAction = ({ action }: Props) => {
   const router = useRouter();
   const token = router.query.token?.toString() ?? '';
   const isConfirm = action === 'confirm';
+  const [isLinkBroken, setIsLinkBroken] = React.useState(false);
 
   const { mutate, isError, isIdle, isPending, isSuccess, error } = useMutation({
     mutationFn: isConfirm ? requestJobAlertConfirm : requestJobAlertUnsubscribe,
@@ -35,7 +36,12 @@ const JobAlertAction = ({ action }: Props) => {
     }
   }, [isConfirm, mutate, token]);
 
-  const isLinkBroken = router.isReady && !token;
+  // Checked after mount, because the static page can't know the address. router.isReady doesn't work here: without a
+  // query it's already true on the first render, which then doesn't match the static page. With one, it's true before
+  // the token is filled in.
+  React.useEffect(() => {
+    setIsLinkBroken(!new URLSearchParams(window.location.search).get('token'));
+  }, [token]);
 
   return (
     <>
