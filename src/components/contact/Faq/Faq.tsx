@@ -12,7 +12,7 @@ export const faqItems = [
   },
   {
     question: 'Does it cost anything to post a job or apply?',
-    answer: 'No. Posting a job, applying and chatting are free. There is a monthly limit on jobs, applications and connection requests, which grows as you move up the tiers.',
+    answer: 'No. Posting a job, applying and chatting are free. Creators can post as many jobs as they like. There is a monthly limit on applications and connection requests, which grows as you move up the tiers.',
   },
   {
     question: 'How do I find work as a clipper?',
