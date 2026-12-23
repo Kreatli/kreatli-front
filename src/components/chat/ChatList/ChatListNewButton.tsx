@@ -1,4 +1,4 @@
-import { Avatar, Button, Dropdown, DropdownItem, DropdownMenu, DropdownTrigger, Tooltip } from '@nextui-org/react';
+import { Button, Dropdown, DropdownItem, DropdownMenu, DropdownTrigger, Tooltip } from '@nextui-org/react';
 import { useQuery } from '@tanstack/react-query';
 import { useRouter } from 'next/router';
 import React from 'react';
@@ -6,6 +6,7 @@ import React from 'react';
 import { COUNTRY_LABELS } from '../../../constants/countries';
 import { useSession } from '../../../hooks/useSession';
 import { requestUsersByIds } from '../../../services/users';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 
 export const ChatListNewButton = () => {

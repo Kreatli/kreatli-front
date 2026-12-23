@@ -8,6 +8,7 @@ import { useSession } from '../../../hooks/useSession';
 import { requestJobApplicationCancel } from '../../../services/job';
 import { Job } from '../../../typings/job';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { ClipSamples } from '../../profile/ClipSamples';
 import { Icon } from '../../various/Icon';
 import { Rating } from '../../various/Rating';
 import { JobCard } from '../JobCard';
@@ -125,8 +126,14 @@ export const MyJobsApplication = ({ jobOffer, onCancel, onComplete }: Props) => 
     <div className="flex flex-col gap-4">
       <div>
         <p className="font-semibold">Cover letter:</p>
-        <p>{jobApplication.coverLetter}</p>
+        <p className="whitespace-pre-line break-words">{jobApplication.coverLetter}</p>
       </div>
+      {!!jobApplication.sampleClips?.length && (
+        <div>
+          <p className="font-semibold">Clips you sent:</p>
+          <ClipSamples isCompact samples={jobApplication.sampleClips.map((url) => ({ url }))} />
+        </div>
+      )}
       {creatorReview && isCurrentUserHired && (
         <div>
           <p className="font-semibold">Review from {jobOffer.creator.name}:</p>

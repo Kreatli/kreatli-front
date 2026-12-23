@@ -19,7 +19,7 @@ Creators who want a steady flow of Shorts need the second model. So do editors w
 
 **Content-rewards clipping marketplace:** A fitness brand puts $2,000 into a reward pool. Clippers join the campaign, edit workout highlights and post them from their own Instagram accounts. They earn based on how many views their clips get. The brand gets reach across many accounts.
 
-**Video editor marketplace:** A business coach posts a job on Kreatli Marketplace: "10 clips per week from my podcast, hook-first style, burned-in captions, deliver by Friday." A vetted clip editor is hired at $35 per clip. The finished files go on the coach's TikTok and LinkedIn. Nobody is paid by views.
+**Video editor marketplace:** A business coach posts a job on Kreatli Marketplace: "10 clips per week from my podcast, hook-first style, burned-in captions, deliver by Friday." The coach checks samples and hires a clip editor at $35 per clip. The finished files go on the coach's TikTok and LinkedIn. Nobody is paid by views.
 
 Same name, different job.
 

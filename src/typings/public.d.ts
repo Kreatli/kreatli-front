@@ -19,6 +19,7 @@ export namespace Public {
       '_id' | 'avatarUrl' | 'country' | 'description' | 'isVerified' | 'name' | 'role' | 'skillLevels' | 'skills' | 'tier'
     > {
     experiences: Omit<User.Professional['experiences'][number], 'companyUrl'>[];
+    clipSamplesCount?: number;
     hasPortfolio: boolean;
   }
 

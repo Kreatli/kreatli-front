@@ -98,7 +98,7 @@ Before you move from a test to weekly work, confirm in writing:
 
 ## Vet clippers on Kreatli Marketplace
 
-On Kreatli Marketplace you [post a clipping job](/jobs/create) with your pay type and availability, then review applications and clipper profiles. Profiles are reviewed by the Kreatli team, which saves some screening, but the steps above are still how you judge fit. For the full process from job post to onboarding, read [how to hire a clipper](/guides/how-to-hire-a-clipper).
+On Kreatli Marketplace you [post a clipping job](/jobs/create) with your pay type and availability, then review applications and clipper profiles. Kreatli does not screen clippers before they apply, so use the steps above to judge each one. For the full process from job post to onboarding, read [how to hire a clipper](/guides/how-to-hire-a-clipper).
 
 ## FAQ
 

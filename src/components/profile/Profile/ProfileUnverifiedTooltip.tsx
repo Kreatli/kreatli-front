@@ -5,7 +5,7 @@ import { useSession } from '../../../hooks/useSession';
 
 interface Props {
   children: React.ReactNode;
-  /** Set when this action doesn't need an approved profile. */
+  /** Set when this action is open to accounts with limited access. */
   isAllowed?: boolean;
 }
 
@@ -22,8 +22,8 @@ export const ProfileUnverifiedTooltip = ({ children, isAllowed = false }: Props)
     <Tooltip
       content={(
         <>
-          You cannot perform this action - your profile is being verified. <br />
-          You will have full access to the platform once it&apos;s completed.
+          Your account has limited access. <br />
+          Contact us to use this feature.
         </>
       )}
     >

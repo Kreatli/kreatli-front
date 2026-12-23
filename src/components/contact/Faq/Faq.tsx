@@ -4,31 +4,31 @@ import React from 'react';
 export const faqItems = [
   {
     question: 'How do I join Kreatli Marketplace?',
-    answer: 'Joining Kreatli Marketplace is easy. Simply sign up as a creator or a clipper, complete your profile, and start exploring clipping campaigns or offering your clipping services.',
+    answer: 'Sign up as a creator or a clipper with Google or your email. Creators can then post a job. Clippers pick their skills, and add a photo, a short bio and sample clips before their first application.',
   },
   {
-    question: 'How are clippers verified on Kreatli Marketplace?',
-    answer: 'We prioritize the credibility and expertise of clippers on Kreatli Marketplace. Our verification process involves a thorough review of each clipper\'s qualifications, clip portfolio, and work samples. When creating a profile, clippers provide detailed information about their editing skills, experience with video clip creation, and portfolios showcasing their best work. Our team then carefully assesses this information to ensure that it aligns with the standards of our platform. This verification process helps maintain a community of skilled and reliable clippers, enhancing the quality of clipping services for creators.',
+    question: 'Does Kreatli Marketplace check clippers before they join?',
+    answer: 'No. Clippers confirm their email address and can then apply for jobs, so you decide who is right for you. Each profile lists the clipper\'s skills, experience and portfolio, and creators can leave a review when a job is done. Before you hire, look at recent clips in your niche and start with a short paid test. We can block accounts that send spam or break our rules, so please contact us if something looks wrong.',
   },
   {
-    question: 'Do I have to pay in order to post a clipping campaign or find a clipper?',
-    answer: 'No, Kreatli Marketplace is absolutely free of charge. Our platform allows you to post clipping campaigns, browse clipper services, and connect with clippers without any upfront fees. That is why there is a Tier System in place that allows everyone to compete under the same fair circumstances. However, for those who want to accelerate the progress, we do offer a premium subscription and point purchase options. They unlock additional opportunities and enhance access to our platform\'s features.',
+    question: 'Does it cost anything to post a job or apply?',
+    answer: 'No. Posting a job, applying and chatting are free. There is a monthly limit on jobs, applications and connection requests, which grows as you move up the tiers. You can buy points to move up faster, but you do not have to.',
   },
   {
-    question: 'Can I find clipping campaigns as a clipper on Kreatli Marketplace?',
-    answer: 'Absolutely. Kreatli Marketplace offers clippers two ways to find work: (1) Browse and apply to clipping campaigns posted by creators, or (2) Proactively offer your clipping services through service listings (similar to Upwork). This dual marketplace model gives you flexibility to find projects that match your skills and availability.',
+    question: 'How do I find work as a clipper?',
+    answer: 'Browse the open jobs, where you see the pay, skills and platform for each one, and apply to the ones that fit. You can also ask for an email when new jobs are posted. Jobs stay open for 30 days unless the creator renews them.',
   },
   {
-    question: 'How can I work with creators on Kreatli Marketplace?',
-    answer: 'It\'s simple. As a clipper, you can either apply to clipping campaigns that align with your expertise, or create service listings to proactively offer your clipping services to creators. If a creator is interested, they\'ll initiate a collaboration, and you can discuss project details, clip requirements, and terms.',
+    question: 'How do clippers get paid?',
+    answer: 'The creator sets the pay when they post the job: per clip, project, hour, month or year. You agree the details in chat, and the creator pays you directly. Kreatli Marketplace does not hold the money, so agree when and how you get paid before you start.',
   },
   {
-    question: 'What benefits does the Tier System offer?',
-    answer: 'The Kreatli Marketplace Tier System is designed to enhance user engagement, recognize contributions, and provide rewards within the clipping marketplace. Users can progress through different tiers by completing various tasks, achieving milestones in clipping projects, and maintaining quality work. Unlock exclusive benefits and gain recognition in the clipper community.',
+    question: 'What are tiers?',
+    answer: 'Tiers show how active you are on Kreatli Marketplace. You earn points for things like posting, applying and completing jobs. Higher tiers raise your monthly limits and make your profile or jobs more visible.',
   },
   {
-    question: 'Can I purchase points on Kreatli Marketplace?',
-    answer: 'Yes, you can buy points to boost your profile\'s visibility in the clipping marketplace, increase your earning potential, and access more advanced features. Points can be used strategically to maximize your impact on the platform and stand out to creators looking for clippers.',
+    question: 'Can I buy points?',
+    answer: 'Yes. Points move you up the tiers faster, which raises your monthly limits. They are optional.',
   },
   {
     question: 'Is my personal information safe on Kreatli Marketplace?',
@@ -36,7 +36,7 @@ export const faqItems = [
   },
   {
     question: 'What is Kreatli Marketplace Premium?',
-    answer: 'Kreatli Marketplace Premium is a subscription that enhances your Kreatli Marketplace experience in the clipping marketplace. It offers increased daily point limits, point multipliers, and access to premium tiers, empowering you to make the most out of your clipping journey and connect with more creators.',
+    answer: 'A paid plan we are working on. It is not available yet, and you do not need it to post jobs or apply.',
   },
 ];
 

@@ -31,6 +31,7 @@ export const RemoveUserModal = ({ userId, userIds, userName, isOpen, onClose, on
     onClose();
     onSuccess?.();
     queryClient.invalidateQueries({ queryKey: ['unverifiedUsers'] });
+    queryClient.invalidateQueries({ queryKey: ['members'] });
     queryClient.invalidateQueries({ queryKey: ['rejectedUsers'] });
   };
 

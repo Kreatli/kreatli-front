@@ -64,7 +64,7 @@ export const JobReviewForm = ({ jobOfferId, jobOfferStatus, onCancel, onSuccess 
   };
 
   const textareaPlaceholder = isCreator
-    ? 'Your thoughts on the professional\'s performance and collaboration (optional)'
+    ? 'Your thoughts on the clipper\'s performance and collaboration (optional)'
     : 'Your thoughts on the creator\'s performance and collaboration (optional)';
 
   const buttonCopy = isCompleted

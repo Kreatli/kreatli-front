@@ -32,7 +32,7 @@ export const SideMenu = () => {
       <Card>
         <CardBody className="px-5 py-4">
           <div className="flex justify-between">
-            <p className="text-default-400">Filter:</p>
+            <p className="text-foreground-500">Filter:</p>
             <Dropdown>
               <DropdownTrigger>
                 {/* Disabled since it renders as button */}

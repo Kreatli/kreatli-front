@@ -35,7 +35,7 @@ export const BuyPoints = () => {
             >
               Buy points
             </Button>
-            <div className="text-sm text-default-400">Secure payment</div>
+            <div className="text-sm text-foreground-500">Secure payment</div>
           </div>
         </CardBody>
       </Card>

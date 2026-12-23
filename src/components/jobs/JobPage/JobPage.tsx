@@ -1,4 +1,4 @@
-import { Avatar, Button, Tooltip, useDisclosure } from '@nextui-org/react';
+import { Button, Link, Tooltip, useDisclosure } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
@@ -11,6 +11,7 @@ import { Public } from '../../../typings/public';
 import { User } from '../../../typings/user';
 import { formatRelativeTime } from '../../../utils/dates';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
+import { Avatar } from '../../various/Avatar';
 import { BottomBar } from '../../various/BottomBar';
 import { GuestActions } from '../../various/GuestActions';
 import { PaymentMethods } from '../../various/PaymentMethods';
@@ -19,6 +20,7 @@ import { TierImage } from '../../various/TierImage';
 import { JobApplicationModal } from '../JobApplicationModal';
 import { JobFeatures } from '../JobFeatures';
 import { JobOthers } from '../JobOthers';
+import { SimilarJobs } from '../SimilarJobs';
 import styles from './JobPage.module.scss';
 
 type Props = (Omit<Job.Offer, '_id' | 'applications'> | Omit<Public.JobOffer, '_id'>) & { _id?: Common.Id };
@@ -27,16 +29,11 @@ export const JobPage = (props: Props) => {
   const {
     _id: id,
     applicationsCount,
-    availability,
-    availabilityDuration,
     creationDate,
     creator,
     description,
-    location,
+    isExpired,
     paymentPreferences,
-    paymentType,
-    paymentValue,
-    paymentValueTo,
     shortDescription,
     skills,
     status,
@@ -54,7 +51,8 @@ export const JobPage = (props: Props) => {
   const { isOpen, onOpen, onClose } = useDisclosure();
   const { currentUser } = useSession();
   const isExceededLimits = currentUser?.exceededLimits.jobApplications;
-  const isPosted = status === 'posted';
+  const isOpenJob = status === 'posted' && !isExpired;
+  const isMyJob = !!creatorId && creatorId === currentUser?._id;
   const isProfessional = currentUser?.role === 'professional';
 
   const relativeCreationDate = React.useMemo(() => {
@@ -75,7 +73,7 @@ export const JobPage = (props: Props) => {
           {creator.name}
           <TierImage tier={creator.tier} className="w-6 h-6" isInline />
         </p>
-        {youtube && <p className="text-sm text-gray-400">{youtube.customUrl}</p>}
+        {youtube && <p className="text-sm text-foreground-500">{youtube.customUrl}</p>}
       </div>
     </>
   );
@@ -91,11 +89,11 @@ export const JobPage = (props: Props) => {
       )}
       {!isMobile && <PaymentMethods methods={paymentPreferences} />}
       <div className="flex flex-col items-center gap-1">
-        {!currentUser && <GuestActions label="Sign up free to apply" accountType="professional" />}
+        {!currentUser && <GuestActions label="Sign up free to apply" accountType="professional" returnTo={`/jobs/${id}`} />}
         {isProfessional &&
-          (!isPosted || hasApplied ? (
+          (!isOpenJob || hasApplied ? (
             <Button isDisabled color="secondary" onClick={onOpen}>
-              {hasApplied ? 'Applied' : 'The job is not active'}
+              {hasApplied ? 'Applied' : 'No longer open'}
             </Button>
           ) : (
             <ProfileUnverifiedTooltip>
@@ -105,13 +103,13 @@ export const JobPage = (props: Props) => {
               >
                 <div>
                   <Button isDisabled={isExceededLimits || !currentUser.isVerified} color="secondary" onClick={onOpen}>
-                    Apply for a job
+                    Apply for this job
                   </Button>
                 </div>
               </Tooltip>
             </ProfileUnverifiedTooltip>
           ))}
-        <p className="text-sm text-gray-400">
+        <p className="text-sm text-foreground-500">
           {applicationsCount} application{applicationsCount === 1 ? '' : 's'} so far
         </p>
       </div>
@@ -122,18 +120,21 @@ export const JobPage = (props: Props) => {
     <>
       <div className={styles.wrapper}>
         <div className="flex-1">
-          <p className="text-sm text-gray-400" suppressHydrationWarning>
+          {isExpired && (
+            <p className="mb-4 rounded-large bg-warning-50 p-4" role="status">
+              This job is no longer open.{' '}
+              {isMyJob && (
+                <Link as={NextLink} href={`/profile/${creatorId}/jobs`} color="secondary" underline="always">
+                  Renew it for 30 days
+                </Link>
+              )}
+            </p>
+          )}
+          <p className="text-sm text-foreground-500" suppressHydrationWarning>
             Posted {relativeCreationDate}
           </p>
           <h1 className="text-2xl font-semibold mb-2">{title}</h1>
-          <JobFeatures
-            location={location}
-            availability={availability}
-            availabilityDuration={availabilityDuration}
-            paymentType={paymentType}
-            paymentValue={paymentValue}
-            paymentValueTo={paymentValueTo}
-          />
+          <JobFeatures jobOffer={props} />
           <div className={styles.tags}>
             {skills.map((skill) => (
               <Tag key={skill} disabled>
@@ -151,7 +152,7 @@ export const JobPage = (props: Props) => {
         </div>
         {!isMobile && <div className={styles.userCard}>{userCardContent}</div>}
       </div>
-      {currentUser && <JobOthers id={id} creatorName={creator.name} />}
+      {currentUser ? <JobOthers id={id} creatorName={creator.name} /> : <SimilarJobs id={id} skills={skills} />}
       {isMobile && <BottomBar className="flex items-center justify-between gap-4">{userCardContent}</BottomBar>}
       {id && currentUser && (
         <JobApplicationModal

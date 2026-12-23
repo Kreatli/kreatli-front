@@ -114,6 +114,7 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
   return (
     <div className={styles.wrapper}>
       <ProfessionalListingFilters
+        count={data?.pages[0]?.professionalsCount}
         isMobile={isMobile}
         isOpen={isFiltersOpen}
         filters={searchParamsAsObject}
@@ -121,14 +122,14 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
         onChange={handleFiltersChange}
       />
       <div className={styles.cardsWrapper}>
-        {!isSignedIn && (
-          <div className="mb-6">
-            <h1 className="text-3xl font-semibold mb-2">Browse clippers and editors</h1>
+        <div className="mb-6">
+          <h1 className="text-3xl font-semibold mb-2">Browse clippers and editors</h1>
+          {!isSignedIn && (
             <p className="text-foreground-500">
               See skills and experience without an account. Sign up free to message someone.
             </p>
-          </div>
-        )}
+          )}
+        </div>
         {/* The public API has no text search, so visitors filter by skill, level and location. */}
         {(isSignedIn || isMobile) && (
           <div className="flex gap-6 mb-6">
@@ -141,7 +142,7 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
                   fullWidth
                   isClearable
                   labelPlacement="outside"
-                  placeholder="Type here to search..."
+                  placeholder="Search clippers"
                   onClear={handleClear}
                   onChange={handleSearchChange}
                 />
@@ -153,6 +154,7 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
                 radius="full"
                 variant="flat"
                 color="secondary"
+                className="lg:hidden"
                 aria-label="Filters"
                 onClick={handleOpenFilters}
               >
@@ -163,8 +165,8 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
         )}
         {shouldShowEmptyState ? (
           <EmptyState
-            title="No results"
-            text="Oops! No results found. Try different criteria or check back later, we're growing 🚀"
+            title="No clippers match"
+            text="Try fewer filters or a different search."
           />
         ) : (
           <LazyList isLoading={isFetchingNextPage} hasMore={hasNextPage} onLoadMore={fetchNextPage}>

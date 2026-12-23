@@ -78,7 +78,7 @@ export const Toolbar = ({ children }: Props) => {
       icon: 'bold',
       className: isBold
         ? ''
-        : 'text-foreground-400',
+        : 'text-foreground-500',
       variant: 'light',
       label: 'Format bold',
       color: isBold
@@ -90,7 +90,7 @@ export const Toolbar = ({ children }: Props) => {
       icon: 'italic',
       className: isItalic
         ? ''
-        : 'text-foreground-400',
+        : 'text-foreground-500',
       variant: 'light',
       label: 'Format italic',
       color: isItalic
@@ -102,7 +102,7 @@ export const Toolbar = ({ children }: Props) => {
       icon: 'underline',
       className: isUnderline
         ? ''
-        : 'text-foreground-400',
+        : 'text-foreground-500',
       variant: 'light',
       label: 'Format underline',
       color: isUnderline
@@ -114,7 +114,7 @@ export const Toolbar = ({ children }: Props) => {
       icon: 'strikethrough',
       className: isStrikethrough
         ? ''
-        : 'text-foreground-400',
+        : 'text-foreground-500',
       variant: 'light',
       label: 'Format strikethrough',
       color: isStrikethrough
@@ -126,7 +126,7 @@ export const Toolbar = ({ children }: Props) => {
 
   const emojiTriggerClassName = isTouchScreen
     ? 'hidden'
-    : 'text-foreground-400';
+    : 'text-foreground-500';
 
   return (
     <div className={styles.widgets}>

@@ -41,8 +41,12 @@ const AccountActivation = () => {
     },
   });
 
+  // The link works once. A second request fails and would send people to the homepage instead of where they were going.
+  const hasRequested = React.useRef(false);
+
   React.useEffect(() => {
-    if (!router.isReady) {
+    // While Next.js builds this page for a new link, the token is not in the query yet.
+    if (!router.isReady || router.isFallback || hasRequested.current) {
       return;
     }
 
@@ -55,6 +59,7 @@ const AccountActivation = () => {
     }
 
     if (!isLoading) {
+      hasRequested.current = true;
       mutate({ token: token.toString() });
     }
   }, [isLoading, isSignedIn, mutate, router]);

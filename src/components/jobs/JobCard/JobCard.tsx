@@ -24,20 +24,7 @@ interface Props {
 export const JobCard = (props: Props) => {
   const { className, footer = null, header = null, hideCreator = false, jobOffer } = props;
 
-  const {
-    _id: jobOfferId,
-    availability,
-    availabilityDuration,
-    creationDate,
-    creator,
-    location,
-    paymentType,
-    paymentValue,
-    paymentValueTo,
-    shortDescription,
-    skills,
-    title,
-  } = jobOffer;
+  const { _id: jobOfferId, creationDate, creator, shortDescription, skills, title } = jobOffer;
 
   // Signed-out visitors get the job without the creator's id, channel handle or application state.
   const { _id: creatorId, youtube } = creator as Partial<User.ShortInfoCreator>;
@@ -67,7 +54,7 @@ export const JobCard = (props: Props) => {
     <UserInfo
       name={creator.name}
       classNames={{ name: 'font-medium' }}
-      avatarProps={{ src: creator.avatarUrl }}
+      avatarProps={{ showFallback: true, src: creator.avatarUrl }}
       description={youtube?.customUrl}
     />
   );
@@ -90,7 +77,7 @@ export const JobCard = (props: Props) => {
             )}
             {shouldWrapInLink && isProfessional && (
               <Button as="div" className={styles.applyButton} color="secondary" isDisabled={hasApplied} size="sm">
-                {hasApplied ? 'Applied' : 'Apply for a job'}
+                {hasApplied ? 'Applied' : 'View and apply'}
               </Button>
             )}
           </div>
@@ -106,15 +93,8 @@ export const JobCard = (props: Props) => {
           <p className="mb-4">{shortDescription}</p>
         </div>
         <div className={styles.footer}>
-          <JobFeatures
-            location={location}
-            availability={availability}
-            availabilityDuration={availabilityDuration}
-            paymentType={paymentType}
-            paymentValue={paymentValue}
-            paymentValueTo={paymentValueTo}
-          />
-          <p className="text-sm text-gray-400" suppressHydrationWarning>
+          <JobFeatures jobOffer={jobOffer} />
+          <p className="text-sm text-foreground-500" suppressHydrationWarning>
             Posted {relativeCreationDate}
           </p>
         </div>

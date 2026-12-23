@@ -36,7 +36,7 @@ export const Notifications = (props: Props) => {
     <div className="max-w-md">
       <div className="flex gap-2 justify-between px-4 py-3 border-b-1 border-default-200">
         <h3 className="text-medium font-semibold">Notifications</h3>
-        <Link as="button" size="sm" className="gap-1 text-default-400" disabled={unreadCount === 0} onClick={markAllAsRead}>
+        <Link as="button" size="sm" className="gap-1 text-foreground-500" disabled={unreadCount === 0} onClick={markAllAsRead}>
           <Icon icon="check" size={18} />
           Mark all as read
         </Link>

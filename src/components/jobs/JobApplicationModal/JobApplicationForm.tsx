@@ -1,14 +1,17 @@
-import { Button, Textarea } from '@nextui-org/react';
+import { Button, Input, Textarea } from '@nextui-org/react';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import React from 'react';
-import { useForm } from 'react-hook-form';
+import { useFieldArray, useForm } from 'react-hook-form';
 
+import { MAX_CLIP_SAMPLES } from '../../../constants/clipping';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { useNotifications } from '../../../hooks/useNotifications';
+import { useSession } from '../../../hooks/useSession';
 import { trackConversion } from '../../../lib/analytics';
 import { requestJobApplicationCreation } from '../../../services/job';
 import { Common } from '../../../typings/common';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { Icon } from '../../various/Icon';
 
 interface Props {
   jobOfferId: Common.Id;
@@ -22,12 +25,22 @@ Make your application stand out!`;
 
 const DEFAULT_VALUES = {
   coverLetter: '',
+  // useFieldArray needs objects, so each link gets its own.
+  sampleClips: [] as { url: string }[],
 };
 
 type DefaultValues = typeof DEFAULT_VALUES;
 
 export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) => {
-  const { register, handleSubmit, formState: { errors } } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onTouched' });
+  const {
+    control,
+    formState: { errors },
+    handleSubmit,
+    register,
+  } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onTouched' });
+  const { fields, append, remove } = useFieldArray({ control, name: 'sampleClips' });
+  const { currentUser } = useSession();
+  const profileClipsCount = currentUser?.role === 'professional' ? currentUser.clipSamples?.length ?? 0 : 0;
   const pushNotification = useNotifications((state) => state.pushNotification);
 
   const queryClient = useQueryClient();
@@ -35,7 +48,7 @@ export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) =
     mutationFn: requestJobApplicationCreation,
     onSuccess: (jobOffer) => {
       pushNotification({
-        message: 'Successfully applied',
+        message: 'You applied. The creator can now see your profile and message you.',
         color: 'success',
         icon: 'success',
       });
@@ -54,25 +67,69 @@ export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) =
     },
   });
 
-  const onSubmit = (data: DefaultValues) => {
-    mutate([jobOfferId, data]);
+  const onSubmit = ({ coverLetter, sampleClips }: DefaultValues) => {
+    mutate([jobOfferId, { coverLetter, sampleClips: sampleClips.map(({ url }) => url).filter(Boolean) }]);
   };
 
   return (
     <form noValidate onSubmit={handleSubmit(onSubmit)}>
       <Textarea
+        label="Cover letter"
         placeholder={COVER_LETTER_PLACEHOLDER}
-        aria-label="Any information you want to add to your application"
         isDisabled={isPending}
         isInvalid={!!errors.coverLetter}
         fullWidth
         errorMessage={errors.coverLetter?.message}
         {...register('coverLetter', VALIDATION_RULES.DESCRIPTION.MIN_100)}
       />
-      <div className="flex justify-center gap-2 mt-4">
+      <h3 className="mt-6 font-semibold">Clips for this job (optional)</h3>
+      <p className="mb-2 text-sm text-foreground-500">
+        {profileClipsCount > 0
+          ? 'The creator already sees the sample clips on your profile. Add others that fit this job.'
+          : 'Add links to clips like the ones this creator needs.'}
+      </p>
+      <div className="flex flex-col items-start gap-2">
+        {fields.map(({ id }, index) => (
+          <div key={id} className="flex w-full items-start gap-2">
+            <Input
+              size="sm"
+              label={`Clip ${index + 1} link`}
+              isDisabled={isPending}
+              isInvalid={!!errors.sampleClips?.[index]?.url}
+              errorMessage={errors.sampleClips?.[index]?.url?.message}
+              {...register(`sampleClips.${index}.url`, {
+                ...VALIDATION_RULES.URL.OPTIONAL,
+                maxLength: { value: 500, message: 'This link is too long' },
+              })}
+            />
+            <Button
+              isIconOnly
+              variant="light"
+              color="danger"
+              aria-label={`Remove clip ${index + 1}`}
+              onClick={() => remove(index)}
+            >
+              <Icon icon="trash" size={18} />
+            </Button>
+          </div>
+        ))}
+        {fields.length < MAX_CLIP_SAMPLES && (
+          <Button
+            size="sm"
+            radius="full"
+            variant="flat"
+            color="secondary"
+            startContent={<Icon icon="plus" size={18} />}
+            onClick={() => append({ url: '' }, { shouldFocus: false })}
+          >
+            Add a clip link
+          </Button>
+        )}
+      </div>
+      <div className="flex justify-end gap-2 mt-6 mb-2">
         <Button variant="light" color="secondary" onClick={onCancel}>Cancel</Button>
-        <Button type="submit" variant="flat" color="secondary" isLoading={isPending}>
-          Apply for a job
+        <Button type="submit" color="secondary" isLoading={isPending}>
+          Send application
         </Button>
       </div>
     </form>

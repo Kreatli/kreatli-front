@@ -131,12 +131,12 @@ export const RejectedUsers = () => {
 
   return (
     <>
-      <div className="text-foreground-400 text-sm pl-4 mb-2">
+      <div className="text-foreground-500 text-sm pl-4 mb-2">
         {selectedUsersCount} of {total} selected
       </div>
       <Table
         isHeaderSticky
-        aria-label="Rejected users"
+        aria-label="Blocked users"
         selectionMode="multiple"
         selectedKeys={selectedUsers}
         onSelectionChange={handleSelectionChange}
@@ -168,7 +168,7 @@ export const RejectedUsers = () => {
                   startContent={<Icon icon="cross" size={16} />}
                   onClick={() => setIsRejectModalOpen(true)}
                 >
-                  {selectedUsersCount > 1 ? `Reject selected users (${selectedUsersCount})` : 'Reject selected user'}
+                  {selectedUsersCount > 1 ? `Email selected users again (${selectedUsersCount})` : 'Email selected user again'}
                 </DropdownItem>
                 <DropdownItem
                   key="remove"
@@ -183,7 +183,7 @@ export const RejectedUsers = () => {
             </Dropdown>
           </TableColumn>
         </TableHeader>
-        <TableBody isLoading={isLoading} emptyContent="There are no rejected users">
+        <TableBody isLoading={isLoading} emptyContent="There are no blocked users">
           {users.map((user) => (
             <TableRow key={user._id}>
               <TableCell>
@@ -191,7 +191,7 @@ export const RejectedUsers = () => {
                   <User
                     name={user.name}
                     description={COUNTRY_LABELS[user.country]}
-                    avatarProps={{ src: user.avatarUrl, radius: 'sm' }}
+                    avatarProps={{ showFallback: true, src: user.avatarUrl, radius: 'sm' }}
                   />
                 </Link>
               </TableCell>
@@ -223,7 +223,7 @@ export const RejectedUsers = () => {
                       startContent={<Icon icon="check" size={16} />}
                       onClick={handleAccept(user._id)}
                     >
-                      Mark as verified
+                      Restore access
                     </DropdownItem>
                     <DropdownItem
                       key="reject"
@@ -232,7 +232,7 @@ export const RejectedUsers = () => {
                       startContent={<Icon icon="cross" size={16} />}
                       onClick={handleReject(user._id)}
                     >
-                      Reject verification
+                      Send another email
                     </DropdownItem>
                     <DropdownItem
                       key="remove"

@@ -1,4 +1,4 @@
-import { Avatar, Button, Card, CardBody, CardFooter, CardHeader, Link } from '@nextui-org/react';
+import { Button, Card, CardBody, CardFooter, CardHeader, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
@@ -8,6 +8,7 @@ import { useSession } from '../../../hooks/useSession';
 import { formatRelativeTime } from '../../../utils/dates';
 import { ConnectionButton } from '../../profile/Connections/ConnectionButton';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { Lightbox } from '../../various/Lightbox';
 import { MediaSlider } from '../../various/MediaSlider';
@@ -101,7 +102,7 @@ export const Post = () => {
             <Avatar src={author.avatarUrl} className="w-12 h-12 shrink-0" name={author.name} />
             <div>
               <h3 className="text-md font-semibold">{userName}</h3>
-              <p className="text-xs text-default-400">{formatRelativeTime(creationDate)}</p>
+              <p className="text-xs text-foreground-500">{formatRelativeTime(creationDate)}</p>
             </div>
           </NextLink>
           <div className="flex gap-3">

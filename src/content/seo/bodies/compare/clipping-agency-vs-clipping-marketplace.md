@@ -58,7 +58,7 @@ One note: "clipping service" also means two unrelated things. **Press clipping s
 On **Kreatli Marketplace**, creators (streamers, YouTubers, podcasters, and brands) hire clippers directly:
 
 - Post a **clipping job** with deliverables, style references, availability, and a pay type: **per project, hourly, monthly, or yearly**.
-- Review applications and profiles. Clipper profiles are reviewed by the Kreatli team, but you choose who to hire.
+- Review applications and profiles. You check the samples and choose who to hire.
 - Work **directly** with your clipper on briefs, feedback, and turnaround.
 - Receive finished files and post them on **your own channels**.
 - Agree payment terms directly. Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto.

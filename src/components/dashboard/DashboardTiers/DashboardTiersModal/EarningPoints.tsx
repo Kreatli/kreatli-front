@@ -12,13 +12,13 @@ const EARNING_POINTS_ACTIVITIES = [
   },
   {
     title: 'Engage in Community',
-    text: 'Participate in discussions, offer valuable insights, and collaborate with fellow professionals and creators',
+    text: 'Participate in discussions, offer valuable insights, and collaborate with fellow clippers and creators',
     icon: 'taskEngage' as const,
     color: 'primary',
   },
   {
     title: 'Collaborate on Projects',
-    text: 'Creators can hire professionals for their projects, while professionals can find clients seeking their expertise, creating a thriving ecosystem of collaboration',
+    text: 'Creators hire clippers for their jobs, and clippers find work that fits their skills',
     icon: 'taskSend' as const,
     color: 'warning',
   },

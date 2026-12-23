@@ -1,5 +1,6 @@
 import { Availability } from './availability';
 import { Chat } from './chat';
+import { Clipping } from './clipping';
 import { Common } from './common';
 import { Feed } from './feed';
 import { Invitation } from './invitation';
@@ -53,6 +54,7 @@ export namespace Api {
     | '/professional/:id/job-applications'
     | '/professional/job-applications'
     | '/professionals'
+    | '/members'
     | '/rejected-users'
     | '/unverified-users'
     | '/user'
@@ -78,6 +80,9 @@ export namespace Api {
     | '/buy-points'
     | '/chat/:id/messages/read'
     | '/contact'
+    | '/job-alerts'
+    | '/job-alerts/confirm'
+    | '/job-alerts/unsubscribe'
     | '/job-offer'
     | '/job-offer/:id/application'
     | '/job-offer/:id/application/:id/accept'
@@ -85,6 +90,7 @@ export namespace Api {
     | '/job-offer/:id/application/:id/reject'
     | '/job-offer/:id/cancel'
     | '/job-offer/:id/complete'
+    | '/job-offer/:id/renew'
     | '/job-offer/:id/review'
     | '/notifications/mark-all-read'
     | '/post'
@@ -122,6 +128,8 @@ export namespace Api {
       search?: string;
       availability?: Availability.Type | Availability.Type[];
       availabilityDuration?: Availability.ProjectBase | Availability.ProjectBase[];
+      niches?: Clipping.Niche | Clipping.Niche[];
+      platforms?: Clipping.Platform | Clipping.Platform[];
     } & Pagination.Params;
     '/user/posts': Pagination.Params;
     '/user/:id/posts': Pagination.Params;
@@ -139,6 +147,7 @@ export namespace Api {
     '/chat/:id/messages': Pagination.Params;
     '/notifications': Pagination.Params;
     '/creators': Pagination.Params;
+    '/members': Pagination.Params;
     '/unverified-users': Pagination.Params;
     '/rejected-users': Pagination.Params;
     '/users/removed': Pagination.Params;
@@ -223,6 +232,7 @@ export namespace Api {
     '/notifications/unread-messages-count': {
       unreadMessagesCount: number;
     };
+    '/members': GetResponse['/unverified-users'];
     '/unverified-users': {
       users: (User.ShortInfo & {
         isEmailVerified: boolean;
@@ -250,11 +260,12 @@ export namespace Api {
     '/auth/signup-creator': {
       email: string;
       password: string;
-      youtubeUrl: string;
+      channelUrl: string;
+      name?: string;
     };
     '/auth/signup-professional': any; // TODO: change to payload type
     '/auth/google': { access_token: string };
-    '/auth/google/signup-creator': { signUpToken: string; youtubeUrl: string };
+    '/auth/google/signup-creator': { signUpToken: string; channelUrl: string; name?: string };
     '/auth/google/signup-professional': any; // TODO: change to payload type
     '/auth/sso-creator': any; // TODO: change to payload type
     '/auth/signin': {
@@ -287,7 +298,11 @@ export namespace Api {
     '/job-offer': Job.OfferPayload;
     '/job-offer/:id/application': {
       coverLetter: string;
+      sampleClips?: string[];
     };
+    '/job-alerts': { email: string };
+    '/job-alerts/confirm': { token: string };
+    '/job-alerts/unsubscribe': { token: string };
     '/job-offer/:id/complete': Job.OfferReviewPayload;
     '/job-offer/:id/review': Job.OfferReviewPayload;
     '/post': Feed.PostPayload;
@@ -357,7 +372,11 @@ export namespace Api {
       invitee: User.Type;
     };
     '/job-offer': Job.Offer;
+    '/job-alerts': { message: string };
+    '/job-alerts/confirm': { message: string };
+    '/job-alerts/unsubscribe': { message: string };
     '/job-offer/:id/cancel': Job.Offer;
+    '/job-offer/:id/renew': Job.Offer;
     '/job-offer/:id/complete': Job.Offer;
     '/job-offer/:id/review': Job.Offer;
     '/job-offer/:id/application': Job.Offer;

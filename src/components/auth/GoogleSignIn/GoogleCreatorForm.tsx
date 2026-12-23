@@ -1,10 +1,9 @@
-import { Button, Input } from '@nextui-org/react';
+import { Button } from '@nextui-org/react';
 import { useMutation } from '@tanstack/react-query';
 import { useRouter } from 'next/router';
 import React from 'react';
 import { useForm } from 'react-hook-form';
 
-import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { useGoogleSignUp } from '../../../hooks/useGoogleSignUp';
 import { useNotifications } from '../../../hooks/useNotifications';
 import { useStartSession } from '../../../hooks/useStartSession';
@@ -12,6 +11,7 @@ import { trackConversion } from '../../../lib/analytics';
 import { requestGoogleSignUpCreator } from '../../../services/auth';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { consumePostAuthRedirect } from '../../../utils/postAuthRedirect';
+import { ChannelFields, ChannelFieldValues, getChannelPayload } from '../ChannelFields';
 import { GoogleAccountNote } from './GoogleAccountNote';
 
 interface Props {
@@ -24,11 +24,10 @@ export const GoogleCreatorForm = ({ onSuccess }: Props) => {
   const startSession = useStartSession();
   const { signUp, setSignUp } = useGoogleSignUp();
   const pushNotification = useNotifications((state) => state.pushNotification);
-  const {
-    formState: { errors },
-    handleSubmit,
-    register,
-  } = useForm({ defaultValues: { youtubeUrl: '' }, mode: 'onTouched' });
+  const form = useForm<ChannelFieldValues>({
+    defaultValues: { channelUrl: '', name: signUp?.name ?? '' },
+    mode: 'onTouched',
+  });
 
   const { mutate, isPending } = useMutation({
     mutationFn: requestGoogleSignUpCreator,
@@ -57,20 +56,13 @@ export const GoogleCreatorForm = ({ onSuccess }: Props) => {
   return (
     <form
       noValidate
-      onSubmit={handleSubmit(({ youtubeUrl }) => mutate({ signUpToken: signUp.signUpToken, youtubeUrl }))}
+      onSubmit={form.handleSubmit((values) =>
+        mutate({ signUpToken: signUp.signUpToken, ...getChannelPayload(values) }))}
     >
       <GoogleAccountNote />
-      <Input
-        type="url"
-        label="YouTube channel"
-        size="sm"
-        className="my-4"
-        isDisabled={isPending}
-        placeholder="https://youtube.com/@mychannel"
-        isInvalid={!!errors.youtubeUrl}
-        errorMessage={errors.youtubeUrl?.message}
-        {...register('youtubeUrl', VALIDATION_RULES.YOUTUBE_CHANNEL.REQUIRED)}
-      />
+      <div className="my-4 flex flex-col gap-4">
+        <ChannelFields form={form} isDisabled={isPending} />
+      </div>
       <Button type="submit" size="lg" color="secondary" fullWidth isLoading={isPending}>
         Create my account
       </Button>

@@ -24,7 +24,7 @@ export const TierLegend = () => {
               )}
             >
               <TierImage tier={valueAsNumber} className="w-24 h-24" />
-              <div className="text-xs font-semibold text-default-400">Tier {value}</div>
+              <div className="text-xs font-semibold text-foreground-500">Tier {value}</div>
               <div className="text-md font-semibold">{label}</div>
               {isSubscriptionOnly && (
                 <span className="text-[0.625rem] absolute top-0 left-0 px-2 py-0.5 bg-secondary rounded-br-large text-white">

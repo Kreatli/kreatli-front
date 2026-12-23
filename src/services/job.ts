@@ -18,6 +18,10 @@ export const requestJobOfferCancel = async (offerId: Common.Id) => {
   return api.post(`/job-offer/${offerId}/cancel`, {}).then((res) => res.data);
 };
 
+export const requestJobOfferRenew = async (offerId: Common.Id) => {
+  return api.post(`/job-offer/${offerId}/renew`, {}).then((res) => res.data);
+};
+
 export const requestJobOfferComplete = async ([offerId, data]: [Common.Id, Api.PostPayload['/job-offer/:id/complete']]) => {
   return api.post(`/job-offer/${offerId}/complete`, data).then((res) => res.data);
 };

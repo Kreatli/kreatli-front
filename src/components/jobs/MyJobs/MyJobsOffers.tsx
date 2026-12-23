@@ -75,13 +75,13 @@ export const MyJobsOffers = () => {
   const emptyStateProps = React.useMemo(() => {
     if (selectedTab === 'ongoing') {
       return {
-        title: 'No ongoing job postings',
-        text: "You don't have any ongoing job postings yet. Let's fix this!",
+        title: 'No ongoing jobs',
+        text: "You don't have any ongoing jobs yet.",
         ...(!isExceededLimits &&
           canPostJobs(currentUser) && {
             link: {
               href: '/jobs/create',
-              label: 'Create a job posting',
+              label: 'Post a job',
             },
           }),
       };
@@ -101,13 +101,13 @@ export const MyJobsOffers = () => {
     }
 
     return {
-      title: 'No job posting',
-      text: "You don't have any job postings yet. Let's fix this!",
+      title: 'No jobs yet',
+      text: 'Post a job and clippers can start applying.',
       ...(!isExceededLimits &&
         canPostJobs(currentUser) && {
           link: {
             href: '/jobs/create',
-            label: 'Create a job posting',
+            label: 'Post a job',
             onClick: onCreateJobPostingClicked,
           },
         }),
@@ -122,10 +122,10 @@ export const MyJobsOffers = () => {
   return (
     <>
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-2xl font-semibold">My job postings</h3>
+        <h3 className="text-2xl font-semibold">My jobs</h3>
         <Tooltip
           isDisabled={!isExceededLimits}
-          content="You've reached your job posting limit. Get to the next tier to increase the limit"
+          content="You've reached your job limit. Get to the next tier to increase the limit"
         >
           <div>
             <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
@@ -139,14 +139,14 @@ export const MyJobsOffers = () => {
                 href="/jobs/create"
                 onClick={onCreateJobPostingClicked}
               >
-                {!isMobile && 'Create a job posting'}
+                {!isMobile && 'Post a job'}
               </Button>
             </ProfileUnverifiedTooltip>
           </div>
         </Tooltip>
       </div>
       <Tabs
-        aria-label="My job postings"
+        aria-label="My jobs"
         selectedKey={selectedTab}
         className="mb-4"
         onSelectionChange={handleSelectionChange}
@@ -167,6 +167,7 @@ export const MyJobsOffers = () => {
             onComplete={handleJobOfferComplete}
             onHire={handleJobOfferHire}
             onReject={refetch}
+            onRenew={refetch}
           />
         ))}
       </div>

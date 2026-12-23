@@ -15,7 +15,7 @@ export const JobsCreationStep1 = ({ errors, register }: Props) => {
     <div className="flex flex-col items-start gap-4">
       <Input
         label="Title"
-        placeholder="YouTube Video Editor"
+        placeholder="Clipper for my Twitch streams"
         fullWidth
         isInvalid={!!errors.title}
         errorMessage={errors.title?.message}

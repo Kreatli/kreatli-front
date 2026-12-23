@@ -11,7 +11,7 @@ export const KreatliPremium = () => {
         <div className="flex gap-1 items-center mb-4">
           <h3 className="text-medium font-semibold">Kreatli Marketplace premium</h3>
           <Tooltip content="Kreatli Marketplace Premium is going to be available in the next product update soon">
-            <button type="button" aria-label="Show Kreatli Marketplace premium tooltip" className="text-default-400">
+            <button type="button" aria-label="Show Kreatli Marketplace premium tooltip" className="text-foreground-500">
               <Icon icon="helpCircle" size={16} />
             </button>
           </Tooltip>

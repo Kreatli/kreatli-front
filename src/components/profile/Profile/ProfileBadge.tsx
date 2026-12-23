@@ -18,7 +18,7 @@ export const ProfileBadge = ({ size = 'md', shape = 'circle', isVerified, childr
   };
 
   return (
-    <Tooltip content={isVerified ? 'Verified' : 'Unverified'}>
+    <Tooltip content={isVerified ? 'Email confirmed' : 'Not active'}>
       <Badge
         isOneChar
         shape={shape}

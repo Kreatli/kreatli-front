@@ -25,7 +25,7 @@ export const FileBox = ({ file }: Props) => {
       </div>
       <div className="flex-1">
         <div className="text-sm font-semibold line-clamp-2 [word-break:break-word]">{name}</div>
-        <div className="text-sm text-default-400">{fileSize}</div>
+        <div className="text-sm text-foreground-500">{fileSize}</div>
       </div>
       <div>
         <div className="flex items-center justify-center w-10 h-10 bg-default-100 text-default-500 rounded-xl">

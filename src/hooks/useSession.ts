@@ -30,6 +30,8 @@ export const useSession = () => {
     queryKey: ['user'],
     queryFn: requestCurrentUser,
     refetchOnMount: false,
+    // For visitors this request always fails. Asking again whenever a component mounts sends the page back to loading.
+    retryOnMount: false,
   });
 
   React.useEffect(() => {

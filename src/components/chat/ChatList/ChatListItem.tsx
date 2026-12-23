@@ -1,4 +1,4 @@
-import { Avatar, Card, CardBody } from '@nextui-org/react';
+import { Card, CardBody } from '@nextui-org/react';
 import cx from 'classnames';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
@@ -8,6 +8,7 @@ import { useSession } from '../../../hooks/useSession';
 import { Chat } from '../../../typings/chat';
 import { formatChatMessageDate } from '../../../utils/dates';
 import { ProfileBadge } from '../../profile/Profile/ProfileBadge';
+import { Avatar } from '../../various/Avatar';
 
 interface Props {
   chat: Chat.Type;
@@ -48,7 +49,7 @@ export const ChatListItem = ({ chat }: Props) => {
           </ProfileBadge>
           <div className="flex-1">
             <div className="text-sm font-medium">{participant.name}</div>
-            <div className="text-xs text-default-400 line-clamp-2 [word-break:break-word]">{chatPreview}</div>
+            <div className="text-xs text-foreground-500 line-clamp-2 [word-break:break-word]">{chatPreview}</div>
           </div>
           {lastMessageDate && (
             <div className="text-xs font-medium text-default-500">{formatChatMessageDate(lastMessageDate)}</div>

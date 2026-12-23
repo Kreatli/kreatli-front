@@ -71,6 +71,7 @@ export const ResetPasswordForm = ({ onClick, onSuccess }: Props) => {
         aria-label={t('common:email')}
         isDisabled={isPending}
         isInvalid={!!errors.email}
+        errorMessage={errors.email?.message}
         labelPlacement="outside"
         {...register('email', VALIDATION_RULES.EMAIL)}
       />

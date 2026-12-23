@@ -17,7 +17,7 @@ export const DashboardTasksTracker = ({ label, isLoading, tasks, maxHeight, minH
   return (
     <Card className="flex-1" style={{ maxHeight, minHeight }}>
       <CardHeader className="p-5 pb-2">
-        <div className="text-xs text-default-400 font-semibold">{label}</div>
+        <div className="text-xs text-foreground-500 font-semibold">{label}</div>
       </CardHeader>
       <CardBody className="p-5 pt-2">
         <div className="flex sm:flex-col gap-3">

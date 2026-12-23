@@ -27,6 +27,8 @@ export const RejectVerificationModal = ({ isOpen, userId, userIds, onClose, onSu
     onClose();
     onSuccess?.();
     queryClient.invalidateQueries({ queryKey: ['unverifiedUsers'] });
+    queryClient.invalidateQueries({ queryKey: ['members'] });
+    queryClient.invalidateQueries({ queryKey: ['rejectedUsers'] });
   };
 
   const handleError = (error: Error) => {
@@ -54,7 +56,7 @@ export const RejectVerificationModal = ({ isOpen, userId, userIds, onClose, onSu
   const handleSubmit = () => {
     if (reason.trim() === '') {
       pushNotification({
-        message: 'Please provide a reason for rejecting user verification',
+        message: 'Please give a reason for blocking this account',
         color: 'warning',
         icon: 'warning',
       });
@@ -84,15 +86,15 @@ export const RejectVerificationModal = ({ isOpen, userId, userIds, onClose, onSu
       <ModalContent>
         <ModalHeader>
           {hasMultipleUsers
-            ? `Are you sure you want to reject ${userIds?.length} users?`
-            : "Are you sure you want to reject user's verification?"}
+            ? `Are you sure you want to block ${userIds?.length} accounts?`
+            : 'Are you sure you want to block this account?'}
         </ModalHeader>
         <ModalBody>
           <Textarea
             value={reason}
             label="Reason"
             isRequired
-            placeholder="Please provide a reason for rejecting user's verification"
+            placeholder="The person gets this message by email"
             onChange={(event) => setReason(event.target.value)}
           />
         </ModalBody>
@@ -101,7 +103,7 @@ export const RejectVerificationModal = ({ isOpen, userId, userIds, onClose, onSu
             Cancel
           </Button>
           <Button variant="flat" color="secondary" onClick={handleSubmit} isLoading={isLoading}>
-            {hasMultipleUsers ? 'Send email' : 'Send email'}
+            Block and send email
           </Button>
         </ModalFooter>
       </ModalContent>

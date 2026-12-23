@@ -32,7 +32,7 @@ export const JobPostSignUpGate = () => {
           Post your <TextLinear>clipping job</TextLinear>
         </h1>
         <p className="text-lg text-foreground-500">
-          Create a free creator account to post your job and hear from vetted clippers. It&apos;s free to post.
+          Create a free creator account to post your job and hear from clippers. It&apos;s free to post.
         </p>
       </div>
 

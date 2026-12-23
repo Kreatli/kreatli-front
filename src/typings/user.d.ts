@@ -17,7 +17,8 @@ export namespace User {
 
   export interface ShortInfoCreator extends ShortInfoBase {
     role: 'creator';
-    youtube: {
+    /** Missing for creators who joined with a Twitch, Kick or podcast link. */
+    youtube?: {
       customUrl: string;
       topics: string[];
     };
@@ -26,6 +27,19 @@ export namespace User {
   export interface ShortInfoProfessional extends ShortInfoBase {
     role: 'professional';
     skills: Skill[];
+  }
+
+  /** A clipper as shown to the creator whose job they applied to. */
+  export interface Applicant extends ShortInfoProfessional {
+    clipSamples?: ClipSample[];
+    portfolioUrl?: string;
+    rating?: { average: number | null; count: number };
+    skillLevels?: Partial<Record<Skill, SkillLevel>>;
+  }
+
+  export interface ClipSample {
+    url: string;
+    title?: string;
   }
 
   export type ShortInfo = ShortInfoProfessional | ShortInfoCreator;
@@ -54,16 +68,18 @@ export namespace User {
 
   export interface Creator extends Base {
     role: 'creator';
-    youtubeUrl: string;
+    channelUrl?: string;
+    youtubeUrl?: string;
     youtubeUrlOther?: string;
     discordUsername?: string;
     twitterUrl?: string;
     interestSkills: Skill[];
-    youtube: YoutubeInfo;
+    youtube?: YoutubeInfo;
   }
 
   export interface Professional extends Base {
     role: 'professional';
+    clipSamples?: ClipSample[];
     portfolioUrl?: string;
     twitterUrl?: string;
     discordUsername?: string;

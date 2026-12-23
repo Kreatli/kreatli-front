@@ -2,7 +2,7 @@ import { Button, Card, CardBody, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
-/** Shown to creators whose account we turned down: the API refuses their job postings. */
+/** Shown to creators whose account we turned down: the API refuses their jobs. */
 export const RejectedNotice = () => (
   <Card shadow="none" className="mb-6 bg-warning-50" role="status">
     <CardBody className="p-5">

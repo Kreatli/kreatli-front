@@ -54,7 +54,7 @@ Kreatli Marketplace flips the flow: you describe the job, and clippers come to y
 1. **Post a clipping job** with your content type, weekly volume, platforms, style references, and turnaround. The guide to [writing a video editing job post](/guides/how-to-write-a-clipper-job-post) covers what to include.
 2. **Set the pay type and rate**: per project, hourly, monthly, or yearly. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical ranges.
 3. **List your payment preferences**, such as PayPal, bank transfer, or crypto, so applicants know the terms upfront.
-4. **Review applications** from clippers whose profiles show short-form samples. Clipper profiles are reviewed by the Kreatli team.
+4. **Review applications** from clippers whose profiles show short-form samples. Kreatli does not screen clippers for you, so check those samples closely.
 5. **Run a paid test clip** with your top two or three, then hire for ongoing work.
 
 The full process is in [how to hire a clipper](/guides/how-to-hire-a-clipper).

@@ -52,7 +52,7 @@ export const ContentPageLayout = ({ type, title, funnelSide, readTimeMinutes, up
             {sectionLabel}
           </Link>
           <span>/</span>
-          <span className="text-foreground-400" aria-current="page">
+          <span className="text-foreground-500" aria-current="page">
             {title}
           </span>
         </nav>

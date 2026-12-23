@@ -50,7 +50,7 @@ const JobsCreate = () => {
   return (
     <>
       <Head>
-        <title>Create a job posting | Kreatli Marketplace</title>
+        <title>Post a job | Kreatli Marketplace</title>
         <meta name="description" content="Kreatli Marketplace" />
       </Head>
       <div className="container max-w-screen-lg mx-auto px-6">

@@ -12,7 +12,7 @@ const FaqPage = () => {
     <>
       <PageHead
         title="Kreatli Marketplace FAQ: Hiring Clippers & Clipping Jobs"
-        description="Answers about Kreatli Marketplace: how clippers are verified, what it costs to post a clipping job, how clippers find work, tiers, points and Premium."
+        description="Answers about Kreatli Marketplace: how to check a clipper before you hire, what it costs to post a clipping job, how clippers find work and get paid, tiers and points."
         path="/faq"
         jsonLd={faqSchema(faqItems)}
       />

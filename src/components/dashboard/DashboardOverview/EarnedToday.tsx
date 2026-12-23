@@ -33,7 +33,7 @@ export const EarnedToday = () => {
           }}
           color="success"
         />
-        <div className="mt-3 inline-flex gap-2 whitespace-nowrap text-small text-default-400 font-semibold">
+        <div className="mt-3 inline-flex gap-2 whitespace-nowrap text-small text-foreground-500 font-semibold">
           Earned today:{' '}
           <Tooltip content={tooltipContent}>
             <button type="button" aria-label="Show earned today explanation">

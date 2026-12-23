@@ -22,7 +22,7 @@ export const DashboardTiers = React.forwardRef<HTMLDivElement>((_, ref) => {
         )}
       </CardBody>
       <Tooltip content="More information">
-        <button type="button" aria-label="Open tiers modal" className="absolute top-4 right-4 text-default-400" onClick={openModal}>
+        <button type="button" aria-label="Open tiers modal" className="absolute top-4 right-4 text-foreground-500" onClick={openModal}>
           <Icon icon="helpCircle" size={20} />
         </button>
       </Tooltip>

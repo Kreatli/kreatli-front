@@ -40,7 +40,7 @@ const Profile = ({ publicProfessional }: Props) => {
       <PageHead
         title={`${name} | Kreatli Marketplace`}
         description={
-          publicProfessional ? getMetaDescription(publicProfessional.description) : 'This profile is for members only.'
+          publicProfessional ? getMetaDescription(publicProfessional.description ?? '') : 'This profile is for members only.'
         }
         path={path}
         noindex={!publicProfessional}

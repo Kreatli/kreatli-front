@@ -20,7 +20,7 @@ export const SignUpProfessionalStep3 = ({ errors, control, register }: Props) =>
 
   const validateSkills = (skills: any) => {
     if (skills.length === 0) {
-      return false;
+      return 'Choose at least one skill';
     }
 
     if (skills.length > 3) {
@@ -57,9 +57,10 @@ export const SignUpProfessionalStep3 = ({ errors, control, register }: Props) =>
               <Select
                 label="Select level"
                 size="sm"
-                className="w-36"
+                className="w-44"
                 disallowEmptySelection
                 isInvalid={!!errors.skillLevels?.[skill]}
+                errorMessage={errors.skillLevels?.[skill]?.message}
                 {...register(`skillLevels.${skill}`, VALIDATION_RULES.REQUIRED)}
               >
                 {SKILL_LEVEL_OPTIONS.map((skillLevel) => (

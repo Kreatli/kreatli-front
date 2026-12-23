@@ -1,3 +1,4 @@
+import { GetStaticProps } from 'next';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
@@ -7,8 +8,17 @@ import { Home } from '../components/home/Home';
 import { PageHead } from '../components/seo/PageHead';
 import { faqSchema, organizationSchema, websiteSchema } from '../content/seo/schema';
 import { useSession } from '../hooks/useSession';
+import { requestPublicJobOffers } from '../services/public';
+import { Public } from '../typings/public';
+import { getPublicData, PUBLIC_PAGE_REVALIDATE_SECONDS } from '../utils/publicPage';
 
-export default function HomePage() {
+const LATEST_JOBS_LIMIT = 3;
+
+interface Props {
+  latestJobs: Public.JobOffer[];
+}
+
+export default function HomePage({ latestJobs }: Props) {
   const { isSignedIn } = useSession();
 
   return (
@@ -20,15 +30,15 @@ export default function HomePage() {
         ogImageTitle="Hire clippers. Find clipping jobs."
         jsonLd={[organizationSchema(), websiteSchema(), faqSchema(faqItems)]}
       />
-      {isSignedIn ? <Feed /> : <Home />}
+      {isSignedIn ? <Feed /> : <Home latestJobs={latestJobs} />}
     </>
   );
 }
 
-export async function getStaticProps({ locale }: { locale: string }) {
-  return {
-    props: {
-      ...(await serverSideTranslations(locale, ['common', 'signIn', 'signUp'])),
-    },
-  };
-}
+export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
+  props: {
+    latestJobs: (await getPublicData(requestPublicJobOffers))?.jobOffers.slice(0, LATEST_JOBS_LIMIT) ?? [],
+    ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
+  },
+  revalidate: PUBLIC_PAGE_REVALIDATE_SECONDS,
+});

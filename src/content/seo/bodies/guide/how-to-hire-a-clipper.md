@@ -67,7 +67,7 @@ Shortlist three to five clippers. For each, check:
 - **Communication:** clear, prompt, and specific replies to your questions
 - **Reviews:** feedback from past creators, if available
 
-Clipper profiles on Kreatli are reviewed by the Kreatli team, which saves you some screening, but you should still judge fit yourself. The [guide to vetting a freelance video editor](/guides/how-to-vet-a-clipper) has a fuller checklist.
+Kreatli does not screen clippers before they apply, so make these checks for every candidate. The [guide to vetting a freelance video editor](/guides/how-to-vet-a-clipper) has a fuller checklist.
 
 ## Step 5: Run a paid test clip
 

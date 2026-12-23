@@ -102,7 +102,7 @@ export const AddMessage = () => {
   const isFileUploadDisabled = files.length > 4;
   const emojiTriggerClassName = isTouchScreen
     ? 'hidden'
-    : 'text-foreground-400';
+    : 'text-foreground-500';
 
   const isRequestChat = activeChat?.isRequest;
   const isCurrentUserRequest = activeChat?.lastMessage?.sender === currentUserId;
@@ -166,7 +166,7 @@ export const AddMessage = () => {
         <div className="absolute bottom-2 right-2 flex items-center">
           <Popover isOpen={isEmojiPickerOpened} onOpenChange={setIsEmojiPickerOpen}>
             <PopoverTrigger>
-              <Button variant="light" className={cx(emojiTriggerClassName, 'text-default-400')} size="sm" isIconOnly aria-label="Add emoji">
+              <Button variant="light" className={cx(emojiTriggerClassName, 'text-foreground-500')} size="sm" isIconOnly aria-label="Add emoji">
                 <Icon icon="emojiHappy" size={20} />
               </Button>
             </PopoverTrigger>
@@ -178,7 +178,7 @@ export const AddMessage = () => {
             </PopoverContent>
           </Popover>
           <Tooltip content={isImageUploadDisabled ? 'You\'ve already uploaded 5 images, which is the maximum limit allowed' : 'Upload image'}>
-            <Button disabled={isImageUploadDisabled} variant="light" className="text-default-400" size="sm" isIconOnly aria-label="Upload image">
+            <Button disabled={isImageUploadDisabled} variant="light" className="text-foreground-500" size="sm" isIconOnly aria-label="Upload image">
               <div {...getImageRootProps()}>
                 <Icon icon="addImage" size={20} />
                 <input {...getImageInputProps()} />
@@ -186,7 +186,7 @@ export const AddMessage = () => {
             </Button>
           </Tooltip>
           <Tooltip content={isFileUploadDisabled ? 'You\'ve already uploaded 5 files, which is the maximum limit allowed' : 'Upload file'}>
-            <Button disabled={isFileUploadDisabled} variant="light" className="text-default-400" size="sm" isIconOnly aria-label="Upload file">
+            <Button disabled={isFileUploadDisabled} variant="light" className="text-foreground-500" size="sm" isIconOnly aria-label="Upload file">
               <div {...getFileRootProps()}>
                 <Icon icon="file" size={20} />
                 <input {...getFileInputProps()} />

@@ -1,9 +1,10 @@
-import { Avatar, Badge, Card, CardBody } from '@nextui-org/react';
+import { Badge, Card, CardBody } from '@nextui-org/react';
 import React from 'react';
 
 import { COUNTRY_LABELS } from '../../../constants/countries';
 import { SKILL_LABELS_FOR_PROFESSIONAL, SKILL_LEVEL_LABELS } from '../../../constants/skills';
 import { Public } from '../../../typings/public';
+import { Avatar } from '../../various/Avatar';
 import { GuestActions } from '../../various/GuestActions';
 import { Tag } from '../../various/Tag';
 import { TierImage } from '../../various/TierImage';
@@ -15,8 +16,24 @@ interface Props {
 
 /** What signed-out visitors see: skills and experience, with contact details behind sign-up. */
 export const PublicProfessionalProfile = ({ professional }: Props) => {
-  const { avatarUrl, country, description, experiences, hasPortfolio, isVerified, name, skillLevels, skills, tier } =
-    professional;
+  const {
+    avatarUrl,
+    clipSamplesCount = 0,
+    country,
+    description,
+    experiences,
+    hasPortfolio,
+    isVerified,
+    name,
+    skillLevels,
+    skills,
+    tier,
+  } = professional;
+  const memberDetails = [
+    ...(clipSamplesCount > 0 ? [`${clipSamplesCount} sample clip${clipSamplesCount === 1 ? '' : 's'}`] : []),
+    ...(hasPortfolio ? ['portfolio'] : []),
+    'contact details',
+  ].join(', ');
 
   return (
     <div className="container max-w-screen-lg mx-auto px-6">
@@ -31,11 +48,11 @@ export const PublicProfessionalProfile = ({ professional }: Props) => {
             {name}
             <TierImage tier={tier} className="w-10 h-10" isInline />
           </h1>
-          <p className="text-small text-gray-400">{COUNTRY_LABELS[country]}</p>
+          <p className="text-small text-foreground-500">{COUNTRY_LABELS[country]}</p>
         </div>
         <GuestActions label="Sign up free to message" accountType="creator" />
       </div>
-      <p className="mt-6 mb-4 whitespace-pre-line break-words">{description.trim()}</p>
+      <p className="mt-6 mb-4 whitespace-pre-line break-words">{description?.trim()}</p>
       <div className="flex flex-wrap items-center gap-2">
         <p>Skills</p>
         {skills.map((skill) => (
@@ -65,9 +82,7 @@ export const PublicProfessionalProfile = ({ professional }: Props) => {
         </>
       )}
       <p className="mt-8 text-foreground-500">
-        {hasPortfolio
-          ? `Sign up free to see ${name}'s portfolio, contact details and past jobs.`
-          : `Sign up free to see ${name}'s contact details and past jobs.`}
+        Sign up free to see {name}&apos;s {memberDetails} and past jobs.
       </p>
     </div>
   );

@@ -57,11 +57,11 @@ export const TIER_FEATURES = {
   [TIERS.NOVICE]: [
     {
       visibleFor: 'creator',
-      text: 'Standard job posting visibility for YouTube creators, allowing them to reach professionals',
+      text: 'Standard job visibility for creators, allowing them to reach clippers',
     },
     {
       visibleFor: 'professional',
-      text: 'Standard profile visibility for professionals, allowing them to be discovered by YouTube creators',
+      text: 'Standard profile visibility for clippers, allowing them to be discovered by creators',
     },
     {
       text: 'Maximum Connection Requests: 10 per month',
@@ -72,17 +72,17 @@ export const TIER_FEATURES = {
     },
     {
       visibleFor: 'creator',
-      text: 'Maximum Job Postings: 2 per month',
+      text: 'Maximum Jobs Posted: 2 per month',
     },
   ],
   [TIERS.ENTHUSIAST]: [
     {
       visibleFor: 'creator',
-      text: 'Enhanced job posting visibility for YouTube creators, allowing them to reach a wider range of professionals',
+      text: 'Enhanced job visibility for creators, allowing them to reach a wider range of clippers',
     },
     {
       visibleFor: 'professional',
-      text: 'Expanded profile visibility for professionals, increasing their chances of being discovered by more YouTube creators',
+      text: 'Expanded profile visibility for clippers, increasing their chances of being discovered by more creators',
     },
     {
       text: 'Maximum Connection Requests: 20 per month',
@@ -93,17 +93,17 @@ export const TIER_FEATURES = {
     },
     {
       visibleFor: 'creator',
-      text: 'Maximum Job Postings: 5 per month',
+      text: 'Maximum Jobs Posted: 5 per month',
     },
   ],
   [TIERS.INNOVATOR]: [
     {
       visibleFor: 'professional',
-      text: 'Featured profile placement, ensuring professionals receive increased visibility and exposure to potential YouTube creators',
+      text: 'Featured profile placement, ensuring clippers receive increased visibility and exposure to potential creators',
     },
     {
       visibleFor: 'creator',
-      text: 'Featured job postings in the search to make them stand out and increase exposure to professionals',
+      text: 'Featured jobs in the search to make them stand out and increase exposure to clippers',
     },
     {
       text: 'Maximum Connection Requests: 50 per month',
@@ -114,7 +114,7 @@ export const TIER_FEATURES = {
     },
     {
       visibleFor: 'creator',
-      text: 'Maximum Job Postings: 15 per month',
+      text: 'Maximum Jobs Posted: 15 per month',
     },
   ],
   [TIERS.EXPERT]: [
@@ -141,7 +141,7 @@ export const TIER_FEATURES = {
     },
     {
       visibleFor: 'creator',
-      text: 'Maximum Job Postings: Unlimited',
+      text: 'Maximum Jobs Posted: Unlimited',
     },
   ],
   [TIERS.LEGEND]: [

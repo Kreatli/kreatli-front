@@ -25,7 +25,7 @@ export const JobApplicationButtons = ({ jobOfferId, jobApplicationId, onHire, on
     onSuccess: () => {
       setIsRejectConfirmationOpen(false);
       pushNotification({
-        message: 'The application was successfully rejected',
+        message: 'The application was rejected',
         color: 'success',
         icon: 'success',
       });
@@ -45,7 +45,7 @@ export const JobApplicationButtons = ({ jobOfferId, jobApplicationId, onHire, on
     onSuccess: () => {
       setIsAcceptConfirmationOpen(false);
       pushNotification({
-        message: 'The professional was successfully hired',
+        message: 'You hired this clipper. Agree the details in chat.',
         color: 'success',
         icon: 'success',
       });
@@ -94,7 +94,7 @@ export const JobApplicationButtons = ({ jobOfferId, jobApplicationId, onHire, on
         </PopoverTrigger>
         <PopoverContent>
           <div className="py-2">
-            <p>Are you sure you want to hire this professional?</p>
+            <p>Are you sure you want to hire this clipper?</p>
             <div className="flex gap-2 mt-2">
               <Button isDisabled={isAccepting} size="sm" variant="light" onClick={() => setIsAcceptConfirmationOpen(false)}>Cancel</Button>
               <Button isLoading={isAccepting} size="sm" variant="flat" color="success" onClick={handleAccept}>Hire</Button>

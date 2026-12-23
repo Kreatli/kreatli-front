@@ -21,6 +21,7 @@ import { useNotifications } from '../../../hooks/useNotifications';
 import { requestCurrentUserUpdate } from '../../../services/user';
 import { User } from '../../../typings/user';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { AvatarUploader } from '../../various/AvatarUploader';
 import { Icon } from '../../various/Icon';
 import { Tag } from '../../various/Tag';
 
@@ -56,7 +57,9 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
   });
   const defaultValues = React.useMemo(
     () => ({
+      avatarUrl: user.avatarUrl,
       name: user.name,
+      channelUrl: user.channelUrl ?? user.youtubeUrl ?? '',
       country: user.country,
       description: user.description,
       discordUsername: user.discordUsername,
@@ -92,6 +95,7 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
               label="Name"
               placeholder="John Doe"
               isInvalid={!!errors.name}
+              errorMessage={errors.name?.message}
               {...register('name', VALIDATION_RULES.SHORT_TEXT)}
             />
           </div>
@@ -101,6 +105,7 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
               placeholder="Select country"
               disallowEmptySelection
               isInvalid={!!errors.country}
+              errorMessage={errors.country?.message}
               {...register('country', VALIDATION_RULES.REQUIRED)}
             >
               {COUNTRIES.map((country) => (
@@ -113,7 +118,8 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
         </div>
         <h2 className="text-medium font-semibold mb-2">Channel Details</h2>
         <div className="grid grid-cols-2 gap-4 items-start mb-8">
-          <div className="col-span-2">
+          <div className="col-span-2 flex gap-4">
+            <AvatarUploader name="avatarUrl" label="photo" control={control} />
             <Textarea
               label="Description"
               placeholder="Introduce yourself and describe your channel. Get creative!"
@@ -122,12 +128,21 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
               {...register('description', VALIDATION_RULES.DESCRIPTION.MIN_100)}
             />
           </div>
+          <div className="col-span-2">
+            <Input
+              label="Main channel"
+              placeholder="https://twitch.tv/mychannel"
+              isInvalid={!!errors.channelUrl}
+              errorMessage={errors.channelUrl?.message}
+              {...register('channelUrl', VALIDATION_RULES.URL.REQUIRED)}
+            />
+          </div>
           <div className="col-span-2 sm:col-span-1">
             <Input
-              startContent={<Icon className="text-gray-400" icon="twitter" />}
-              endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
-              aria-label="Twitter Link"
-              placeholder="https://twitter.com/myaccount"
+              startContent={<Icon className="text-foreground-500" icon="twitter" />}
+              endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
+              aria-label="X (Twitter) link"
+              placeholder="https://x.com/myaccount"
               labelPlacement="outside"
               isInvalid={!!errors.twitterUrl}
               errorMessage={errors.twitterUrl?.message}
@@ -136,8 +151,8 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
           </div>
           <div className="col-span-2 sm:col-span-1">
             <Input
-              startContent={<Icon className="text-gray-400" icon="discord" />}
-              endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
+              startContent={<Icon className="text-foreground-500" icon="discord" />}
+              endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
               aria-label="Discord Username"
               placeholder="username"
               labelPlacement="outside"
@@ -148,9 +163,9 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
           </div>
           <div className="col-span-2 sm:col-span-1">
             <Input
-              startContent={<Icon className="text-gray-400" icon="youtube" />}
-              endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
-              aria-label="Second Youtube Link"
+              startContent={<Icon className="text-foreground-500" icon="youtube" />}
+              endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
+              aria-label="Second YouTube link"
               placeholder="https://youtube.com/@mysecondchannel"
               labelPlacement="outside"
               isInvalid={!!errors.youtubeUrlOther}
@@ -159,7 +174,7 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
             />
           </div>
         </div>
-        <h2 className="text-medium font-semibold mb-2">Professionals Needed</h2>
+        <h2 className="text-medium font-semibold mb-2">Who do you want to hire?</h2>
         <Tag.Group name="interestSkills" control={control} rules={VALIDATION_RULES.REQUIRED}>
           <div className="flex flex-wrap gap-2 mb-8">
             {SKILL_OPTIONS_FOR_CREATOR.map((area) => (

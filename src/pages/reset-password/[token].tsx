@@ -12,7 +12,8 @@ const ResetPassword = () => {
   const { token = '' } = router.query;
 
   React.useEffect(() => {
-    if (!router.isReady) {
+    // While Next.js builds this page for a new link, the token is not in the query yet.
+    if (!router.isReady || router.isFallback) {
       return;
     }
 

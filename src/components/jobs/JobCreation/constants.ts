@@ -1,5 +1,6 @@
 /* eslint-disable max-len */
 import { Availability } from '../../../typings/availability';
+import { Clipping } from '../../../typings/clipping';
 import { Payment } from '../../../typings/payment';
 import { Skill } from '../../../typings/skill';
 
@@ -8,6 +9,8 @@ export const DEFAULT_VALUES = {
   shortDescription: '',
   description: '',
   skills: [] as Skill[],
+  platforms: [] as Clipping.Platform[],
+  niches: [] as Clipping.Niche[],
   paymentType: '' as Payment.Type,
   paymentPreferences: [] as Payment.Preference[],
   paymentValue: 0,
@@ -33,14 +36,14 @@ What you'll do:
 - Send me the clips to review before they're posted
 
 When you apply, please share links to two or three clips you've made.`,
-  skills: ['video-editing'],
-  paymentType: 'per-project' as Payment.Type,
+  skills: ['clipping', 'short-form-video'],
+  paymentType: 'per-clip' as Payment.Type,
   availability: 'part-time' as Availability.Type,
   location: 'remote',
 };
 
 export const SHORT_DESCRIPTION_PLACEHOLDER =
-  "Briefly describe the job you're hiring for. This information is going to be shown on your Job Posting Preview.";
+  "Briefly describe the job you're hiring for. This information is going to be shown on your job card.";
 
 export const DESCRIPTION_PLACEHOLDER = `Clearly describe the job you're hiring for and the responsibilities/requirements that come with it.
 
@@ -50,5 +53,5 @@ Specific requirements you have (e.g. use of certain colors or branding, inclusio
 
 export const ADDITIONAL_INFORMATION_PLACEHOLDER = `For example:
 Deadline. State the deadline for the job, whether it's a specific date or a duration of time.
-Deliverables. Clearly specify the deliverables and what you expect from the professional you hire.
-Requirements for submission. Let professionals know what information/materials they need to submit as part of their application.`;
+Deliverables. Clearly specify the deliverables and what you expect from the clipper you hire.
+Requirements for submission. Let clippers know what information/materials they need to submit as part of their application.`;

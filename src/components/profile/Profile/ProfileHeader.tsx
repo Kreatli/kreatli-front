@@ -1,10 +1,11 @@
-import { Avatar, Button, Link } from '@nextui-org/react';
+import { Button, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
 import { User } from '../../../typings/user';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { TierImage } from '../../various/TierImage';
 import { ConnectionButton } from '../Connections/ConnectionButton';
@@ -22,7 +23,7 @@ export const ProfileHeader = ({ user }: Props) => {
   const isMobile = useBreakpointValue({ SM: false }, true);
 
   const isMyAccount = currentUserId === userId;
-  const youtubeUsername = role === 'creator' ? user.youtube.customUrl : undefined;
+  const youtubeUsername = role === 'creator' ? user.youtube?.customUrl : undefined;
   const portfolioUrl = role === 'professional' ? user.portfolioUrl : undefined;
 
   return (
@@ -37,7 +38,7 @@ export const ProfileHeader = ({ user }: Props) => {
             portfolio
           </Link>
         )}
-        {youtubeUsername && <p className="text-small text-gray-400">{youtubeUsername}</p>}
+        {youtubeUsername && <p className="text-small text-foreground-500">{youtubeUsername}</p>}
         <h2 className="text-3xl font-semibold">
           {name}
           <TierImage tier={tier} className="w-10 h-10" isInline />
@@ -47,7 +48,7 @@ export const ProfileHeader = ({ user }: Props) => {
           href={`/profile/${userId}/connections`}
           color="foreground"
           underline="hover"
-          className="text-small  text-gray-400"
+          className="text-small  text-foreground-500"
         >
           {`${connectionsCount} connection${connectionsCount === 1 ? '' : 's'}`}
           {user.invitations.length > 0 && isMyAccount

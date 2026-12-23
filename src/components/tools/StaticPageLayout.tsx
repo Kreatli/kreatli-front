@@ -39,7 +39,7 @@ export const StaticPageLayout = ({
         (index === breadcrumbs.length - 1 ? (
           <React.Fragment key={item.path}>
             <span>/</span>
-            <span className="text-foreground-400" aria-current="page">
+            <span className="text-foreground-500" aria-current="page">
               {item.name}
             </span>
           </React.Fragment>

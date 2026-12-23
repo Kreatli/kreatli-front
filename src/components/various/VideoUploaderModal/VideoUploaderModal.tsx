@@ -70,7 +70,7 @@ export const VideoUploaderModal = ({ isOpen, onUpload, onClose }: Props) => {
                 />
               </div>
             ) : (
-              <div className="flex items-center justify-center text-default-400 p-4 text-center border-1 border-dashed border-default-200 rounded-lg h-80 text-sm">
+              <div className="flex items-center justify-center text-foreground-500 p-4 text-center border-1 border-dashed border-default-200 rounded-lg h-80 text-sm">
                 If the video URL is valid, the video preview will be displayed here
               </div>
             )}

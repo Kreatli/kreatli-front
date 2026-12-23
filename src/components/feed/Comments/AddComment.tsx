@@ -1,4 +1,4 @@
-import { Avatar, Button, Textarea } from '@nextui-org/react';
+import { Button, Textarea } from '@nextui-org/react';
 import { useMutation } from '@tanstack/react-query';
 import React from 'react';
 
@@ -7,6 +7,7 @@ import { useNotifications } from '../../../hooks/useNotifications';
 import { useSession } from '../../../hooks/useSession';
 import { requestPostCommentCreation } from '../../../services/feed';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 
 export const AddComment = () => {

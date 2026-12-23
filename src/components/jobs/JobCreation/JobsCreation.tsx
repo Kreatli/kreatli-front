@@ -25,7 +25,7 @@ import { JobsCreationStep5 } from './JobsCreationStep5';
 
 const FIELDS_BY_STEP = [
   ['title', 'shortDescription', 'description'],
-  ['skills'],
+  ['skills', 'platforms', 'niches'],
   ['paymentType', 'paymentPreferences', 'paymentValue', 'paymentValueTo'],
   ['availability', 'availabilityDuration', 'location'],
   ['additionalInformation'],
@@ -130,7 +130,7 @@ export const JobsCreation = () => {
     mutationFn: requestJobOfferCreation,
     onSuccess: () => {
       pushNotification({
-        message: 'Job posting was created!',
+        message: 'Your job is live for the next 30 days',
         color: 'success',
         icon: 'success',
       });
@@ -171,8 +171,8 @@ export const JobsCreation = () => {
       render: <JobsCreationStep1 register={register} errors={errors} />,
     },
     {
-      title: 'Step 2 - Required qualifications',
-      subtitle: 'Choose the qualifications required for the job. Feel free to choose multiple options up to 3 skills',
+      title: 'Step 2 - Skills, platform and niche',
+      subtitle: 'Choose up to 3 skills, and say where your videos come from so the right clippers find you',
       render: <JobsCreationStep2 control={control} errors={errors} />,
     },
     {
@@ -183,18 +183,18 @@ export const JobsCreation = () => {
     },
     {
       title: 'Step 4 - Availability and Location',
-      subtitle: 'Please provide the availability you require from professionals and specify the location',
+      subtitle: 'How much time you need from the clipper, and where they should be',
       render: <JobsCreationStep4 register={register} control={control} errors={errors} />,
     },
     {
       title: 'Step 5 - Additional information (optional)',
-      subtitle: 'Any comments or additional information you want to include in your job posting',
+      subtitle: 'Any comments or additional information you want to include in your job',
       render: <JobsCreationStep5 register={register} errors={errors} />,
     },
   ];
 
   const description =
-    'Create a job posting to attract and hire the most relevant professionals. Make it unique so that it stands out!';
+    'It takes a few minutes and it is free. Your job stays open for 30 days, and you can renew it.';
   const disabledKeys = steps
     .map((_, index) => index)
     .filter((index) => isSuccess || isPending || (index > 0 && !isFilledByStep[index - 1]))
@@ -202,7 +202,7 @@ export const JobsCreation = () => {
 
   return (
     <>
-      <h2 className="text-3xl text-secondary font-bold mb-4">Create job posting</h2>
+      <h1 className="text-3xl font-semibold mb-3">Post a job</h1>
       <p className="mb-6">{description}</p>
       {isRejected && <RejectedNotice />}
       {draft && (
@@ -221,11 +221,11 @@ export const JobsCreation = () => {
           onClick={handleUseTemplate}
         />
       )}
-      <Progress className="mb-10" aria-label="Job posting progress" value={progressValue} color="secondary" />
+      <Progress className="mb-10" aria-label="Progress" value={progressValue} color="secondary" />
       <form key={formKey} noValidate onSubmit={handleSubmit(onSubmit)}>
         <Accordion
           className="gap-4 p-0"
-          itemClasses={{ title: 'font-semibold', subtitle: 'text-gray-400' }}
+          itemClasses={{ title: 'font-semibold', subtitle: 'text-foreground-500' }}
           variant="splitted"
           selectedKeys={selectedKeys}
           disabledKeys={disabledKeys}
@@ -261,7 +261,7 @@ export const JobsCreation = () => {
                       isDisabled={currentUser?.role === 'admin' || isRejected}
                       isLoading={isPending}
                     >
-                      {isRejected ? 'Posting is off' : 'Create job posting'}
+                      {isRejected ? 'Posting is off' : 'Post this job'}
                     </Button>
                   )}
                 </div>

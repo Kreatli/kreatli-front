@@ -1,5 +1,4 @@
 import {
-  Avatar,
   Button,
   Card,
   CardBody,
@@ -14,6 +13,7 @@ import React from 'react';
 
 import { User } from '../../../typings/user';
 import { getUserSkills } from '../../../utils/user';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { TierImage } from '../../various/TierImage';
 
@@ -52,7 +52,7 @@ export const ConnectionCard = ({ user, isMyAccount }: Props) => {
                 {user.name}
                 <TierImage tier={user.tier} className="w-6 h-6" isInline />
               </p>
-              {user.role === 'creator' && <p className="text-sm text-gray-400">{user.youtube.customUrl}</p>}
+              {user.role === 'creator' && <p className="text-sm text-foreground-500">{user.youtube?.customUrl}</p>}
               <p className="text-sm">{getUserSkills(user)}</p>
             </div>
           </div>

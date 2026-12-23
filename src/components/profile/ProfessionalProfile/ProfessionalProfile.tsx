@@ -7,6 +7,7 @@ import { Common } from '../../../typings/common';
 import { User } from '../../../typings/user';
 import { Icon } from '../../various/Icon';
 import { Tag } from '../../various/Tag';
+import { ClipSamples } from '../ClipSamples';
 import { ProfileDiscordButton } from '../Profile/ProfileDiscordButton';
 import { ProfileHeader } from '../Profile/ProfileHeader';
 import { ProfileHeaderSkeleton } from '../Profile/ProfileHeaderSkeleton';
@@ -28,7 +29,7 @@ export const ProfessionalProfile = ({ userId }: Props) => {
         <div className="flex-1">
           {user ? (
             <>
-              <p className="mb-4 whitespace-pre-line">{user?.description.trim()}</p>
+              <p className="mb-4 whitespace-pre-line">{user.description?.trim()}</p>
               <div className="flex flex-wrap items-center gap-2">
                 <p>Skills</p>
                 {user?.skills.map((skill) => (
@@ -63,6 +64,12 @@ export const ProfessionalProfile = ({ userId }: Props) => {
           </div>
         )}
       </div>
+      {user && (user.clipSamples?.length ?? 0) > 0 && (
+        <>
+          <h3 className="text-2xl font-semibold mt-8 mb-4">Sample clips</h3>
+          <ClipSamples samples={user.clipSamples ?? []} />
+        </>
+      )}
       <h3 className="text-2xl font-semibold mt-8 mb-2">
         {user ? 'Experience' : <Skeleton className="rounded-xl w-48 h-8" />}
       </h3>

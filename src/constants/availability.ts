@@ -15,7 +15,7 @@ const DURATION = {
 export const AVAILABILITY_LABELS = {
   [AVAILABILITY.FULL_TIME]: 'Full-time',
   [AVAILABILITY.PART_TIME]: 'Part-time',
-  [AVAILABILITY.PROJECT_BASED]: 'Project-base',
+  [AVAILABILITY.PROJECT_BASED]: 'Project-based',
 };
 
 export const DURATION_LABELS = {

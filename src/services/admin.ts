@@ -2,6 +2,10 @@ import { Api } from '../typings/api';
 import { Common } from '../typings/common';
 import { api } from './api';
 
+export const getMembers = async (params: Api.GetParams['/members']) => {
+  return api.get('/members', params).then((res) => res.data);
+};
+
 export const getUnverifiedUsers = async (params: Api.GetParams['/unverified-users']) => {
   return api.get('/unverified-users', params).then((res) => res.data);
 };

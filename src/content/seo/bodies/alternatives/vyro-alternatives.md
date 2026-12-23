@@ -42,7 +42,7 @@ What changes compared with Vyro:
 - **No posting accounts needed.** Your portfolio matters more than your follower count.
 - **Repeat work.** A creator who likes your style tends to come back weekly.
 
-What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (cash, card, bank transfer, PayPal, or crypto), and you agree terms directly. Clipper profiles are reviewed by the Kreatli team, and joining is free. Optional Tier System points and a Premium subscription can boost your visibility.
+What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (cash, card, bank transfer, PayPal, or crypto), and you agree terms directly. Joining is free, and you can apply as soon as you confirm your email. Optional Tier System points and a Premium subscription can boost your visibility.
 
 Freelance clips typically pay **$15 to $35** for simple talking-head edits and **$50 to $75 or more** for complex gaming or motion work. Browse open [clipping jobs](/clipping-jobs) to see what creators are posting.
 

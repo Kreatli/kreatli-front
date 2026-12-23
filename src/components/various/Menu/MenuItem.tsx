@@ -66,7 +66,7 @@ export const MenuItem = ({
         <span className={styles.content}>
           <p className="text-xs font-semibold mb-0.5">{label}</p>
           {(description || selectDescription) && (
-            <p className="text-[0.65rem] tracking-tight text-gray-400">{description || selectDescription}</p>
+            <p className="text-[0.65rem] tracking-tight text-foreground-500">{description || selectDescription}</p>
           )}
         </span>
         {isSelected && (

@@ -6,11 +6,11 @@ import { Control, FieldErrors, useFieldArray } from 'react-hook-form';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { AvatarUploader } from '../../various/AvatarUploader';
 import { Icon } from '../../various/Icon';
-import { DEFAULT_EXPERIENCE, DefaultValues } from './constants';
+import { DEFAULT_EXPERIENCE, ProfileValues } from './constants';
 
 interface Props {
-  control: Control<DefaultValues>;
-  errors: FieldErrors<DefaultValues>;
+  control: Control<ProfileValues>;
+  errors: FieldErrors<ProfileValues>;
 }
 
 export const SignUpProfessionalStep4 = ({ control, errors }: Props) => {
@@ -45,7 +45,7 @@ export const SignUpProfessionalStep4 = ({ control, errors }: Props) => {
               <Input
                 placeholder="Channel/Company"
                 aria-label="Channel/Company"
-                startContent={<Icon className="text-gray-400" icon="building" size={20} />}
+                startContent={<Icon className="text-foreground-500" icon="building" size={20} />}
                 labelPlacement="outside"
                 isInvalid={!!errors.experiences?.[index]?.companyName}
                 errorMessage={errors.experiences?.[index]?.companyName?.message}
@@ -54,7 +54,7 @@ export const SignUpProfessionalStep4 = ({ control, errors }: Props) => {
               <Input
                 placeholder="Channel/Company link"
                 aria-label="Channel/Company link"
-                startContent={<Icon className="text-gray-400" icon="link" size={20} />}
+                startContent={<Icon className="text-foreground-500" icon="link" size={20} />}
                 labelPlacement="outside"
                 isInvalid={!!errors.experiences?.[index]?.companyUrl}
                 errorMessage={errors.experiences?.[index]?.companyUrl?.message}

@@ -95,7 +95,7 @@ export const NotificationText = ({ notification }: Props) => {
   if (type === NOTIFICATION_TYPE.PROFILE_VERIFICATION) {
     return (
       <>
-        Your profile has been successfully verified and now is active. Explore the platform, showcase your skills, and
+        Your profile is now active. Explore the platform, showcase your skills, and
         connect with others in the Kreatli Marketplace community.
       </>
     );
@@ -118,7 +118,7 @@ export const NotificationText = ({ notification }: Props) => {
 
     return (
       <>
-        Great news! Your job posting <span className="font-semibold">{jobOffer.title}</span> has garnered attention, and
+        Great news! Your job <span className="font-semibold">{jobOffer.title}</span> has garnered attention, and
         a creative mind has applied. Review their application and start collaborating!
       </>
     );
@@ -151,8 +151,8 @@ export const NotificationText = ({ notification }: Props) => {
   if (type === NOTIFICATION_TYPE.JOB_APPLICATION_LIMIT) {
     return (
       <>
-        You&apos;ve run out of Job Application Credits. Want more? Explore the benefits of upgrading to Premium or
-        purchasing points for more Job Application Credits.
+        You&apos;ve run out of Job Application Credits. Want more? Explore the benefits of moving up a tier or
+        buying points for more Job Application Credits.
       </>
     );
   }
@@ -160,15 +160,15 @@ export const NotificationText = ({ notification }: Props) => {
   if (type === NOTIFICATION_TYPE.JOB_OFFER_LIMIT) {
     return (
       <>
-        You&apos;ve run out of Job Posting Credits. Want more? Explore the benefits of upgrading to Premium or
-        purchasing points for more Job Posting Credits.
+        You&apos;ve run out of job posts. Want more? Explore the benefits of moving up a tier or
+        buying points for more job posts.
       </>
     );
   }
 
   if (type === NOTIFICATION_TYPE.INVITATION_LIMIT) {
     return (
-      <>You&apos;ve run out of Connection Requests. Need more? Consider upgrading to Premium or purchasing points.</>
+      <>You&apos;ve run out of Connection Requests. Need more? Move up a tier or buy points.</>
     );
   }
 
@@ -176,7 +176,7 @@ export const NotificationText = ({ notification }: Props) => {
     return (
       <>
         You&apos;ve reached your daily points limit. Progress on tasks is not being tracked. Want more points? Consider
-        upgrading to Premium or purchasing points.
+        buying points.
       </>
     );
   }

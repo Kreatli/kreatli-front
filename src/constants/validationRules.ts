@@ -1,53 +1,61 @@
+import { normalizeUrl } from '../utils/url';
+
 const EMAIL_PATTERN = /^(([^<>()[\].,;:\s@"]+(\.[^<>()[\].,;:\s@"]+)*)|(".+"))@(([^<>()[\].,;:\s@"]+\.)+[^<>()[\].,;:\s@"]{2,})$/i;
-const URL_PATTERN = /^(http(s)?:\/\/)[\w.-]+(?:\.[\w.-]+)+[\w\-._~:/?#[\]@!$&'()*+,;=.]+$/;
-const YOUTUBE_CHANNEL_URL_PATTERN = /^https?:\/\/(?:www\.)?youtube\.com\/(?:channel|c|user\/\S+|@[\w-]+)(?:\/[^?\s]*)?(?:\?.*)?$/;
-const TWITTER_ACCOUNT_URL_PATTERN = /(https:\/\/twitter.com\/(?![a-zA-Z0-9_]+\/)([a-zA-Z0-9_]+))/g;
+const URL_PATTERN = /^https?:\/\/[\w-]+(?:\.[\w-]+)+(?::\d+)?(?:[/?#]\S*)?$/i;
+const YOUTUBE_CHANNEL_URL_PATTERN = /^https?:\/\/(?:www\.|m\.)?youtube\.com\/(?:(?:channel|c|user)\/|@)[^\s/?#]+(?:[/?#]\S*)?$/i;
+const TWITTER_ACCOUNT_URL_PATTERN = /^https?:\/\/(?:www\.|mobile\.)?(?:twitter|x)\.com\/\w+\/?(?:\?\S*)?$/i;
+
+const REQUIRED_MESSAGE = 'This field is required';
+
+const getMaxLength = (value: number) => ({ value, message: `This field must not exceed ${value} characters` });
 
 const getDescriptionRulesByMinLength = (minLength: number) => ({
-  required: true,
+  required: REQUIRED_MESSAGE,
   minLength: {
     message: `C'mon, make it at least ${minLength} characters 😉`,
     value: minLength,
   },
   maxLength: {
-    message: 'Description must not exceed 1000 characters',
+    message: 'Description must not exceed 5000 characters',
     value: 5000,
   },
 });
 
 const URL_RULES = {
+  setValueAs: normalizeUrl,
   pattern: {
-    message: 'The provided URL is incorrect',
+    message: 'Enter a full link, like https://example.com/me',
     value: URL_PATTERN,
   },
 };
 
 const YOUTUBE_CHANNEL_RULES = {
+  setValueAs: normalizeUrl,
   pattern: {
-    message: 'The URL must point to your YouTube channel',
+    message: 'Enter a link to your YouTube channel, like https://youtube.com/@mychannel',
     value: YOUTUBE_CHANNEL_URL_PATTERN,
   },
 };
 
 export const VALIDATION_RULES = {
   REQUIRED: {
-    required: true,
+    required: REQUIRED_MESSAGE,
   },
   EMAIL: {
-    required: true,
-    maxLength: 200,
+    required: REQUIRED_MESSAGE,
+    maxLength: getMaxLength(200),
     pattern: {
       value: EMAIL_PATTERN,
       message: 'Email is not valid 😞',
     },
   },
   PASSWORD: {
-    required: true,
+    required: REQUIRED_MESSAGE,
     minLength: {
       message: 'Password must contain at least 8 characters',
       value: 8,
     },
-    maxLength: 200,
+    maxLength: getMaxLength(200),
     validate: (password: string, { password: passwordRepeat }: { password: string }) => {
       if (!/[A-Z]/.test(password)) {
         return 'Password must contain at least 1 capital letter';
@@ -65,27 +73,27 @@ export const VALIDATION_RULES = {
     },
   },
   NUMBER: {
-    required: true,
-    min: 1,
-    max: 999999999,
+    required: REQUIRED_MESSAGE,
+    min: { value: 1, message: 'Enter an amount of at least $1' },
+    max: { value: 999999999, message: 'This amount is too high' },
   },
   SHORT_TEXT: {
-    required: true,
-    maxLength: {
-      message: 'This field must not exceed 200 characters',
-      value: 200,
-    },
+    required: REQUIRED_MESSAGE,
+    maxLength: getMaxLength(200),
   },
   DESCRIPTION: {
     MIN_100: getDescriptionRulesByMinLength(100),
   },
   URL: {
-    REQUIRED: { required: true, ...URL_RULES },
+    REQUIRED: { required: REQUIRED_MESSAGE, ...URL_RULES },
     OPTIONAL: URL_RULES,
   },
   YOUTUBE_CHANNEL: {
-    REQUIRED: { required: true, ...YOUTUBE_CHANNEL_RULES },
+    REQUIRED: { required: REQUIRED_MESSAGE, ...YOUTUBE_CHANNEL_RULES },
     OPTIONAL: YOUTUBE_CHANNEL_RULES,
   },
-  TWITTER_ACCOUNT_URL: { pattern: { value: TWITTER_ACCOUNT_URL_PATTERN, message: 'The URL must point to your Twitter account' } },
+  TWITTER_ACCOUNT_URL: {
+    setValueAs: normalizeUrl,
+    pattern: { value: TWITTER_ACCOUNT_URL_PATTERN, message: 'Enter a link to your X account, like https://x.com/me' },
+  },
 };

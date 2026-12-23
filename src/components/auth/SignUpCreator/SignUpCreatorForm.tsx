@@ -2,7 +2,7 @@ import { Button, Input } from '@nextui-org/react';
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, UseFormReturn } from 'react-hook-form';
 
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { useNotifications } from '../../../hooks/useNotifications';
@@ -10,11 +10,13 @@ import { trackConversion } from '../../../lib/analytics';
 import { requestSignUpCreator } from '../../../services/auth';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { InputPassword } from '../../various/InputPassword';
+import { ChannelFields, ChannelFieldValues, getChannelPayload } from '../ChannelFields';
 
 const DEFAULT_VALUES = {
   email: '',
   password: '',
-  youtubeUrl: '',
+  channelUrl: '',
+  name: '',
 };
 
 type FormFields = typeof DEFAULT_VALUES;
@@ -26,14 +28,15 @@ interface Props {
 export const SignUpCreatorForm = ({ onSuccess }: Props) => {
   const { t } = useTranslation(['common']);
 
+  const form = useForm({
+    mode: 'onTouched',
+    defaultValues: DEFAULT_VALUES,
+  });
   const {
     register,
     handleSubmit,
     formState: { errors },
-  } = useForm({
-    mode: 'onTouched',
-    defaultValues: DEFAULT_VALUES,
-  });
+  } = form;
 
   const { pushNotification } = useNotifications();
 
@@ -59,7 +62,7 @@ export const SignUpCreatorForm = ({ onSuccess }: Props) => {
   });
 
   const onSubmit = (values: FormFields) => {
-    mutate(values);
+    mutate({ email: values.email, password: values.password, ...getChannelPayload(values) });
   };
 
   return (
@@ -83,16 +86,7 @@ export const SignUpCreatorForm = ({ onSuccess }: Props) => {
           errorMessage={errors.password?.message}
           {...register('password', VALIDATION_RULES.PASSWORD)}
         />
-        <Input
-          type="url"
-          label="Youtube channel"
-          size="sm"
-          isDisabled={isPending}
-          placeholder="https://youtube.com/@mychannel"
-          isInvalid={!!errors.youtubeUrl}
-          errorMessage={errors.youtubeUrl?.message}
-          {...register('youtubeUrl', VALIDATION_RULES.YOUTUBE_CHANNEL.REQUIRED)}
-        />
+        <ChannelFields form={form as unknown as UseFormReturn<ChannelFieldValues>} isDisabled={isPending} />
       </div>
       <div className="mt-6">
         <Button type="submit" size="lg" color="secondary" variant="flat" fullWidth isLoading={isPending}>

@@ -22,6 +22,7 @@ export const JobsCreationStep4 = ({ control, register, errors }: Props) => {
         label="Availability"
         disallowEmptySelection
         isInvalid={!!errors.availability}
+        errorMessage={errors.availability?.message}
         {...register('availability', VALIDATION_RULES.REQUIRED)}
       >
         {AVAILABILITY_OPTIONS.map((option) => (
@@ -35,6 +36,7 @@ export const JobsCreationStep4 = ({ control, register, errors }: Props) => {
           label="Duration"
           disallowEmptySelection
           isInvalid={!!errors.availabilityDuration}
+          errorMessage={errors.availabilityDuration?.message}
           {...register('availabilityDuration', VALIDATION_RULES.REQUIRED)}
         >
           {DURATION_OPTIONS.map((option) => (
@@ -49,6 +51,7 @@ export const JobsCreationStep4 = ({ control, register, errors }: Props) => {
           label="Location"
           disallowEmptySelection
           isInvalid={!!errors.location}
+          errorMessage={errors.location?.message}
           {...register('location', VALIDATION_RULES.REQUIRED)}
         >
           {LOCATION_OPTIONS.map((option) => (

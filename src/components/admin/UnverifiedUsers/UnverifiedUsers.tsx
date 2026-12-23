@@ -23,21 +23,24 @@ import React from 'react';
 
 import { COUNTRY_LABELS } from '../../../constants/countries';
 import { useUsersTable } from '../../../hooks/useUsersTable';
-import { getUnverifiedUsers } from '../../../services/admin';
+import { getMembers, getUnverifiedUsers } from '../../../services/admin';
 import { Api } from '../../../typings/api';
 import { Common } from '../../../typings/common';
 import { Icon } from '../../various/Icon';
-import { AcceptVerificationModal } from './AcceptVerificationModal';
 import { RejectVerificationModal } from './RejectVerificationModal';
 import { RemoveUserModal } from './RemoveUserModal';
 import { ResendVerificationModal } from './ResendVerificationModal';
 
 const LIMIT = 10;
 
-export const UnverifiedUsers = () => {
+interface Props {
+  /** Shows everyone with full access instead of people who haven't confirmed their email. */
+  isMembersList?: boolean;
+}
+
+export const UnverifiedUsers = ({ isMembersList = false }: Props) => {
   const [page, setPage] = React.useState(1);
   const [userId, setUserId] = React.useState<Common.Id | null>(null);
-  const [isAcceptModalOpen, setIsAcceptModalOpen] = React.useState(false);
   const [isRejectModalOpen, setIsRejectModalOpen] = React.useState(false);
   const [isUpdateModalOpen, setIsUpdateModalOpen] = React.useState(false);
   const [isRemoveModalOpen, setIsRemoveModalOpen] = React.useState(false);
@@ -51,8 +54,8 @@ export const UnverifiedUsers = () => {
 
   const { data, isLoading } = useQuery({
     placeholderData: keepPreviousData,
-    queryKey: ['unverifiedUsers', page],
-    queryFn: () => getUnverifiedUsers({ offset: (page - 1) * LIMIT, limit: LIMIT }),
+    queryKey: [isMembersList ? 'members' : 'unverifiedUsers', page],
+    queryFn: () => (isMembersList ? getMembers : getUnverifiedUsers)({ offset: (page - 1) * LIMIT, limit: LIMIT }),
   });
 
   const users = React.useMemo(() => data?.users ?? [], [data?.users]);
@@ -76,11 +79,6 @@ export const UnverifiedUsers = () => {
     );
   }, [setUsersWithUnverifiedEmails, users]);
 
-  const handleAccept = (id: Common.Id) => () => {
-    setUserId(id);
-    setIsAcceptModalOpen(true);
-  };
-
   const handleReject = (id: Common.Id) => () => {
     setUserId(id);
     setIsRejectModalOpen(true);
@@ -94,11 +92,6 @@ export const UnverifiedUsers = () => {
   const handleRemove = (id: Common.Id) => () => {
     setUserId(id);
     setIsRemoveModalOpen(true);
-  };
-
-  const handleAcceptModalClose = () => {
-    setUserId(null);
-    setIsAcceptModalOpen(false);
   };
 
   const handleRejectModalClose = () => {
@@ -151,7 +144,7 @@ export const UnverifiedUsers = () => {
   const getDisabledActionKeys = (user: Api.GetResponse['/unverified-users']['users'][number]) => {
     return [
       ...(getIsUpdateButtonDisabled(user) ? ['resend'] : []),
-      ...(!user.isEmailVerified ? ['accept', 'reject'] : []),
+      ...(!user.isEmailVerified ? ['reject'] : []),
     ];
   };
 
@@ -169,12 +162,12 @@ export const UnverifiedUsers = () => {
 
   return (
     <>
-      <div className="text-foreground-400 text-sm pl-4 mb-2">
+      <div className="text-foreground-500 text-sm pl-4 mb-2">
         {selectedUsersCount} of {total} selected
       </div>
       <Table
         isHeaderSticky
-        aria-label="Unverified users"
+        aria-label={isMembersList ? 'Members' : 'People who have not confirmed their email'}
         selectionMode="multiple"
         selectedKeys={selectedUsers}
         onSelectionChange={handleSelectionChange}
@@ -206,7 +199,7 @@ export const UnverifiedUsers = () => {
                   startContent={<Icon icon="cross" size={16} />}
                   onClick={() => setIsRejectModalOpen(true)}
                 >
-                  {selectedUsersCount > 1 ? `Reject selected users (${selectedUsersCount})` : 'Reject selected user'}
+                  {selectedUsersCount > 1 ? `Block selected users (${selectedUsersCount})` : 'Block selected user'}
                 </DropdownItem>
                 <DropdownItem
                   key="remove"
@@ -221,7 +214,7 @@ export const UnverifiedUsers = () => {
             </Dropdown>
           </TableColumn>
         </TableHeader>
-        <TableBody isLoading={isLoading} emptyContent="There are no unverified users">
+        <TableBody isLoading={isLoading} emptyContent={isMembersList ? 'There are no members' : 'Everyone has confirmed their email'}>
           {users.map((user) => (
             <TableRow key={user._id}>
               <TableCell>
@@ -229,7 +222,7 @@ export const UnverifiedUsers = () => {
                   <User
                     name={user.name}
                     description={COUNTRY_LABELS[user.country]}
-                    avatarProps={{ src: user.avatarUrl, radius: 'sm' }}
+                    avatarProps={{ showFallback: true, src: user.avatarUrl, radius: 'sm' }}
                   />
                 </Link>
               </TableCell>
@@ -255,22 +248,13 @@ export const UnverifiedUsers = () => {
                   </DropdownTrigger>
                   <DropdownMenu variant="flat" disabledKeys={getDisabledActionKeys(user)}>
                     <DropdownItem
-                      key="accept"
-                      color="success"
-                      className="text-success"
-                      startContent={<Icon icon="check" size={16} />}
-                      onClick={handleAccept(user._id)}
-                    >
-                      Mark as verified
-                    </DropdownItem>
-                    <DropdownItem
                       key="reject"
                       color="danger"
                       className="text-danger"
                       startContent={<Icon icon="cross" size={16} />}
                       onClick={handleReject(user._id)}
                     >
-                      Reject verification
+                      Block account
                     </DropdownItem>
                     <DropdownItem
                       key="resend"
@@ -295,7 +279,6 @@ export const UnverifiedUsers = () => {
           ))}
         </TableBody>
       </Table>
-      <AcceptVerificationModal isOpen={isAcceptModalOpen} userId={userId} onClose={handleAcceptModalClose} />
       <RejectVerificationModal
         isOpen={isRejectModalOpen}
         userId={userId}

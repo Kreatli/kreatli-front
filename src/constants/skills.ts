@@ -1,5 +1,7 @@
 /* eslint-disable max-len */
 export const SKILLS = {
+  CLIPPING: 'clipping',
+  SHORT_FORM: 'short-form-video',
   ANIMATION: 'animation',
   GRAPHIC_DESIGNER: 'graphic-design',
   SCRIPT_WRITING: 'script-writing',
@@ -25,6 +27,8 @@ export const SKILL_LEVEL_LABELS = {
 };
 
 export const SKILL_EMOJIS = {
+  [SKILLS.CLIPPING]: '✂️',
+  [SKILLS.SHORT_FORM]: '📲',
   [SKILLS.ANIMATION]: '💫',
   [SKILLS.GRAPHIC_DESIGNER]: '🎨',
   [SKILLS.SCRIPT_WRITING]: '🖋',
@@ -36,6 +40,8 @@ export const SKILL_EMOJIS = {
 } as const;
 
 export const SKILL_LABELS = {
+  [SKILLS.CLIPPING]: 'Clipping',
+  [SKILLS.SHORT_FORM]: 'Short-form Video',
   [SKILLS.ANIMATION]: 'Animation',
   [SKILLS.GRAPHIC_DESIGNER]: 'Graphic Design',
   [SKILLS.SCRIPT_WRITING]: 'Script Writing',
@@ -47,6 +53,8 @@ export const SKILL_LABELS = {
 } as const;
 
 export const SKILL_DESCRIPTIONS = {
+  [SKILLS.CLIPPING]: 'Finding the best moments in long videos and streams',
+  [SKILLS.SHORT_FORM]: 'TikToks, Reels, YouTube Shorts',
   [SKILLS.ANIMATION]: '2D Animation, 3D Animation, Stop Motion',
   [SKILLS.GRAPHIC_DESIGNER]: 'Logo Design, Branding, Print Design',
   [SKILLS.SCRIPT_WRITING]: 'Film Scripts, TV Scripts, Commercial Scripts',
@@ -58,6 +66,8 @@ export const SKILL_DESCRIPTIONS = {
 } as const;
 
 export const SKILL_LABELS_FOR_PROFESSIONAL = {
+  [SKILLS.CLIPPING]: `${SKILL_EMOJIS[SKILLS.CLIPPING]}\xa0${SKILL_LABELS[SKILLS.CLIPPING]}`,
+  [SKILLS.SHORT_FORM]: `${SKILL_EMOJIS[SKILLS.SHORT_FORM]}\xa0${SKILL_LABELS[SKILLS.SHORT_FORM]}`,
   [SKILLS.ANIMATION]: `${SKILL_EMOJIS[SKILLS.ANIMATION]}\xa0${SKILL_LABELS[SKILLS.ANIMATION]}`,
   [SKILLS.GRAPHIC_DESIGNER]: `${SKILL_EMOJIS[SKILLS.GRAPHIC_DESIGNER]}\xa0${SKILL_LABELS[SKILLS.GRAPHIC_DESIGNER]}`,
   [SKILLS.SCRIPT_WRITING]: `${SKILL_EMOJIS[SKILLS.SCRIPT_WRITING]}\xa0${SKILL_LABELS[SKILLS.SCRIPT_WRITING]}`,
@@ -69,6 +79,8 @@ export const SKILL_LABELS_FOR_PROFESSIONAL = {
 } as const;
 
 export const SKILL_LABELS_FOR_CREATOR = {
+  [SKILLS.CLIPPING]: `${SKILL_EMOJIS[SKILLS.CLIPPING]} Clippers`,
+  [SKILLS.SHORT_FORM]: `${SKILL_EMOJIS[SKILLS.SHORT_FORM]} Short-form Editors`,
   [SKILLS.ANIMATION]: `${SKILL_EMOJIS[SKILLS.ANIMATION]} Animation Specialists`,
   [SKILLS.GRAPHIC_DESIGNER]: `${SKILL_EMOJIS[SKILLS.GRAPHIC_DESIGNER]} Graphic Designers`,
   [SKILLS.SCRIPT_WRITING]: `${SKILL_EMOJIS[SKILLS.SCRIPT_WRITING]} Script Writers`,

@@ -6,11 +6,11 @@ import { Control, FieldErrors, useFieldArray } from 'react-hook-form';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { FileUploader } from '../../various/FileUploader';
 import { Icon } from '../../various/Icon';
-import { DEFAULT_CERTIFICATE, DefaultValues } from './constants';
+import { DEFAULT_CERTIFICATE, ProfileValues } from './constants';
 
 interface Props {
-  control: Control<DefaultValues>;
-  errors: FieldErrors<DefaultValues>;
+  control: Control<ProfileValues>;
+  errors: FieldErrors<ProfileValues>;
 }
 
 export const SignUpProfessionalStep5 = ({ control, errors }: Props) => {

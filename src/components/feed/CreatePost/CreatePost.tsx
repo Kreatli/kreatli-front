@@ -183,7 +183,7 @@ export const CreatePost = ({ defaultValue, onEdit }: Props) => {
             >
               <Button
                 tabIndex={-1}
-                className="text-default-400"
+                className="text-foreground-500"
                 isDisabled={isImageUploadDisabled}
                 isIconOnly
                 variant="light"
@@ -201,7 +201,7 @@ export const CreatePost = ({ defaultValue, onEdit }: Props) => {
             >
               <span>
                 <Button
-                  className="text-default-400"
+                  className="text-foreground-500"
                   isIconOnly
                   isDisabled={isVideoUploadDisabled}
                   startContent={<Icon icon="addVideo" size={20} />}

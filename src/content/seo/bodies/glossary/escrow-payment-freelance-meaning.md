@@ -56,7 +56,7 @@ Clippers can share low-resolution or watermarked previews for approval, then sen
 
 ### Check reviews and profiles
 
-Kreatli lets creators leave reviews when a job completes, and clipper profiles are reviewed by the Kreatli team. Read past reviews and portfolios, and see [how to vet a freelance video editor](/guides/how-to-vet-a-clipper) for more checks.
+Kreatli lets creators leave reviews when a job completes, but it does not screen clippers before they join. Read past reviews and portfolios, and see [how to vet a freelance video editor](/guides/how-to-vet-a-clipper) for more checks.
 
 ### Choose payment methods with care
 

@@ -62,7 +62,7 @@ Upwork remains a reasonable option when:
 
 Kreatli Marketplace is built around short-form clipping, so the jobs you see are the jobs you want.
 
-- **Sign up free** at [Kreatli for professionals](/signup/professional) and build a profile with your best clip samples. Profiles are reviewed by the Kreatli team.
+- **Sign up free** at [Kreatli for professionals](/signup/professional) and build a profile with your best clip samples. You can apply for jobs as soon as you confirm your email.
 - **Browse [clipping jobs](/clipping-jobs)** where creators state the pay type (per project, hourly, monthly, or yearly), availability, and payment preferences upfront.
 - **Apply without paying per application.** There are no Connects.
 - **Get paid directly** by the creator, using methods like PayPal, bank transfer, or crypto. Kreatli does not process payments or take a cut.

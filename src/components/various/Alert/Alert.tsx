@@ -13,7 +13,7 @@ interface Props {
 export const Alert = ({ text, width, children }: Props) => {
   return (
     <div className={cx(styles.alert, { [styles.auto]: width === 'auto' })}>
-      <p className={`${styles.text} text-sm text-gray-600`}>
+      <p className={`${styles.text} text-sm text-foreground-600`}>
         <Icon icon="logo" size={20} className={styles.icon} />
         {text}
       </p>

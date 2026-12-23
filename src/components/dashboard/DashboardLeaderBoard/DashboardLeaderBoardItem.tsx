@@ -1,4 +1,3 @@
-import { Avatar } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
@@ -6,6 +5,7 @@ import BronzeMedalImage from '../../../assets/images/medals/bronze.svg';
 import GoldMedalImage from '../../../assets/images/medals/gold.svg';
 import SilverMedalImage from '../../../assets/images/medals/silver.svg';
 import { User } from '../../../typings/user';
+import { Avatar } from '../../various/Avatar';
 
 interface Props {
   user: User.ShortInfo;
@@ -38,12 +38,12 @@ export const DashboardLeaderBoardItem = ({ user, points, place }: Props) => {
       <NextLink href={`/profile/${user._id}`} className="flex-1 flex gap-3">
         <Avatar src={user.avatarUrl} className="w-9 h-9" name={user.name} />
         <div>
-          <div className="text-xs text-default-400">Name</div>
+          <div className="text-xs text-foreground-500">Name</div>
           <div className="text-sm font-semibold">{user.name}</div>
         </div>
       </NextLink>
       <div>
-        <div className="text-xs text-default-400">Points</div>
+        <div className="text-xs text-foreground-500">Points</div>
         <div className="text-sm font-semibold">{pointsFormatter.format(points)}</div>
       </div>
     </div>

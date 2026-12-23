@@ -15,7 +15,7 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next';
 import { omit } from 'ramda';
 import React from 'react';
-import { useForm } from 'react-hook-form';
+import { Control, useForm, UseFormRegister } from 'react-hook-form';
 
 import { COUNTRIES } from '../../../constants/countries';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
@@ -23,12 +23,13 @@ import { useNotifications } from '../../../hooks/useNotifications';
 import { requestCurrentUserUpdate } from '../../../services/user';
 import { User } from '../../../typings/user';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
-import { DefaultValues } from '../../auth/SignUpProfessional/constants';
+import { DefaultValues, ProfileValues } from '../../auth/SignUpProfessional/constants';
 import { SignUpProfessionalStep3 } from '../../auth/SignUpProfessional/SignUpProfessionalStep3';
 import { SignUpProfessionalStep4 } from '../../auth/SignUpProfessional/SignUpProfessionalStep4';
 import { SignUpProfessionalStep5 } from '../../auth/SignUpProfessional/SignUpProfessionalStep5';
 import { AvatarUploader } from '../../various/AvatarUploader';
 import { Icon } from '../../various/Icon';
+import { ClipSampleFields, ClipSamplesFormValues, removeEmptySamples } from '../ClipSamples';
 
 interface Props {
   user: User.Professional;
@@ -39,6 +40,7 @@ interface Props {
 const FIELDS_PER_TAB = {
   'basic-information': ['name', 'country'],
   'profile-details': ['avatarUrl', 'description', 'portfolioUrl', 'twitterUrl', 'discordUsername', 'instagramUsername'],
+  'sample-clips': ['clipSamples'],
   qualifications: ['skills', 'skillLevels'],
   experience: ['experiences'],
   'certifications-and-licenses': ['certificates'],
@@ -78,6 +80,7 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
         name: user.name,
         country: user.country,
         certificates: user.certificates,
+        clipSamples: user.clipSamples ?? [],
         description: user.description,
         discordUsername: user.discordUsername,
         experiences: user.experiences,
@@ -86,7 +89,7 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
         twitterUrl: user.twitterUrl,
         instagramUsername: user.instagramUsername,
         portfolioUrl: user.portfolioUrl,
-      } as unknown as DefaultValues),
+      } as unknown as ProfileValues),
     [user],
   );
 
@@ -112,9 +115,10 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
     });
   };
 
-  const onSubmit = (data: DefaultValues) => {
+  const onSubmit = (data: ProfileValues) => {
     const normalizedData = {
       ...data,
+      clipSamples: removeEmptySamples(data.clipSamples),
       experiences: data.experiences.map((experience) => omit(['id'], experience)),
       certificates: data.certificates.map((certificate) => omit(['id'], certificate)),
     };
@@ -129,8 +133,8 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
         <Tabs variant="light" className="max-w-full" selectedKey={selectedTab} onSelectionChange={handleTabChange}>
           <Tab key="basic-information" title="Basic Information">
             <h2 className="text-medium font-semibold">Basic Information</h2>
-            <p className="text-small text-foreground-400 mb-2">
-              Fill out a form that includes i.a. your name, email, and password
+            <p className="text-small text-foreground-500 mb-2">
+              Your name and where you are based
             </p>
             <div className="grid grid-cols-2 gap-4">
               <div className="col-span-2 sm:col-span-1">
@@ -141,6 +145,7 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
                   label="Name"
                   placeholder="John Doe"
                   isInvalid={!!errors.name}
+                  errorMessage={errors.name?.message}
                   {...register('name', VALIDATION_RULES.SHORT_TEXT)}
                 />
               </div>
@@ -150,6 +155,7 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
                   placeholder="Select country"
                   disallowEmptySelection
                   isInvalid={!!errors.country}
+                  errorMessage={errors.country?.message}
                   {...register('country', VALIDATION_RULES.REQUIRED)}
                 >
                   {COUNTRIES.map((country) => (
@@ -163,10 +169,8 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
           </Tab>
           <Tab key="profile-details" title="Profile Details">
             <h2 className="text-medium font-semibold">Profile Details</h2>
-            <p className="text-small text-foreground-400 mb-2">
-              Introduce yourself to the Kreatli Marketplace community. {/* eslint-disable-next-line max-len */}
-              This information helps you stand out and make great connections especially with YouTube creators looking
-              to hire professionals
+            <p className="text-small text-foreground-500 mb-2">
+              Tell creators what you clip, who you have worked with and how fast you deliver.
             </p>
             <div className="grid grid-cols-2 gap-4 items-start">
               <div className="col-span-2 flex gap-4">
@@ -178,7 +182,7 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
                 />
                 <Textarea
                   label="Description"
-                  placeholder="Introduce yourself and describe your channel. Get creative!"
+                  placeholder="What you clip, the channels you've worked with and how fast you deliver"
                   isInvalid={!!errors.description}
                   errorMessage={errors.description?.message}
                   {...register('description', VALIDATION_RULES.DESCRIPTION.MIN_100)}
@@ -186,10 +190,10 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <Input
-                  startContent={<Icon className="text-gray-400" icon="link" />}
-                  endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
+                  startContent={<Icon className="text-foreground-500" icon="link" />}
+                  endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
                   aria-label="Portfolio Link"
-                  placeholder="https://myportflio.com"
+                  placeholder="https://myportfolio.com"
                   labelPlacement="outside"
                   isInvalid={!!errors.portfolioUrl}
                   errorMessage={errors.portfolioUrl?.message}
@@ -198,10 +202,10 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <Input
-                  startContent={<Icon className="text-gray-400" icon="twitter" />}
-                  endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
-                  aria-label="Twitter Link"
-                  placeholder="https://twitter.com/myaccount"
+                  startContent={<Icon className="text-foreground-500" icon="twitter" />}
+                  endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
+                  aria-label="X (Twitter) link"
+                  placeholder="https://x.com/myaccount"
                   labelPlacement="outside"
                   isInvalid={!!errors.twitterUrl}
                   errorMessage={errors.twitterUrl?.message}
@@ -210,8 +214,8 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <Input
-                  startContent={<Icon className="text-gray-400" icon="discord" />}
-                  endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
+                  startContent={<Icon className="text-foreground-500" icon="discord" />}
+                  endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
                   aria-label="Discord Username"
                   placeholder="username"
                   labelPlacement="outside"
@@ -222,8 +226,8 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               </div>
               <div className="col-span-2 sm:col-span-1">
                 <Input
-                  startContent={<Icon className="text-gray-400" icon="instagram" />}
-                  endContent={<span className="pointer-events-none text-small text-gray-400">optional</span>}
+                  startContent={<Icon className="text-foreground-500" icon="instagram" />}
+                  endContent={<span className="pointer-events-none text-small text-foreground-500">optional</span>}
                   aria-label="Instagram Profile"
                   placeholder="myusername"
                   labelPlacement="outside"
@@ -234,18 +238,29 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               </div>
             </div>
           </Tab>
+          <Tab key="sample-clips" title="Sample Clips">
+            <h2 className="text-medium font-semibold">Sample Clips</h2>
+            <p className="text-small text-foreground-500 mb-2">
+              Link up to 5 of your best clips. Creators see them on your profile and next to your applications.
+            </p>
+            <ClipSampleFields control={control as unknown as Control<ClipSamplesFormValues>} errors={errors} />
+          </Tab>
           <Tab key="qualifications" title="Qualifications">
             <h2 className="text-medium font-semibold">Qualifications</h2>
-            <p className="text-small text-foreground-400 mb-2">
+            <p className="text-small text-foreground-500 mb-2">
               Provide information about the skills you possess and their level. Be sure to accurately represent your
               qualifications and skill level to build trust with potential clients. You can select up to 3
               qualifications
             </p>
-            <SignUpProfessionalStep3 register={register} control={control} errors={errors} />
+            <SignUpProfessionalStep3
+              register={register as unknown as UseFormRegister<DefaultValues>}
+              control={control as unknown as Control<DefaultValues>}
+              errors={errors}
+            />
           </Tab>
           <Tab key="experience" title="Experience">
             <h2 className="text-medium font-semibold">Experience</h2>
-            <p className="text-small text-foreground-400 mb-2">
+            <p className="text-small text-foreground-500 mb-2">
               {/* eslint-disable-next-line max-len */}
               Provide details about your relevant work experience, including past projects and clients you&apos;ve
               worked with. Be sure to highlight your most impressive work to attract potential clients
@@ -254,8 +269,8 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
           </Tab>
           <Tab key="certifications-and-licenses" title="Certifications and Licenses">
             <h2 className="text-medium font-semibold">Certifications and Licenses</h2>
-            <p className="text-small text-foreground-400 mb-2">
-              Provide information about any relevant certifications or licenses you hold. This information helps YouTube
+            <p className="text-small text-foreground-500 mb-2">
+              Provide information about any relevant certifications or licenses you hold. This information helps
               creators understand your level of expertise.
             </p>
             <SignUpProfessionalStep5 control={control} errors={errors} />

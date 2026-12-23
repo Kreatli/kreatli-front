@@ -32,9 +32,9 @@ export const Notification = ({ notification, isDisabled = false }: Props) => {
     <div className="group relative flex gap-4 p-4 border-b-1 last:border-none border-default-100 cursor-pointer" onClick={handleClick}>
       <NotificationAvatar notification={notification} />
       <NotificationContent notification={notification} />
-      <span className="absolute top-4 right-4 text-xs text-default-400">{formatNotificationTime(creationDate)}</span>
+      <span className="absolute top-4 right-4 text-xs text-foreground-500">{formatNotificationTime(creationDate)}</span>
       <div className="absolute top-1/2 right-4 w-4 h-4 rounded-sm hidden group-hover:block border-1 border-default-200">
-        {isRead && <Icon icon="check" size={14} className="text-default-400" />}
+        {isRead && <Icon icon="check" size={14} className="text-foreground-500" />}
       </div>
       {isRead && <div className="absolute inset-0 opacity-30 bg-background pointer-events-none" />}
     </div>

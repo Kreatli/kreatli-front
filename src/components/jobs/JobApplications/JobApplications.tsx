@@ -1,11 +1,8 @@
-import { Accordion, AccordionItem, Avatar, Link } from '@nextui-org/react';
-import NextLink from 'next/link';
 import React from 'react';
 
 import { Common } from '../../../typings/common';
 import { Job } from '../../../typings/job';
-import { JobApplicationContent } from './JobApplicationContent';
-import { JobApplicationHeader } from './JobApplicationHeader';
+import { ApplicantCard } from './ApplicantCard';
 
 interface Props {
   jobOfferId: Common.Id;
@@ -15,42 +12,15 @@ interface Props {
   onHire?: () => void;
 }
 
-export const JobApplications = ({ jobOfferId, jobOfferStatus, applications, onReject, onHire }: Props) => {
-  return (
-    <div>
-      <p className="font-semibold">Applications:</p>
-      <Accordion className="p-0">
-        {applications.map((application) => (
-          <AccordionItem
-            key={application._id}
-            title={
-              <JobApplicationHeader
-                professional={application.professional}
-                status={application.status}
-                creationDate={application.creationDate}
-              />
-            }
-            subtitle={
-              <Link as={NextLink} href={`/profile/${application.professional._id}`} className="text-sm">
-                View profile
-              </Link>
-            }
-            startContent={<Avatar src={application.professional.avatarUrl} name={application.professional.name} />}
-            onKeyDown={(e) => e.stopPropagation()}
-          >
-            <JobApplicationContent
-              jobOfferId={jobOfferId}
-              jobApplicationId={application._id}
-              professional={application.professional}
-              coverLetter={application.coverLetter}
-              status={application.status}
-              jobOfferStatus={jobOfferStatus}
-              onHire={onHire}
-              onReject={onReject}
-            />
-          </AccordionItem>
-        ))}
-      </Accordion>
-    </div>
-  );
-};
+export const JobApplications = ({ applications, ...props }: Props) => (
+  <div>
+    <p className="mb-2 font-semibold">
+      {applications.length} application{applications.length === 1 ? '' : 's'}
+    </p>
+    <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {applications.map((application) => (
+        <ApplicantCard key={application._id} application={application} {...props} />
+      ))}
+    </ul>
+  </div>
+);

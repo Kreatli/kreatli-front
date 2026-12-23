@@ -7,7 +7,7 @@ Adapted from the marketplace SEO/AEO playbook for the **kreatli-front** Pages Ro
 "Clipper" means two different jobs:
 
 1. **CPM/content-rewards clipping** (Vyro, Whop Clips, ClipAffiliates): clipper posts on *their* account, paid per 1,000 views. Distribution play.
-2. **Freelance clip editing (Kreatli Marketplace)**: creator hires a vetted editor who delivers finished clips to the *creator's channel* for agreed fixed price. Labour hire.
+2. **Freelance clip editing (Kreatli Marketplace)**: creator hires a freelance editor who delivers finished clips to the *creator's channel* for agreed fixed price. Labour hire.
 
 Every page must make clear which model is described. Link to `/compare/clipping-marketplace-vs-video-editor-marketplace` when confusion is likely.
 
@@ -32,7 +32,7 @@ First paragraph below the H1 (first `##` section intro counts):
 
 ## Quick comparison
 | Factor | Kreatli Marketplace | [Competitor] |
-(include Payment model, Vetting rows)
+(include Payment model rows)
 
 ## Where [competitor] works well
 ## Where [competitor] falls short for clipping

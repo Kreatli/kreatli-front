@@ -35,7 +35,7 @@ Many clippers run both models at once: CPM campaigns for upside, fixed-pay jobs 
 
 The difference from Whop is where the clip goes and what you are paid for. The clipper delivers finished files to the creator, who posts them on their own channels. Pay is agreed upfront and is **not view-based**.
 
-- **Upside:** predictable pay for completed work, no account-growing required, ongoing client relationships. Clipper profiles are reviewed by the Kreatli team, and it is free to join and to post jobs.
+- **Upside:** predictable pay for completed work, no account-growing required, ongoing client relationships. It is free to join and to post jobs.
 - **Trade-offs:** no viral upside, you need to win jobs, and Kreatli does not process payments or hold funds in escrow. Payment is arranged between creator and clipper using the stated preference (cash, card, bank transfer, PayPal, or crypto), so agree terms in writing before work starts.
 
 See the direct breakdown in [Kreatli vs. Whop Clips](/compare/kreatli-vs-whop-clips).

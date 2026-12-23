@@ -72,7 +72,7 @@ export const Creators = () => {
 
   return (
     <>
-      <div className="text-foreground-400 text-sm pl-4 mb-2">{total} creators</div>
+      <div className="text-foreground-500 text-sm pl-4 mb-2">{total} creators</div>
       <Table isHeaderSticky bottomContent={pagination}>
         <TableHeader>
           <TableColumn>NAME</TableColumn>
@@ -87,7 +87,7 @@ export const Creators = () => {
                   <User
                     name={user.name}
                     description={COUNTRY_LABELS[user.country]}
-                    avatarProps={{ src: user.avatarUrl, radius: 'sm' }}
+                    avatarProps={{ showFallback: true, src: user.avatarUrl, radius: 'sm' }}
                   />
                 </Link>
               </TableCell>

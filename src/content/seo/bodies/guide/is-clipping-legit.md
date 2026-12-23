@@ -85,7 +85,7 @@ If you cannot get clear answers to these questions, walk away.
 
 ## Where Kreatli fits
 
-Kreatli Marketplace is a fixed-pay alternative to view-based clipping. Creators post jobs with the pay type and stated payment preferences, clippers apply, and both sides chat and agree terms directly. Clipper profiles are reviewed by the Kreatli team, and creators leave reviews when jobs are completed, which helps both sides see who they are working with. Kreatli does not process payments or hold funds in escrow, so you still agree payment terms with each creator.
+Kreatli Marketplace is a fixed-pay alternative to view-based clipping. Creators post jobs with the pay type and stated payment preferences, clippers apply, and both sides chat and agree terms directly. Creators can leave a review when a job is completed. Kreatli does not screen accounts before they join, so use the checks above here too. Kreatli does not process payments or hold funds in escrow, so you still agree payment terms with each creator.
 
 To compare platforms, read our overview of [clipping platform alternatives](/alternatives). When you are ready, browse current [clipping jobs](/clipping-jobs) or [join Kreatli as a clipper](/signup/professional) for free.
 

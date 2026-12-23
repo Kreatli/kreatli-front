@@ -1,4 +1,4 @@
-import { Avatar, Image } from '@nextui-org/react';
+import { Image } from '@nextui-org/react';
 import cx from 'classnames';
 import NextLink from 'next/link';
 import React from 'react';
@@ -7,6 +7,7 @@ import { ChatContext } from '../../../contexts/Chat';
 import { useSession } from '../../../hooks/useSession';
 import { Chat } from '../../../typings/chat';
 import { formatChatMessageTime } from '../../../utils/dates';
+import { Avatar } from '../../various/Avatar';
 import { FileBox } from '../../various/FileBox';
 import { Lightbox } from '../../various/Lightbox';
 
@@ -38,7 +39,7 @@ export const ChatMessage = ({ message }: Props) => {
   const name = <div className="text-xs font-semibold">{senderName}</div>;
 
   const date = (
-    <div className="text-xs font-medium text-default-400">{formatChatMessageTime(message.creationDate)}</div>
+    <div className="text-xs font-medium text-foreground-500">{formatChatMessageTime(message.creationDate)}</div>
   );
 
   return (

@@ -1,5 +1,6 @@
 /* eslint-disable @typescript-eslint/indent */
 import { Availability } from './availability';
+import { Clipping } from './clipping';
 import { Common } from './common';
 import { Payment } from './payment';
 import { Skill } from './skill';
@@ -16,13 +17,17 @@ export namespace Job {
     creationDate: Date;
     creator: User.ShortInfoCreator;
     description: string;
+    expiresAt?: string;
     hasApplied?: boolean;
     hiredProfessional: Common.Id;
+    isExpired?: boolean;
     location: 'remote' | string;
+    niches?: Clipping.Niche[];
     paymentPreferences: Payment.Preference[];
     paymentType: Payment.Type;
     paymentValue: number;
     paymentValueTo: number;
+    platforms?: Clipping.Platform[];
     reviews: {
       creator: Review | null;
       professional: Review | null;
@@ -37,7 +42,8 @@ export namespace Job {
     _id: Common.Id;
     creationDate: Date;
     coverLetter: string;
-    professional: User.ShortInfoProfessional;
+    professional: User.Applicant;
+    sampleClips?: string[];
     status: 'pending' | 'hired' | 'rejected' | 'canceled';
   }
 
@@ -57,6 +63,8 @@ export namespace Job {
     | 'creator'
     | 'applicationsCount'
     | 'creationDate'
+    | 'expiresAt'
+    | 'isExpired'
     | 'status'
     | 'hiredProfessional'
     | 'reviews'

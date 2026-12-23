@@ -85,7 +85,7 @@ Many creators combine them: a long-form editor for flagship videos and a dedicat
 
 ## Where Kreatli Marketplace fits
 
-Kreatli Marketplace is a **hiring-side clipping marketplace**. Creators post clipping jobs with the pay type (per project, hourly, monthly, or yearly), availability, skills, and preferred payment methods. Clippers sign up for free, build a profile with samples, and apply. Clipper profiles are reviewed by the Kreatli team.
+Kreatli Marketplace is a **hiring-side clipping marketplace**. Creators post clipping jobs with the pay type (per project, hourly, monthly, or yearly), availability, skills, and preferred payment methods. Clippers sign up for free, build a profile with samples, and apply. Creators check those samples and choose who to hire.
 
 Payment is arranged directly between the creator and the clipper, using the methods listed in the job, such as PayPal, bank transfer, or crypto. Kreatli does not hold escrow or process payments. Clippers can use an optional Premium subscription and points to boost their visibility.
 

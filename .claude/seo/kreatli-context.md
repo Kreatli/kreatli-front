@@ -45,6 +45,9 @@ Use the figures in these pages and link to them. Don't invent new ones:
 - No claims about Kreatli features that don't exist. Check the app pages in `src/pages` when unsure.
   Kreatli **does not offer escrow and does not process payments**: creators and clippers agree payment terms
   directly (see `/glossary/escrow-payment-freelance-meaning`). Don't quote a number of clippers on the platform.
+- Never say clippers or their profiles are vetted, verified or reviewed by Kreatli. Members get full access once
+  they confirm their email. What is true: profiles list skills, experience and portfolio, and creators can leave a
+  review when a job is completed.
 - No legal advice. Permission and copyright questions link to the permissions guide and stay general.
 
 ## Where things live

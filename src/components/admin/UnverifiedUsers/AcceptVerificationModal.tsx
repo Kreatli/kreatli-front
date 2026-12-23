@@ -20,9 +20,10 @@ export const AcceptVerificationModal = ({ isOpen, userId, onClose }: Props) => {
   const { mutate, isPending } = useMutation({
     mutationFn: acceptUserVerification,
     onSuccess: () => {
-      pushNotification({ message: 'The user was marked as verified!', color: 'success', icon: 'success' });
+      pushNotification({ message: 'The account has full access again', color: 'success', icon: 'success' });
       onClose();
       queryClient.invalidateQueries({ queryKey: ['unverifiedUsers'] });
+      queryClient.invalidateQueries({ queryKey: ['members'] });
       queryClient.invalidateQueries({ queryKey: ['rejectedUsers'] });
     },
     onError: (error) => {
@@ -43,15 +44,15 @@ export const AcceptVerificationModal = ({ isOpen, userId, onClose }: Props) => {
   return (
     <Modal isOpen={isOpen} onClose={onClose}>
       <ModalContent>
-        <ModalHeader>Are you sure you want to mark this user as verified?</ModalHeader>
+        <ModalHeader>Give this account full access again?</ModalHeader>
         <ModalBody>
           <p className="text-small text-foreground-500">
-            Once you mark this user as verified, they will get standard email about their profile activation.
+            They will get an email saying their account is active.
           </p>
         </ModalBody>
         <ModalFooter>
           <Button variant="light" color="secondary" onClick={onClose}>Cancel</Button>
-          <Button variant="flat" color="secondary" onClick={handleClick} isLoading={isPending}>Mark as verified</Button>
+          <Button variant="flat" color="secondary" onClick={handleClick} isLoading={isPending}>Restore access</Button>
         </ModalFooter>
       </ModalContent>
     </Modal>

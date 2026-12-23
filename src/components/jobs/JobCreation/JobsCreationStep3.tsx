@@ -29,6 +29,7 @@ export const JobsCreationStep3 = ({ control, errors, register }: Props) => {
         placeholder="Select payment type"
         disallowEmptySelection
         isInvalid={!!errors.paymentType}
+        errorMessage={errors.paymentType?.message}
         {...register('paymentType', VALIDATION_RULES.REQUIRED)}
       >
         {PAYMENT_TYPE_OPTIONS.map((paymentType) => (
@@ -66,7 +67,7 @@ export const JobsCreationStep3 = ({ control, errors, register }: Props) => {
             label="Budget from ($)"
             placeholder="Specify your minimum budget"
             endContent={
-              <span className="pointer-events-none whitespace-nowrap text-small text-gray-400">
+              <span className="pointer-events-none whitespace-nowrap text-small text-foreground-500">
                 {PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
               </span>
             }
@@ -94,7 +95,7 @@ export const JobsCreationStep3 = ({ control, errors, register }: Props) => {
             label="Budget to ($)"
             placeholder="Specify your maximum budget"
             endContent={
-              <span className="pointer-events-none whitespace-nowrap text-small text-gray-400">
+              <span className="pointer-events-none whitespace-nowrap text-small text-foreground-500">
                 {PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
               </span>
             }

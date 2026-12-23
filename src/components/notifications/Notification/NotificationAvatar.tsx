@@ -1,10 +1,11 @@
-import { Avatar, Badge } from '@nextui-org/react';
+import { Badge } from '@nextui-org/react';
 import cx from 'classnames';
 import React from 'react';
 
 import { NOTIFICATION_TYPE } from '../../../constants/notifications';
 import { TASK_COLOR_BY_TYPE, TASK_ICON_BY_TYPE } from '../../../constants/tasks';
 import { Notifications } from '../../../typings/notifications';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { TierImage } from '../../various/TierImage';
 

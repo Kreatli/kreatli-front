@@ -23,7 +23,7 @@ export const HirePageCta = ({ page }: Props) => (
         Join as a clipper
       </Button>
     </div>
-    <p className="text-sm text-foreground-400 mt-4">
+    <p className="text-sm text-foreground-500 mt-4">
       Already a clipper? Create a free profile and apply to clipping jobs.
     </p>
   </div>

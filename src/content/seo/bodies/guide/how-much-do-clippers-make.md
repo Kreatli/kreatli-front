@@ -111,7 +111,7 @@ Notice the pattern: in these examples, fixed pay forms the **predictable base** 
 - **Build a portfolio that shows results.** Before-and-after edits and niche samples help you charge more.
 - **Treat CPM as upside.** Post your best moments, but do not rely on view pay for rent.
 
-If you want steady fixed-pay work, [join Kreatli as a clipper](/signup/professional) and apply to creators posting clipping jobs. Your profile is reviewed by the Kreatli team, and you agree pay directly with each creator.
+If you want steady fixed-pay work, [join Kreatli as a clipper](/signup/professional) and apply to creators posting clipping jobs. You can apply as soon as you confirm your email, and you agree pay directly with each creator.
 
 ## FAQ
 

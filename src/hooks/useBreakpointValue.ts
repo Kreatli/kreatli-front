@@ -9,7 +9,8 @@ export const useBreakpointValue = <T>(values: { [bp in Breakpoints]?: T }, defau
   const [clientWidth, setClientWidth] = React.useState(0);
 
   const handleResize = () => {
-    setClientWidth(document.documentElement.clientWidth);
+    // innerWidth includes the scrollbar, like CSS media queries do, so both switch at the same width.
+    setClientWidth(window.innerWidth);
   };
 
   useScreenResize(handleResize);

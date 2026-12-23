@@ -31,8 +31,8 @@ export const NumberField = ({
     value={value}
     onValueChange={onValueChange}
     description={description}
-    startContent={prefix ? <span className="text-small text-foreground-400">{prefix}</span> : undefined}
-    endContent={suffix ? <span className="text-small text-foreground-400 whitespace-nowrap">{suffix}</span> : undefined}
+    startContent={prefix ? <span className="text-small text-foreground-500">{prefix}</span> : undefined}
+    endContent={suffix ? <span className="text-small text-foreground-500 whitespace-nowrap">{suffix}</span> : undefined}
   />
 );
 

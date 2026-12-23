@@ -13,7 +13,7 @@ import { Icon } from '../../various/Icon';
 
 interface Props {
   id: Common.Id;
-  youtubeUrl: string;
+  youtubeUrl?: string;
   details: IUser.YoutubeInfo;
 }
 
@@ -64,7 +64,7 @@ export const ChannelDetails = ({ id, youtubeUrl, details }: Props) => {
             classNames={{ name: 'font-medium' }}
             description={
               <>
-                <Link as={NextLink} href={youtubeUrl} target="_blank" className="text-xs">
+                <Link as={NextLink} href={youtubeUrl ?? `https://youtube.com/${details.customUrl}`} target="_blank" className="text-xs">
                   {details.customUrl}
                 </Link>
                 <div className="flex items-center space-x-2 text-xs leading-3">
@@ -100,7 +100,7 @@ export const ChannelDetails = ({ id, youtubeUrl, details }: Props) => {
             src={`${details.bannerUrl}=w1200-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj`}
             radius="none"
             width="100%"
-            alt="Yotube banner"
+            alt="YouTube banner"
           />
         </CardBody>
       )}

@@ -22,7 +22,7 @@ It is a self-serve marketplace: the brand writes the brief, sets the rules, and 
 **Kreatli Marketplace** is a clipping marketplace for hiring clippers directly.
 
 - A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per project, hourly, monthly, or yearly**.
-- Clippers apply with a cover letter or list their services. Clipper profiles are reviewed by the Kreatli team.
+- Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on their own channels.
 - Pay is agreed upfront and **does not depend on views**.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and the two sides settle directly.

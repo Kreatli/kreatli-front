@@ -1,6 +1,5 @@
 /* eslint-disable @typescript-eslint/indent */
 import {
-  Avatar,
   Badge,
   Button,
   Dropdown,
@@ -29,6 +28,7 @@ import { useSession } from '../../../hooks/useSession';
 import { useSignUpCreatorModal } from '../../../hooks/useSignUpCreatorModal';
 import { Layout } from '../../../typings/layout';
 import { LazySignInModal } from '../../auth/SignInModal/LazySignInModal';
+import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 
 // Signed-in only; keeps the real-time socket client out of the bundle for visitors.
@@ -61,7 +61,7 @@ export const Header = () => {
             href: '/jobs',
           },
           {
-            label: 'Professionals',
+            label: 'Clippers',
             href: '/professionals',
           },
           {
@@ -141,16 +141,6 @@ export const Header = () => {
     },
   ];
 
-  const anonymousSections = [
-    [
-      {
-        label: 'Sign in',
-        key: 'signIn',
-      },
-      ...commonItems,
-    ],
-  ];
-
   const signedSections = [
     [
       {
@@ -202,18 +192,16 @@ export const Header = () => {
     ],
   ];
 
-  const userWidgetSections = isSignedIn ? signedSections : anonymousSections;
-
-  const dropdownActions = {
-    signIn: onOpen,
-    signOut,
-  };
-
   const handleUserMenuAction = (key: React.Key) => {
-    const action = dropdownActions[key as keyof typeof dropdownActions];
-
-    action?.();
+    if (key === 'signOut') {
+      signOut();
+    }
   };
+
+  // Visitors get these in the menu on phones; the footer has them on every screen.
+  const mobileItems = isSignedIn
+    ? navigationItems
+    : [...navigationItems, ...commonItems.filter(({ href }) => !navigationItems.some((item) => item.href === href))];
 
   const handleSignUpAction = (key: React.Key) => {
     if (key === 'creator') {
@@ -238,7 +226,7 @@ export const Header = () => {
       onMenuOpenChange={setIsNavbarOpen}
     >
       <NavbarContent>
-        <NavbarMenuToggle className="sm:hidden" aria-label="Toggle navigation" />
+        <NavbarMenuToggle className="sm:hidden w-11 h-11" aria-label="Toggle navigation" />
         <NavbarItem>
           <NavbarBrand>
             <NextLink href="/" aria-label="Kreatli Marketplace">
@@ -264,14 +252,14 @@ export const Header = () => {
         </NavbarContent>
       )}
       <NavbarContent justify="end">
-        <NavbarItem className="flex items-center">
+        <NavbarItem className={isSignedIn ? 'flex items-center' : 'hidden sm:flex items-center'}>
           {isSignedIn && <HeaderNotificationsButtons />}
           <Button
             isIconOnly
             aria-label="Toggle theme"
             variant="light"
             color="secondary"
-            className="text-foreground"
+            className="text-foreground w-11 min-w-11 h-11"
             radius="full"
             onClick={toggleTheme}
           >
@@ -280,56 +268,72 @@ export const Header = () => {
         </NavbarItem>
         {!isSignedIn && (
           <NavbarItem>
+            <Button variant="light" className="h-11 px-3 min-w-0" onClick={onOpen}>
+              Sign in
+            </Button>
+          </NavbarItem>
+        )}
+        {!isSignedIn && (
+          <NavbarItem>
             <Dropdown>
               <DropdownTrigger>
-                <Button variant="flat" color="secondary">
+                <Button color="secondary" className="h-11">
                   Sign up
                 </Button>
               </DropdownTrigger>
               <DropdownMenu aria-label="Sign up" variant="flat" color="secondary" onAction={handleSignUpAction}>
-                <DropdownItem key="creator">As YouTube Creator</DropdownItem>
-                <DropdownItem key="professional">As Professional</DropdownItem>
+                <DropdownItem key="creator">As a creator</DropdownItem>
+                <DropdownItem key="professional">As a clipper</DropdownItem>
               </DropdownMenu>
             </Dropdown>
           </NavbarItem>
         )}
-        <NavbarItem>
-          <Dropdown>
-            <DropdownTrigger>
-              <Avatar
-                as="button"
-                src={currentUser?.avatarUrl}
-                color="secondary"
-                className="bg-secondary/20 text-secondary"
-                name={currentUser?.name}
-                icon={!isSignedIn && <Icon icon="user" size={20} />}
-              />
-            </DropdownTrigger>
-            <DropdownMenu
-              aria-label="User menu"
-              disabledKeys={['kreatli-premium']}
-              variant="flat"
-              onAction={handleUserMenuAction}
-            >
-              {userWidgetSections.map((section, index) => (
-                <DropdownSection key={index} showDivider={userWidgetSections.length - 1 !== index}>
-                  {section.map(({ label, ...rest }) => (
-                    <DropdownItem {...rest}>{label}</DropdownItem>
-                  ))}
-                </DropdownSection>
-              ))}
-            </DropdownMenu>
-          </Dropdown>
-        </NavbarItem>
+        {isSignedIn && (
+          <NavbarItem>
+            <Dropdown>
+              <DropdownTrigger>
+                <Avatar
+                  as="button"
+                  aria-label="Your account"
+                  src={currentUser?.avatarUrl}
+                  color="secondary"
+                  className="bg-secondary/20 text-secondary w-11 h-11"
+                  name={currentUser?.name}
+                />
+              </DropdownTrigger>
+              <DropdownMenu
+                aria-label="User menu"
+                disabledKeys={['kreatli-premium']}
+                variant="flat"
+                onAction={handleUserMenuAction}
+              >
+                {signedSections.map((section, index) => (
+                  <DropdownSection key={index} showDivider={signedSections.length - 1 !== index}>
+                    {section.map(({ label, ...rest }) => (
+                      <DropdownItem {...rest}>{label}</DropdownItem>
+                    ))}
+                  </DropdownSection>
+                ))}
+              </DropdownMenu>
+            </Dropdown>
+          </NavbarItem>
+        )}
       </NavbarContent>
       <NavbarMenu className="pt-4">
-        {navigationItems.map(({ label, ...rest }) => (
+        {mobileItems.map(({ label, href }) => (
           <NavbarMenuItem key={label}>
-            <Link as={NextLink} color="foreground" {...rest} className="w-full" size="lg">
+            <Link as={NextLink} href={href} color="foreground" className="w-full min-h-11" size="lg">
               {label}
             </Link>
           </NavbarMenuItem>
         ))}
+        {!isSignedIn && (
+          <NavbarMenuItem>
+            <Link as="button" color="foreground" className="w-full min-h-11" size="lg" onClick={toggleTheme}>
+              {theme === 'light' ? 'Use dark theme' : 'Use light theme'}
+            </Link>
+          </NavbarMenuItem>
+        )}
       </NavbarMenu>
       <LazySignInModal isOpen={isOpen} onClose={onClose} />
     </Navbar>

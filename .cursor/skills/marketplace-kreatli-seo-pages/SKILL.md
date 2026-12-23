@@ -10,7 +10,7 @@ description: >-
 
 # Kreatli Marketplace SEO Pages Agent
 
-Ship keyword-aligned public marketing pages for **Kreatli Marketplace** (vetted freelance clip-editor hiring — **not** CPM/content-rewards clipping). Read [reference.md](reference.md) for positioning, templates, and E-E-A-T rules.
+Ship keyword-aligned public marketing pages for **Kreatli Marketplace** (freelance clip-editor hiring — **not** CPM/content-rewards clipping). Read [reference.md](reference.md) for positioning, templates, and E-E-A-T rules.
 
 ## When invoked
 

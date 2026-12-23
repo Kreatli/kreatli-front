@@ -75,6 +75,7 @@ export const SignInForm = ({ onClick, onSuccess }: Props) => {
           aria-label={t('common:email')}
           isDisabled={isPending}
           isInvalid={!!errors.email}
+          errorMessage={errors.email?.message}
           labelPlacement="outside"
           {...register('email', VALIDATION_RULES.EMAIL)}
         />
@@ -85,6 +86,7 @@ export const SignInForm = ({ onClick, onSuccess }: Props) => {
             isDisabled={isPending}
             labelPlacement="outside"
             isInvalid={!!errors.password}
+            errorMessage={errors.password?.message}
             {...register('password', VALIDATION_RULES.REQUIRED)}
           />
           <Link as="button" type="button" color="secondary" size="sm" onClick={onClick}>

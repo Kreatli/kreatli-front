@@ -26,7 +26,7 @@ export const InvitationCard = ({ invitation }: Props) => {
       <CardHeader className="flex justify-between">
         <NextLink href={`/profile/${inviter._id}`}>
           <User
-            avatarProps={{ src: inviter.avatarUrl }}
+            avatarProps={{ showFallback: true, src: inviter.avatarUrl }}
             description={getUserShortDescription(inviter)}
             name={inviter.name}
           />

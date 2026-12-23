@@ -60,7 +60,7 @@ const JOB_TYPES = [
 const STEPS = [
   {
     title: 'Create your clipper profile',
-    description: 'Sign up as a clipper and list your skills, the platforms and niches you know, and your availability.',
+    description: 'Sign up as a clipper and pick your skills. It takes about a minute.',
   },
   {
     title: 'Add samples that match the jobs you want',
@@ -90,7 +90,7 @@ const FAQS = [
   {
     question: 'How do clipping jobs pay?',
     answer:
-      'Creators on Kreatli Marketplace set project, hourly, monthly or yearly pay when they post a job, so your income does not depend on how many views a clip gets. Freelance clippers typically charge $15 to $35 for a simple clip and $50 to $75 or more for complex gaming or motion graphics work.',
+      'Creators on Kreatli Marketplace set pay per clip, project, hour, month or year when they post a job, so your income does not depend on how many views a clip gets. Freelance clippers typically charge $15 to $35 for a simple clip and $50 to $75 or more for complex gaming or motion graphics work.',
   },
   {
     question: 'Are clipping jobs legit?',
@@ -109,7 +109,7 @@ const FAQS = [
   {
     question: 'Is it free to join Kreatli Marketplace as a clipper?',
     answer:
-      'Yes. Creating a clipper profile and applying to jobs is free. Premium and points are optional extras that boost your visibility.',
+      'Yes. Creating a clipper profile and applying to jobs is free. You can buy points to raise your monthly limits, but you do not have to.',
   },
   {
     question: 'What is the difference between clipping jobs and clipping campaigns?',
@@ -128,7 +128,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
   <>
     <PageHead
       title="Clipping Jobs: Get Paid to Clip Streams & Videos | Kreatli"
-      description="Find remote clipping jobs from streamers, YouTubers and podcasters. Get paid for clipping per project, hour or month to clip Twitch, Kick and YouTube videos."
+      description="Find remote clipping jobs from streamers, YouTubers and podcasters. Get paid per clip, project, hour or month to clip Twitch, Kick and YouTube videos."
       path={PATH}
       ogImageTitle="Clipping jobs: get paid to clip streams and videos"
       jsonLd={[breadcrumbSchema(BREADCRUMBS), faqSchema(FAQS)]}
@@ -230,8 +230,8 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
       <section className="mt-12 flex flex-col gap-4 text-foreground-600">
         <h2 className="text-3xl font-semibold text-foreground">Clipping jobs vs. CPM clipping campaigns</h2>
         <p>
-          When you are <strong>hired</strong>, a creator pays you to edit clips for their channels per project, hour or
-          month. In a{' '}
+          When you are <strong>hired</strong>, a creator pays you to edit clips for their channels per clip, project,
+          hour or month. In a{' '}
           <Link as={NextLink} href="/glossary/what-is-a-clipping-campaign" color="secondary" underline="hover">
             clipping campaign
           </Link>

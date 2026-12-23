@@ -1,4 +1,5 @@
 const PAYMENT_TYPES = {
+  PER_CLIP: 'per-clip',
   HOURLY: 'per-hour',
   PER_PROJECT: 'per-project',
   PER_MONTH: 'per-month',
@@ -6,6 +7,7 @@ const PAYMENT_TYPES = {
 };
 
 export const PAYMENT_TYPE_OPTIONS = [
+  { label: 'Per clip', value: PAYMENT_TYPES.PER_CLIP },
   { label: 'Project', value: PAYMENT_TYPES.PER_PROJECT },
   { label: 'Hourly', value: PAYMENT_TYPES.HOURLY },
   { label: 'Monthly', value: PAYMENT_TYPES.PER_MONTH },
@@ -13,6 +15,7 @@ export const PAYMENT_TYPE_OPTIONS = [
 ];
 
 export const PAYMENT_TYPE_SHORTS = {
+  [PAYMENT_TYPES.PER_CLIP]: 'per clip',
   [PAYMENT_TYPES.PER_PROJECT]: 'per project',
   [PAYMENT_TYPES.HOURLY]: 'per hour',
   [PAYMENT_TYPES.PER_MONTH]: 'per month',

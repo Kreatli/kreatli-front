@@ -19,11 +19,14 @@ export const AdminPanel = () => {
   };
 
   return (
-    <Tabs selectedKey={selectedTab ?? 'unverified-users'} onSelectionChange={handleSelectionChange}>
-      <Tab key="unverified-users" title="Unverified users">
+    <Tabs selectedKey={selectedTab ?? 'members'} onSelectionChange={handleSelectionChange}>
+      <Tab key="members" title="Members">
+        <UnverifiedUsers isMembersList />
+      </Tab>
+      <Tab key="unverified-users" title="Email not confirmed">
         <UnverifiedUsers />
       </Tab>
-      <Tab key="rejected-users" title="Rejected users">
+      <Tab key="rejected-users" title="Blocked users">
         <RejectedUsers />
       </Tab>
       <Tab key="creators" title="Creators">

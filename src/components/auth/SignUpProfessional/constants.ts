@@ -2,6 +2,7 @@ import { nanoid } from 'nanoid';
 
 import { File } from '../../../typings/file';
 import { Skill, SkillLevel } from '../../../typings/skill';
+import { User } from '../../../typings/user';
 
 export const DEFAULT_EXPERIENCE = {
   id: nanoid(),
@@ -18,27 +19,27 @@ export const DEFAULT_CERTIFICATE = {
   share: false,
 };
 
+/** What signing up asks for. Everything else is filled in before the first application. */
 export const DEFAULT_VALUES = {
-  // Step 1
   email: '',
   password: '',
   name: '',
   country: '',
-  // Step 2
-  avatarUrl: '',
-  description: '',
-  portfolioUrl: '',
-  discordUsername: '',
-  twitterUrl: '',
-  instagramUsername: '',
-  // Step 3
   skills: [] as Skill[],
   skillLevels: {} as Partial<Record<Skill, SkillLevel>>,
-  // Step 4
-  // Optional: beginners without paid work can skip this step (the API doesn't require it).
-  experiences: [] as typeof DEFAULT_EXPERIENCE[],
-  // Step 5
-  certificates: [] as typeof DEFAULT_CERTIFICATE[],
 };
 
 export type DefaultValues = typeof DEFAULT_VALUES;
+
+/** Every field a clipper can edit on their profile. */
+export interface ProfileValues extends DefaultValues {
+  avatarUrl: string;
+  description: string;
+  portfolioUrl: string;
+  discordUsername: string;
+  twitterUrl: string;
+  instagramUsername: string;
+  clipSamples: User.ClipSample[];
+  experiences: (typeof DEFAULT_EXPERIENCE)[];
+  certificates: (typeof DEFAULT_CERTIFICATE)[];
+}

@@ -50,6 +50,7 @@ export const SignUpProfessionalStep1 = ({ errors, isGoogle, register }: Props) =
         placeholder="Select country"
         disallowEmptySelection
         isInvalid={!!errors.country}
+        errorMessage={errors.country?.message}
         {...register('country', VALIDATION_RULES.REQUIRED)}
       >
         {COUNTRIES.map((country) => (

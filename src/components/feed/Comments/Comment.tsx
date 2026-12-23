@@ -54,14 +54,14 @@ export const Comment = (props: Props) => {
           href={`/profile/${authorId}`}
           name={userName}
           classNames={{ name: 'font-semibold' }}
-          avatarProps={{ src: avatarUrl, size: 'sm' }}
+          avatarProps={{ showFallback: true, src: avatarUrl, size: 'sm' }}
         />
-        <span className="text-xs text-default-400">{formatRelativeTime(creationDate)}</span>
+        <span className="text-xs text-foreground-500">{formatRelativeTime(creationDate)}</span>
       </div>
       <div className="flex gap-2 w-full">
         <div className="flex-1 flex flex-col gap-2">
           <p className="text-sm">{content}</p>
-          <Link as="button" size="sm" className="text-default-400" onClick={() => replyToComment(parentCommentId ?? commentId, authorName)}>
+          <Link as="button" size="sm" className="text-foreground-500" onClick={() => replyToComment(parentCommentId ?? commentId, authorName)}>
             <Icon icon="reply" size={20} />
             Reply
           </Link>

@@ -19,6 +19,7 @@ import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifie
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
 import { LazyList } from '../../various/LazyList';
+import { JobAlertForm } from '../JobAlertForm';
 import { JobCard } from '../JobCard';
 import styles from './JobsListing.module.scss';
 import { JobsListingFilters } from './JobsListingFilters';
@@ -127,6 +128,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
   return (
     <div className={styles.wrapper}>
       <JobsListingFilters
+        count={data?.pages[0]?.jobOffersCount}
         isMobile={isMobile}
         isOpen={isFiltersOpen}
         filters={searchParamsAsObject}
@@ -134,12 +136,12 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         onChange={handleFiltersChange}
       />
       <div className={styles.cardsWrapper}>
-        {!currentUser && (
-          <div className="mb-6">
-            <h1 className="text-3xl font-semibold mb-2">Open jobs from creators</h1>
+        <div className="mb-6">
+          <h1 className="text-3xl font-semibold mb-2">Open jobs from creators</h1>
+          {!currentUser && (
             <p className="text-foreground-500">Browse without an account. Sign up free when you want to apply.</p>
-          </div>
-        )}
+          )}
+        </div>
         <div className="flex gap-4 mb-6">
           <Input
             value={search}
@@ -147,7 +149,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             aria-label="Search"
             fullWidth
             isClearable
-            placeholder="Type here to search..."
+            placeholder="Search jobs"
             labelPlacement="outside"
             onChange={handleSearchChange}
             onClear={handleSearchClear}
@@ -156,7 +158,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             <div className="flex-initial">
               <Tooltip
                 isDisabled={!isExceededLimits}
-                content="You've reached your job posting limit. Get to the next tier to increase the limit"
+                content="You've reached your job limit. Get to the next tier to increase the limit"
               >
                 <div>
                   <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
@@ -168,10 +170,10 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
                       color="secondary"
                       radius="full"
                       startContent={<Icon icon="plus" size={18} />}
-                      aria-label="Create a job posting"
+                      aria-label="Post a job"
                       onClick={onCreateJobPostingClicked}
                     >
-                      {!isMobile ? 'Create a job posting' : null}
+                      {!isMobile ? 'Post a job' : null}
                     </Button>
                   </ProfileUnverifiedTooltip>
                 </div>
@@ -179,7 +181,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             </div>
           )}
           {isMobile && (
-            <div className="flex-initial">
+            <div className="flex-initial lg:hidden">
               <Button
                 isIconOnly
                 radius="full"
@@ -195,8 +197,8 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         </div>
         {shouldShowEmptyState ? (
           <EmptyState
-            title="No results"
-            text="Oops! No results found. Try different criteria or check back later, we're growing 🚀"
+            title="No open jobs match"
+            text="Try fewer filters, or get an email when a new job is posted."
           />
         ) : (
           <LazyList isLoading={isFetchingNextPage} hasMore={hasNextPage} onLoadMore={fetchNextPage}>
@@ -207,6 +209,11 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
               {(isLoading || isFetchingNextPage) && <JobsListingSkeleton />}
             </div>
           </LazyList>
+        )}
+        {!isCreator && !isSessionLoading && (
+          <div className="mt-6">
+            <JobAlertForm email={currentUser?.email} />
+          </div>
         )}
       </div>
     </div>

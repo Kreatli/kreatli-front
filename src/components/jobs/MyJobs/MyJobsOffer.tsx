@@ -4,7 +4,7 @@ import React from 'react';
 
 import { JOB_OFFER_STATUS_COLORS, JOB_OFFER_STATUS_LABELS } from '../../../constants/job';
 import { useNotifications } from '../../../hooks/useNotifications';
-import { requestJobOfferCancel } from '../../../services/job';
+import { requestJobOfferCancel, requestJobOfferRenew } from '../../../services/job';
 import { Job } from '../../../typings/job';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { Icon } from '../../various/Icon';
@@ -19,10 +19,12 @@ interface Props {
   onReject?: () => void;
   onComplete?: () => void;
   onCancel?: () => void;
+  onRenew?: () => void;
 }
 
-export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }: Props) => {
+export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, onRenew }: Props) => {
   const isPosted = jobOffer.status === 'posted';
+  const isExpired = isPosted && !!jobOffer.isExpired;
   const isOngoing = jobOffer.status === 'ongoing';
   const isCompleted = jobOffer.status === 'completed';
   const hasLeftReview = !!jobOffer.reviews.creator;
@@ -39,7 +41,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
     onSuccess: () => {
       onCancel?.();
       pushNotification({
-        message: 'The job posting was cancelled',
+        message: 'The job was closed',
         color: 'success',
         icon: 'success',
       });
@@ -53,6 +55,15 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
     },
   });
 
+  const { mutate: mutateRenew, isPending: isRenewing } = useMutation({
+    mutationFn: requestJobOfferRenew,
+    onSuccess: () => {
+      onRenew?.();
+      pushNotification({ message: 'Your job is open for another 30 days', color: 'success', icon: 'success' });
+    },
+    onError: (error: any) => pushNotification({ message: getErrorMessage(error), color: 'danger', icon: 'error' }),
+  });
+
   const handleAction = () => {
     if (isPosted) {
       return mutateCancel(jobOffer._id);
@@ -63,7 +74,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
 
   const dropdownMenu = [
     ...(isPosted ? [{
-      label: 'Cancel job posting',
+      label: 'Close this job',
       icon: 'cross' as const,
       className: 'text-danger',
       color: 'danger' as const,
@@ -87,14 +98,14 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
         variant="flat"
         size="sm"
         radius="sm"
-        color={JOB_OFFER_STATUS_COLORS[jobOffer.status]}
+        color={isExpired ? 'warning' : JOB_OFFER_STATUS_COLORS[jobOffer.status]}
       >
-        {JOB_OFFER_STATUS_LABELS[jobOffer.status]}
+        {isExpired ? 'Expired' : JOB_OFFER_STATUS_LABELS[jobOffer.status]}
       </Chip>
       {dropdownMenu.length > 0 && (
         <Dropdown isDisabled={isCanceling}>
           <DropdownTrigger>
-            <Button aria-label="Job posting settings" variant="flat" radius="full" size="sm" isIconOnly>
+            <Button aria-label="Job options" variant="flat" radius="full" size="sm" isIconOnly>
               <Icon icon="dots" />
             </Button>
           </DropdownTrigger>
@@ -116,7 +127,25 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
   );
 
   const cardFooter = (
-    <div className="flex flex-col w-full">
+    <div className="flex flex-col w-full gap-4">
+      {isPosted && jobOffer.expiresAt && (
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-sm text-foreground-600">
+            {isExpired
+              ? 'Clippers no longer see this job.'
+              : `Open until ${new Date(jobOffer.expiresAt).toLocaleDateString('en', { day: 'numeric', month: 'long' })}.`}
+          </p>
+          <Button
+            size="sm"
+            color="secondary"
+            variant={isExpired ? 'solid' : 'flat'}
+            isLoading={isRenewing}
+            onClick={() => mutateRenew(jobOffer._id)}
+          >
+            Renew for 30 days
+          </Button>
+        </div>
+      )}
       {jobOffer.applications.length > 0
         ? (
           <JobApplications
@@ -127,7 +156,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject }
             onReject={onReject}
           />
         )
-        : <p className="italic text-gray-600">There are no applications yet</p>}
+        : <p className="italic text-foreground-600">There are no applications yet</p>}
       {professionalReview && (
         <div>
           <Divider className="mb-2" />
