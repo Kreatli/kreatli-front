@@ -1,7 +1,7 @@
 import { Button, Radio, RadioGroup, Textarea } from '@nextui-org/react';
 import { useMutation } from '@tanstack/react-query';
 import React from 'react';
-import { useForm } from 'react-hook-form';
+import { Controller, useForm } from 'react-hook-form';
 
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { useNotifications } from '../../../hooks/useNotifications';
@@ -28,7 +28,7 @@ const DEFAULT_VALUES: Job.OfferReviewPayload = {
 type DefaultValues = typeof DEFAULT_VALUES;
 
 export const JobReviewForm = ({ jobOfferId, jobOfferStatus, onCancel, onSuccess }: Props) => {
-  const { register, handleSubmit, formState: { errors } } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onTouched' });
+  const { control, register, handleSubmit, formState: { errors } } = useForm({ defaultValues: DEFAULT_VALUES, mode: 'onTouched' });
   const { currentUser } = useSession();
   const isCreator = currentUser?.role === 'creator';
   const pushNotification = useNotifications((state) => state.pushNotification);
@@ -75,10 +75,25 @@ export const JobReviewForm = ({ jobOfferId, jobOfferStatus, onCancel, onSuccess 
     <form noValidate onSubmit={handleSubmit(onSubmit)}>
       <div className="flex flex-col justify-center gap-4">
         {!isCompleted && (
-          <RadioGroup label="Reason" color="secondary" isInvalid={!!errors.reason}>
-            <Radio value="satisfied" {...register('reason', VALIDATION_RULES.REQUIRED)}>Successfully finished the collaboration</Radio>
-            <Radio value="not-satisfied" {...register('reason', VALIDATION_RULES.REQUIRED)}>Not satisfied with the collaboration</Radio>
-          </RadioGroup>
+          // Radio passes its ref to the label, so register() can't read the choice and it was saved empty.
+          <Controller
+            name="reason"
+            control={control}
+            rules={VALIDATION_RULES.REQUIRED}
+            render={({ field: { value, onBlur, onChange } }) => (
+              <RadioGroup
+                label="Reason"
+                color="secondary"
+                isInvalid={!!errors.reason}
+                value={value}
+                onBlur={onBlur}
+                onValueChange={onChange}
+              >
+                <Radio value="satisfied">Successfully finished the collaboration</Radio>
+                <Radio value="not-satisfied">Not satisfied with the collaboration</Radio>
+              </RadioGroup>
+            )}
+          />
         )}
         <Rating label="Rate the collaboration" invalid={!!errors.rating} {...register('rating', VALIDATION_RULES.REQUIRED)} />
         <Textarea

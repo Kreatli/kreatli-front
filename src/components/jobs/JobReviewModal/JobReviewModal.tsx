@@ -17,8 +17,10 @@ interface Props {
 export const JobReviewModal = ({ jobOfferId, jobOfferStatus, isOpen, onClose, onSuccess }: Props) => {
   const { currentUser } = useSession();
 
-  // prettier-ignore
-  const modalDescription = `Share your feedback and rate the collaboration with ${currentUser?.role === 'creator' ? 'professional' : 'creator'}. Remember, once both sides have submitted their feedback, it will be displayed publicly`;
+  const modalDescription =
+    currentUser?.role === 'creator'
+      ? "Rate your work with this clipper. Your review will be shown on the clipper's profile."
+      : 'Rate your work with this creator. They will see your review.';
 
   const handleSuccess = () => {
     onClose();

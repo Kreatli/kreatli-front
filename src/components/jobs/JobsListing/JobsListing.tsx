@@ -39,6 +39,25 @@ interface JobOffersPage {
   jobOffersCount: number;
 }
 
+const getEmptyStateProps = (isError: boolean, isFiltered: boolean, isCreator: boolean) => {
+  if (isError) {
+    return { title: "We couldn't load the jobs", text: 'Refresh the page to try again.' };
+  }
+
+  // Creators don't get the job alerts form below the list.
+  if (isFiltered) {
+    return {
+      title: 'No open jobs match',
+      text: isCreator ? 'Try fewer filters.' : 'Try fewer filters, or get an email when a new job is posted.',
+    };
+  }
+
+  return {
+    title: 'No open jobs right now',
+    text: isCreator ? 'Yours could be the first.' : 'Get an email when a new job is posted.',
+  };
+};
+
 export const JobsListing = ({ initialJobOffers }: Props) => {
   const { currentUser, currentUserId, isSignedIn, isLoading: isSessionLoading } = useSession();
   // The activation page adds "signin" to bring people back here; it isn't a filter.
@@ -137,6 +156,8 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
 
   const shouldShowEmptyState = !isSessionLoading && !isFetching && !cards.length;
 
+  const emptyStateProps = getEmptyStateProps(isError, Object.keys(requestJobOffersQuery).length > 0, isCreator);
+
   const isExceededLimits = currentUser?.role === 'creator' && currentUser?.exceededLimits.jobOffers;
 
   return (
@@ -210,14 +231,10 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
           )}
         </div>
         {shouldShowEmptyState ? (
-          <EmptyState
-            title={isError ? "We couldn't load the jobs" : 'No open jobs match'}
-            text={
-              isError
-                ? 'Refresh the page to try again.'
-                : 'Try fewer filters, or get an email when a new job is posted.'
-            }
-          />
+          // EmptyState fills its parent, so without a box of its own it pushes what follows over the footer.
+          <div>
+            <EmptyState {...emptyStateProps} />
+          </div>
         ) : (
           <LazyList isLoading={isFetchingNextPage} hasMore={isSignedIn && hasNextPage} onLoadMore={fetchNextPage}>
             <div className={styles.cards}>
