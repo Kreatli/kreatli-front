@@ -5,7 +5,7 @@ import React from 'react';
 import { Public } from '../../../typings/public';
 import { Faq } from '../../contact/Faq';
 import { JobAlertForm } from '../../jobs/JobAlertForm';
-import { JobCard } from '../../jobs/JobCard';
+import { LatestJobs } from '../../jobs/LatestJobs';
 import { ExploreLinks } from '../ExploreLinks';
 import { Hero } from '../Hero';
 import { TextLinear } from '../TextLinear';
@@ -30,7 +30,7 @@ const HOW_IT_WORKS = [
   {
     title: 'For clippers',
     steps: [
-      { title: 'Find a job that fits', text: 'Browse open jobs with the pay shown up front. No account needed to look.' },
+      { title: 'Find a job that fits', text: 'Browse open jobs with the pay shown up front.' },
       { title: 'Apply with your best clips', text: 'Add three to five sample clips once and every creator you apply to sees them.' },
       { title: 'Get hired for fixed pay', text: 'Your pay is agreed before you start and does not depend on views.' },
     ],
@@ -43,19 +43,7 @@ export const Home = ({ latestJobs }: Props) => {
     <>
       <Hero />
       <section className="relative container max-w-screen-lg mx-auto px-6 mb-16 sm:mb-24 flex flex-col gap-4">
-        {latestJobs.length > 0 && (
-          <>
-            <div className="flex flex-wrap items-end justify-between gap-2">
-              <h2 className="text-3xl font-semibold">Open jobs right now</h2>
-              <Link as={NextLink} href="/jobs" color="secondary" underline="hover">
-                See all open jobs
-              </Link>
-            </div>
-            {latestJobs.map((job) => (
-              <JobCard key={job._id} jobOffer={job} />
-            ))}
-          </>
-        )}
+        <LatestJobs initialJobs={latestJobs} />
         <JobAlertForm />
       </section>
       <section className="container max-w-screen-lg mx-auto px-6 mb-16 sm:mb-24">

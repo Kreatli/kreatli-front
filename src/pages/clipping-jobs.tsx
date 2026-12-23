@@ -4,9 +4,10 @@ import NextLink from 'next/link';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
-import { JobCard } from '../components/jobs/JobCard';
+import { LatestJobs } from '../components/jobs/LatestJobs';
 import { PageHead } from '../components/seo/PageHead';
 import { StaticPageLayout } from '../components/tools/StaticPageLayout';
+import { VISITOR_JOBS_LIMIT } from '../constants/visitorJobs';
 import { breadcrumbSchema, faqSchema } from '../content/seo/schema';
 import { requestPublicJobOffers } from '../services/public';
 import { Public } from '../typings/public';
@@ -118,8 +119,6 @@ const FAQS = [
   },
 ];
 
-const LATEST_JOBS_LIMIT = 3;
-
 interface Props {
   latestJobs: Public.JobOffer[];
 }
@@ -161,7 +160,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
               Browse clipping jobs
             </Button>
           </div>
-          <p className="text-small">You can browse job posts without an account. Sign up free when you want to apply.</p>
+          <p className="text-small">You can read job posts without an account. Sign up free to see every open job and apply.</p>
         </>
       }
       faqs={FAQS}
@@ -175,17 +174,9 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
         { href: '/guides/do-you-need-permission-to-clip-streams', label: 'Do you need permission to clip streams?' },
       ]}
     >
-      {latestJobs.length > 0 && (
-        <section className="mb-12 flex flex-col gap-4">
-          <h2 className="text-3xl font-semibold">Open jobs right now</h2>
-          {latestJobs.map((job) => (
-            <JobCard key={job._id} jobOffer={job} />
-          ))}
-          <Link as={NextLink} href="/jobs" color="secondary" underline="hover">
-            See all open jobs →
-          </Link>
-        </section>
-      )}
+      <section className="mb-12 flex flex-col gap-4 empty:hidden">
+        <LatestJobs initialJobs={latestJobs} />
+      </section>
 
       <section className="flex flex-col gap-4">
         <h2 className="text-3xl font-semibold">Types of clipping jobs</h2>
@@ -256,7 +247,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
 
 export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
   props: {
-    latestJobs: (await getPublicData(requestPublicJobOffers))?.jobOffers.slice(0, LATEST_JOBS_LIMIT) ?? [],
+    latestJobs: (await getPublicData(requestPublicJobOffers))?.jobOffers.slice(0, VISITOR_JOBS_LIMIT) ?? [],
     ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
   },
   revalidate: PUBLIC_PAGE_REVALIDATE_SECONDS,

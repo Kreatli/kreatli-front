@@ -4,6 +4,7 @@ import { useInfiniteQuery } from '@tanstack/react-query';
 import NextLink from 'next/link';
 import React from 'react';
 
+import { VISITOR_JOBS_LIMIT } from '../../../constants/visitorJobs';
 import { useBodyScroll } from '../../../hooks/useBodyScroll';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useDebounce } from '../../../hooks/useDebounce';
@@ -17,6 +18,7 @@ import { Public } from '../../../typings/public';
 import { canPostJobs } from '../../../utils/canPostJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
+import { GuestActions } from '../../various/GuestActions';
 import { Icon } from '../../various/Icon';
 import { LazyList } from '../../various/LazyList';
 import { JobAlertForm } from '../JobAlertForm';
@@ -39,7 +41,16 @@ interface JobOffersPage {
 
 export const JobsListing = ({ initialJobOffers }: Props) => {
   const { currentUser, currentUserId, isSignedIn, isLoading: isSessionLoading } = useSession();
-  const { searchParamsAsObject, setSearchParams } = useSearchParams<Api.GetParams['/job-offers']>();
+  // The activation page adds "signin" to bring people back here; it isn't a filter.
+  const { searchParamsAsObject: allSearchParams, setSearchParams } = useSearchParams<Api.GetParams['/job-offers']>();
+
+  const searchParamsAsObject = React.useMemo(() => {
+    const filters: typeof allSearchParams & { signin?: string } = { ...allSearchParams };
+
+    delete filters.signin;
+
+    return filters as typeof allSearchParams;
+  }, [allSearchParams]);
 
   const [search, setSearch] = React.useState('');
   const [isFiltersOpen, setIsFilersOpen] = React.useState(false);
@@ -69,8 +80,11 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
   });
 
   const cards = React.useMemo(() => {
-    return data?.pages.flatMap((page) => page.jobOffers) ?? [];
-  }, [data?.pages]);
+    const jobOffers = data?.pages.flatMap((page) => page.jobOffers) ?? [];
+
+    return isSignedIn ? jobOffers : jobOffers.slice(0, VISITOR_JOBS_LIMIT);
+  }, [data?.pages, isSignedIn]);
+  const jobsCount = data?.pages[0]?.jobOffersCount ?? 0;
 
   const { setIsScrollDisabled } = useBodyScroll();
   const isCreator = currentUser?.role === 'creator';
@@ -139,7 +153,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         <div className="mb-6">
           <h1 className="text-3xl font-semibold mb-2">Open jobs from creators</h1>
           {!currentUser && (
-            <p className="text-foreground-500">Browse without an account. Sign up free when you want to apply.</p>
+            <p className="text-foreground-500">These are the newest ones. Sign up free to see every open job and apply.</p>
           )}
         </div>
         <div className="flex gap-4 mb-6">
@@ -201,7 +215,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             text="Try fewer filters, or get an email when a new job is posted."
           />
         ) : (
-          <LazyList isLoading={isFetchingNextPage} hasMore={hasNextPage} onLoadMore={fetchNextPage}>
+          <LazyList isLoading={isFetchingNextPage} hasMore={isSignedIn && hasNextPage} onLoadMore={fetchNextPage}>
             <div className={styles.cards}>
               {cards.map((card) => (
                 <JobCard key={card._id} jobOffer={card} />
@@ -209,6 +223,15 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
               {(isLoading || isFetchingNextPage) && <JobsListingSkeleton />}
             </div>
           </LazyList>
+        )}
+        {!isSignedIn && !isSessionLoading && (
+          <div className="mt-6">
+            <GuestActions
+              label={jobsCount > VISITOR_JOBS_LIMIT ? `Sign up free to see all ${jobsCount} jobs` : 'Sign up free to apply'}
+              accountType="professional"
+              returnTo="/jobs"
+            />
+          </div>
         )}
         {!isCreator && !isSessionLoading && (
           <div className="mt-6">

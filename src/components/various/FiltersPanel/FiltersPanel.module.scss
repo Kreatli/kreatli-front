@@ -56,12 +56,20 @@
     display: none;
   }
 
+  // Sticky, not fixed: it takes up space on the page, so the footer always starts below it.
   .inner {
-    position: fixed;
-    top: 4rem;
-    bottom: 0;
-    margin-left: -10px;
-    padding: 2rem 10px 1.5rem;
-    max-width: 300px;
+    position: sticky;
+    top: 6rem;
+    max-height: calc(100vh - 6rem);
+    margin: 0 -10px;
+    padding: 0 10px 1.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+
+    // The scrollbar keeps its space but shows only while someone is using the filters.
+    &:hover,
+    &:focus-within {
+      scrollbar-color: hsl(var(--nextui-default-300)) transparent;
+    }
   }
 }

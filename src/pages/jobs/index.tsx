@@ -20,7 +20,7 @@ const Jobs = ({ initialJobOffers }: Props) => {
     <>
       <PageHead
         title="Browse Open Jobs From Creators | Kreatli Marketplace"
-        description="See the jobs creators have open right now, with the pay, skills and availability for each one. Browse without an account and sign up free to apply."
+        description="See the jobs creators have open right now, with the pay, skills and availability for each one. Sign up free to see them all and apply."
         path={PATH}
         noindex={!initialJobOffers?.jobOffersCount}
         jsonLd={breadcrumbSchema([{ name: 'Open jobs', path: PATH }])}
