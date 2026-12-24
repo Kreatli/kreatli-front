@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/indent */
 import { sendGTMEvent } from '@next/third-parties/google';
-import { Button, Pagination, Tab, Tabs, Tooltip } from '@nextui-org/react';
+import { Button, Pagination, Tab, Tabs } from '@nextui-org/react';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import cx from 'classnames';
 import NextLink from 'next/link';
@@ -26,7 +26,6 @@ export const MyJobsOffers = () => {
 
   const { currentUser, currentUserId } = useSession();
   const isMobile = useBreakpointValue({ SM: false }, true);
-  const isExceededLimits = currentUser?.role === 'creator' && currentUser?.exceededLimits.jobOffers;
 
   const getCurrentCreatorJobs = () => {
     return requestCurrentCreatorJobs({ status: selectedTab, offset: (page - 1) * PAGE_LIMIT });
@@ -77,13 +76,12 @@ export const MyJobsOffers = () => {
       return {
         title: 'No ongoing jobs',
         text: "You don't have any ongoing jobs yet.",
-        ...(!isExceededLimits &&
-          canPostJobs(currentUser) && {
-            link: {
-              href: '/jobs/create',
-              label: 'Post a job',
-            },
-          }),
+        ...(canPostJobs(currentUser) && {
+          link: {
+            href: '/jobs/create',
+            label: 'Post a job',
+          },
+        }),
       };
     }
 
@@ -103,16 +101,15 @@ export const MyJobsOffers = () => {
     return {
       title: 'No jobs yet',
       text: 'Post a job and clippers can start applying.',
-      ...(!isExceededLimits &&
-        canPostJobs(currentUser) && {
-          link: {
-            href: '/jobs/create',
-            label: 'Post a job',
-            onClick: onCreateJobPostingClicked,
-          },
-        }),
+      ...(canPostJobs(currentUser) && {
+        link: {
+          href: '/jobs/create',
+          label: 'Post a job',
+          onClick: onCreateJobPostingClicked,
+        },
+      }),
     };
-  }, [currentUser, isExceededLimits, onCreateJobPostingClicked, selectedTab]);
+  }, [currentUser, onCreateJobPostingClicked, selectedTab]);
 
   const totalPages = Math.ceil((data?.jobOffersCount ?? 0) / PAGE_LIMIT);
   const shouldShowSkeleton = (!data || data.jobOffers.length === 0) && isFetching;
@@ -123,27 +120,20 @@ export const MyJobsOffers = () => {
     <>
       <div className="flex items-center justify-between mb-4">
         <h3 className="text-2xl font-semibold">My jobs</h3>
-        <Tooltip
-          isDisabled={!isExceededLimits}
-          content="You've reached your job limit. Get to the next tier to increase the limit"
-        >
-          <div>
-            <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
-              <Button
-                as={NextLink}
-                isDisabled={isExceededLimits || !canPostJobs(currentUser)}
-                isIconOnly={isMobile}
-                startContent={<Icon icon="plus" size={18} />}
-                radius="full"
-                color="secondary"
-                href="/jobs/create"
-                onClick={onCreateJobPostingClicked}
-              >
-                {!isMobile && 'Post a job'}
-              </Button>
-            </ProfileUnverifiedTooltip>
-          </div>
-        </Tooltip>
+        <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
+          <Button
+            as={NextLink}
+            isDisabled={!canPostJobs(currentUser)}
+            isIconOnly={isMobile}
+            startContent={<Icon icon="plus" size={18} />}
+            radius="full"
+            color="secondary"
+            href="/jobs/create"
+            onClick={onCreateJobPostingClicked}
+          >
+            {!isMobile && 'Post a job'}
+          </Button>
+        </ProfileUnverifiedTooltip>
       </div>
       <Tabs
         aria-label="My jobs"

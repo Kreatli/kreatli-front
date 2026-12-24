@@ -70,10 +70,6 @@ export const TIER_FEATURES = {
       visibleFor: 'professional',
       text: 'Maximum Job Applications: 10 per month',
     },
-    {
-      visibleFor: 'creator',
-      text: 'Maximum Jobs Posted: 2 per month',
-    },
   ],
   [TIERS.ENTHUSIAST]: [
     {
@@ -91,10 +87,6 @@ export const TIER_FEATURES = {
       visibleFor: 'professional',
       text: 'Maximum Job Applications: 20 per month',
     },
-    {
-      visibleFor: 'creator',
-      text: 'Maximum Jobs Posted: 5 per month',
-    },
   ],
   [TIERS.INNOVATOR]: [
     {
@@ -111,10 +103,6 @@ export const TIER_FEATURES = {
     {
       visibleFor: 'professional',
       text: 'Maximum Job Applications: 50 per month',
-    },
-    {
-      visibleFor: 'creator',
-      text: 'Maximum Jobs Posted: 15 per month',
     },
   ],
   [TIERS.EXPERT]: [
@@ -138,10 +126,6 @@ export const TIER_FEATURES = {
     {
       visibleFor: 'professional',
       text: 'Maximum Job Applications: Unlimited',
-    },
-    {
-      visibleFor: 'creator',
-      text: 'Maximum Jobs Posted: Unlimited',
     },
   ],
   [TIERS.LEGEND]: [

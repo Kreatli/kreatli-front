@@ -1,5 +1,5 @@
 import { sendGTMEvent } from '@next/third-parties/google';
-import { Button, Input, Tooltip } from '@nextui-org/react';
+import { Button, Input } from '@nextui-org/react';
 import { useInfiniteQuery } from '@tanstack/react-query';
 import NextLink from 'next/link';
 import React from 'react';
@@ -158,8 +158,6 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
 
   const emptyStateProps = getEmptyStateProps(isError, Object.keys(requestJobOffersQuery).length > 0, isCreator);
 
-  const isExceededLimits = currentUser?.role === 'creator' && currentUser?.exceededLimits.jobOffers;
-
   return (
     <div className={styles.wrapper}>
       <JobsListingFilters
@@ -191,28 +189,21 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
           />
           {isCreator && (
             <div className="flex-initial">
-              <Tooltip
-                isDisabled={!isExceededLimits}
-                content="You've reached your job limit. Get to the next tier to increase the limit"
-              >
-                <div>
-                  <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
-                    <Button
-                      as={NextLink}
-                      isIconOnly={isMobile}
-                      isDisabled={isExceededLimits || !canPostJobs(currentUser)}
-                      href="/jobs/create"
-                      color="secondary"
-                      radius="full"
-                      startContent={<Icon icon="plus" size={18} />}
-                      aria-label="Post a job"
-                      onClick={onCreateJobPostingClicked}
-                    >
-                      {!isMobile ? 'Post a job' : null}
-                    </Button>
-                  </ProfileUnverifiedTooltip>
-                </div>
-              </Tooltip>
+              <ProfileUnverifiedTooltip isAllowed={canPostJobs(currentUser)}>
+                <Button
+                  as={NextLink}
+                  isIconOnly={isMobile}
+                  isDisabled={!canPostJobs(currentUser)}
+                  href="/jobs/create"
+                  color="secondary"
+                  radius="full"
+                  startContent={<Icon icon="plus" size={18} />}
+                  aria-label="Post a job"
+                  onClick={onCreateJobPostingClicked}
+                >
+                  {!isMobile ? 'Post a job' : null}
+                </Button>
+              </ProfileUnverifiedTooltip>
             </div>
           )}
           {isMobile && (

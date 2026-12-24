@@ -159,10 +159,7 @@ export const NotificationText = ({ notification }: Props) => {
 
   if (type === NOTIFICATION_TYPE.JOB_OFFER_LIMIT) {
     return (
-      <>
-        You&apos;ve run out of job posts. Want more? Earn points to move up a tier and
-        get more job posts.
-      </>
+      <>There is no monthly limit on job posts anymore. You can post as many jobs as you like.</>
     );
   }
 
