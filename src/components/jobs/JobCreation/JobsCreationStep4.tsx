@@ -1,65 +1,61 @@
-import { Select, SelectItem } from '@nextui-org/react';
+import { SelectItem } from '@nextui-org/react';
 import React from 'react';
-import { Control, FieldErrors, useController, UseFormRegister } from 'react-hook-form';
+import { Control, useController } from 'react-hook-form';
 
 import { AVAILABILITY_OPTIONS, DURATION_OPTIONS } from '../../../constants/availability';
 import { LOCATION_OPTIONS } from '../../../constants/location';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
+import { SelectField } from '../../various/SelectField';
 import { DefaultValues } from './constants';
 
 interface Props {
   control: Control<DefaultValues>;
-  register: UseFormRegister<DefaultValues>;
-  errors: FieldErrors<DefaultValues>;
 }
 
-export const JobsCreationStep4 = ({ control, register, errors }: Props) => {
+export const JobsCreationStep4 = ({ control }: Props) => {
   const { field: availabilityField } = useController({ control, name: 'availability' });
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 items-start gap-4">
-      <Select
+      <SelectField
+        control={control}
+        name="availability"
+        rules={VALIDATION_RULES.REQUIRED}
         label="Availability"
-        disallowEmptySelection
-        isInvalid={!!errors.availability}
-        errorMessage={errors.availability?.message}
-        {...register('availability', VALIDATION_RULES.REQUIRED)}
       >
         {AVAILABILITY_OPTIONS.map((option) => (
           <SelectItem key={option.value} value={option.value}>
             {option.label}
           </SelectItem>
         ))}
-      </Select>
+      </SelectField>
       {availabilityField.value === 'project-base' && (
-        <Select
+        <SelectField
+          control={control}
+          name="availabilityDuration"
+          rules={VALIDATION_RULES.REQUIRED}
           label="Duration"
-          disallowEmptySelection
-          isInvalid={!!errors.availabilityDuration}
-          errorMessage={errors.availabilityDuration?.message}
-          {...register('availabilityDuration', VALIDATION_RULES.REQUIRED)}
         >
           {DURATION_OPTIONS.map((option) => (
             <SelectItem key={option.value} value={option.value}>
               {option.label}
             </SelectItem>
           ))}
-        </Select>
+        </SelectField>
       )}
       <div className="col-span-2">
-        <Select
+        <SelectField
+          control={control}
+          name="location"
+          rules={VALIDATION_RULES.REQUIRED}
           label="Location"
-          disallowEmptySelection
-          isInvalid={!!errors.location}
-          errorMessage={errors.location?.message}
-          {...register('location', VALIDATION_RULES.REQUIRED)}
         >
           {LOCATION_OPTIONS.map((option) => (
             <SelectItem key={option.value} value={option.value}>
               {option.label}
             </SelectItem>
           ))}
-        </Select>
+        </SelectField>
       </div>
     </div>
   );

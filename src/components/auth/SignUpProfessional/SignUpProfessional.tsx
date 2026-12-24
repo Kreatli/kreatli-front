@@ -133,10 +133,16 @@ export const SignUpProfessional = () => {
             </div>
           )}
           <form noValidate onSubmit={handleSubmit(onSubmit)}>
-            <SignUpProfessionalStep1 key={step1Key} register={register} errors={errors} isGoogle={!!googleSignUp} />
+            <SignUpProfessionalStep1
+              key={step1Key}
+              control={control}
+              register={register}
+              errors={errors}
+              isGoogle={!!googleSignUp}
+            />
             <h2 className="mt-6 mb-1 text-lg font-semibold">What do you do?</h2>
             <p className="mb-3 text-sm text-foreground-500">Pick up to 3 skills and how good you are at each.</p>
-            <SignUpProfessionalStep3 control={control} register={register} errors={errors} />
+            <SignUpProfessionalStep3 control={control} errors={errors} />
             <Button
               type="submit"
               size="lg"

@@ -5,7 +5,6 @@ import {
   ModalContent,
   ModalFooter,
   ModalHeader,
-  Select,
   SelectItem,
   Tab,
   Tabs,
@@ -15,7 +14,7 @@ import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'next-i18next';
 import { omit } from 'ramda';
 import React from 'react';
-import { Control, useForm, UseFormRegister } from 'react-hook-form';
+import { Control, useForm } from 'react-hook-form';
 
 import { COUNTRIES } from '../../../constants/countries';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
@@ -29,6 +28,7 @@ import { SignUpProfessionalStep4 } from '../../auth/SignUpProfessional/SignUpPro
 import { SignUpProfessionalStep5 } from '../../auth/SignUpProfessional/SignUpProfessionalStep5';
 import { AvatarUploader } from '../../various/AvatarUploader';
 import { Icon } from '../../various/Icon';
+import { SelectField } from '../../various/SelectField';
 import { ClipSampleFields, ClipSamplesFormValues, removeEmptySamples } from '../ClipSamples';
 
 interface Props {
@@ -150,20 +150,19 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
                 />
               </div>
               <div className="col-span-2 sm:col-span-1">
-                <Select
+                <SelectField
+                  control={control}
+                  name="country"
+                  rules={VALIDATION_RULES.REQUIRED}
                   label="Country"
                   placeholder="Select country"
-                  disallowEmptySelection
-                  isInvalid={!!errors.country}
-                  errorMessage={errors.country?.message}
-                  {...register('country', VALIDATION_RULES.REQUIRED)}
                 >
                   {COUNTRIES.map((country) => (
                     <SelectItem key={country.value} value={country.value}>
                       {country.label}
                     </SelectItem>
                   ))}
-                </Select>
+                </SelectField>
               </div>
             </div>
           </Tab>
@@ -253,7 +252,6 @@ export const EditProfessionalProfileForm = ({ user, onCancel, onSuccess }: Props
               qualifications
             </p>
             <SignUpProfessionalStep3
-              register={register as unknown as UseFormRegister<DefaultValues>}
               control={control as unknown as Control<DefaultValues>}
               errors={errors}
             />
