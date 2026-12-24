@@ -1,4 +1,4 @@
-# How Much to Charge for Video Editing: A Clipper's Pricing Guide (2026)
+# How Much to Charge for Video Editing in 2026
 
 How much should you charge for video editing? **For short-form clip editing in 2026, charge about $15 to $35 per simple clip, $30 to $50 for mid-level clips and $50 to $75 or more for complex edits.** Regular clients usually move to a weekly or monthly retainer. Price the finished clips and the turnaround, not the hours you spend. Fast, skilled editors earn less when they bill by the hour.
 
@@ -37,7 +37,7 @@ Some clients ask for an hourly rate or a price per finished minute. You can stil
 
 The real cost is often finding the moments, not the edit. If the client doesn't send timestamps, charge for the time you spend watching the source.
 
-**Long-form editing** is priced differently. A 10 to 20 minute YouTube video, an ad or a course module takes much longer per finished minute, and editors often quote it per project or by the hour. If you want to move into that work, see [how to become a freelance video editor](/guides/become-a-freelance-video-editor). To see what buyers expect to pay, read about [video editing prices and rates](/guides/cost-to-hire-a-video-editor).
+**Long-form editing** is priced differently. A 10 to 20 minute YouTube video, an ad or a course module takes much longer per finished minute, and editors often quote it per project or by the hour. If you want to move into that work, see [how to become a freelance video editor](/guides/become-a-freelance-video-editor). For the buyer's side, see [how much video editing costs](/guides/cost-to-hire-a-video-editor).
 
 ## Add-ons and costs to build in
 
@@ -57,6 +57,26 @@ The real cost is often finding the moments, not the edit. If the client doesn't 
 
 If you net $18 a clip after fees and each clip takes 2 hours, you're earning $9 an hour. Raise your rate or cut the scope.
 
+## Video editing rate sheet you can copy
+
+A rate sheet, or video editing price list, is a one-page summary of what you offer and what it costs. Send it when a client asks "what do you charge?" It saves time and keeps your prices the same for everyone.
+
+Here is an example for short clips. Swap in your own numbers:
+
+| Service | What's included | Price |
+| --- | --- | --- |
+| Simple clip | Up to 60 seconds, captions, 1 revision | $25 |
+| Mid-level clip | B-roll, zooms, branded captions, 1 revision | $40 |
+| Complex clip | Sound effects, memes, motion graphics, 2 revisions | $65 |
+| Weekly batch | 20 simple clips, one style | $450 |
+| Finding moments | Watching footage with no timestamps | $25 an hour |
+| Rush delivery | Under 24 hours | Add 25% |
+| Extra revision | Each round after the ones included | $5 per clip |
+
+Under the table, add how you get paid, your normal turnaround and a date the prices are good until. That date makes it easier to raise your rates later.
+
+Up against an agency quote? See how [clipping agency pricing](/compare/clipping-agency-vs-clipping-marketplace) works, so you can explain what the client gets by hiring you directly.
+
 ## Set up a retainer
 
 Say a creator wants **20 podcast clips a week** at a mid-level style:
@@ -74,7 +94,7 @@ Write these down before you start:
 
 Never offer unlimited clips for a flat fee.
 
-## Quote your next job in 6 steps
+## How to price video editing in 6 steps
 
 1. **Count the work:** how many clips, how long, and for which platforms
 2. **Estimate your time,** including source review and revisions

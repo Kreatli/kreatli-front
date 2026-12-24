@@ -17,9 +17,9 @@ This guide is for people hiring an editor: typical video editing prices by video
 
 The short-form figures come from our [clipper pay rates](/guides/clipper-pay-rates) guide. The long-form figures are ranges from public rate guides we checked in October 2026. They vary a lot, so treat them as a rough guide. Kreatli Marketplace is built for short-form clips, not long-form editing.
 
-## Pricing models
+## Video editing services pricing: five common models
 
-Editors price their work in five main ways:
+Most editors and video editing services price their work in one of five ways:
 
 - **Per clip:** the most common model for short-form. You pay a fixed price for each finished clip.
 - **Per video:** a fixed price for a whole project, such as one YouTube video or one ad.
@@ -60,6 +60,8 @@ Most of the time goes into finding the moments, not the editing. That's why send
 | Agency | A higher fee that covers project management | You want it handled end to end and have the budget |
 | In-house editor | A salary plus benefits | You need daily output for one brand all year |
 
+**Freelance video editor rates** run from about $25 to $150 an hour in public rate guides, or $15 to $75 or more per short clip. A beginner with a small portfolio sits at the low end. A specialist in one style or niche sits at the high end.
+
 Freelancers are usually the cheapest per clip. Agencies cost more because you also pay for their account managers and their margin. For the details, see [clipping agency vs. clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace) and [freelance clipper vs. in-house editor](/compare/freelance-clipper-vs-in-house-editor).
 
 ## Sample monthly budgets for short-form clips
@@ -94,7 +96,7 @@ Public rate guides put long-form editing at roughly $20 to $150 per finished min
 
 ### How much do video editors charge per hour?
 
-Freelance video editors typically charge about $25 to $150 an hour, based on public rate guides checked in October 2026. Agencies usually charge more. Beginners sit at the low end, and specialists with strong portfolios at the high end.
+A typical video editor hourly rate is about $25 to $150 for a freelancer, based on public rate guides checked in October 2026. Agencies usually charge more. Beginners sit at the low end, and specialists with strong portfolios at the high end.
 
 ### How much does a YouTube Shorts or TikTok editor cost?
 

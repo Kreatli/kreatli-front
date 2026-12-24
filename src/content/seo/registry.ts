@@ -1908,9 +1908,9 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'how-to-price-video-editing-services',
-    title: 'How Much to Charge for Video Editing: A Clipper\'s Pricing Guide (2026)',
+    title: 'How Much to Charge for Video Editing in 2026',
     seoTitle: 'How Much to Charge for Video Editing (2026 Clip Rates)',
-    metaDescription: 'How much to charge for video editing in 2026: per-clip rates for short-form work, retainers, rush fees, and a 6-step way to quote your next job.',
+    metaDescription: 'How much to charge for video editing in 2026: how to price video editing per clip or on retainer, plus a video editing rate sheet you can copy.',
     primaryKeyword: 'how much to charge for video editing',
     searchIntent: 'informational',
     wave: 1,
@@ -1918,7 +1918,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-8: retargeted from "how to price video editing services" (10/mo, pos ~60) to the quoting playbook; rates defer to clipper-pay-rates',
     relatedSlugs: ['clipper-pay-rates', 'how-much-do-clippers-make', 'find-first-video-editing-client'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-10-26',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how much to charge for video editing',
@@ -1927,6 +1927,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
       secondary: [
         { query: 'how to price video editing', volume: 10 },
+        { query: 'video editing price list', volume: 170 },
         { query: 'video editing rate sheet', volume: 10 },
       ],
       questions: [
@@ -1946,11 +1947,17 @@ export const SEO_PAGES: SeoPage[] = [
           headingPhrases: ['hourly or per clip'],
         },
         { id: 'retainer', label: 'How do I set up a retainer?', headingPhrases: ['set up a retainer'] },
+        {
+          id: 'rate-sheet',
+          label: 'What goes on a video editing rate sheet?',
+          headingPhrases: ['video editing rate sheet'],
+        },
       ],
       ownedElsewhere: [
         { query: 'video editing prices', owner: '/guides/cost-to-hire-a-video-editor' },
         { query: 'video editing rates', owner: '/guides/cost-to-hire-a-video-editor' },
         { query: 'freelance video editor rates', owner: '/guides/cost-to-hire-a-video-editor' },
+        { query: 'video editor hourly rate', owner: '/guides/cost-to-hire-a-video-editor' },
         { query: 'video editing services pricing', owner: '/guides/cost-to-hire-a-video-editor' },
         { query: 'clipping agency pricing', owner: '/compare/clipping-agency-vs-clipping-marketplace' },
       ],
@@ -4317,6 +4324,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-23: restores the old URL (redirect removed) for the buyer-side "video editing cost/rates/prices" cluster. Long-form and hourly ranges from public rate guides checked 2026-10-29',
     relatedSlugs: ['how-much-to-pay-clippers', 'clipper-pay-rates', 'hire-a-short-form-video-editor'],
     publishedAt: '2026-10-29',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how much does video editing cost',
@@ -4327,11 +4335,12 @@ export const SEO_PAGES: SeoPage[] = [
         { query: 'video editing cost', variants: ['video editing costs'], volume: 1300 },
         {
           query: 'video editing prices',
-          variants: ['video editing price', 'video editing pricing'],
+          variants: ['video editing price', 'video editing pricing', 'video editing fees'],
           volume: 1300,
         },
         { query: 'video editing rates', variants: ['video editor rates'], volume: 1300 },
         { query: 'freelance video editor rates', variants: ['video editor freelance rates'], volume: 210 },
+        { query: 'video editor hourly rate', variants: ['video editing cost per hour'], volume: 320 },
         { query: 'video editing services pricing', volume: 20 },
         { query: 'video editing services cost', volume: 20 },
       ],
@@ -4362,6 +4371,7 @@ export const SEO_PAGES: SeoPage[] = [
           query: 'how much to charge for video editing',
           owner: '/guides/how-to-price-video-editing-services',
         },
+        { query: 'video editing price list', owner: '/guides/how-to-price-video-editing-services' },
       ],
       exceptions: [],
     },
