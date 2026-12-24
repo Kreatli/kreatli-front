@@ -79,7 +79,7 @@ Put a pay figure or range in the post. Editors skip posts without one. Typical r
 | Weekly short-form clips | About $800 to $3,500+ a month |
 | Long YouTube video (10 to 20 minutes) | About $300 to $1,500 per video |
 
-**Worked example:** a podcast wants 12 simple clips a week, about 48 a month. At $25 a clip, that's $1,200 a month. Writing "$25 per clip, about 48 clips a month" in the post tells editors exactly what the job is worth. For clipper-specific rates, see [clipper pay rates](/guides/clipper-pay-rates).
+**Worked example:** a podcast wants 12 simple clips a week, about 48 a month. At $25 a clip, that's $1,200 a month. Writing "$25 per clip, about 48 clips a month" in the post tells editors exactly what the job is worth. For clipper-specific rates, see [clipper pay rates](/guides/clipper-pay-rates). Not sure you need to hire at all? See [video editing subscription vs. freelancer](/compare/video-editing-subscription-vs-freelancer).
 
 ## How to pick from the applicants
 

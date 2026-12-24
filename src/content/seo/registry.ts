@@ -21,7 +21,7 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-12-09',
     targets: {
-      primary: { query: 'clipping marketplace', volume: 260 },
+      primary: { query: 'clipping marketplace', volume: 320 },
       secondary: [
         { query: 'clip marketplace', volume: 50 },
         { query: 'video editor marketplace', variants: ['video editing marketplace'], volume: 20 },
@@ -289,7 +289,7 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-07-01',
     updatedAt: '2026-12-09',
     targets: {
-      primary: { query: 'clipaffiliates', variants: ['clipaffiliate', 'clipaffiliates.com'], volume: 1300 },
+      primary: { query: 'clipaffiliates', variants: ['clipaffiliate', 'clipaffiliates.com'], volume: 1600 },
       secondary: [
         { query: 'clipaffiliates vs kreatli', volume: null },
         { query: 'clipaffiliates review', volume: null },
@@ -425,8 +425,8 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'clipping agency pricing', variants: ['clipping agency cost'], volume: null },
         { query: 'clipping agency reviews', volume: null },
-        { query: 'clipping services', volume: 1000 },
-        { query: 'clipping company', volume: 260 },
+        { query: 'clipping services', volume: 1300 },
+        { query: 'clipping company', volume: 320 },
       ],
       questions: [
         {
@@ -482,11 +482,11 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'what is a clipper', variants: ['what are clippers', 'what is clipper'], volume: 5400 },
       secondary: [
-        { query: 'clipper meaning', variants: ['clipper work meaning'], volume: 3600 },
+        { query: 'clipper meaning', variants: ['clipper work meaning'], volume: 6600 },
         {
           query: 'what is a clipper in video editing',
           variants: ['what is clipper in video editing'],
-          volume: 20,
+          volume: null,
         },
       ],
       questions: [
@@ -594,16 +594,16 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'cpm meaning clipping',
         variants: ['cpm meaning in clipping', 'cpm clipping meaning'],
-        volume: 20,
+        volume: 30,
       },
       secondary: [
-        { query: 'what is cpm in clipping', variants: ['what does cpm mean in clipping'], volume: 30 },
+        { query: 'what is cpm in clipping', variants: ['what does cpm mean in clipping'], volume: 40 },
         {
           query: 'cpm meaning whop',
           variants: ['cpm meaning in whop', 'what does cpm mean in whop', 'what is cpm in whop'],
           volume: 20,
         },
-        { query: 'cpm clipping', variants: ['clipping cpm', 'cpm in clipping'], volume: 20 },
+        { query: 'cpm clipping', variants: ['clipping cpm', 'cpm in clipping'], volume: 30 },
       ],
       questions: [
         {
@@ -729,17 +729,17 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'talking head edit', variants: ['talking-head edit'], volume: 50 },
       secondary: [
-        { query: 'talking head video', volume: 5400 },
-        { query: 'talking head meaning', volume: 2900 },
+        { query: 'talking head video', volume: 4400 },
+        { query: 'talking head meaning', volume: 1300 },
         {
           query: 'what is a talking head video',
           variants: ['what is talking head video'],
-          volume: 480,
+          volume: 590,
         },
         {
           query: 'talking head video editing',
           variants: ['talking head video editor'],
-          volume: 170,
+          volume: 210,
         },
       ],
       questions: [
@@ -788,10 +788,10 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'podcast clipping',
         variants: ['what is podcast clipping', 'podcast clipping meaning'],
-        volume: 1300,
+        volume: 1600,
       },
       secondary: [
-        { query: 'podcast clips', volume: 1300 },
+        { query: 'podcast clips', volume: 1600 },
         { query: 'clipping podcasts', variants: ['clipping a podcast'], volume: 70 },
       ],
       questions: [
@@ -850,7 +850,7 @@ export const SEO_PAGES: SeoPage[] = [
         volume: 8100,
       },
       secondary: [
-        { query: 'vertical video', volume: 9900 },
+        { query: 'vertical video', volume: 12100 },
         { query: '9:16 resolution', volume: 2900 },
         { query: 'what is vertical video', volume: 1000 },
         { query: 'vertical video aspect ratio', volume: 480 },
@@ -897,12 +897,12 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-21',
     updatedAt: '2026-12-08',
     targets: {
-      primary: { query: 'video hook', variants: ['video hooks', 'video hook first 3 seconds'], volume: 4400 },
+      primary: { query: 'video hook', variants: ['video hooks', 'video hook first 3 seconds'], volume: 3600 },
       secondary: [
         { query: 'hook in video', volume: 110 },
         { query: 'hook for videos', volume: 70 },
         { query: 'short form video hooks', volume: 30 },
-        { query: 'first 3 seconds of a video', volume: 20 },
+        { query: 'first 3 seconds of a video', volume: 10 },
       ],
       questions: [
         { id: 'good-hook', label: 'What makes a good hook in the first 3 seconds?', headingPhrases: ['good hook in the first 3 seconds'] },
@@ -981,7 +981,7 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'burned-in captions',
         variants: ['burned in captions', 'burnt in captions'],
-        volume: 320,
+        volume: 390,
       },
       secondary: [
         {
@@ -1051,7 +1051,7 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'j cut', variants: ['j-cut'], volume: 9900 },
         { query: 'l cut', variants: ['l-cut'], volume: 4400 },
-        { query: 'l cut vs j cut', variants: ['j cut vs l cut', 'l-cut vs j-cut'], volume: 1600 },
+        { query: 'l cut vs j cut', variants: ['j cut vs l cut', 'l-cut vs j-cut'], volume: 720 },
         { query: 'l cut j cut', volume: 1000 },
         { query: 'what is an l cut', variants: ['what is an l-cut'], volume: 260 },
       ],
@@ -1153,7 +1153,7 @@ export const SEO_PAGES: SeoPage[] = [
         {
           query: 'royalty free music licensing',
           variants: ['royalty-free music licensing'],
-          volume: 1900,
+          volume: 1300,
         },
         {
           query: 'royalty free music for tiktok',
@@ -1218,7 +1218,7 @@ export const SEO_PAGES: SeoPage[] = [
         {
           query: 'what is repurposing content',
           variants: ['what is content repurposing'],
-          volume: 210,
+          volume: 110,
         },
         {
           query: 'repurpose content meaning',
@@ -1278,12 +1278,12 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-21',
     updatedAt: '2026-12-09',
     targets: {
-      primary: { query: 'faceless channel', variants: ['faceless channels'], volume: 1300 },
+      primary: { query: 'faceless channel', variants: ['faceless channels'], volume: 1600 },
       secondary: [
         {
           query: 'faceless youtube channel',
           variants: ['faceless youtube channels'],
-          volume: 6600,
+          volume: 8100,
         },
         { query: 'what is a faceless channel', variants: ['faceless channel meaning'], volume: 30 },
         { query: 'what is a faceless youtube channel', volume: 480 },
@@ -1594,7 +1594,7 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'tiktok editor for hire', volume: 30 },
         { query: 'tiktok video editor for hire', volume: 20 },
-        { query: 'reels clipper', volume: null },
+        { query: 'reels clipper', volume: 10 },
       ],
       questions: [
         {
@@ -1759,7 +1759,7 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'clipper job post', variants: ['clipper job posting'], volume: null },
       secondary: [
-        { query: 'video editor job post', variants: ['video editor job posting'], volume: 90 },
+        { query: 'video editor job post', variants: ['video editor job posting'], volume: 110 },
         { query: 'clipper job description', variants: ['clipper job descriptions'], volume: 10 },
       ],
       questions: [
@@ -2045,7 +2045,7 @@ export const SEO_PAGES: SeoPage[] = [
           variants: ['how to get video editing clients'],
           volume: 210,
         },
-        { query: 'where to find clients for video editing', volume: 40 },
+        { query: 'where to find clients for video editing', volume: 50 },
       ],
       questions: [
         {
@@ -2301,7 +2301,7 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'short form video editor', variants: ['short-form video editor'], volume: 720 },
       secondary: [
-        { query: 'short form editor', variants: ['short form content editor'], volume: 210 },
+        { query: 'short form editor', variants: ['short form content editor'], volume: 260 },
         {
           query: 'short form video editing service',
           variants: ['short form video editing services'],
@@ -2404,7 +2404,7 @@ export const SEO_PAGES: SeoPage[] = [
     updatedAt: '2026-12-09',
     targets: {
       primary: { query: 'hire a youtube clipper', volume: null },
-      secondary: [{ query: 'youtube shorts clipper', variants: ['youtube shorts clippers'], volume: 210 }],
+      secondary: [{ query: 'youtube shorts clipper', variants: ['youtube shorts clippers'], volume: 260 }],
       questions: [
         {
           id: 'does',
@@ -2483,7 +2483,7 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'hire a tiktok clipper', volume: null },
       secondary: [
-        { query: 'tiktok clipper', variants: ['tiktok clippers'], volume: 590 },
+        { query: 'tiktok clipper', variants: ['tiktok clippers'], volume: 390 },
         { query: 'hire clippers for tiktok', volume: 40 },
       ],
       questions: [
@@ -2616,8 +2616,8 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'streamer clipper', volume: 110 },
         { query: 'clippers for streamers', variants: ['clipper for streamers'], volume: 50 },
-        { query: 'stream clipper', variants: ['stream clippers'], volume: 480 },
-        { query: 'livestream clipper', volume: 50 },
+        { query: 'stream clipper', variants: ['stream clippers'], volume: 720 },
+        { query: 'livestream clipper', volume: 170 },
         { query: 'livestream editor', variants: ['livestream vod editor'], volume: 40 },
       ],
       questions: [
@@ -2816,12 +2816,12 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'how to become a clipper',
         variants: ['how to become a clipper with no experience'],
-        volume: 880,
+        volume: 1000,
       },
       secondary: [
-        { query: 'how to start clipping', volume: 1000 },
-        { query: 'how to make money clipping videos', volume: 390 },
-        { query: 'how to make money as a clipper', volume: 70 },
+        { query: 'how to start clipping', volume: 1900 },
+        { query: 'how to make money clipping videos', volume: 480 },
+        { query: 'how to make money as a clipper', volume: 90 },
       ],
       questions: [
         {
@@ -2870,9 +2870,9 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'how much do clippers make',
         variants: ['how much can clippers make', 'how much do clippers earn'],
-        volume: 390,
+        volume: 590,
       },
-      secondary: [{ query: 'how do clippers get paid', variants: ['how do clippers make money'], volume: 50 }],
+      secondary: [{ query: 'how do clippers get paid', variants: ['how do clippers make money'], volume: 90 }],
       questions: [
         {
           id: 'per-clip',
@@ -2965,8 +2965,8 @@ export const SEO_PAGES: SeoPage[] = [
         volume: 10,
       },
       secondary: [
-        { query: 'kick clipping program', variants: ['kick clipping programs'], volume: 1300 },
-        { query: 'kick clipping', variants: ['clipping kick'], volume: 1000 },
+        { query: 'kick clipping program', variants: ['kick clipping programs'], volume: 1600 },
+        { query: 'kick clipping', variants: ['clipping kick'], volume: 1300 },
         { query: 'how much do kick clippers make', volume: 20 },
       ],
       questions: [
@@ -3058,9 +3058,9 @@ export const SEO_PAGES: SeoPage[] = [
         {
           query: 'is it illegal to clip streamers',
           variants: ['is it illegal to clip streams'],
-          volume: 20,
+          volume: 40,
         },
-        { query: 'do you need permission to clip streamers', volume: 10 },
+        { query: 'do you need permission to clip streamers', volume: 30 },
       ],
       questions: [
         {
@@ -3114,8 +3114,8 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-21',
     updatedAt: '2026-12-09',
     targets: {
-      primary: { query: 'is clipping legit', volume: 390 },
-      secondary: [{ query: 'is clipping a scam', variants: ['clipping scams', 'clipping scam'], volume: 20 }],
+      primary: { query: 'is clipping legit', volume: 590 },
+      secondary: [{ query: 'is clipping a scam', variants: ['clipping scams', 'clipping scam'], volume: 40 }],
       questions: [
         {
           id: 'money',
@@ -3371,11 +3371,11 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['cpm-meaning-clipping', 'payout-cap-meaning', 'verified-views-meaning'],
     publishedAt: '2026-10-21',
     targets: {
-      primary: { query: 'what is a clipping campaign', volume: 90 },
+      primary: { query: 'what is a clipping campaign', volume: 110 },
       secondary: [
-        { query: 'clipping campaigns', variants: ['clipping campaign'], volume: 3600 },
+        { query: 'clipping campaigns', variants: ['clipping campaign'], volume: 8100 },
         { query: 'clipping marketing', variants: ['clip marketing'], volume: 480 },
-        { query: 'paid clipping campaigns', volume: 40 },
+        { query: 'paid clipping campaigns', volume: 140 },
       ],
       questions: [
         {
@@ -3461,12 +3461,12 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['what-is-a-clipping-campaign', 'verified-views-meaning', 'cpm-meaning-clipping'],
     publishedAt: '2026-10-21',
     targets: {
-      primary: { query: 'payout cap', variants: ['payout caps'], volume: 110 },
+      primary: { query: 'payout cap', variants: ['payout caps'], volume: 140 },
       secondary: [
         {
           query: 'payout cap meaning',
           variants: ['what is payout cap', 'what is a payout cap'],
-          volume: 50,
+          volume: 70,
         },
         { query: 'clipping payout cap', variants: ['payout cap in clipping'], volume: null },
       ],
@@ -3515,7 +3515,7 @@ export const SEO_PAGES: SeoPage[] = [
       },
       secondary: [
         { query: 'what are verified views', volume: 10 },
-        { query: 'view verification', volume: 10 },
+        { query: 'view verification', volume: 20 },
       ],
       questions: [
         {
@@ -3623,9 +3623,9 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'vyro alternatives',
         variants: ['vyro alternative', 'vyroclips alternatives'],
-        volume: null,
+        volume: 10,
       },
-      secondary: [{ query: 'websites like vyro', volume: 10 }],
+      secondary: [{ query: 'websites like vyro', volume: 20 }],
       questions: [
         { id: 'websites', label: 'What are websites like Vyro?', headingPhrases: ['websites like vyro'] },
         { id: 'legit', label: 'Is Vyro legit?', headingPhrases: ['is vyro legit'] },
@@ -3744,9 +3744,9 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-21',
     updatedAt: '2026-12-09',
     targets: {
-      primary: { query: 'highlight reel', variants: ['highlight reels'], volume: 3600 },
+      primary: { query: 'highlight reel', variants: ['highlight reels'], volume: 4400 },
       secondary: [
-        { query: 'highlight reel meaning', variants: ['highlight reels meaning'], volume: 880 },
+        { query: 'highlight reel meaning', variants: ['highlight reels meaning'], volume: 720 },
         { query: 'what is a highlight reel', volume: 260 },
       ],
       questions: [
@@ -3828,19 +3828,19 @@ export const SEO_PAGES: SeoPage[] = [
       primary: {
         query: 'content rewards clipping',
         variants: ['content rewards in clipping', 'clipping content rewards'],
-        volume: 1900,
+        volume: 3600,
       },
       secondary: [
         {
           query: 'is content rewards legit',
           variants: ['content rewards real or fake'],
-          volume: 720,
+          volume: 1000,
         },
-        { query: 'clipping rewards', volume: 590 },
+        { query: 'clipping rewards', volume: 1000 },
         {
           query: 'what is content rewards',
           variants: ['what are content rewards', 'what does content rewards do'],
-          volume: 390,
+          volume: 480,
         },
       ],
       questions: [
@@ -3932,7 +3932,7 @@ export const SEO_PAGES: SeoPage[] = [
       primary: { query: 'rpm vs cpm', variants: ['cpm vs rpm'], volume: 1000 },
       secondary: [
         { query: 'rpm meaning youtube', variants: ['youtube rpm meaning'], volume: 2400 },
-        { query: 'what is rpm on youtube', volume: 390 },
+        { query: 'what is rpm on youtube', volume: 480 },
         { query: 'rpm vs cpm youtube', variants: ['youtube rpm vs cpm'], volume: 170 },
       ],
       questions: [
@@ -4025,7 +4025,7 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'what is watch time', volume: 110 },
         { query: 'watch time youtube', variants: ['youtube watch time'], volume: 2400 },
-        { query: 'watch time hours', variants: ['watch hours'], volume: 1300 },
+        { query: 'watch time hours', variants: ['watch hours'], volume: 1600 },
         {
           query: 'do shorts count towards watch hours',
           variants: ['do shorts count toward watch hours', 'do shorts count toward youtube watch hours'],
@@ -4070,11 +4070,11 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-21',
     updatedAt: '2026-12-07',
     targets: {
-      primary: { query: 'best clipping platforms', variants: ['best clipping platform'], volume: 320 },
+      primary: { query: 'best clipping platforms', variants: ['best clipping platform'], volume: 480 },
       secondary: [
-        { query: 'clipping platforms', variants: ['clipping platform'], volume: 1600 },
-        { query: 'clipping websites', variants: ['clipping website', 'clipping sites'], volume: 2400 },
-        { query: 'clipping websites that pay', variants: ['clipping sites that pay'], volume: 90 },
+        { query: 'clipping platforms', variants: ['clipping platform'], volume: 1900 },
+        { query: 'clipping websites', variants: ['clipping website', 'clipping sites'], volume: 3600 },
+        { query: 'clipping websites that pay', variants: ['clipping sites that pay'], volume: 140 },
       ],
       questions: [
         {
@@ -4120,7 +4120,7 @@ export const SEO_PAGES: SeoPage[] = [
       primary: { query: 'clipfarm alternatives', variants: ['clipfarm alternative'], volume: null },
       secondary: [
         { query: 'clip farm airrack', volume: 320 },
-        { query: 'airrack clipfarm', variants: ['clipfarm airrack'], volume: 110 },
+        { query: 'airrack clipfarm', variants: ['clipfarm airrack'], volume: 140 },
         { query: 'is clipfarm legit', variants: ['is clip farm by airrack legit'], volume: 20 },
       ],
       questions: [
@@ -4174,10 +4174,10 @@ export const SEO_PAGES: SeoPage[] = [
         {
           query: 'nexus clips pricing',
           variants: ['how much is nexusclips', 'nexus clips price'],
-          volume: 320,
+          volume: 260,
         },
-        { query: 'nexus clips free alternative', volume: 30 },
-        { query: 'nexus clips review', volume: 90 },
+        { query: 'nexus clips free alternative', volume: 20 },
+        { query: 'nexus clips review', volume: 70 },
       ],
       questions: [
         {
@@ -4413,11 +4413,11 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-29',
     updatedAt: '2026-12-08',
     targets: {
-      primary: { query: 'clipping side hustle', volume: 210 },
+      primary: { query: 'clipping side hustle', volume: 260 },
       secondary: [
-        { query: 'is clipping a good side hustle', volume: 140 },
-        { query: 'is clipping worth it', volume: 170 },
-        { query: 'does clipping make money', variants: ['does clipping actually make money'], volume: 170 },
+        { query: 'is clipping a good side hustle', volume: 260 },
+        { query: 'is clipping worth it', volume: 260 },
+        { query: 'does clipping make money', variants: ['does clipping actually make money'], volume: 260 },
       ],
       questions: [
         { id: 'worth', label: 'Is clipping worth it in 2026?', headingPhrases: ['is clipping worth it'] },
@@ -4502,8 +4502,8 @@ export const SEO_PAGES: SeoPage[] = [
       primary: { query: 'tiktok clipping', variants: ['tik tok clipping'], volume: 2900 },
       secondary: [
         { query: 'clipping tiktok', volume: 1900 },
-        { query: 'how to start clipping on tiktok', volume: 320 },
-        { query: 'how to become a clipper on tiktok', volume: 170 },
+        { query: 'how to start clipping on tiktok', volume: 390 },
+        { query: 'how to become a clipper on tiktok', volume: 210 },
       ],
       questions: [
         {
@@ -4587,9 +4587,9 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-10-27',
     updatedAt: '2026-12-03',
     targets: {
-      primary: { query: 'whop clipping', volume: 33100 },
+      primary: { query: 'whop clipping', volume: 40500 },
       secondary: [
-        { query: 'whop content rewards', variants: ['whop content rewards clipping'], volume: 22200 },
+        { query: 'whop content rewards', variants: ['whop content rewards clipping'], volume: 27100 },
         {
           query: 'is whop clipping legit',
           variants: ['is whop content rewards legit', 'whop clipping is real or fake'],
@@ -4644,7 +4644,7 @@ export const SEO_PAGES: SeoPage[] = [
         { query: 'where to get clips for edits', volume: 1600 },
         { query: 'where to find clips for edits', volume: 590 },
         { query: 'how to find clips for edits', volume: 390 },
-        { query: 'how to get clips for edits without copyright', volume: 70 },
+        { query: 'how to get clips for edits without copyright', volume: 90 },
       ],
       questions: [
         {
@@ -4834,7 +4834,7 @@ export const SEO_PAGES: SeoPage[] = [
       secondary: [
         { query: 'submagic pricing', variants: ['submagic price'], volume: 390 },
         { query: 'free submagic alternative', variants: ['submagic free alternative'], volume: 10 },
-        { query: 'is submagic free', volume: 170 },
+        { query: 'is submagic free', volume: 210 },
       ],
       questions: [
         {
@@ -4870,10 +4870,10 @@ export const SEO_PAGES: SeoPage[] = [
     relatedSlugs: ['how-to-run-a-clipping-campaign', 'how-much-to-pay-clippers', 'best-clipping-platforms'],
     publishedAt: '2026-12-07',
     targets: {
-      primary: { query: 'best clipping agency', variants: ['best clipping agencies'], volume: 90 },
+      primary: { query: 'best clipping agency', variants: ['best clipping agencies'], volume: 170 },
       secondary: [
         { query: 'top clipping agencies', variants: ['top clipping agency'], volume: 30 },
-        { query: 'clipping campaign platform', variants: ['clipping campaign platforms'], volume: 40 },
+        { query: 'clipping campaign platform', variants: ['clipping campaign platforms'], volume: 70 },
       ],
       questions: [
         {
@@ -4924,9 +4924,9 @@ export const SEO_PAGES: SeoPage[] = [
     targets: {
       primary: { query: 'ai clip generator', variants: ['ai clip generators'], volume: 3600 },
       secondary: [
-        { query: 'ai clipping tools', variants: ['ai clipping tool'], volume: 2400 },
-        { query: 'ai video clipper', volume: 1600 },
-        { query: 'best ai clipping tool', variants: ['best ai clipping tools'], volume: 480 },
+        { query: 'ai clipping tools', variants: ['ai clipping tool'], volume: 3600 },
+        { query: 'ai video clipper', volume: 1900 },
+        { query: 'best ai clipping tool', variants: ['best ai clipping tools'], volume: 720 },
         { query: 'ai clip maker', volume: 6600 },
         { query: 'ai clipper', volume: 9900 },
       ],
@@ -4987,7 +4987,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'how-to-make-ai-shorts',
-    title: 'How to Make AI Shorts',
+    title: 'How to Make AI Shorts for YouTube and TikTok',
     metaDescription:
       'AI shorts are vertical videos for TikTok, YouTube Shorts and Reels, made with an AI tool. Learn both workflows, and where an AI shorts generator stops.',
     primaryKeyword: 'ai shorts',
@@ -5039,7 +5039,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'youtube-automation',
-    title: 'How YouTube Automation Works',
+    title: 'YouTube Automation: What It Is and How It Works',
     metaDescription:
       'YouTube automation is a repeatable system for videos you do not host on camera. See what it is, how AI YouTube automation fits, and what a person finishes.',
     primaryKeyword: 'youtube automation',
@@ -5093,7 +5093,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'kling-vs-seedance',
-    title: 'Kling vs Seedance',
+    title: 'Kling vs Seedance: Which AI Video Model to Use',
     metaDescription:
       'Kling vs Seedance: Kling 4.5 Preview holds a longer scene and Seedance 2.5 follows your references. Kling vs Higgsfield is about the app.',
     primaryKeyword: 'kling vs seedance',
@@ -5142,7 +5142,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'ai-youtube-channel',
-    title: 'AI YouTube Channel',
+    title: 'AI YouTube Channel: How to Start a Faceless One',
     metaDescription:
       'An AI YouTube channel is often a faceless AI channel: AI drafts the video, and a person still edits and posts it. Here is the first week.',
     primaryKeyword: 'ai youtube channel',

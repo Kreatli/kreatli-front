@@ -210,3 +210,8 @@ pinned account fails, report it and skip the step rather than trying another acc
   `signup_completed` landed on /clipping-jobs, 60 on home, 12 on guides, 8 on hire; `job_created` 1 (home); `clipper_applied` 28
   (home 17, clipping-jobs 11). Only 2 of 20 keyword candidates were new pages; the rest were already targets, ticketed or off-funnel
   (clipping path, news clipping, UGC, software subscriptions).
+- 2026-12-24: the YouTube clip guide taught the viewer Clip button from 29 Oct, although YouTube had retired it in April 2026. The
+  official help article (10332730) was out of date. For any "how to use this feature" page, also check the live product and search
+  "<feature> removed" or "<feature> discontinued" before publishing. An official help page alone isn't proof the feature still exists.
+- 2026-12-24: "video editing subscription" (14,800/mo) is mostly software plans and "hire video editor" (6,600/mo) is held by Upwork,
+  Fiverr and Toptal. Neither fits. "ai clip generator" results are tool pages, while "ai clipping tools" results are lists (SEO-101).

@@ -1,4 +1,4 @@
-# How to Make AI Shorts
+# How to Make AI Shorts for YouTube and TikTok
 
 **AI shorts** are vertical videos for TikTok, YouTube Shorts and Reels that an AI tool helps you make. There are two ways to start. Cut the best moments out of a long video you already have. Or generate an original scene from a prompt, which is how original AI anime shorts are made. Either way, the clip still needs a hook, captions and a post.
 

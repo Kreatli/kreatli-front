@@ -1,4 +1,4 @@
-# AI YouTube Channel
+# AI YouTube Channel: How to Start a Faceless One
 
 An **AI YouTube channel** is a channel whose videos are drafted with AI, or a channel that talks about AI. The one people are trying to start is the first. A tool drafts the script, the voice, or the pictures. A person still chooses what goes up, and still cuts the video.
 

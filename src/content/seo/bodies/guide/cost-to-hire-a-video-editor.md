@@ -62,7 +62,7 @@ Most of the time goes into finding the moments, not the editing. That's why send
 
 **Freelance video editor rates** run from about $25 to $150 an hour in public rate guides, or $15 to $75 or more per short clip. A beginner with a small portfolio sits at the low end. A specialist in one style or niche sits at the high end.
 
-Freelancers are usually the cheapest per clip. Agencies cost more because you also pay for their account managers and their margin. For the details, see [clipping agency vs. clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace) and [freelance clipper vs. in-house editor](/compare/freelance-clipper-vs-in-house-editor).
+Freelancers are usually the cheapest per clip. Agencies cost more because you also pay for their account managers and their margin. For the details, see [clipping agency vs. clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace) and [freelance clipper vs. in-house editor](/compare/freelance-clipper-vs-in-house-editor). Some companies also sell unlimited editing for a monthly fee. We compare the two in [video editing subscription vs. freelancer](/compare/video-editing-subscription-vs-freelancer).
 
 ## Sample monthly budgets for short-form clips
 
