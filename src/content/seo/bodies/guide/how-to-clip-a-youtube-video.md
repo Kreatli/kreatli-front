@@ -1,82 +1,65 @@
-# How to Clip a YouTube Video on a Phone or Computer
+# How to Clip a YouTube Video Now the Clip Button Is Gone
 
-**To clip a YouTube video, open it, select Clip (under the video on a phone, or in the More menu on a computer), drag the slider to pick 5 to 60 seconds, and select Share clip.** You get a link to that moment, not a video file. To post the moment as your own Short, TikTok or Reel, you need a different method, and usually the owner's permission. This guide helps you pick the right one.
+**To clip a YouTube video in 2026, select Share under the video, turn on the start time, and copy the link.** The link opens the video at the moment you chose. YouTube replaced its old Clip button with this in April 2026. If you want a video file or a Short instead of a link, you need another method, and it depends on whether the video is yours.
 
-We checked every step on YouTube Help in December 2026.
+We checked each method on YouTube's own pages, and looked for the Clip button on YouTube itself, in December 2026.
 
 ## Which way to clip do you need?
 
-| What you want | Use this | What you get | Limit |
-| --- | --- | --- | --- |
-| Send a friend one moment | **Clip** button | A link that loops the moment | 5 to 60 seconds |
-| Point to the start of a long part | **Share**, then **Start at** | A link that starts at that time | No end point |
-| Use part of a video in your own Short | **Remix** in the YouTube app | A Short that credits the original | The video must allow remixing |
-| Post on TikTok, Reels or Shorts as a new video | The source file and a video editor | A vertical video file | You need permission |
+| What you want | Use this | What you get |
+| --- | --- | --- |
+| Send someone a moment | **Share** with a start time | A link that starts at that second |
+| Turn your own video into a Short or clip | **Clips and Shorts** in YouTube Studio | A new video on your channel |
+| Use part of someone's video in your Short | **Remix** in the YouTube app | A Short that credits the original |
+| Post on TikTok or Reels | The source file and a video editor | A vertical video file |
 
-## How to clip part of a YouTube video with the Clip button
+## How to clip part of a YouTube video with a timestamp link
 
 **On a computer:**
 
-1. Sign in and open the video.
-2. Select **More** (three dots) under the video, then **Clip**.
-3. Add a title of up to 140 characters.
-4. Drag the slider to choose 5 to 60 seconds.
-5. Select **Share clip**. Then copy the link, embed it, or send it by email or social media.
-
-**On an iPhone or Android phone:**
-
-1. Open the video in the YouTube app.
-2. Slide the row of buttons under the video until you see **Clip**, and tap it.
-3. Drag the slider to choose your part.
-4. Tap **Share clip** and pick how to send it.
-
-To find a clip again, open **Your clips** in the You section. Clips are public, and the video's creator can see every clip made from their videos. If the original video is deleted or made private, your clip goes too.
-
-## Need more than 60 seconds? Use a timestamp link
-
-The Clip button stops at 60 seconds. For a longer part, link to the moment it starts:
-
-1. On a computer, select **Share** under the video.
+1. Select **Share** under the video.
 2. Check **Start at** and type the time, such as 2:30.
-3. Copy the link.
+3. Select **Copy** and paste the link anywhere.
 
-The video starts there and keeps playing, so tell people when to stop.
+**How to clip a YouTube video on iPhone or Android:**
 
-## Why is the YouTube Clip button missing?
+1. Play the video in the YouTube app until you reach the moment.
+2. Tap **Share** under the video.
+3. Turn on the switch that shows the time, such as 2:30.
+4. Tap **Copy link**, or pick an app to send it.
 
-Work through these in order:
+A YouTube timestamp link has no end point, so the video keeps playing. If the ending matters, tell people when to stop: "Watch from 2:30 to 3:10."
 
-| Check | Why it matters | What to do |
+## YouTube Clip button missing? YouTube removed it
+
+You're not doing anything wrong. In April 2026, [YouTube announced](https://support.google.com/youtube/thread/425735532?hl=en) that sharing at a timestamp would replace the Clips feature. Here is what changed:
+
+| | Old YouTube clip | Timestamp link |
 | --- | --- | --- |
-| Are you signed in? | YouTube's steps start with signing in | Sign in and reload the page |
-| Is the button hidden? | On a phone it can sit off the edge of the screen | Slide the row of buttons, or look under **More** on a computer |
-| Did the creator turn clips off? | Clipping is on by default, but a creator can switch it off | Use a timestamp link instead |
-| Is it a live stream? | You can't clip a stream without DVR (rewind) | Wait for the finished video, or use a timestamp link |
+| Start point | Yes | Yes |
+| End point | Yes, 5 to 60 seconds long | No |
+| Your own title | Yes | No |
+| Can you make a new one? | No | Yes |
 
-If you own the channel, open YouTube Studio and go to **Settings, Channel, Advanced settings**. Then check **Allow viewers to clip my content**.
+Clips people made before the change can still be watched. Some help pages and guides still describe the old button, so check the date before you follow them.
 
-## Own the channel? See which moments people clip
+## How to turn a YouTube video into a Short
 
-Working out how to make a clip on YouTube from your own video? First check what viewers have already clipped. It's a free list of moments people wanted to share:
+**If the video is yours,** use YouTube Studio on a computer:
 
-1. Open **YouTube Studio** and select **Content**.
-2. Select the video, then **Clips** in the left menu.
-3. Look at how many views each clip has and who made it.
+1. Open **Content**, then **Videos**, and select the video.
+2. Select **Clips and Shorts** in the left menu.
+3. Select **Create clip or Short**, then choose **Short**.
+4. Highlight the words you want in the transcript, or type the start and end times.
+5. Select **Preview Short** to check the frame and captions, then **Create draft**.
 
-If several people clipped the same minute, start there for your next Short. You can also show the best ones on your channel's Home tab by adding the **Top community clips** section under **Customization**.
+Choose **Video clip** in step 3 if you want a separate standard video instead. In some countries, Studio also suggests moments for you.
 
-## How to turn a YouTube clip into a Short
+**If the video is someone else's,** you can remix it when the video allows it. In the YouTube app, tap **Share**, **Remix**, then **Cut**. Your Short links back to the original. Creators can limit remixing at any time, so don't build a channel on it. Read [YouTube's reused content policy for clips](/guides/youtube-reused-content-policy-for-clips) if you plan to earn from these Shorts.
 
-There are two ways to do this inside YouTube:
+## How to clip YouTube videos for TikTok and Reels
 
-- **Your own video:** you can turn a whole clip into a Short.
-- **Someone else's video:** you can remix it if the video allows it. In the app, tap **Share**, **Remix**, then **Cut**. Your Short links back to the original video.
-
-Creators can turn remixing off at any time, so don't build a channel on it. If you plan to earn from Shorts made with other people's videos, read [YouTube's reused content policy for clips](/guides/youtube-reused-content-policy-for-clips) first.
-
-## How to clip a YouTube video for TikTok and Reels
-
-A YouTube clip link can't be uploaded anywhere else. For TikTok or Reels you need a new file, made from the source video. Use your own video, or ask the creator for the original file. Don't rip other people's videos with a downloader.
+A link won't work here. You need a new file, made from the source video. Use your own video, or ask the creator for the original file. Don't rip other people's videos with a downloader.
 
 Here is how one job might look. A podcaster sends you a 30-minute episode and wants six clips:
 
@@ -94,7 +77,7 @@ CapCut is free and enough for all five steps. AI tools can suggest moments for s
 
 ## Do you need permission to clip YouTube videos?
 
-Not for the Clip button, because YouTube built it in and creators can turn it off. Posting someone else's video as your own file is different. Copyright rules apply, even if you credit them. The safe choices are your own videos, a creator who hired you, or a campaign that invites clips. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams). This isn't legal advice.
+Not to share a link. Posting someone else's video as your own file is different. Copyright rules apply, even if you credit them. The safe choices are your own videos, a creator who hired you, or a campaign that invites clips. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams). This isn't legal advice.
 
 ## Can you get paid for it?
 
@@ -102,17 +85,17 @@ Yes. YouTubers and podcasters hire clippers to do the job shown above. Simple cl
 
 ## FAQ
 
-### How do I clip a YouTube video on iPhone?
+### Why was the YouTube Clips feature removed?
 
-Open the video in the YouTube app and slide the row of buttons under it until you see Clip. Tap it, drag the slider to choose 5 to 60 seconds, then tap Share clip. The steps are the same on Android.
+YouTube said in April 2026 that sharing at a timestamp would become the main way to share moments, because the two tools were very similar. It also said it was working on more clipping tools for creators. Clips made before the change can still be watched.
 
-### How long can a YouTube clip be?
+### Can I still set an end time when I share a YouTube video?
 
-A YouTube clip can be 5 to 60 seconds long, as of December 2026. For a longer part, use Share and Start at to copy a link that begins at a set time.
+No. YouTube says an end time is no longer available when you share a moment. Send the start link and write the end time in your message, or edit a clip from the source file if you have permission.
 
-### Can I download a YouTube clip?
+### Can I download part of a YouTube video?
 
-No. A YouTube clip is a link that plays on YouTube, not a file. To get a video file, work from the original video, either your own or one the creator sends you.
+A timestamp link is not a file, so there is nothing to download. To get a video file of one part, work from the original video, either your own or one the creator sends you.
 
 ### Can I post someone else's YouTube clip on TikTok?
 
@@ -121,7 +104,3 @@ Only with the owner's permission. Posting someone else's video as your own can b
 ### How do clippers get paid for YouTube clips?
 
 Most are paid a fixed price per clip, per batch or per month by the creator, typically $15 to $35 for a simple clip. Others join campaigns that pay per 1,000 views on clips they post themselves.
-
-### What's the best way to clip a YouTube video for Shorts?
-
-If it's your video, make a clip and turn it into a Short, or edit the source file for more control. Keep one idea per Short, start on the strongest line, use a tall 9:16 frame and add captions.

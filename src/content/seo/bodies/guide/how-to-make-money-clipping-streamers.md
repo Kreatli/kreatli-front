@@ -78,13 +78,13 @@ The same score works for YouTube channels with long videos or podcasts. Swap "st
 
 A clip button that works is not a yes. It means the platform lets viewers make a clip there. It doesn't mean you can post that clip on your own account and earn from it.
 
-Here is what each platform's help page says, checked in December 2026:
+Here is what each platform says, checked in December 2026:
 
 | Platform | Who can make a clip | What the streamer controls |
 | --- | --- | --- |
 | [Twitch](https://help.twitch.tv/s/article/how-to-use-clips) | Logged-in viewers, up to 60 seconds | Can turn clips off, or limit them to followers or subscribers. A separate setting decides if viewers can post clips straight to their own TikTok, YouTube or Instagram |
 | [Kick](https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick) | Logged-in viewers who aren't banned from the chat, 10 to 180 seconds | Can delete any clip from the channel |
-| [YouTube](https://support.google.com/youtube/answer/10332730) | Viewers, 5 to 60 seconds, shared as a link to the video. On by default | Can turn clipping off for the whole channel |
+| [YouTube](https://support.google.com/youtube/thread/425735532?hl=en) | No one through a clip button. YouTube replaced viewer clips with timestamp links in April 2026 | Can limit remixing of their videos into Shorts |
 
 To find out if a streamer is happy for you to post clips, look in this order:
 
