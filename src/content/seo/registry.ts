@@ -3195,18 +3195,25 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'how-much-to-pay-clippers',
-    title: 'How Much to Pay Clippers: Per-Clip, Retainer, and CPM Rates',
-    metaDescription: 'How much to pay clippers per clip, on retainer or per 1,000 views, with typical rate ranges and a simple way to estimate your clipping budget.',
+    title: 'How Much to Pay Clippers in 2026',
+    seoTitle: 'How Much to Pay Clippers: Per-Clip, Retainer, and CPM Rates',
+    metaDescription: 'How much to pay clippers per clip, on retainer or per 1,000 views, what clipping agencies charge on top, and sample budgets you can copy.',
     primaryKeyword: 'how much to pay clippers',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-hire-a-clipper', 'how-to-run-a-clipping-campaign'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'how much to pay clippers', variants: ['how much to pay a clipper'], volume: null },
       secondary: [],
       questions: [
+        {
+          id: 'agency',
+          label: 'What do clipping agencies charge?',
+          headingPhrases: ['what clipping agencies charge'],
+        },
         {
           id: 'per-clip',
           label: 'How much should I pay a clipper per clip?',
