@@ -1,113 +1,129 @@
 # How to Make Money Clipping Streamers
 
-You make money clipping streamers in two ways. A **streamer pays you directly** per clip, per batch or per month to edit clips for their own channels, or a **clipping campaign pays you per 1,000 views** on clips you post to your own accounts. Clipping a streamer as a fan, with no deal in place, pays nothing. Most clippers start with one model, then add the other once they know what they are good at.
+You make money clipping streamers in two ways. A **streamer pays you directly** for each clip you edit, or a **campaign pays you per 1,000 views** on clips you post yourself. At $1 per 1,000 views, a clip needs 25,000 paid views to match a $25 flat rate. Clipping a stream as a fan, with no deal in place, pays nothing.
 
-This guide is the overview. It covers how each model pays, how to choose which streamers to clip, the permission question, and how to pitch. For platform details, see the guides for [Twitch](/guides/get-paid-to-clip-twitch-streams), [Kick](/guides/get-paid-to-clip-kick-streams) and [YouTube](/guides/get-paid-to-clip-youtube-videos). New to clipping? Start with [how to become a clipper](/guides/how-to-become-a-clipper).
+This guide helps you decide three things: which way of getting paid suits you, which streamers are worth your time, and whether they allow it. For steps on one platform, see the guides for [Twitch](/guides/get-paid-to-clip-twitch-streams), [Kick](/guides/get-paid-to-clip-kick-streams) and [YouTube](/guides/get-paid-to-clip-youtube-videos).
 
-## Two ways to make money clipping streamers
+## Flat rate or pay per view: which earns more?
 
-| | Hired by the streamer (fixed pay) | Clipping campaign (CPM) |
+The two models look hard to compare, but one number does it: how many **paid views** a clip needs before a campaign beats a flat rate.
+
+| Flat rate you could charge | At $0.50 per 1,000 | At $1 per 1,000 | At $2 per 1,000 | At $3 per 1,000 |
+| --- | --- | --- | --- | --- |
+| $15 a clip | 30,000 views | 15,000 views | 7,500 views | 5,000 views |
+| $25 a clip | 50,000 views | 25,000 views | 12,500 views | 8,300 views |
+| $35 a clip | 70,000 views | 35,000 views | 17,500 views | 11,700 views |
+| $50 a clip | 100,000 views | 50,000 views | 25,000 views | 16,700 views |
+
+To work out your own, divide your flat rate by the campaign rate, then multiply by 1,000. The rates in the table are market ranges from our [clipper pay rates guide](/guides/clipper-pay-rates), not promises.
+
+### Most clips earn nothing, so count the whole batch
+
+Campaigns usually set a minimum number of views, and clips below it pay zero. So look at the batch, not your best clip.
+
+Say you make 10 clips that you could have sold for $25 each. That is $250. In a campaign at $1 per 1,000 views, only 3 of the 10 reach the minimum. Those 3 clips now have to earn the whole $250, which means about **83,000 paid views each**.
+
+Check the [payout cap](/glossary/payout-cap-meaning) too. If a clip can earn $100 at most, 3 good clips can make $300 and no more, however far they spread. Campaigns also count [verified views](/glossary/verified-views-meaning), which can be lower than the number in your app.
+
+### Which one to start with
+
+- **Start with flat rates** if you edit well but your own accounts are small. You get paid for the work, and the streamer handles the audience.
+- **Start with campaigns** if you already run an account that often passes the view count in the table.
+- **Do both** once one streamer covers your basic income. Treat campaign money as a bonus.
+
+## What an hour of clipping streamers pays
+
+Finding the moments takes longer than most new clippers expect. This example uses one 4-hour stream, 10 clips at $25 each, and 40 minutes of editing per clip.
+
+| | With timestamps | Without timestamps |
 | --- | --- | --- |
-| Who pays you | The streamer or their team | The campaign budget, through a platform |
-| Paid for | The edit | Views on your clips |
-| Where clips go | The streamer's own TikTok, Shorts and Reels | Your own accounts |
-| Typical pay | $15 to $35 per simple clip, $50 to $75+ for complex edits | About $0.50 to $3 per 1,000 views |
-| Income | Predictable | Varies with every clip |
-| Main risk | Finding and keeping clients | Clips that never reach the view minimum |
+| Watching the stream | None | 2 hours 40 minutes at 1.5x speed |
+| Editing 10 clips | 6 hours 40 minutes | 6 hours 40 minutes |
+| Total time | 6 hours 40 minutes | 9 hours 20 minutes |
+| Pay for 10 clips | $250 | $250 |
+| **Pay per hour** | **$37.50** | **About $27** |
 
-The figures come from our [clipper pay rates guide](/guides/clipper-pay-rates). They are market ranges, not promises. Each streamer or campaign sets its own terms.
+Same clips, same price, and over a quarter less per hour. Before you agree a rate, ask who finds the moments. If it's you, charge for that time or ask for a mod to drop timestamps in Discord during the stream.
 
-### Fixed pay: a streamer hires you
+Time yourself on your first batch and swap in your own numbers. The [clipping earnings calculator](/tools/clipping-earnings-calculator) can turn them into a monthly figure.
 
-The streamer sends you their VODs (the saved recordings of past streams) or timestamps. You return finished vertical clips, and they post them on their own channels. You get paid for the work, whatever the views.
+## Best streamers to clip: a 12-point score
 
-This is the steadier model. A streamer who likes your clips will often move you onto a weekly batch or a monthly retainer. It also builds a portfolio, because your best clips sit on a real channel with real numbers.
+Lists of the best streamers to clip go out of date fast, and the biggest names already have plenty of clippers. A score works better, because it finds streamers who need you now. Give each check 0, 1 or 2 points.
 
-### CPM: a campaign pays per view
+| Check | 0 points | 1 point | 2 points |
+| --- | --- | --- | --- |
+| Streams per week | 1 or fewer | 2 | 3 or more |
+| Average live viewers | Under 100 | 100 to 300, or over 10,000 | 300 to 10,000 |
+| Moments in 30 minutes of a recent stream | 0 | 1 or 2 | 3 or more |
+| Their Shorts and TikToks | Daily, well edited | Daily, but raw cuts | Few or none |
+| Can they pay? | No sign of income | Subs or donations | Sponsors, merch or a paid team |
+| Do they welcome clips? | Clips turned off, or a "no" | Nothing said | Clip channel, program or a "yes" |
 
-In a [clipping campaign](/glossary/what-is-a-clipping-campaign), a streamer or brand funds a budget and sets a rate per 1,000 views. Campaigns usually run on [clipping platforms](/guides/best-clipping-platforms) that track views and pay out. You cut clips, post them on your own TikTok, Shorts, Reels or X accounts, and submit the links. Clips that pass review and reach the minimum views earn money, up to a [payout cap](/glossary/payout-cap-meaning).
+**How to read the score**
 
-CPM can pay well when a clip takes off. It can also pay nothing for a week of work, because clips that never reach the minimum earn nothing. Campaigns also only count [verified views](/glossary/verified-views-meaning), which can be lower than what your dashboard shows.
+- **9 to 12:** make a sample clip and contact them this week.
+- **6 to 8:** worth a message if you already know their content.
+- **0 to 5:** skip, even if you're a fan.
 
-### A worked example
+One rule beats the score. If the last check is 0, stop there.
 
-Say you cut 10 clips a week from one streamer.
+The viewer numbers are our rule of thumb. Very small channels can rarely pay every week, and very large ones often have a team. For the "moments" check, count only clips that would make sense to someone who has never seen the channel.
 
-- **Fixed pay:** 10 clips × $25 = **$250 a week**, or about $1,000 over four weeks.
-- **CPM at $1 per 1,000 views:** if 3 of the 10 clips clear the minimum and average 20,000 views, that is 60,000 paid views × $1 ÷ 1,000 = **$60 a week**. If one clip reaches 300,000 views, that clip alone earns $300, unless the cap is lower.
+### What about the best YouTubers to clip?
 
-Neither number is a promise. The point is the shape: fixed pay is steady, CPM is lumpy. Run your own numbers with the [clipping earnings calculator](/tools/clipping-earnings-calculator).
+The same score works for YouTube channels with long videos or podcasts. Swap "streams per week" for long uploads per month, and give 2 points for four or more. Then see [how to get paid to clip YouTube videos](/guides/get-paid-to-clip-youtube-videos).
 
-## Clipping streamers by platform
+## Streamers that allow clipping: how to check
 
-Each platform works a little differently. The platform guides go deeper, so this is a quick map.
+A clip button that works is not a yes. It means the platform lets viewers make a clip there. It doesn't mean you can post that clip on your own account and earn from it.
 
-- **Twitch.** Most streamers already rely on short-form clips to grow, and many with steady schedules hire clippers for fixed pay. Viewers can grab clips with Twitch's built-in tool, but turning a VOD into finished vertical clips is editing work. See [how to get paid to clip Twitch streams](/guides/get-paid-to-clip-twitch-streams).
-- **Kick.** Kick has the most visible CPM clipping programs, many run by large streamers. Kick's own monetization programs are for streamers, not clippers, so know exactly who is paying you. See [how to get paid to clip Kick streams](/guides/get-paid-to-clip-kick-streams).
-- **YouTube Live.** Streamers on YouTube often want both Shorts and longer highlight videos from the same stream, which suits clippers who can do both. See [how to get paid to clip YouTube videos](/guides/get-paid-to-clip-youtube-videos).
+Here is what each platform's help page says, checked in December 2026:
 
-## How to choose the best streamers to clip
+| Platform | Who can make a clip | What the streamer controls |
+| --- | --- | --- |
+| [Twitch](https://help.twitch.tv/s/article/how-to-use-clips) | Logged-in viewers, up to 60 seconds | Can turn clips off, or limit them to followers or subscribers. A separate setting decides if viewers can post clips straight to their own TikTok, YouTube or Instagram |
+| [Kick](https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick) | Logged-in viewers who aren't banned from the chat, 10 to 180 seconds | Can delete any clip from the channel |
+| [YouTube](https://support.google.com/youtube/answer/10332730) | Viewers, 5 to 60 seconds, shared as a link to the video. On by default | Can turn clipping off for the whole channel |
 
-Picking the right streamer matters more than editing speed. Look for these signs.
+To find out if a streamer is happy for you to post clips, look in this order:
 
-1. **They stream often and on a schedule.** Three or more streams a week means steady footage and steady work.
-2. **They are big enough to pay, small enough to need you.** A few hundred to a few thousand average viewers is the usual sweet spot. The largest streamers often have a full team already.
-3. **Their streams are clip-able.** Strong reactions, funny moments, clear talking points and a recognizable personality make clips that work for viewers who missed the stream. Long silent stretches of gameplay do not.
-4. **Their short-form presence has gaps.** No Shorts, inconsistent posting, or clips that are just raw screen grabs with no captions are all openings.
-5. **They already pay clippers, or say they want to.** Look for "clipper wanted" posts in their Discord, a clips channel, or a campaign link in their bio.
+1. **Their Discord and channel page.** Search for "clip", "clipper" and "editor". Some have a clips channel with rules and a sign-up form.
+2. **An official campaign.** It should name the streamer, the footage you can use and the pay. Start from a link the streamer posted, not one a stranger sent you.
+3. **A direct question.** If you find nothing, ask, and keep the reply. For example: "Can I post clips of your streams on my TikTok and earn from them? I'll tag you in each one."
 
-Avoid streamers whose content you would not want in your portfolio, and be careful with gambling streams, which some platforms and campaigns restrict.
+No reply means no. Our guide on [permission to clip streams](/guides/do-you-need-permission-to-clip-streams) has a full request template and covers music and game footage. It's general information, not legal advice.
 
-## Permission and platform rules
+## Turn the score into a pitch
 
-Clipping a stream and posting it is using someone else's work. The safest ways to have permission are to be hired by the streamer, to join an official campaign they run, or to get their written permission. Giving credit is not the same as having permission.
+Your score already tells you what to say. Lead with the check where they lose the most:
 
-Platform rules apply too. Streams often contain music, game footage and other people, each with their own rights. If you plan to run your own clip channel, read about [clip channels](/glossary/clip-channel-meaning) and the [YouTube reused content policy](/guides/youtube-reused-content-policy-for-clips).
+| What you found | What to offer |
+| --- | --- |
+| Great streams, no Shorts | "You had 4 clip-worthy moments on Tuesday and none are on TikTok. Here's the first one, edited." |
+| Daily posts, but raw cuts | "Here's your clip from Friday, and the same clip with captions and a faster start." |
+| Good clips, posted days late | "I can send 5 clips the morning after each stream." |
 
-Our guide on [whether you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) covers this in detail and includes a free permission request template. It is general information, not legal advice.
-
-## How to pitch a streamer
-
-If you want to clip streamers for money without a campaign, you need to pitch. Most fixed-pay work starts with a short message and a sample.
-
-1. **Make one clip from their own stream.** A clip from last night's stream proves more than any portfolio link.
-2. **Keep the message short.** Say what you made, what you can deliver, and how fast.
-3. **Offer a small paid trial.** For example, 5 clips from one stream at your normal rate.
-4. **Name a clear price.** Per clip, per batch or per month, so they can say yes quickly.
-
-A simple pitch: "I cut this from Tuesday's stream. I can deliver 10 vertical clips with captions within 48 hours of each stream for a fixed weekly price. Want a paid trial batch?"
-
-### The portfolio you need
-
-- **3 to 5 vertical clips** in the niche you want, such as gaming, Just Chatting or IRL streams
-- **Clips that make sense to a cold viewer**, with the setup kept short and the payoff early
-- **Readable captions** placed clear of the app buttons
-- **Numbers if you have them**, such as views on clips you posted with permission
-
-You can also browse [clipping jobs](/clipping-jobs) from streamers and creators who have already decided to hire, and skip the cold pitch.
-
-## Staying safe
-
-The boom in "get paid to clip" offers has brought scams with it. Never pay to join a clipping program, be wary of unpaid tests that never end, and read campaign rules on caps, minimums and verification before you start. Our guide to [whether clipping is legit](/guides/is-clipping-legit) has a full checklist.
+Attach one finished clip from their own stream, name one price and offer a small paid trial. Don't post the sample yourself. If you'd rather not send cold messages, browse [clipping jobs](/clipping-jobs) from creators who already want to hire.
 
 ## FAQ
 
 ### Do streamers pay clippers?
 
-Yes. Many streamers pay clippers to turn their streams into short clips for TikTok, YouTube Shorts and Reels. Some hire a clipper directly for fixed pay per clip, batch or month. Others fund campaigns that pay clippers per 1,000 views on clips they post themselves.
+Yes. Some streamers hire a clipper and pay per clip, per batch or per month. Others fund campaigns that pay clippers per 1,000 views on clips they post themselves. Many small streamers pay nothing, so check for signs of income before you do any work.
 
 ### How much do you make clipping streamers?
 
-Fixed-pay clippers typically earn $15 to $35 for a simple clip and $50 to $75 or more for complex edits, and retainers often run about $800 to $3,500 or more a month. CPM campaigns commonly pay about $0.50 to $3 per 1,000 views, with minimums and caps. These are market ranges, so your pay depends on the streamer, the work and your speed.
+Flat rates are typically $15 to $35 for a simple clip and $50 to $75 or more for complex edits. Campaigns commonly pay about $0.50 to $3 per 1,000 views, with minimums and caps. Your hourly pay depends mostly on who finds the moments: in our example, the same 10 clips pay $37.50 an hour with timestamps and about $27 without.
 
 ### Do you need permission to clip streamers?
 
-To post a streamer's content and get paid, you should have permission. The usual ways are being hired by the streamer, joining an official campaign they run, or getting written permission. Credit alone is not permission, and music or game footage can add other rights issues.
+To post a streamer's content and earn from it, you should have permission. The usual ways are being hired by the streamer, joining an official campaign or getting a written yes. A working clip button and a credit in the caption are not permission.
 
 ### Which platform is best for clipping streamers?
 
-It depends on the model you want. Kick has the most visible CPM clipping programs. Twitch and YouTube Live have many streamers who hire clippers for fixed pay. The best choice is the platform whose streamers you understand and whose content you can clip well.
+Pick the platform whose streamers you already watch, because you'll spot good moments faster. Kick is known for large per-view programs run by streamers. Twitch and YouTube suit flat-rate work, as many streamers there need regular clips for their own channels.
 
-### Is clipping streamers legit?
+### How many streamers should I clip for at once?
 
-Yes, clipping streamers is real paid work, both as fixed-pay freelancing and through CPM campaigns. Scams exist, so never pay to join, avoid endless unpaid tests, and read a campaign's payout rules before you start.
+Start with one or two. One streamer who goes live three times a week can already mean 6 or more hours of editing per stream. Add another only when you deliver every batch on time.
