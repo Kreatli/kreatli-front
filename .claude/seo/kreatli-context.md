@@ -26,7 +26,7 @@ the agent's output, so the next run gets it right (step 8 of the loop: teach the
 - Concrete numbers and worked examples beat adjectives.
 - No em dashes. No filler ("delve", "unlock", "in today's fast-paced world", "whether you're a...").
 - Use "clipper" for the person and "clip" for the output. "Short-form" means TikTok, YouTube Shorts and Reels.
-- Ranges are written "$15 to $35", not "$15–$35", in new copy.
+- Ranges are written "$15 to $35", never "$15–$35" or "$15-$35" (QA refuses both).
 
 ## Facts and figures to stay consistent with
 
@@ -37,6 +37,15 @@ Use the figures in these pages and link to them. Don't invent new ones:
 - Earnings examples: `/guides/how-much-do-clippers-make`
 - Scams and legitimacy: `/guides/is-clipping-legit`
 - Permissions: `/guides/do-you-need-permission-to-clip-streams`
+
+## Outside facts (platforms, tools, prices, policies)
+
+- About 80 pages describe products we don't control. Each has a dated record in `scripts/facts/fact-checks.json`. QA
+  refuses an edited page without a current one, and the weekly run rechecks the 8 oldest (`npm run seo:facts`).
+- Claims we know are out of date are in the same file under `retired`, and QA refuses them on every page.
+- Check the live product, not only its help article. When two pages disagree, the live source decides.
+- Kreatli's own pay types, in this order: per clip, per project, hourly, monthly or yearly. Clippers can apply once they
+  confirm their email and add a photo and a short bio.
 
 ## Claims to avoid
 
@@ -58,7 +67,8 @@ Use the figures in these pages and link to them. Don't invent new ones:
 - Scripts: `npm run seo:qa`, `npm run seo:audit`, `npm run seo:keywords`, `npm run seo:indexnow` (Bing and Yandex),
   `npm run seo:linear` (tickets), `npm run seo:volumes` (exact volumes, worldwide), `npm run seo:onpage` (on-page
   check), `npm run seo:gate` (the writer's pre-push gate), `npm run seo:rank` (weekly ranking check, locked
-  method in `scripts/rank/METHOD.md`), `npm run seo:test`, `npm run seo-pages:next`
+  method in `scripts/rank/METHOD.md`), `npm run seo:test`, `npm run seo:targets` (stored volumes against Keyword Planner), `npm run seo:facts` (fact checks
+  due), `npm run seo-pages:next`
 - Search targets per page: `targets` on the registry entry (SEO-38). Known on-page findings: `scripts/onpage/onpage-baseline.json`.
 - Publishing: commit straight to `main` and push. That deploys to production. No branches or PRs.
 - Tickets: Linear workspace **marketplace-kreatli-seo** (https://linear.app/marketplace-kreatli-seo), team
@@ -215,3 +225,14 @@ pinned account fails, report it and skip the step rather than trying another acc
   "<feature> removed" or "<feature> discontinued" before publishing. An official help page alone isn't proof the feature still exists.
 - 2026-12-24: "video editing subscription" (14,800/mo) is mostly software plans and "hire video editor" (6,600/mo) is held by Upwork,
   Fiverr and Toptal. Neither fits. "ai clip generator" results are tool pages, while "ai clipping tools" results are lists (SEO-101).
+- 2026-12-24: a check of all 103 pages found wrong outside facts on most platform pages. The worst: "Vyro doesn't publish its rates or
+  payout rules" (they're on its campaign board, help center and Creator Terms), "Nexus Clips doesn't publish its prices" (they're on
+  its About page), "Kick has no clipping program" (it does, for Kick-only streamers), and Content Rewards' fees (brands and clippers
+  each pay 10%). Causes: reading one page of a site, trusting an old help article, and copying a claim from one of our pages to
+  another. See "Outside facts" above.
+- 2026-12-24: that check released pages early from the 28-day hold on the owner's request (all pages at once), so their Search Console
+  numbers from before 24 Dec describe the old versions. Judge them from about 21 Jan 2027.
+- 2026-12-24: retargeted because nobody searched the old main phrase: the campaign glossary ("clipping campaigns"), the retention
+  glossary ("audience retention"), royalty-free music ("royalty free music licensing"), scale-youtube-shorts ("how often to post
+  youtube shorts"), the software guide ("best app for clipping videos"), the Kick guide ("kick clipping program") and the AI tools
+  guide ("ai clipping tools"). Don't move them back.

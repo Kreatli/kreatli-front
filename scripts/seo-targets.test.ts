@@ -8,11 +8,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 
+import { APP_PAGE_TARGETS, SEO_APP_PAGE_OWNERS } from '../src/content/seo/appPages';
 import { loadPublishedPage } from '../src/content/seo/loadPage';
 import { getPageUrl } from '../src/content/seo/paths';
 import { SEO_PAGES } from '../src/content/seo/registry';
-import { APP_PAGE_TARGETS, SEO_APP_PAGE_OWNERS } from '../src/content/seo/appPages';
 import { SeoPage, SeoPageTargets, SeoSearchGroup } from '../src/content/seo/types';
+import { ageInDays, needsFactCheck, outsideMentions, readFacts, retiredClaimsIn } from './lib/facts';
+import { replaceVolume } from './seo-target-volumes';
 
 const norm = (text: string) =>
   text
@@ -23,6 +25,9 @@ const norm = (text: string) =>
 
 const targeted = SEO_PAGES.filter((page): page is SeoPage & { targets: SeoPageTargets } => Boolean(page.targets));
 const pathOf = (page: SeoPage) => getPageUrl(page.type, page.slug);
+const published = SEO_PAGES.filter((page) => page.status === 'published');
+const bodyOf = (page: SeoPage) =>
+  fs.readFileSync(path.join('src/content/seo/bodies', page.type, `${page.slug}.md`), 'utf8');
 const pageByPath = new Map(SEO_PAGES.map((page) => [pathOf(page), page]));
 const groupsOf = (targets: SeoPageTargets) => [targets.primary, ...targets.secondary];
 const searchesOfGroup = (group: SeoSearchGroup) => [group.query, ...(group.variants ?? [])].map(norm);
@@ -32,8 +37,9 @@ const searchesOf = (page: SeoPage) => {
   return groupsOf(page.targets).flatMap(searchesOfGroup);
 };
 
-test('targets exist for the pages SEO-38 covers', () => {
-  assert.ok(targeted.length >= 26, `only ${targeted.length} pages have targets`);
+test('every published page has targets', () => {
+  const missing = published.filter((page) => !page.targets).map(pathOf);
+  assert.deepEqual(missing, []);
 });
 
 test('primary is the registry primaryKeyword', () => {
@@ -78,12 +84,12 @@ const allTargets = (): [string, SeoPageTargets][] => [
 ];
 
 test('app pages own their searches and point at real owners', () => {
-  Object.entries(APP_PAGE_TARGETS).forEach(([path, targets]) => {
-    assert.ok(!pageByPath.has(path), `${path} is a registry page; put its targets in the registry instead`);
+  Object.entries(APP_PAGE_TARGETS).forEach(([url, targets]) => {
+    assert.ok(!pageByPath.has(url), `${url} is a registry page; put its targets in the registry instead`);
     targets.ownedElsewhere.forEach(({ query, owner }) => {
       const ownerPage = pageByPath.get(owner);
       const ownerSearches = ownerPage ? searchesOf(ownerPage) : (SEO_APP_PAGE_OWNERS[owner] ?? []).map(norm);
-      assert.ok(ownerSearches.includes(norm(query)), `${path}: "${query}" -> ${owner}, but the owner doesn't target it`);
+      assert.ok(ownerSearches.includes(norm(query)), `${url}: "${query}" -> ${owner}, but it doesn't target it`);
     });
   });
 });
@@ -135,4 +141,55 @@ test('every published page has exactly one opening answer, before the first sect
     const words = answer.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
     assert.ok(words >= 8, `${pathOf(page)}: the opening answer is only ${words} words`);
   });
+});
+
+test('the markdown H1 is the registry title', () => {
+  published.forEach((page) => {
+    assert.equal(bodyOf(page).split('\n')[0], `# ${page.title}`, pathOf(page));
+  });
+});
+
+test('every published page has body links from at least two other pages', () => {
+  const bodies = published.map((page) => ({ from: pathOf(page), body: bodyOf(page) }));
+  const weak = published
+    .map(pathOf)
+    .map((url) => ({
+      url,
+      sources: bodies.filter(({ from, body }) => from !== url && new RegExp(`\\]\\(${url}[)#?]`).test(body)).length,
+    }))
+    .filter(({ sources }) => sources < 2)
+    .map(({ url, sources }) => `${url} (${sources})`);
+  assert.deepEqual(weak, []);
+});
+
+test('fact checks are dated, sourced and about real pages', () => {
+  const facts = readFacts();
+  const keys = new Set(SEO_PAGES.map((page) => `${page.type}/${page.slug}`));
+  Object.entries(facts.pages).forEach(([key, check]) => {
+    assert.ok(keys.has(key), `${key}: no such page`);
+    assert.match(check.checkedAt, /^\d{4}-\d{2}-\d{2}$/, key);
+    assert.ok(ageInDays(check.checkedAt) >= 0, `${key}: checked in the future`);
+    assert.ok(check.how.length >= 20, `${key}: say how it was checked`);
+    assert.ok(check.sources.length && check.sources.every((url) => /^https?:\/\//.test(url)), `${key}: needs source URLs`);
+  });
+  facts.retired.forEach((claim) => {
+    assert.ok(claim.id && claim.reason && claim.since && /^https?:\/\//.test(claim.source), `${claim.id}: incomplete`);
+    claim.allow.forEach((key) => assert.ok(keys.has(key), `${claim.id}: no page ${key}`));
+  });
+});
+
+test('retired claims are caught, except on pages allowed to explain them', () => {
+  const claim = { id: 'x', pattern: 'press the old button', reason: 'gone', source: 'https://a.b', since: '2026-01-01', allow: ['guide/a'] };
+  assert.equal(retiredClaimsIn('guide/b', 'Now Press the old button.', [claim]).length, 1);
+  assert.equal(retiredClaimsIn('guide/a', 'Now press the old button.', [claim]).length, 0);
+  assert.equal(outsideMentions('[YouTube](https://youtube.com) and TikTok'), 2);
+  assert.equal(needsFactCheck('glossary', 'One TikTok mention'), false);
+  assert.equal(needsFactCheck('compare', 'None'), true);
+});
+
+test('a saved volume is replaced for the page that targets the search only', () => {
+  const source = "{ query: 'a b', owner: '/x' }, { query: 'a b', variants: ['a bs'], volume: 10 }, { query: 'c', volume: null }";
+  assert.match(replaceVolume(source, 'a b', 20) ?? '', /variants: \['a bs'\], volume: 20/);
+  assert.match(replaceVolume(source, 'c', 5) ?? '', /query: 'c', volume: 5/);
+  assert.equal(replaceVolume(source, 'missing', 5), null);
 });

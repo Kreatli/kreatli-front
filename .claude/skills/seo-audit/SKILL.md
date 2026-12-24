@@ -6,7 +6,7 @@ description: Weekly Search Console audit of published marketplace.kreatli.com SE
 # SEO audit
 
 Output: Linear tickets that improve **existing** pages. This skill never edits content. The `seo-writer`
-picks up its tickets.
+picks up its tickets. It may update search volumes and fact-check records (step 3).
 
 ## 1. Load context and run the audit
 
@@ -55,6 +55,29 @@ add or cut, links), and a measurable success criterion with a check-back date.
 
 For section index pages or non-registry pages in "Other pages with traffic" (e.g. `/hire`, `/guides`), file a
 `technical` ticket only when the numbers point to a clear fix.
+
+### On-page, volume and fact checks (every week)
+
+```bash
+npm run seo:onpage -- --gsc --links   # every live page against the on-page rules
+npm run seo:targets -- --write        # refresh Keyword Planner volumes; lists big changes and weak main searches
+npm run seo:test
+npm run seo:facts                     # pages whose fact check is missing, over 90 days old or past its recheck date
+npm run seo:facts -- --next 8         # the 8 oldest checks: this week's batch
+```
+
+- **On-page:** a NEW must-fix goes in the page's ticket (or a new `rewrite` ticket).
+- **Volumes:** file a retarget ticket only when Google's results for the better search are our kind of page and no other
+  page owns it. Pages whose better search belongs to a hub are tracked in SEO-123; don't file them again.
+- **Facts:** for each of the 8 pages, plus anything due, open the live products it describes, search "<feature> removed"
+  and "<company> pricing change", and compare prices, limits, payout rules and steps with the page.
+  - Everything still right: `npm run seo:facts -- --record <type>/<slug> --how "..." --source <url>`.
+  - Something wrong: don't record it. File a `rewrite` ticket (High; Urgent if readers would follow a step that no longer
+    works) with the wrong sentence, the correct fact and the source. A wrong fact doesn't wait for the 28-day hold.
+  - Couldn't open the source: don't record it. Say so in the report.
+- **Commit:** `scripts/facts/fact-checks.json`, `src/content/seo/registry.ts` and `src/content/seo/appPages.ts` (the
+  two volume files, only the `volume:` numbers `seo:targets` changed), after `npm run seo:test` passes, as
+  `chore(seo): weekly fact checks and volumes`.
 
 ## 4. Tell Bing and Yandex (IndexNow)
 

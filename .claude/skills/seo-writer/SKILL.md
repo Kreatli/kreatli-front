@@ -24,6 +24,15 @@ marketplace's, so never call Composio's Linear tools or a Linear MCP connector d
 - Read the current page if it's a rewrite, plus every page the brief says to link to. Reuse their figures.
 - Search the target keyword and skim the top results so you know what has to be beaten.
 - For a rewrite, read the ticket's Search Console queries. Those are the phrases readers actually use. Cover them.
+- **Choose a main search people use.** Check its volume (`npm run seo:volumes`) and its Google results page before you
+  write. The results must be the same kind of page as ours (guides or lists, not tools, shops or dictionaries). A main
+  search under 50 a month next to a secondary with 100+ is refused (`primary-low-demand`), unless another page owns it.
+- **Check the facts on the live product.** For every platform, tool or policy the page describes:
+  - Open the live page, not only its help article. Search "<feature> removed" and "<feature> discontinued", and look for
+    a dated announcement from the last 12 months. Help articles go out of date.
+  - Before writing "X doesn't publish ...", read its pricing, about, help, terms, changelog and campaign pages.
+  - If two of our pages disagree, check the live source, then fix both. Never copy the newer page's version.
+  - Give prices and rates a date ("as of December 2026").
 
 ## 3. Write the body
 
@@ -59,6 +68,12 @@ File: `src/content/seo/bodies/<type>/<slug>.md`
 - **Changing a slug or merging pages:** add a permanent redirect in `next.config.js` (`renamedSlugs` or the
   list below it), and update every body that links to the old URL.
 
+- **Fact record:** a page that describes outside products needs a dated record, or QA fails:
+  `npm run seo:facts -- --record <type>/<slug> --how "<what you opened>" --source <url> [--source <url>]`. Add
+  `--recheck <YYYY-MM-DD>` when a change has a known date. Only record sources you really read.
+- **A fact turned out wrong?** Fix every page that says it, then add the old claim to `retired` in
+  `scripts/facts/fact-checks.json` (pattern, reason, source, pages allowed to explain it). QA then refuses it everywhere.
+
 ## 5. QA gate (blocks the push)
 
 Pushing to `main` deploys to production with no review, so this gate is the only check. It runs on the rendered
@@ -86,7 +101,7 @@ and stops the server. A draft doesn't render, so for a new page set `status: 'pu
 ## 6. Commit to main and publish
 
 - Work on `main`. Run `git pull --ff-only` before you start editing and again just before you commit. If the working tree has changes you didn't make, stop and report instead of committing them.
-- Commit only the files for this ticket (the body, the registry entry, any link-back edits and redirects), as **one commit**: `feat(seo): <what changed> (<TICKET-ID>)`, with the repo's co-author trailer. Keep it to one ticket per commit so it's easy to revert.
+- Commit only the files for this ticket (the body, the registry entry, its fact record, any link-back edits and redirects), as **one commit**: `feat(seo): <what changed> (<TICKET-ID>)`, with the repo's co-author trailer. Keep it to one ticket per commit so it's easy to revert.
 - Push with `git push origin main`. Never force-push.
 - After pushing, wait for the Vercel deployment and confirm the page is live (`curl -s <url> | grep -o '<title>[^<]*'`). If the deploy fails, or the page 404s or shows the old title, revert your commit (`git revert <sha>` and push), then report what happened.
 - Once the page is live, tell Bing and Yandex: `npm run seo:indexnow -- <path> --submit` (plus any page you edited

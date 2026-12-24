@@ -28,6 +28,7 @@ import { extractFaqs, loadPageBody } from '../src/content/seo/loadPage';
 import { getPageUrl, SEO_SECTION_PATHS } from '../src/content/seo/paths';
 import { SEO_PAGES } from '../src/content/seo/registry';
 import { SeoPage, SeoPageType } from '../src/content/seo/types';
+import { ageInDays, isStale, needsFactCheck, notPublishedClaims, outsideMentions, readFacts, retiredClaimsIn } from './lib/facts';
 import { keywordCoverage } from './lib/keywords';
 import { loadRedirects } from './lib/redirects';
 
@@ -145,7 +146,50 @@ const findBrokenLinks = (markdown: string) => {
   return { links, broken, redirected };
 };
 
-export const checkPage = (page: SeoPage): CheckResult[] => {
+/**
+ * Facts about other companies' products: no retired claims, and a dated check for every page that explains them.
+ * `editing` is true for a page named on the command line: publishing it again needs a check inside the age limit.
+ */
+const checkFacts = (page: SeoPage, raw: string, editing: boolean): CheckResult[] => {
+  const facts = readFacts();
+  const key = `${page.type}/${page.slug}`;
+  const text = [page.title, page.seoTitle ?? '', page.metaDescription, raw].join('\n');
+  const results = retiredClaimsIn(key, text, facts.retired).map(
+    (claim): CheckResult => ({
+      name: 'retired claim',
+      level: 'fail',
+      detail: `${claim.id}: ${claim.reason} (${claim.source})`,
+    }),
+  );
+  const notPublished = notPublishedClaims(raw);
+  if (editing && notPublished.length) {
+    results.push({
+      name: 'not published?',
+      level: 'warn',
+      detail: `"${notPublished[0].slice(0, 90)}". Check the pricing, help, terms, about and campaign pages first.`,
+    });
+  }
+  if (!needsFactCheck(page.type, raw)) return results;
+  const check = facts.pages[key];
+  const howTo = 'Check the live product and dated sources, then npm run seo:facts -- --record';
+  if (!check) {
+    const detail = `never checked, but it names outside products ${outsideMentions(raw)} times. ${howTo}`;
+    return [...results, { name: 'fact check', level: 'fail', detail }];
+  }
+  const age = ageInDays(check.checkedAt);
+  const stale = isStale(check, facts.maxAgeDays);
+  const staleLevel: Level = editing ? 'fail' : 'warn';
+  return [
+    ...results,
+    {
+      name: 'fact check',
+      level: stale ? staleLevel : 'pass',
+      detail: `checked ${check.checkedAt}, ${age} days ago (limit ${facts.maxAgeDays})${stale ? `. ${howTo}` : ''}`,
+    },
+  ];
+};
+
+export const checkPage = (page: SeoPage, editing = true): CheckResult[] => {
   const results: CheckResult[] = [];
   const add = (name: string, level: Level, detail: string) => results.push({ name, level, detail });
   const raw = loadPageBody(page.type, page.slug);
@@ -182,6 +226,12 @@ export const checkPage = (page: SeoPage): CheckResult[] => {
     'em dashes',
     emDashes === 0 ? 'pass' : 'fail',
     emDashes === 0 ? 'none' : `${emDashes} found; rewrite with commas, colons or full stops`,
+  );
+  const dashRanges = raw.match(/\$?\d[\d,.]*[%+]?\u2013\$?\d|\$\d[\d,.]*-\$\d/g) || [];
+  add(
+    'number ranges',
+    dashRanges.length === 0 ? 'pass' : 'fail',
+    dashRanges.length === 0 ? 'written with "to"' : `write "$15 to $35", not ${dashRanges.slice(0, 3).join(', ')}`,
   );
   const lower = raw.toLowerCase();
   const banned = BANNED_PHRASES.filter((phrase) => lower.includes(phrase));
@@ -232,6 +282,9 @@ export const checkPage = (page: SeoPage): CheckResult[] => {
   // FAQ (published as FAQPage structured data)
   const faqs = extractFaqs(bodyWithoutH1);
   add('faq', faqs.length >= 3 ? 'pass' : 'warn', `${faqs.length} questions parsed from "## FAQ"`);
+
+  // Facts
+  results.push(...checkFacts(page, raw, editing));
 
   // Freshness
   if (!page.updatedAt && !page.publishedAt) add('dates', 'warn', 'no publishedAt or updatedAt');
@@ -351,7 +404,7 @@ const run = async () => {
       onpage,
       allTargets,
     );
-    report.push({ page: `${page.type}/${page.slug}`, results: [...checkPage(page), ...onpageResults] });
+    report.push({ page: `${page.type}/${page.slug}`, results: [...checkPage(page, !checkAll), ...onpageResults] });
   }
   // App pages have no markdown, so only the on-page check applies.
   // eslint-disable-next-line no-restricted-syntax

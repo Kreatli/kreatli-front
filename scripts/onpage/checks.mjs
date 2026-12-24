@@ -18,6 +18,11 @@ import {
 import { META_MAX_CHARS, META_SOFT_CHARS, phoneFontPx, phoneLines, TITLE_MAX_PX, titlePx } from './width.mjs';
 
 const SITE_HOSTS = /^marketplace\.kreatli\.com$|^localhost$|^127\.0\.0\.1$/;
+/** Guides: a title shorter than this, without the brand, says too little. */
+const TITLE_MIN_CHARS = 30;
+/** Monthly searches: below LOW a primary has little demand, from POPULAR on a secondary is worth the title. */
+const LOW_VOLUME = 50;
+const POPULAR_VOLUME = 100;
 const BRAND = /\bkreat(li|ly|il)\b/i;
 
 /** Headings that don't describe a topic, so they never count as covering one. */
@@ -65,6 +70,7 @@ export const toPageTargets = (path, entry) => {
   const parent = SECTION_HUBS[section] !== path ? SECTION_HUBS[section] : undefined;
   return {
     path,
+    section,
     kind: entry.kind,
     primary: group(entry.primary),
     secondary: entry.secondary.map(group),
@@ -160,6 +166,33 @@ export const auditPage = (page, targets, fetched, base) => {
       `Title "${page.title}" lacks the primary search ${label(primary)}.`,
       'Put the primary search near the start of the title.',
     );
+  // A guide title that only repeats the search gives people no reason to click ("Kling vs Seedance", SEO-124).
+  const bareTitle = page.title.replace(/\s*\|\s*Kreatli\s*$/i, '');
+  if (targets.section === 'guides' && bareTitle.length < TITLE_MIN_CHARS)
+    add(
+      'targeting',
+      'title-bare',
+      'must',
+      `Title "${bareTitle}" is only ${bareTitle.length} characters.`,
+      'Keep the primary search first, then say what the reader gets.',
+    );
+  // The main search has little demand, another target has a lot, and the title carries none of the popular ones.
+  const popular = targets.secondary.filter((group) => (group.volume ?? 0) >= POPULAR_VOLUME);
+  if (
+    !primary.brand &&
+    (primary.volume ?? 0) < LOW_VOLUME &&
+    popular.length > 0 &&
+    !popular.some((group) => matchGroup(page.title, group.phrases, true))
+  ) {
+    const top = [...popular].sort((a, b) => b.volume - a.volume)[0];
+    add(
+      'targeting',
+      'primary-low-demand',
+      'must',
+      `Few people search ${label(primary)}, and the title has none of the page's popular searches, such as ${label(top)}.`,
+      'Check the Google results, then make a popular search the primary, or work it into the title.',
+    );
+  }
   const width = titlePx(page.title);
   if (width > TITLE_MAX_PX)
     add(
@@ -210,7 +243,7 @@ export const auditPage = (page, targets, fetched, base) => {
       add(
         'targeting',
         'meta-primary',
-        'warn',
+        'must',
         `Meta description lacks ${label(primary)}.`,
         'Add the primary search to the meta description.',
       );
@@ -230,7 +263,7 @@ export const auditPage = (page, targets, fetched, base) => {
       add(
         'targeting',
         'meta-secondary',
-        'warn',
+        'must',
         'Meta description has no secondary search.',
         `Add one, for example ${label(top)}.`,
       );
@@ -308,7 +341,7 @@ export const auditPage = (page, targets, fetched, base) => {
       add(
         'structure',
         'question-uncovered',
-        'warn',
+        'must',
         `No heading covers: ${question.label}`,
         'Add a section or FAQ question whose heading names it.',
         question.id,
@@ -321,7 +354,7 @@ export const auditPage = (page, targets, fetched, base) => {
     add(
       'structure',
       'headings-no-secondary',
-      'warn',
+      'must',
       'No H2 or H3 contains any secondary search.',
       'Name at least one section after a secondary search, where it reads naturally.',
     );
@@ -335,7 +368,7 @@ export const auditPage = (page, targets, fetched, base) => {
       add(
         'content',
         'secondary-missing',
-        'warn',
+        'must',
         `The page never mentions ${label(group)}.`,
         'Use it once in natural wording, in a heading, paragraph or FAQ answer.',
         group.phrases[0],

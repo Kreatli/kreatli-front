@@ -11,7 +11,7 @@ Keep the routine logic in this repo (skills, context file, scripts), so every ru
 
 | Task (George's account) | Schedule | What it does |
 |---|---|---|
-| `marketplace-seo-weekly` | Mondays ~09:00 | Audit + keyword research, IndexNow catch-up, conversions; files Linear tickets. No page edits. |
+| `marketplace-seo-weekly` | Mondays ~09:00 | Audit, on-page check, volume refresh, 8 oldest fact checks, keyword research, IndexNow catch-up, conversions; files Linear tickets. No page text edits. |
 | `marketplace-seo-ranking` | Tuesdays 08:30 (`30 8 * * 2`) | Weekly ranking check (`npm run seo:rank -- --post`, locked method); posts to SEO-41 and the rewritten pages' tickets. No code changes. |
 | `marketplace-seo-writer` | Tue and Thu ~10:00 | Writes the top ticket, passes `seo:gate`, commits straight to main (deploys to production), IndexNow on publish. |
 

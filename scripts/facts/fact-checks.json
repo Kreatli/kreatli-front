@@ -1,0 +1,1095 @@
+{
+  "maxAgeDays": 90,
+  "retired": [
+    {
+      "id": "youtube-clip-button",
+      "pattern": "youtube(?:'s)?[^.|\\n]{0,30} clip (?:button|feature|tool)",
+      "reason": "YouTube removed viewer Clips. Share a timestamp instead, or use Remix.",
+      "source": "https://support.google.com/youtube/thread/425735532",
+      "since": "2026-04-16",
+      "allow": [
+        "guide/how-to-clip-a-youtube-video",
+        "guide/how-to-make-money-clipping-streamers"
+      ]
+    },
+    {
+      "id": "youtube-sort-by-date",
+      "pattern": "sort by (?:recent|upload date|newest)",
+      "reason": "YouTube search has no upload-date sort. Use the This week or This month filter.",
+      "source": "https://9to5google.com/2026/01/08/youtube-search-filters/",
+      "since": "2026-01-08",
+      "allow": []
+    },
+    {
+      "id": "reels-length",
+      "pattern": "reels[^.|\\n]{0,50}(?:limit|up to)[^.|\\n]{0,20}(?:90 seconds|\\*{0,2}3 minutes)",
+      "reason": "Reels can be up to 20 minutes, but over 3 minutes they are not recommended to new audiences.",
+      "source": "https://help.instagram.com/2720958398006062",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "premiere-pro-name",
+      "pattern": "premiere pro",
+      "reason": "Renamed Adobe Premiere. Give the old name only where a page explains the change.",
+      "source": "https://petapixel.com/2026/01/20/rebranded-adobe-premiere-26-arrives-with-one-click-object-tracking",
+      "since": "2026-01-20",
+      "allow": [
+        "guide/best-video-editing-software-for-clippers",
+        "guide/become-a-freelance-video-editor"
+      ]
+    },
+    {
+      "id": "capcut-free-captions",
+      "pattern": "free (?:editor|app)?[^.|\\n]{0,12}(?:with|and has) auto.?captions",
+      "reason": "CapCut auto captions may need the paid Pro plan, depending on the app.",
+      "source": "https://capcut.com/resource/capcut-standard-vs-pro",
+      "since": "2026-11-23",
+      "allow": []
+    },
+    {
+      "id": "vyro-not-public",
+      "pattern": "vyro(?:'s)?[^.|\\n]{0,60}(?:doesn't|does not|don't) (?:list|publish|state|say)",
+      "reason": "Vyro publishes rates, view minimums and payout rules on its campaign board, help center and Creator Terms.",
+      "source": "https://vyro.com/campaigns",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "nexus-not-public",
+      "pattern": "nexus clips[^.|\\n]{0,40}(?:doesn't|does not) (?:list|publish|show)",
+      "reason": "Nexus Clips lists its prices on its About page.",
+      "source": "https://nexusclips.com/about",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "content-rewards-owner",
+      "pattern": "content rewards (?:is whop's|\\(whop\\))",
+      "reason": "Content Rewards is its own company since August 2026. Whop only handles payouts.",
+      "source": "https://contentrewards.com/faqs",
+      "since": "2026-08-01",
+      "allow": []
+    },
+    {
+      "id": "kick-no-program",
+      "pattern": "not found an official,? (?:published )?kick program",
+      "reason": "Kick has a Clipping Program for creators who stream only on Kick, and KICK Bounties.",
+      "source": "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "most-watch-muted",
+      "pattern": "most (?:short-form )?(?:viewers|people) (?:watch|scroll)[^.|\\n]{0,12}(?:sound off|muted|without sound)",
+      "reason": "No source supports \"most\". Say \"many people\".",
+      "source": "https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "kreatli-pay-types",
+      "pattern": "(?<!per clip, )per project, hourly, monthly,? or yearly",
+      "reason": "The job form offers five pay types and per clip comes first: per clip, per project, hourly, monthly or yearly.",
+      "source": "https://marketplace.kreatli.com/jobs/create",
+      "since": "2026-12-24",
+      "allow": []
+    },
+    {
+      "id": "kreatli-apply-email-only",
+      "pattern": "as soon as you confirm your email",
+      "reason": "Clippers also need a photo and a short bio before their first application.",
+      "source": "https://marketplace.kreatli.com/signup/professional",
+      "since": "2026-12-24",
+      "allow": []
+    }
+  ],
+  "pages": {
+    "alternatives/clipfarm-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro, clipfarm, clipaffiliates, fiverr, upwork compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms"
+      ]
+    },
+    "alternatives/nexus-clips-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, tiktok, nexus clips, opus clip, submagic, vizard, capcut, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://nexusclips.com/about",
+        "https://www.opus.pro/pricing",
+        "https://www.submagic.co/pricing",
+        "https://vizard.ai/pricing",
+        "https://capcut.com/resource/capcut-standard-vs-pro",
+        "https://vidchops.com/pricing-details"
+      ],
+      "recheckBy": "2027-01-31"
+    },
+    "alternatives/opus-clip-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, opus clip, submagic, vizard, klap, capcut, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://www.opus.pro/pricing",
+        "https://www.submagic.co/pricing",
+        "https://vizard.ai/pricing",
+        "https://klap.app/pricing",
+        "https://capcut.com/resource/capcut-standard-vs-pro"
+      ]
+    },
+    "alternatives/submagic-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, opus clip, submagic, capcut compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.opus.pro/pricing",
+        "https://www.submagic.co/pricing",
+        "https://capcut.com/resource/capcut-standard-vs-pro"
+      ]
+    },
+    "alternatives/vyro-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, content rewards, vyro, clipfarm, clipaffiliates, fiverr, upwork compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms",
+        "https://contentrewards.com/clipfarm"
+      ]
+    },
+    "alternatives/whop-content-rewards-alternatives": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, content rewards, vyro, clipfarm, clipaffiliates, fiverr, upwork compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms",
+        "https://contentrewards.com/clipfarm",
+        "https://www.clipaffiliates.com/pricing"
+      ]
+    },
+    "compare/clipping-agency-vs-clipping-marketplace": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about other services compared with the sources below.",
+      "sources": [
+        "https://www.clipflip.io/",
+        "https://contentrewards.com/pricing"
+      ]
+    },
+    "compare/clipping-marketplace-vs-video-editor-marketplace": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "compare/freelance-clipper-vs-in-house-editor": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "compare/kreatli-vs-ai-clipping-tools": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, opus clip, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://www.opus.pro/pricing",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "compare/kreatli-vs-clipaffiliates": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about clipaffiliates compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://www.clipaffiliates.com/pricing"
+      ]
+    },
+    "compare/kreatli-vs-discord-clipping-communities": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about twitch, kick compared with the sources below.",
+      "sources": [
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "compare/kreatli-vs-fiverr": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, tiktok, fiverr, subscription compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.fiverr.com/hc/en-us/articles/360017584098-Subscription-orders-for-clients",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "compare/kreatli-vs-upwork": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about upwork compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://www.upwork.com/resources/is-upwork-free"
+      ]
+    },
+    "compare/kreatli-vs-vyro": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, content rewards, vyro compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms"
+      ]
+    },
+    "compare/kreatli-vs-whop-clips": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "compare/video-editing-subscription-vs-freelancer": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "glossary/clip-channel-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "glossary/content-rewards-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "glossary/cpm-meaning-clipping": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about content rewards compared with the sources below.",
+      "sources": [
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "glossary/faceless-channel-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "glossary/highlight-reel-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "glossary/podcast-clipping-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "glossary/repurposing-content-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "glossary/royalty-free-music-for-clips": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "glossary/rpm-vs-cpm": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "glossary/short-form-video-safe-zones": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "glossary/vertical-video-9-16-aspect-ratio": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "glossary/watch-time-meaning": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ],
+      "recheckBy": "2027-02-01"
+    },
+    "glossary/what-is-a-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, capcut compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://capcut.com/resource/capcut-standard-vs-pro"
+      ]
+    },
+    "glossary/what-is-a-clipping-campaign": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "glossary/what-is-a-clipping-marketplace": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about fiverr compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://help.fiverr.com/hc/en-us/articles/360017584098-Subscription-orders-for-clients"
+      ]
+    },
+    "glossary/what-is-a-vod": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "guide/ai-youtube-channel": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, kling, seedance compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "https://seed.bytedance.com/en/seedance2_5",
+        "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+      ]
+    },
+    "guide/become-a-freelance-video-editor": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "guide/best-ai-clipping-tools": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch, kick, opus clip, submagic, vizard, klap, streamladder compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program",
+        "https://www.opus.pro/pricing"
+      ]
+    },
+    "guide/best-clipping-agencies": {
+      "checkedAt": "2026-12-24",
+      "how": "Page read in full; its claims about Content Rewards, ClipFlip, Cut Jam and Vyro (fees, minimums, view checks) compared with the vendors' own pages below.",
+      "sources": [
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://clipflip.io",
+        "https://www.cutjam.io/clipping/pricing",
+        "https://www.cutjam.io/for-editors",
+        "https://vyro.com",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms"
+      ]
+    },
+    "guide/best-clipping-platforms": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro, clipfarm, clipaffiliates, clipflip, fiverr, upwork compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms"
+      ]
+    },
+    "guide/best-video-editing-software-for-clippers": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, opus clip, capcut, adobe premiere, final cut, subscription compared with the sources below.",
+      "sources": [
+        "https://apps.apple.com/us/app/edits-an-instagram-app/id6738967378",
+        "https://apps.apple.com/us/app/vn-video-editor/id1343581380",
+        "https://apps.apple.com/us/app/inshot-video-editor/id997362197",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://www.opus.pro/pricing",
+        "https://capcut.com/resource/capcut-standard-vs-pro"
+      ]
+    },
+    "guide/clipper-pay-rates": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, content rewards, vyro, clipfarm, clipaffiliates compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms",
+        "https://contentrewards.com/clipfarm",
+        "https://www.clipaffiliates.com/pricing"
+      ]
+    },
+    "guide/cost-to-hire-a-video-editor": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "guide/do-you-need-permission-to-clip-streams": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch, kick compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "guide/fiverr-vs-upwork-for-clippers": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, tiktok, fiverr, upwork compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.fiverr.com/hc/en-us/articles/360017584098-Subscription-orders-for-clients",
+        "https://www.upwork.com/resources/is-upwork-free"
+      ]
+    },
+    "guide/get-paid-to-clip-kick-streams": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, kick compared with the sources below.",
+      "sources": [
+        "https://help.kick.com/en/articles/11744042",
+        "https://www.tubefilter.com/2026/04/29/n3on-spending-millions-stream-clippers-tiktok-kick/",
+        "https://cutline.co/kick-clipping-program",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "guide/get-paid-to-clip-twitch-streams": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "guide/get-paid-to-clip-youtube-videos": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/how-much-do-youtube-editors-make": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, content rewards compared with the sources below.",
+      "sources": [
+        "https://www.salary.com/research/salary/posting/youtube-video-editor-salary",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "guide/how-to-become-a-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch, kick, content rewards, capcut, adobe premiere, final cut compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program",
+        "https://contentrewards.com/faqs"
+      ]
+    },
+    "guide/how-to-brief-a-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/how-to-clip-a-youtube-video": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/thread/425735532",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/how-to-find-a-tiktok-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, fiverr compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.fiverr.com/hc/en-us/articles/360017584098-Subscription-orders-for-clients"
+      ]
+    },
+    "guide/how-to-get-clips-for-edits": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "guide/how-to-hire-a-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "guide/how-to-make-ai-shorts": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, kling, seedance compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "https://seed.bytedance.com/en/seedance2_5",
+        "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+      ]
+    },
+    "guide/how-to-make-money-clipping-streamers": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, tiktok, twitch, kick compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/thread/425735532",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "guide/how-to-price-video-editing-services": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about fiverr, upwork compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "sources": [
+        "https://help.fiverr.com/hc/en-us/articles/360017584098-Subscription-orders-for-clients",
+        "https://www.upwork.com/resources/is-upwork-free"
+      ]
+    },
+    "guide/how-to-run-a-clipping-campaign": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about content rewards compared with the sources below.",
+      "sources": [
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "guide/how-to-write-a-clipper-job-post": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "guide/instagram-clipping": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/is-clipping-a-good-side-hustle": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, capcut, adobe premiere compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://capcut.com/resource/capcut-standard-vs-pro",
+        "https://petapixel.com/2026/01/20/rebranded-adobe-premiere-26-arrives-with-one-click-object-tracking"
+      ]
+    },
+    "guide/is-clipping-legit": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062"
+      ]
+    },
+    "guide/kling-vs-seedance": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, kling, seedance compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "https://seed.bytedance.com/en/seedance2_5",
+        "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+      ]
+    },
+    "guide/repurpose-podcast-into-clips": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/scale-youtube-shorts-production": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "guide/tiktok-clipping": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, capcut, adobe premiere compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://capcut.com/resource/capcut-standard-vs-pro",
+        "https://petapixel.com/2026/01/20/rebranded-adobe-premiere-26-arrives-with-one-click-object-tracking"
+      ]
+    },
+    "guide/video-editing-portfolio-no-clients": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, twitch compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "guide/video-editing-proposal-template": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "guide/video-editor-job-description": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, subscription compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://vidchops.com/pricing-details"
+      ]
+    },
+    "guide/vyro-clipping": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://vyro.com/campaigns",
+        "https://vyro.com/help/earnings-and-payments/payouts",
+        "https://vyro.com/creator-terms"
+      ]
+    },
+    "guide/whop-clipping": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://contentrewards.com/faqs",
+        "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs"
+      ]
+    },
+    "guide/youtube-automation": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "guide/youtube-reused-content-policy-for-clips": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ],
+      "recheckBy": "2027-02-01"
+    },
+    "hire/hire-a-faceless-channel-editor": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "hire/hire-a-gaming-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok, twitch compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand"
+      ]
+    },
+    "hire/hire-a-kick-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok, twitch, kick compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "hire/hire-a-podcast-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "hire/hire-a-short-form-video-editor": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "hire/hire-a-stream-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok, twitch, kick compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "hire/hire-a-tiktok-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, tiktok compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    },
+    "hire/hire-a-twitch-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube, instagram, tiktok, twitch, kick compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
+        "https://help.twitch.tv/s/article/how-to-use-clips",
+        "https://help.twitch.tv/s/article/video-on-demand",
+        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
+        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program"
+      ]
+    },
+    "hire/hire-a-youtube-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: claims about youtube compared with the sources below. Hire page searched by claim, not read line by line for platform rules.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "hire/hire-an-instagram-reels-clipper": {
+      "checkedAt": "2026-12-24",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "sources": [
+        "https://support.google.com/youtube/answer/1311392",
+        "https://support.google.com/youtube/answer/12843009",
+        "https://support.google.com/youtube/answer/15424877",
+        "https://help.instagram.com/2720958398006062",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+      ]
+    }
+  }
+}

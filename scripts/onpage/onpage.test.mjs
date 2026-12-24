@@ -229,6 +229,52 @@ describe('rules', () => {
     assert.ok(rules.includes('owned-elsewhere'));
   });
 
+  it('fails a page that skips a target search, or leaves it out of the meta description (SEO-126)', () => {
+    const strict = toPageTargets(targets.path, {
+      kind: 'content',
+      primary: { query: 'kick stream editor', volume: 90 },
+      secondary: [{ query: 'livestream highlight service', volume: 40 }],
+      questions: [{ id: 'none', label: 'Is it legal?', headingPhrases: ['legal advice'] }],
+      ownedElsewhere: [],
+      exceptions: [],
+    });
+    const must = auditPage(
+      extractPage(html('Hire a Kick Clipper | Kreatli', '<h1>Hire a Kick Clipper</h1>')),
+      strict,
+      { status: 200, finalPath: targets.path, allowNoindex: false },
+      'https://marketplace.kreatli.com',
+    )
+      .filter((f) => f.severity === 'must')
+      .map((f) => f.rule);
+    ['meta-primary', 'secondary-missing', 'question-uncovered', 'headings-no-secondary'].forEach((rule) =>
+      assert.ok(must.includes(rule), rule),
+    );
+  });
+
+  it('fails a bare guide title and a title without any popular search (SEO-126)', () => {
+    const guide = toPageTargets('/guides/kick-editor', {
+      kind: 'content',
+      primary: { query: 'kick clipper guide', volume: null },
+      secondary: [{ query: 'livestream highlights', volume: 700 }],
+      questions: [],
+      ownedElsewhere: [],
+      exceptions: [],
+    });
+    const rulesFor = (title) =>
+      auditPage(
+        extractPage(html(title, '<h1>Kick Clipper Guide</h1>')),
+        guide,
+        { status: 200, finalPath: guide.path, allowNoindex: false },
+        'https://marketplace.kreatli.com',
+      ).map((f) => f.rule);
+    const bare = rulesFor('Kick Clipper Guide | Kreatli');
+    assert.ok(bare.includes('title-bare'));
+    assert.ok(bare.includes('primary-low-demand'));
+    const full = rulesFor('Kick Clipper Guide: Livestream Highlights | Kreatli');
+    assert.ok(!full.includes('title-bare'));
+    assert.ok(!full.includes('primary-low-demand'));
+  });
+
   it('marks approved exceptions', () => {
     const excepted = toPageTargets(targets.path, {
       kind: 'content',
