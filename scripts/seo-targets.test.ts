@@ -193,3 +193,12 @@ test('a saved volume is replaced for the page that targets the search only', () 
   assert.match(replaceVolume(source, 'c', 5) ?? '', /query: 'c', volume: 5/);
   assert.equal(replaceVolume(source, 'missing', 5), null);
 });
+
+test('tables scroll inside their own box, so pages never scroll sideways on a phone', () => {
+  published.forEach((page) => {
+    const html = loadPublishedPage(page.type, page.slug)?.body ?? '';
+    const tables = html.match(/<table/g)?.length ?? 0;
+    const wrapped = html.match(/<div class="[^"]*overflow-x-auto[^"]*"><table/g)?.length ?? 0;
+    assert.equal(wrapped, tables, pathOf(page));
+  });
+});

@@ -62,6 +62,12 @@ export const extractFaqs = (markdown: string): SeoFaq[] => {
  */
 export const markAnswer = (html: string) => html.replace(/<p>/, '<p id="answer">');
 
+/** Lets a wide table scroll inside its own box, so it never makes the whole page scroll sideways on a phone. */
+export const wrapTables = (html: string) =>
+  html
+    .replace(/<table>/g, '<div class="my-8 overflow-x-auto [&>table]:my-0"><table>')
+    .replace(/<\/table>/g, '</table></div>');
+
 export const loadPublishedPage = (type: SeoPageType, slug: string): SeoPageWithBody | null => {
   const page = getPageBySlug(type, slug);
 
@@ -76,7 +82,7 @@ export const loadPublishedPage = (type: SeoPageType, slug: string): SeoPageWithB
   }
 
   const markdown = stripLeadingH1(rawBody);
-  const body = markAnswer(marked.parse(markdown, { async: false }) as string);
+  const body = wrapTables(markAnswer(marked.parse(markdown, { async: false }) as string));
 
   return {
     ...toPublicPage(page),
