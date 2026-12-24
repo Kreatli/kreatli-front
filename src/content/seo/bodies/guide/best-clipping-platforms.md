@@ -35,7 +35,7 @@ For current market ranges in both models, see the [clipper pay rates](/guides/cl
 
 ### Clipster
 
-**How it pays:** CPM. Per Clipster's site as of December 2026, brands, artists and creators set the rate and budget for clipping, UGC and music campaigns. You connect your TikTok, Instagram or YouTube account so views are read from the platform, post to it, and submit the link. Only views after submission count, and every post is checked for fake engagement and reviewed against the brief. Earnings can be withdrawn after the campaign's final review, which takes an extra 24 to 48 hours once its budget is used, to PayPal, bank transfer, crypto or gift cards. Clipster states a **flat 5% withdrawal fee** and says it has paid **$16M+** to creators.
+**How it pays:** CPM. Per Clipster's site as of December 2026, brands, artists and creators set the rate and budget for clipping, UGC and music campaigns. You connect your TikTok, Instagram or YouTube account so views are read from the platform, post to it, and submit the link. Only views after submission count, and every post is checked for fake engagement and reviewed against the brief. Earnings can be withdrawn after the campaign's final review, which takes an extra 24 to 48 hours once its budget is used, to PayPal, bank transfer, crypto or gift cards. You need at least **$50** in your balance to withdraw. Clipster states a **flat 5% withdrawal fee** and says it has paid **$16M+** to creators.
 
 - **Suits:** clippers who want clipping, UGC and music campaigns in one place
 - **Pros:** wide campaign mix, views tracked from your linked account, moderators review every post, campaign sounds and Spotify streams tracked for music work
