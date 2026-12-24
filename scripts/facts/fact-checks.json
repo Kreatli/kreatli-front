@@ -544,7 +544,7 @@
     },
     "guide/best-clipping-platforms": {
       "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro, clipfarm, clipaffiliates, clipflip, fiverr, upwork compared with the sources below.",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro, clipfarm, clipaffiliates, clipflip, fiverr, upwork compared with the sources below. Clipster's paid-out total, fee, methods and payout timing read on its FAQ, About and help pages.",
       "sources": [
         "https://support.google.com/youtube/answer/1311392",
         "https://support.google.com/youtube/answer/12843009",
@@ -555,7 +555,11 @@
         "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
         "https://vyro.com/campaigns",
         "https://vyro.com/help/earnings-and-payments/payouts",
-        "https://vyro.com/creator-terms"
+        "https://vyro.com/creator-terms",
+        "https://www.clipster.com/faq",
+        "https://www.clipster.com/about",
+        "https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees",
+        "https://www.clipster.com/help-centre/earnings-and-payouts/when-do-i-get-paid"
       ]
     },
     "guide/best-video-editing-software-for-clippers": {
