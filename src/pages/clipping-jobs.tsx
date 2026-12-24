@@ -86,7 +86,7 @@ const FAQS = [
   {
     question: 'What are clipping jobs?',
     answer:
-      'They are short-form video editing jobs: a creator pays you to turn their long videos, streams or podcasts into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. On Kreatli Marketplace the creator pays you for the editing work and posts the clips on their own channels.',
+      'Clipping jobs, also called clipper jobs, are short-form video editing jobs: a creator pays you to turn their long videos, streams or podcasts into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. On Kreatli Marketplace the creator pays you for the editing work and posts the clips on their own channels.',
   },
   {
     question: 'How do clipping jobs pay?',
@@ -127,7 +127,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
   <>
     <PageHead
       title="Clipping Jobs: Get Paid to Clip Streams & Videos | Kreatli"
-      description="Find remote clipping jobs from streamers, YouTubers and podcasters. Get paid per clip, project, hour or month to clip Twitch, Kick and YouTube videos."
+      description="Find remote clipping jobs and clipper jobs from streamers, YouTubers and podcasters. Get paid per clip, project, hour or month, not per view."
       path={PATH}
       ogImageTitle="Clipping jobs: get paid to clip streams and videos"
       jsonLd={[breadcrumbSchema(BREADCRUMBS), faqSchema(FAQS)]}
@@ -179,7 +179,11 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
       </section>
 
       <section className="flex flex-col gap-4">
-        <h2 className="text-3xl font-semibold">Types of clipping jobs</h2>
+        <h2 className="text-3xl font-semibold">Types of clipper jobs</h2>
+        <p className="text-foreground-600">
+          Clipper jobs and clipping jobs are the same thing: paid work turning long videos into short clips. Most are
+          remote. The footage changes from job to job, so pick the types that match the samples you can show.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {JOB_TYPES.map((jobType) => (
             <Card key={jobType.title} shadow="sm">

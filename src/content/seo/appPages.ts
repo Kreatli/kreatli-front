@@ -8,14 +8,15 @@ import { SeoPageTargets } from './types';
  */
 export const APP_PAGE_TARGETS: Record<string, SeoPageTargets> = {
   '/clipping-jobs': {
-    primary: { query: 'clipping jobs', variants: ['clipping job'], volume: 480 },
+    primary: { query: 'clipping jobs', variants: ['clipping job'], volume: 590 },
     secondary: [
+      { query: 'clipper jobs', variants: ['clipper job'], volume: 2400 },
       { query: 'get paid for clipping', volume: 390 },
-      { query: 'get paid to clip', volume: 320 },
-      { query: 'get paid to clip streamers', volume: 210 },
-      { query: 'clipping jobs online', volume: 110 },
-      { query: 'short form video editing jobs', volume: 90 },
-      { query: 'clipper jobs for streamers', volume: 30 },
+      { query: 'get paid to clip', volume: 390 },
+      { query: 'get paid to clip streamers', volume: 260 },
+      { query: 'clipping jobs online', volume: 140 },
+      { query: 'short form video editing jobs', volume: 110 },
+      { query: 'clipper jobs for streamers', volume: 40 },
     ],
     questions: [
       { id: 'what', label: 'What are clipping jobs?', headingPhrases: ['what are clipping jobs'] },
