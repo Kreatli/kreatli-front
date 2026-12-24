@@ -1,20 +1,20 @@
-import { Select, SelectItem } from '@nextui-org/react';
+import { SelectItem } from '@nextui-org/react';
 import React from 'react';
-import { Control, FieldErrors, useController, UseFormRegister } from 'react-hook-form';
+import { Control, FieldErrors, useController } from 'react-hook-form';
 
 import { SKILL_LABELS_FOR_PROFESSIONAL, SKILL_LEVEL_OPTIONS, SKILL_OPTIONS } from '../../../constants/skills';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { Skill } from '../../../typings/skill';
+import { SelectField } from '../../various/SelectField';
 import { Tag } from '../../various/Tag';
 import { DefaultValues } from './constants';
 
 interface Props {
   control: Control<DefaultValues>;
-  register: UseFormRegister<DefaultValues>;
   errors: FieldErrors<DefaultValues>;
 }
 
-export const SignUpProfessionalStep3 = ({ errors, control, register }: Props) => {
+export const SignUpProfessionalStep3 = ({ errors, control }: Props) => {
   const { field: skillsField } = useController({ control, name: 'skills' });
   const [selectedSkills, setSelectedSkills] = React.useState<Skill[]>(skillsField.value ?? []);
 
@@ -54,21 +54,20 @@ export const SignUpProfessionalStep3 = ({ errors, control, register }: Props) =>
           {selectedSkills.map((skill) => (
             <div key={skill} className="flex items-center gap-4">
               <p className="text-sm whitespace-nowrap">{SKILL_LABELS_FOR_PROFESSIONAL[skill]}</p>
-              <Select
+              <SelectField
+                control={control}
+                name={`skillLevels.${skill}`}
+                rules={VALIDATION_RULES.REQUIRED}
                 label="Select level"
                 size="sm"
                 className="w-44"
-                disallowEmptySelection
-                isInvalid={!!errors.skillLevels?.[skill]}
-                errorMessage={errors.skillLevels?.[skill]?.message}
-                {...register(`skillLevels.${skill}`, VALIDATION_RULES.REQUIRED)}
               >
                 {SKILL_LEVEL_OPTIONS.map((skillLevel) => (
                   <SelectItem key={skillLevel.value} value={skillLevel.value}>
                     {skillLevel.label}
                   </SelectItem>
                 ))}
-              </Select>
+              </SelectField>
             </div>
           ))}
         </div>

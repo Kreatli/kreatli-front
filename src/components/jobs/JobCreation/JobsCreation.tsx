@@ -39,7 +39,7 @@ export const JobsCreation = () => {
   const { currentUser, currentUserId } = useSession();
   const isRejected = currentUser?.role === 'creator' && !canPostJobs(currentUser);
   const [draft, setDraft] = React.useState(() => (currentUserId ? getJobDraft(currentUserId) : null));
-  // The selects and skill tags only read their value when they mount, so remount them after a reset.
+  // The text fields and skill tags only read their value when they mount, so remount them after a reset.
   const [formKey, setFormKey] = React.useState(0);
   const router = useRouter();
   const queryClient = useQueryClient();
@@ -179,12 +179,12 @@ export const JobsCreation = () => {
       title: 'Step 3 - Payment and Budget',
       subtitle:
         "Be transparent about the budget for the job, whether it's a flat rate or an hourly rate. Specify how payment will be made and when it will be paid",
-      render: <JobsCreationStep3 register={register} control={control} errors={errors} />,
+      render: <JobsCreationStep3 control={control} errors={errors} />,
     },
     {
       title: 'Step 4 - Availability and Location',
       subtitle: 'How much time you need from the clipper, and where they should be',
-      render: <JobsCreationStep4 register={register} control={control} errors={errors} />,
+      render: <JobsCreationStep4 control={control} />,
     },
     {
       title: 'Step 5 - Additional information (optional)',

@@ -1,21 +1,23 @@
-import { Input, Select, SelectItem } from '@nextui-org/react';
+import { Input, SelectItem } from '@nextui-org/react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
-import { FieldErrors, UseFormRegister } from 'react-hook-form';
+import { Control, FieldErrors, UseFormRegister } from 'react-hook-form';
 
 import { COUNTRIES } from '../../../constants/countries';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { InputPassword } from '../../various/InputPassword';
+import { SelectField } from '../../various/SelectField';
 import { DefaultValues } from './constants';
 
 interface Props {
+  control: Control<DefaultValues>;
   register: UseFormRegister<DefaultValues>;
   errors: FieldErrors<DefaultValues>;
   /** Google already confirmed the email, so there's nothing to type and no password to choose. */
   isGoogle?: boolean;
 }
 
-export const SignUpProfessionalStep1 = ({ errors, isGoogle, register }: Props) => {
+export const SignUpProfessionalStep1 = ({ control, errors, isGoogle, register }: Props) => {
   const { t } = useTranslation(['common']);
 
   return (
@@ -45,20 +47,19 @@ export const SignUpProfessionalStep1 = ({ errors, isGoogle, register }: Props) =
         errorMessage={errors.name?.message}
         {...register('name', VALIDATION_RULES.SHORT_TEXT)}
       />
-      <Select
+      <SelectField
+        control={control}
+        name="country"
+        rules={VALIDATION_RULES.REQUIRED}
         label="Country"
         placeholder="Select country"
-        disallowEmptySelection
-        isInvalid={!!errors.country}
-        errorMessage={errors.country?.message}
-        {...register('country', VALIDATION_RULES.REQUIRED)}
       >
         {COUNTRIES.map((country) => (
           <SelectItem key={country.value} value={country.value}>
             {country.label}
           </SelectItem>
         ))}
-      </Select>
+      </SelectField>
     </div>
   );
 };

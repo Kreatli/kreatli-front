@@ -5,7 +5,6 @@ import {
   ModalContent,
   ModalFooter,
   ModalHeader,
-  Select,
   SelectItem,
   Textarea,
 } from '@nextui-org/react';
@@ -23,6 +22,7 @@ import { User } from '../../../typings/user';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { AvatarUploader } from '../../various/AvatarUploader';
 import { Icon } from '../../various/Icon';
+import { SelectField } from '../../various/SelectField';
 import { Tag } from '../../various/Tag';
 
 interface Props {
@@ -100,20 +100,19 @@ export const EditCreatorProfileForm = ({ user, onCancel, onSuccess }: Props) => 
             />
           </div>
           <div className="col-span-2 sm:col-span-1">
-            <Select
+            <SelectField
+              control={control}
+              name="country"
+              rules={VALIDATION_RULES.REQUIRED}
               label="Country"
               placeholder="Select country"
-              disallowEmptySelection
-              isInvalid={!!errors.country}
-              errorMessage={errors.country?.message}
-              {...register('country', VALIDATION_RULES.REQUIRED)}
             >
               {COUNTRIES.map((country) => (
                 <SelectItem key={country.value} value={country.value}>
                   {country.label}
                 </SelectItem>
               ))}
-            </Select>
+            </SelectField>
           </div>
         </div>
         <h2 className="text-medium font-semibold mb-2">Channel Details</h2>
