@@ -193,8 +193,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'clipper',
     slug: 'kreatli-vs-whop-clips',
-    title: 'Whop Clipping vs Kreatli: Content Rewards or Hiring a Clipper?',
-    seoTitle: 'Whop Clipping vs Kreatli: Views or Hired Clips',
+    title: 'Whop Clipping vs Kreatli: Views or Hired Clips',
     metaDescription: 'Whop clipping vs Kreatli: compare Content Rewards CPM payouts and fees with hiring a clipper at agreed pay for clips on your own channels.',
     primaryKeyword: 'Whop clipping vs Kreatli',
     searchIntent: 'commercial',
@@ -203,11 +202,16 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Pay-per-view vs fixed price for the work',
     relatedSlugs: ['kreatli-vs-discord-clipping-communities', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'whop clipping vs kreatli', variants: ['kreatli vs whop clipping'], volume: null },
       secondary: [],
       questions: [
+        {
+          id: 'same',
+          label: 'Are Content Rewards and Whop the same?',
+          headingPhrases: ['content rewards and whop the same'],
+        },
         {
           id: 'better',
           label: 'Is Whop clipping better than hiring a clipper?',
@@ -221,6 +225,7 @@ export const SEO_PAGES: SeoPage[] = [
         { id: 'both', label: 'Can you use both?', headingPhrases: ['can you use both'] },
       ],
       ownedElsewhere: [
+        { query: 'whop alternatives', owner: '/alternatives/whop-content-rewards-alternatives' },
         { query: 'whop clipping alternatives', owner: '/alternatives/whop-content-rewards-alternatives' },
         { query: 'whop clipping', owner: '/guides/whop-clipping' },
       ],
@@ -3548,13 +3553,15 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'whop-content-rewards-alternatives',
     title: 'Whop Content Rewards Alternatives for Clippers and Creators',
     seoTitle: 'Whop Content Rewards Alternatives for Clipping',
-    metaDescription: 'Whop Content Rewards alternatives for clippers and creators: other CPM platforms, fixed-pay clipping marketplaces, Discord servers and agencies compared.',
+    metaDescription: 'Whop Content Rewards alternatives compared: pay-per-view platforms, fixed-pay clipping jobs and agencies, plus Whop alternatives for communities.',
     primaryKeyword: 'whop content rewards alternatives',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
+    notes: 'SEO-58: owns "whop alternatives"; the compare page owns "vs". Circle, Skool, Patreon, Gumroad and Content Rewards prices read on their own pages 2026-12-24',
     relatedSlugs: ['vyro-alternatives', 'kreatli-vs-whop-clips', 'what-is-a-clipping-campaign'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'whop content rewards alternatives',
@@ -3562,11 +3569,17 @@ export const SEO_PAGES: SeoPage[] = [
         volume: null,
       },
       secondary: [
-        { query: 'whop alternative for clipping', variants: ['clipping website like whop'], volume: 140 },
-        { query: 'content rewards alternative', variants: ['content rewards alternatives'], volume: 50 },
+        { query: 'whop alternatives', variants: ['whop alternative'], volume: 480 },
+        { query: 'whop alternative for clipping', variants: ['clipping website like whop'], volume: 170 },
+        { query: 'content rewards alternative', variants: ['content rewards alternatives'], volume: 90 },
         { query: 'whop clipping alternatives', variants: ['whop clipping alternative'], volume: 10 },
       ],
       questions: [
+        {
+          id: 'best',
+          label: 'What is the best Whop alternative for clipping?',
+          headingPhrases: ['best whop alternative for clipping'],
+        },
         {
           id: 'per-clip',
           label: 'Is there a Whop alternative that pays per clip?',
