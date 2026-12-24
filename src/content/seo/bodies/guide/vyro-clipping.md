@@ -1,12 +1,12 @@
 # Vyro Clipping: How It Works and What It Pays
 
-**Vyro clipping** means cutting short clips for brand and creator campaigns on Vyro, the clipping platform MrBeast unveiled in October 2025, and posting them on your own TikTok, Instagram Reels, YouTube Shorts or X account. You get paid per 1,000 verified views, at a rate each campaign sets, until its budget runs out. Third-party checks in 2026 put typical Vyro rates at about **$1 to $3 per 1,000 views**, but Vyro doesn't publish clipper rates on its public site, so check each campaign before you start.
+**Vyro clipping** means cutting short clips for brand and creator campaigns on Vyro, the clipping platform MrBeast unveiled in October 2025, and posting them on your own TikTok, Instagram Reels, YouTube Shorts or X account. You get paid per 1,000 verified views, at a rate each campaign sets, until its budget runs out. On December 24, 2026, Vyro's campaign board showed rates from **$0.75 to $2.10 per 1,000 views**, and most campaigns need 5,000 views on a post before it earns.
 
-This guide covers how Vyro works, what it pays, what the public site does and doesn't say, and how it compares with fixed-pay clipping.
+This guide covers how Vyro works, what it pays, its payout rules, and how it compares with fixed-pay clipping.
 
 ## What is Vyro?
 
-Vyro is a clipping marketplace. Brands and creators fund campaigns, and clippers post short clips of their content on their own accounts. MrBeast unveiled it in October 2025, as [Tubefilter reported](https://www.tubefilter.com/2025/10/14/mrbeast-vyro-clipping-platform/) at the time. Later coverage calls it Beast Industries' clipping platform. At launch, Vyro ran a $300,000 reward pool for clips of Beast Games Season 2, according to The Keyword.
+Vyro is a clipping marketplace. Brands and creators fund campaigns, and clippers post short clips of their content on their own accounts. MrBeast unveiled it in October 2025, as [Tubefilter reported](https://www.tubefilter.com/2025/10/14/mrbeast-vyro-clipping-platform/) at the time. Later coverage calls it Beast Industries' clipping platform. Early on, Vyro ran a $300,000 reward pool for clips of Beast Games Season 2, according to The Keyword.
 
 Today, Vyro's homepage speaks mainly to brands. It says a campaign can run on four platforms at once: TikTok, Instagram Reels, YouTube Shorts and X.
 
@@ -24,30 +24,35 @@ Two details on the brand side matter to clippers. Brands aren't charged for flag
 
 ## How much does Vyro pay?
 
-Vyro pays per 1,000 verified views, and each campaign sets its own rate. The public site doesn't list clipper rates, and campaign listings sit behind a sign-in. Third-party checks give a rough range:
+Vyro pays per 1,000 verified views, and each campaign sets its own rate. You can see the rates on Vyro's [campaign board](https://vyro.com/campaigns) without signing in. These are some we saw on December 24, 2026:
 
-| Source | What it reported |
-| --- | --- |
-| FindClout, checked 27 September 2026 | Vyro listings paying $1 to $2 per 1,000 views |
-| Several clipping-tool blogs in 2026 | About $3 per 1,000 views |
+| Campaign | Rate per 1 million views | Per 1,000 views |
+| --- | --- | --- |
+| Beast Games Season 3 episodes | $750 | $0.75 |
+| MrBeast main channel video | $1,000 | $1.00 |
+| A podcast promotion | $2,100 | $2.10 |
 
-Treat these as a guide, not a promise. Rates change by campaign, and the blogs above sell clipping tools.
+Treat these as a snapshot, not a promise. Several were already locked for new posts, so new campaigns fill up fast. One clip can earn up to **$1,000**, whatever its views.
 
-**Worked example:** you post 10 clips on a campaign paying $1.50 per 1,000 verified views. Seven get under 3,000 views each and earn $15 between them. Two get 20,000 views and earn $60. One gets 150,000 views and earns $225. That's **$300 for 10 clips**, and most of it came from one clip. If the budget had run out first, the big clip might have earned less.
+**Worked example:** you post 10 clips on a campaign paying $1.50 per 1,000 verified views. Seven get under 5,000 views each and earn nothing, because most campaigns need 5,000 views per post. Two get 20,000 views and earn $60. One gets 150,000 views and earns $225. That's **$285 for 10 clips**, and most of it came from one clip. If the budget had run out first, the big clip might have earned less.
 
 For how per-view pay works in general, read [CPM meaning in clipping](/glossary/cpm-meaning-clipping).
 
-## What Vyro's public site doesn't say
+## Vyro's payout rules
 
-Some clipping blogs quote Vyro's payout rules in detail. We couldn't confirm them on Vyro's public pages in December 2026. The site doesn't state:
+These come from Vyro's [help center](https://vyro.com/help/earnings-and-payments) and [Creator Terms](https://vyro.com/creator-terms), checked on December 24, 2026:
 
-- What share of the brand's rate reaches the clipper
-- Minimum view counts per post
-- When earnings become available, or how often you can withdraw
-- Payout methods, withdrawal minimums or fees
-- Follower, age or country requirements
+| Rule | What Vyro says |
+| --- | --- |
+| Minimum views | Most campaigns need 5,000 views on each post. Views on different posts don't add up |
+| When money is ready | Usually 7 to 10 days after the campaign ends |
+| How you get paid | Through Whop, to a bank account, PayPal, Venmo, mobile wallet or crypto, depending on your country |
+| How often | One withdrawal every 7 days |
+| Withdrawal minimum | The help center says $10, but the newer Creator Terms say $25 |
+| Who can join | People aged 18 or over who pass an identity check. Some countries can't be paid |
+| Followers | No general minimum, but a campaign can set one |
 
-These may be shown inside the app after you sign up. Read them there before you put in hours, and keep a note of the terms for each campaign you join.
+We couldn't find what share of a brand's rate reaches the clipper. Rules change, so read the help center and the campaign brief before you put in hours.
 
 ## Is Vyro clipping legit?
 
@@ -65,7 +70,7 @@ Never pay anyone who promises access to Vyro campaigns or guaranteed views. For 
 | --- | --- | --- |
 | Who posts the clip | You, on your own accounts | The creator, on their channels |
 | How you're paid | Per 1,000 verified views | An agreed price per clip, batch or month |
-| Typical pay | About $1 to $3 per 1,000 views (third-party checks) | $15 to $35 per simple clip, $50 to $75+ for complex edits |
+| Typical pay | $0.75 to $2.10 per 1,000 views on its board (December 24, 2026) | $15 to $35 per simple clip, $50 to $75+ for complex edits |
 | Do your accounts matter? | Yes, reach drives earnings | No, your samples matter |
 | How steady | Low | High |
 
@@ -76,7 +81,7 @@ Many clippers do both: one or two fixed-pay clients for a steady base, and a few
 ## How to start clipping on Vyro
 
 1. **Sign up as a creator** on Vyro and connect the accounts you'll post from.
-2. **Read each campaign's brief** in full: the rate, the budget left, what counts as on-brief, and the payout terms shown in the app.
+2. **Read each campaign's brief** in full: the rate, the budget left, what counts as on-brief, and the minimum views per post.
 3. **Start with one campaign** that fits content you already understand.
 4. **Post your best few clips** rather than many weak ones, since off-brief posts earn nothing.
 5. **Track views and earnings** per clip, so you know your real rate per hour.
@@ -91,7 +96,7 @@ Vyro clipping is cutting short clips for campaigns on Vyro and posting them on y
 
 ### How much does Vyro pay per 1,000 views?
 
-Each campaign sets its own rate, and Vyro doesn't publish clipper rates on its public site. Third-party checks in 2026 reported about $1 to $3 per 1,000 views. Check the rate and the remaining budget on each campaign before you post.
+Each campaign sets its own rate. On December 24, 2026, Vyro's campaign board showed $0.75 to $2.10 per 1,000 views, and a clip can earn up to $1,000. Check the rate and the remaining budget on each campaign before you post.
 
 ### Is Vyro clipping legit?
 
@@ -99,7 +104,7 @@ Vyro is a real platform with a public launch and press coverage. Pay still depen
 
 ### Do you need followers to clip for Vyro?
 
-Vyro's public site doesn't list a follower minimum. You post on your own accounts, though, so accounts with more reach tend to earn more. Check any account rules inside the app when you sign up.
+Vyro has no general follower minimum, but a campaign can ask for one. You post on your own accounts, so accounts with more reach tend to earn more. Most campaigns also need 5,000 views on a post before it pays.
 
 ### Can you clip for Vyro and take freelance clipping jobs?
 

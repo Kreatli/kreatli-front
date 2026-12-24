@@ -16,7 +16,7 @@ Copy this and fill in the brackets.
 >
 > **Deliverables:** [Number] [vertical clips / long videos] a week, [length] each, [9:16 / 16:9], with [captions / B-roll / music / sound effects]. [Number] revision rounds included.
 >
-> **Tools:** [Premiere Pro / CapCut / DaVinci Resolve / Final Cut Pro]. We share files through [Google Drive / Dropbox / Frame.io].
+> **Tools:** [Adobe Premiere / CapCut / DaVinci Resolve / Final Cut Pro]. We share files through [Google Drive / Dropbox / Frame.io].
 >
 > **Turnaround:** First cut within [24 / 48 / 72] hours of receiving footage.
 >
@@ -48,7 +48,7 @@ Keep requirements to what you can check from a portfolio:
 - **Samples in your niche or format.** A gaming editor and a podcast editor make different choices.
 - **Software you need.** Name it only if it matters, for example if you share project files.
 - **Hook and pacing skills.** Ask for clips where the first seconds hold attention.
-- **Caption work.** Most short-form viewers watch with the sound off.
+- **Caption work.** Many people watch with the sound off.
 - **Reliability.** Ask how many clients they edit for and their usual turnaround.
 
 Skip "5+ years of experience" or "a film degree" unless you truly need them. For creator work, the right samples matter far more than years or degrees.

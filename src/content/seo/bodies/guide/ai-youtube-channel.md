@@ -12,7 +12,7 @@ Google's results mix them. A list of "channels to follow" is the first kind. A R
 
 ## A faceless AI channel
 
-A **faceless AI channel** is the second kind. The owner never appears. Finance, history, science, a story, or an original character can carry the picture without a face. A [faceless channel](/glossary/faceless-channel-meaning) is the older name for that setup. The AI part is only how the draft gets made.
+A **faceless AI channel** is the second kind. The owner never appears. Finance, history, science, a story, or an original character can carry the picture without a face. A [faceless channel](/glossary/faceless-channel-meaning) is the older name for that setup. The AI part is only how the draft gets made. Be careful with money, health and legal topics: YouTube won't let a channel earn if an AI persona poses as a human expert and gives advice on them.
 
 Keep one look. Same caption style, same voice, same character or same kind of footage. A viewer should know the channel from one frame.
 
@@ -62,9 +62,9 @@ Monday you write the sheet: topic, character, voice, caption style.
 
 Tuesday and Wednesday you generate three shorts and throw out the takes where the face, the clothes, or the words break.
 
-Thursday you cut one short yourself, so you know the edit. Friday you post the job for the other two, at the $30 to $50 band, because you already picked the takes. Next week the editor does all three, and you only watch them once before they go up.
+Thursday you cut one short yourself, so you know the edit. Friday you post the job for the other two, at the $30 to $50 band, because you want captions, a new opening and light cleanup. Next week the editor does all three, and you only watch them once before they go up.
 
-Three shorts at $40 is $120 for that week. That $40 is the mid band, for a cleanup on a draft you supplied. If the editor also builds the pictures, use the $50 to $75 band.
+From the next week, three shorts at $40 is $120 a week. That $40 is the mid band, for a cleanup on a draft you supplied. If the editor also builds the pictures, use the $50 to $75 band.
 
 ## FAQ
 

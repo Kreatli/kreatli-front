@@ -79,7 +79,7 @@ Up against an agency quote? See how [clipping agency pricing](/compare/clipping-
 
 ## Set up a retainer
 
-Say a creator wants **20 podcast clips a week** at a mid-level style:
+Say a creator wants **20 podcast clips a week** in a simple style:
 
 - Per-clip rate: $28
 - Weekly at that rate: $560
@@ -122,7 +122,7 @@ On Kreatli Marketplace, creators post [clipping jobs](/clipping-jobs) and set th
 
 ### How much should I charge for video editing as a beginner?
 
-With strong samples, $12 to $20 per simple clip is a fair start for your first few clients. Raise your rate within about a month, once you have repeat work and feedback to show.
+With strong samples, $15 to $20 per simple clip is a fair start for your first few clients. Raise your rate within about a month, once you have repeat work and feedback to show.
 
 ### How much do video editors charge per clip?
 

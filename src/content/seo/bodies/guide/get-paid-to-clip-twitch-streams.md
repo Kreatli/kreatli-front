@@ -12,7 +12,7 @@ Twitch discovery is hard. Many streamers rely on TikTok, YouTube Shorts, and Ree
 
 ### Clipping campaigns
 
-Some streamers and brands run campaigns where any approved clipper can post clips on their own accounts and earn per view. Pay commonly advertised is roughly **$0.50–$3 per 1,000 views**, usually with **minimum view thresholds** and **payout caps**. Read the [clipping campaign definition](/glossary/what-is-a-clipping-campaign) if you are new to the model.
+Some streamers and brands run campaigns where any approved clipper can post clips on their own accounts and earn per view. Pay commonly advertised is roughly **$0.50 to $3 per 1,000 views**, usually with **minimum view thresholds** and **payout caps**. Read the [clipping campaign definition](/glossary/what-is-a-clipping-campaign) if you are new to the model.
 
 ### Agencies and creator teams
 
@@ -42,8 +42,8 @@ Twitch has a built-in clip tool that lets viewers and the streamer grab short mo
 | | Twitch clip tool | Full VOD editing |
 | --- | --- | --- |
 | Speed | Instant | Takes review and edit time |
-| Control | Limited trimming | Full control over cuts, captions, framing |
-| Format | Twitch's native clip | Custom 9:16 exports for each platform |
+| Control | Trim, simple portrait layouts and captions | Full control over cuts, captions, framing |
+| Format | Landscape and portrait versions, up to 60 seconds | Custom 9:16 exports for each platform |
 | Best for | Marking moments, community clips | Finished Shorts, TikToks, Reels, highlight videos |
 
 The smart workflow uses both. Community and mod clips act as **free timestamps**. You use them to find moments fast, then pull the full-quality footage from the VOD and edit properly.
@@ -69,8 +69,8 @@ Ask early about **music**. DMCA-protected music in a stream can cause takedowns 
 
 Typical ranges for stream clips:
 
-- **Simple clips from timestamped moments:** around $15–$35 per clip
-- **Full VOD review plus gaming edits, SFX, memes, or motion graphics:** $50–$75+ per clip
+- **Simple clips from timestamped moments:** around $15 to $35 per clip
+- **Full VOD review plus gaming edits, SFX, memes, or motion graphics:** $50 to $75+ per clip
 - **Weekly packages:** a set number of clips per stream or per week, billed weekly or monthly
 
 Full VOD review should cost more than working from timestamps, because finding the moments is part of the work. Price that in.
@@ -106,7 +106,7 @@ Not safely. Posting another streamer's content without permission can lead to ta
 
 ### How much do Twitch clippers make?
 
-Freelance stream clips typically pay $15–$35 for simple work and $50–$75+ for complex gaming edits. Campaign clippers earn per view, so income varies widely from week to week.
+Freelance stream clips typically pay $15 to $35 for simple work and $50 to $75+ for complex gaming edits. Campaign clippers earn per view, so income varies widely from week to week.
 
 ### Do I need to watch the whole VOD?
 
@@ -114,4 +114,4 @@ Not usually. Use community clips, stream markers, and chat spikes to locate mome
 
 ### What software do Twitch clippers use?
 
-Most use CapCut, Premiere Pro, or DaVinci Resolve for editing, plus a tool for downloading VODs and an auto-caption tool for a first pass. Pick one editor and build templates to speed up repeat work.
+Most use CapCut, Adobe Premiere, or DaVinci Resolve for editing, plus a tool for downloading VODs and an auto-caption tool for a first pass. Pick one editor and build templates to speed up repeat work.

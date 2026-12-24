@@ -65,7 +65,7 @@ On Kreatli Marketplace, creators hire clippers for steps 2 to 4 and post the cli
 ## Related terms
 
 - [Podcast clipping](/glossary/podcast-clipping-meaning): repurposing for audio-first shows
-- [Faceless channel](/glossary/faceless-channel-meaning): channels often built almost entirely on reused or compiled material
+- [Faceless channel](/glossary/faceless-channel-meaning): channels where the creator never shows their face on camera
 
 ## FAQ
 

@@ -30,7 +30,7 @@ If you search for a TikTok video editor for hire, you'll land in one of these pl
 
 ### Clipping marketplaces
 
-A clipping-focused marketplace saves the most sorting time because everyone there works on short vertical clips. On **Kreatli Marketplace** you can post a job with your pay type (per project, hourly, monthly, or yearly) and let clippers apply, or browse clipper profiles yourself. Kreatli does not screen clippers for you, so check their samples before you hire.
+A clipping-focused marketplace saves the most sorting time because everyone there works on short vertical clips. On **Kreatli Marketplace** you can post a job with your pay type (per clip, per project, hourly, monthly, or yearly) and let clippers apply, or browse clipper profiles yourself. Kreatli does not screen clippers for you, so check their samples before you hire.
 
 ### General freelance sites
 
@@ -86,13 +86,13 @@ The strongest candidate is often neither the cheapest nor the flashiest. It is t
 
 ## Test before you commit
 
-Give your top candidates the same short source segment and the same brief, and pay for a small test of one to three clips. Compare moment choice, hook strength, captions, turnaround, and how they handle one round of feedback. Simple clips typically cost **$15–$35 each**, and complex gaming or motion edits run **$50–$75+**.
+Give your top candidates the same short source segment and the same brief, and pay for a small test of one to three clips. Compare moment choice, hook strength, captions, turnaround, and how they handle one round of feedback. Simple clips typically cost **$15 to $35 each**, and complex gaming or motion edits run **$50 to $75+**.
 
 For the full process from job post to onboarding, read the [guide to hiring a clipper](/guides/how-to-hire-a-clipper).
 
 ## Start your search
 
-The fastest way to find a TikTok clipper is to let qualified clippers come to you. [Post a clipping job](/jobs/create) on Kreatli Marketplace with your niche, source footage, weekly volume, style references, and pay type. Posting is free, and you can compare applications and profiles before you commit to anyone.
+The fastest way to find a TikTok clipper is to let clippers come to you. [Post a clipping job](/jobs/create) on Kreatli Marketplace with your niche, source footage, weekly volume, style references, and pay type. Posting is free, and you can compare applications and profiles before you commit to anyone.
 
 ## FAQ
 

@@ -1,6 +1,6 @@
 # Hire a Podcast Clipper
 
-If you want to **hire a podcast clipper**, post a clipping job on **Kreatli Marketplace**, review clippers who specialize in talking-head and interview shorts, and receive finished vertical clips ready for your TikTok, Reels, and YouTube Shorts. You agree project, hourly, or monthly pay upfront, so your costs do not depend on how many views a clip gets.
+If you want to **hire a podcast clipper**, post a clipping job on **Kreatli Marketplace**, review clippers who specialize in talking-head and interview shorts, and receive finished vertical clips ready for your TikTok, Reels, and YouTube Shorts. You agree pay per clip, project, hour, or month upfront, so your costs do not depend on how many views a clip gets.
 
 This is **labor hire**: your clipper delivers clips to **you**, and you publish on **your channels**. It is not a CPM clipping campaign where someone posts on their own account and earns per 1,000 views. If that distinction matters for your workflow, see [clipping marketplace vs. video editor marketplace](/compare/clipping-marketplace-vs-video-editor-marketplace).
 
@@ -8,7 +8,7 @@ This is **labor hire**: your clipper delivers clips to **you**, and you publish 
 
 A podcast clipper watches your full episodes (video, or audio with a static video feed), finds high-retention moments, and edits them into vertical shorts. Strong podcast clippers understand:
 
-- **Hook-first pacing**: the best quote or tension beat lands in the first 2–3 seconds ([why the first 3 seconds matter](/glossary/video-hook-first-3-seconds))
+- **Hook-first pacing**: the best quote or tension beat lands in the first 2 to 3 seconds ([why the first 3 seconds matter](/glossary/video-hook-first-3-seconds))
 - **Talking-head framing**: jump cuts, punch-in zooms, and caption timing that keep eyes on screen
 - **Episode context**: which guest lines stand alone without the full conversation
 - **Brand consistency**: your caption style, lower-thirds, and cover frames week over week
@@ -19,12 +19,12 @@ They are not general long-form editors. Their skill is repurposing audio-first c
 
 | Deliverable | Typical spec |
 | --- | --- |
-| **Format** | 9:16 vertical MP4, 30–90 seconds per clip |
+| **Format** | 9:16 vertical MP4, 30 to 90 seconds per clip |
 | **Captions** | Burned-in, keyword-highlighted, synced to speech |
 | **Source** | Full episode file (Riverside or similar multi-cam, or static cam) |
-| **Cadence** | 8–15 clips per episode, or 20–40 clips per week on retainer |
+| **Cadence** | 8 to 15 clips per episode, or 20 to 40 clips per week on retainer |
 | **Destination** | Your TikTok, Instagram Reels, YouTube Shorts (you publish) |
-| **Turnaround** | 24–72 hours per episode batch is common |
+| **Turnaround** | 24 to 72 hours per episode batch is common |
 
 ## What to include in your podcast clipping job post
 
@@ -39,9 +39,9 @@ A clear job post gets you relevant applicants and accurate quotes. Before you po
 - **Platforms**: TikTok, Reels, Shorts, LinkedIn, or all of them
 - **Timestamps**: whether you will mark moments or expect the clipper to review the full episode
 - **No-go zones**: sponsor reads, off-the-record segments, or guest topics you do not want clipped
-- **Pay type**: per project, hourly, or monthly, plus your preferred payment method
+- **Pay type**: per clip, per project, hourly, or monthly, plus your preferred payment method
 
-On Kreatli Marketplace, you can set the job as project-based, part-time, or full-time and list skills like captioning or multi-cam editing. For a ready-made structure, use the [clipper job post template](/guides/how-to-write-a-clipper-job-post).
+On Kreatli Marketplace, you can set the job as project-based, part-time, or full-time and pick up to three skills, such as Clipping or Short-form Video, and describe caption or multi-cam work in the job text. For a ready-made structure, use the [clipper job post template](/guides/how-to-write-a-clipper-job-post).
 
 ## Podcast clipper pricing
 
@@ -49,10 +49,11 @@ Podcast clips are usually one of the more affordable clipping formats because th
 
 | Scope | Typical price |
 | --- | --- |
-| Simple talking-head clip with captions | $15–$35 per clip |
-| Multi-cam clip with B-roll or motion graphics | $50–$75+ per clip |
-| Full episode review plus 8–15 clips | Quoted as a batch |
-| Weekly pipeline for 2–4 episodes | Monthly retainer |
+| Simple talking-head clip with captions | $15 to $35 per clip |
+| Clip with B-roll or branded captions | $30 to $50 per clip |
+| Clip with heavy motion graphics | $50 to $75+ per clip |
+| Full episode review plus 8 to 15 clips | Quoted as a batch |
+| Weekly pipeline for 2 to 4 episodes | Monthly retainer |
 
 Timestamps you provide lower the cost, because the clipper spends less time hunting for moments. If your show runs weekly, a monthly rate is easier to manage than per-clip invoices. To model a budget before you post, try the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator), and see [how much to pay clippers](/guides/how-much-to-pay-clippers) for a fuller breakdown.
 
@@ -60,7 +61,7 @@ Timestamps you provide lower the cost, because the clipper spends less time hunt
 
 1. **Post your job brief**: describe your show format, ideal clip length, caption style, and how many clips per episode you want.
 2. **Review clipper profiles**: look for podcast or interview clipping samples, not general wedding or travel reels.
-3. **Run a paid trial**: send one episode and ask for 3–5 clips to check moment selection and caption style.
+3. **Run a paid trial**: send one episode and ask for 3 to 5 clips to check moment selection and caption style.
 4. **Agree scope and price**: set a per-batch rate or a monthly rate for an ongoing pipeline.
 5. **Receive finished clips**: download the vertical files, request revisions, and publish on your channels.
 
@@ -83,7 +84,7 @@ Ask how they would handle a quiet episode with fewer standout moments. A thought
 
 ### How many clips should I get per podcast episode?
 
-Most interview shows aim for **8–15 clips per hour-long episode**. Solo commentary podcasts might ship **5–10**. Start with a smaller trial batch of about 5 clips to align on hook style before scaling to a full episode or weekly pipeline.
+Most interview shows aim for **8 to 15 clips per hour-long episode**. Solo commentary podcasts might ship **5 to 10**. Start with a smaller trial batch of about 5 clips to align on hook style before scaling to a full episode or weekly pipeline.
 
 ### Do podcast clippers need video, or is audio enough?
 
@@ -91,7 +92,7 @@ Video is strongly preferred, because even a static wide shot with captions usual
 
 ### How much does it cost to hire a podcast clipper?
 
-Simple talking-head podcast clips typically cost **$15–$35 per clip**, while multi-cam clips with B-roll or motion graphics run **$50–$75+**. Weekly shows often move to a monthly rate once the workflow is stable.
+Simple talking-head podcast clips typically cost **$15 to $35 per clip**, clips with B-roll run **$30 to $50**, and heavy motion graphics run **$50 to $75+**. Weekly shows often move to a monthly rate once the workflow is stable.
 
 ### Should I hire one podcast clipper or rotate freelancers?
 

@@ -1,4 +1,4 @@
-# How to Write a Clipper Job Post (With Template)
+# Clipper Job Post: How to Write a Video Editor Job Post for Clips
 
 Good clippers skip vague job posts. If your post says "need video editor for TikTok, DM rates," qualified clippers cannot tell whether the job is a quick caption pass, full VOD review, a weekly retainer, or a chaotic revision loop. A strong **clipper job description** states the content type, source footage, deliverables, style, volume, and budget. **Kreatli Marketplace** works best when creators post clear clipping jobs like that.
 
@@ -24,7 +24,7 @@ Name your niche in the first sentence. "Video editor needed" is weaker than "Pod
 Useful examples:
 
 - YouTube Shorts clipper for a fitness education channel
-- TikTok clipper for a beauty creator
+- TikTok clipper for a beauty creator (see [where to find a TikTok clipper](/guides/how-to-find-a-tiktok-clipper))
 - Twitch clipper for gaming highlights
 - Podcast clipper for founder interviews
 - Faceless YouTube editor for finance explainers
@@ -121,13 +121,13 @@ For short-form clipping, common structures include:
 
 If you are unsure, start with a paid trial. For example:
 
-> Budget: $150-$250 for a trial batch of five clips. If the fit is good, I want an ongoing weekly batch.
+> Budget: $150 to $250 for a trial batch of five clips. If the fit is good, I want an ongoing weekly batch.
 
 For pricing context, read [how much to pay clippers](/guides/how-much-to-pay-clippers) and [cost to hire a video editor](/guides/cost-to-hire-a-video-editor), or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 
 ## Example job post
 
-> I need a short-form editor for a weekly podcast about creator business. Each episode is 45-60 minutes. I will provide the recording, transcript, and 5-8 suggested timestamps. I need 8 vertical clips per week, 30-60 seconds each, exported for YouTube Shorts, TikTok, and Instagram Reels. Please add readable burned-in captions, remove dead air, and create hooks that make sense without the full episode. Style references: [links]. Budget is $250-$400 for the first batch, with weekly work available if the fit is strong.
+> I need a short-form editor for a weekly podcast about creator business. Each episode is 45-60 minutes. I will provide the recording, transcript, and 5-8 suggested timestamps. I need 8 vertical clips per week, 30-60 seconds each, exported for YouTube Shorts, TikTok, and Instagram Reels. Please add readable burned-in captions, remove dead air, and create hooks that make sense without the full episode. Style references: [links]. Budget is $250 to $400 for the first batch, with weekly work available if the fit is strong.
 
 That post gives clippers enough information to self-select and quote honestly.
 
@@ -228,6 +228,10 @@ You can, but you will get noisier applications. A range helps editors decide whe
 ### What should a clipper job description include?
 
 A clipper job description should name your niche and platform, describe the source footage and its length, list deliverables (number of clips, length, format, captions), link style references, and state a timeline and budget. The template above covers all of these.
+
+### How do I write a job post for an AI video editor?
+
+Say which parts you want done with AI and which parts need a person. Name the tools you accept, who pays for the credits, and whether the editor must hand over prompts and project files. Ask for one sample made the same way, and say that a person must check every clip before delivery.
 
 ### What should I do next?
 

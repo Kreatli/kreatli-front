@@ -33,7 +33,7 @@ Strong signs include:
 - **Clean text design** - captions and callouts are readable on mobile.
 - **Niche fit** - finance, true crime, gaming, and education all need different tone.
 
-If your channel uses AI voice, AI images, or AI video tools, ask how the editor keeps the result from feeling generic. AI can speed production, but human curation still matters.
+If your channel uses AI voice, AI images, or AI video tools, ask how the editor keeps the result from feeling generic. AI can speed production, but human curation still matters. Our [AI YouTube channel guide](/guides/ai-youtube-channel) shows which steps to hand over.
 
 ## Pricing and scope
 
@@ -46,7 +46,7 @@ Faceless editing ranges widely because the editor may need to source every visua
 | AI-assisted video | Prompting, cleanup, consistency |
 | Monthly channel package | Scripts, voiceovers, edits, thumbnails, clips |
 
-Simple Shorts from provided assets may cost **$25-$60 per clip**. Long-form faceless videos often cost more because sourcing, pacing, graphics, and revisions take time. If you provide script, voiceover, brand assets, and approved footage sources, editors can quote more accurately. For short-form benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers), or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
+Simple Shorts from provided assets usually cost **$15 to $35 per clip**, or **$30 to $50** if the editor adds B-roll. Long-form faceless videos often cost more because sourcing, pacing, graphics, and revisions take time. If you provide script, voiceover, brand assets, and approved footage sources, editors can quote more accurately. For short-form benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers), or estimate a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 
 ## What to prepare before you hire
 

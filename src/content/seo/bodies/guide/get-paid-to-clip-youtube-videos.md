@@ -28,7 +28,7 @@ Creators who stream on YouTube need the same VOD workflow Twitch streamers do: r
 
 ### Campaign clipping
 
-Some YouTubers and brands fund campaigns where clippers post clips on their own accounts and earn per 1,000 views. Commonly advertised rates are roughly **$0.50–$3 per 1,000 views**, with view minimums and payout caps. This can pay well if you are good at distribution, but income is unpredictable.
+Some YouTubers and brands fund campaigns where clippers post clips on their own accounts and earn per 1,000 views. Commonly advertised rates are roughly **$0.50 to $3 per 1,000 views**, with view minimums and payout caps. This can pay well if you are good at distribution, but income is unpredictable.
 
 ## How to find YouTubers who need a clipper
 
@@ -44,9 +44,9 @@ The best prospects have a strong long-form channel but a weak or empty Shorts ta
 ### Where to search
 
 - **Kreatli Marketplace.** Creators post [clipping jobs](/clipping-jobs) with deliverables, pay type, and schedule listed up front. Apply with a cover letter and relevant samples.
-- **YouTube itself.** Search your niche, sort by recent uploads, and note channels that fit the gap above.
+- **YouTube itself.** Search your niche, open the filters and pick This week or This month, then note channels that fit the gap above.
 - **Creator Discords and communities.** Many YouTubers post editor openings to their own communities first.
-- **Direct outreach.** Use the business email on the channel's About page.
+- **Direct outreach.** Click the channel description to open the About section, then select View email address. Not every channel adds one.
 
 ### Pitch with proof
 
@@ -58,9 +58,9 @@ Fixed-pay ranges for freelance clip work typically look like this:
 
 | Clip type | Typical pay |
 | --- | --- |
-| Simple talking-head or podcast clip | $15–$35 per clip |
-| Commentary or education with text and B-roll | Middle of the range or higher |
-| Gaming, heavy motion graphics, or sound design | $50–$75+ per clip |
+| Simple talking-head or podcast clip | $15 to $35 per clip |
+| Commentary or education with text and B-roll | $30 to $50 per clip |
+| Gaming, heavy motion graphics, or sound design | $50 to $75+ per clip |
 | Monthly retainer | A set number of clips per week for a fixed monthly price |
 
 Retainers are the goal. They make your income predictable and let you build templates around one creator's style. For a deeper breakdown, see [how much clippers make](/guides/how-much-do-clippers-make).
@@ -92,11 +92,11 @@ When a YouTuber hires you, they are authorizing you to edit their content, and t
 
 ### How do I get YouTube clipper jobs?
 
-Build 5 to 10 vertical samples in one niche, then apply to clipping jobs on marketplaces like Kreatli and pitch creators directly with a sample cut from their own content. Target channels with strong long-form views but few Shorts.
+Build 3 to 5 vertical samples in one niche, then apply to clipping jobs on marketplaces like Kreatli and pitch creators directly with a sample cut from their own content. Target channels with strong long-form views but few Shorts.
 
 ### How much do YouTube clippers get paid?
 
-Freelance YouTube clips typically pay $15–$35 for simple talking-head or podcast clips and $50–$75+ for complex gaming or motion work. Many clippers move clients to monthly retainers once the relationship is stable.
+Freelance YouTube clips typically pay $15 to $35 for simple talking-head or podcast clips and $50 to $75+ for complex gaming or motion work. Many clippers move clients to monthly retainers once the relationship is stable.
 
 ### Can I clip YouTube videos and post them on my own channel?
 

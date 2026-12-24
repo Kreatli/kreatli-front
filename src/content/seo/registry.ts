@@ -68,7 +68,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Lead with vetting + no 20% flat seller cut',
     relatedSlugs: ['clipping-marketplace-vs-video-editor-marketplace', 'kreatli-vs-upwork'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'fiverr alternative for hiring clippers', volume: null },
       secondary: [{ query: 'fiverr clipper', variants: ['fiverr clippers'], volume: 40 }],
@@ -104,7 +104,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Upwork\'s Connects system is the pain point to address',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-discord-clipping-communities'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'upwork alternative for clippers', volume: null },
       secondary: [
@@ -150,7 +150,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Trust/accountability angle — no ghosting, no scams',
     relatedSlugs: ['kreatli-vs-upwork', 'kreatli-vs-whop-clips'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipping discord', variants: ['discord clipping'], volume: 1300 },
       secondary: [
@@ -237,8 +237,8 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'clipper',
     slug: 'kreatli-vs-vyro',
-    title: 'Vyro vs Kreatli: Clipping Campaigns or Hiring a Clipper?',
-    seoTitle: 'Vyro vs Kreatli: CPM Campaigns or Hiring',
+    title: 'Vyro vs Kreatli: Is Vyro Legit and How Does It Pay?',
+    seoTitle: 'Vyro vs Kreatli: Is Vyro Legit?',
     metaDescription: 'Vyro vs Kreatli compared: how Vyro\'s per-view clipping works, is Vyro legit, and hiring a clipper for agreed pay with clips on your own channel.',
     primaryKeyword: 'Vyro vs Kreatli',
     searchIntent: 'commercial',
@@ -247,7 +247,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'CPM payout risk vs guaranteed project pay',
     relatedSlugs: ['kreatli-vs-whop-clips', 'kreatli-vs-clipaffiliates', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-16',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'vyro vs kreatli', variants: ['kreatli vs vyro'], volume: null },
       secondary: [{ query: 'is vyro legit', volume: 320 }],
@@ -287,7 +287,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Smaller search volume — low effort, still worth it',
     relatedSlugs: ['kreatli-vs-vyro', 'kreatli-vs-whop-clips', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipaffiliates', variants: ['clipaffiliate', 'clipaffiliates.com'], volume: 1600 },
       secondary: [
@@ -478,7 +478,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-6: expanded from a definition to cover the job, pay and how to start (clipper job / clipper work meaning queries)',
     relatedSlugs: ['how-to-become-a-clipper', 'how-much-do-clippers-make', 'cpm-meaning-clipping'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'what is a clipper', variants: ['what are clippers', 'what is clipper'], volume: 5400 },
       secondary: [
@@ -526,7 +526,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'what-is-a-clipping-marketplace',
-    title: 'What Is a Clipping Marketplace?',
+    title: 'What Is a Clipping Marketplace or Clipping Agency?',
     metaDescription: 'What is a clipping marketplace, and what is a clipping agency? How each one works, who does the managing, what you pay for and how to pick.',
     primaryKeyword: 'what is a clipping marketplace',
     searchIntent: 'informational',
@@ -568,6 +568,11 @@ export const SEO_PAGES: SeoPage[] = [
       ],
       exceptions: [
         {
+          rule: 'primary-low-demand',
+          reason: 'The title names both the marketplace and the agency. The exact agency phrase would push out the main search, and /compare/clipping-agency-vs-clipping-marketplace owns "clipping agency"',
+          ticket: 'SEO-126',
+        },
+        {
           rule: 'intro-primary',
           reason: 'Glossary "what is" page: the opening answer defines a clipping marketplace ("A clipping marketplace is ..."), which answers the search',
           ticket: 'SEO-40',
@@ -589,7 +594,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-7: retitled for "cpm meaning clipping" / "cpm meaning whop" queries (pos 7, 0.3% CTR); added Whop section. SEO-54: shorter answer-first title and meta (pos 4.7, 0.1% CTR), CPM vs fixed pay box',
     relatedSlugs: ['clipper-pay-rates', 'kreatli-vs-whop-clips', 'payout-cap-meaning'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'cpm meaning clipping',
@@ -637,6 +642,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'what-is-a-clipper', 'podcast-clipping-meaning'],
     publishedAt: '2026-07-01',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'what is b-roll', variants: ['what is b roll', 'what is a b roll'], volume: 22200 },
       secondary: [
@@ -676,8 +682,8 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'jump-cut-definition',
-    title: 'What Is a Jump Cut?',
-    metaDescription: 'A jump cut removes time from a continuous shot. Why jump cuts are the default edit for talking-head clips and how to use them without feeling choppy.',
+    title: 'What Is a Jump Cut? Definition and Examples',
+    metaDescription: 'What is a jump cut? The jump cut definition, real examples from podcast and tutorial clips, and how to use the edit without it feeling choppy.',
     primaryKeyword: 'what is a jump cut',
     searchIntent: 'informational',
     wave: 1,
@@ -685,6 +691,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['what-is-b-roll', 'what-is-a-clipper', 'video-hook-first-3-seconds'],
     publishedAt: '2026-07-01',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'what is a jump cut', variants: ['what are jump cuts'], volume: 2400 },
       secondary: [
@@ -783,7 +790,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['talking-head-edit', 'repurposing-content-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'podcast clipping',
@@ -842,7 +849,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'video-hook-first-3-seconds', 'repurposing-content-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: '9:16 aspect ratio',
@@ -919,23 +926,27 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'video-retention-rate-meaning',
-    title: 'What Is Retention Rate in Short-Form Video?',
-    metaDescription: 'Video retention rate, also called audience retention, shows how much of a clip people watch. How to read retention curves and the edits that improve them.',
-    primaryKeyword: 'video retention rate',
+    title: 'What Is Audience Retention in Short-Form Video?',
+    metaDescription: 'What is audience retention? It shows how much of a video people watch. How to read a retention curve, what a good rate looks like and how to improve it.',
+    primaryKeyword: 'audience retention',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['video-hook-first-3-seconds', 'jump-cut-definition', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
-        query: 'video retention rate',
-        variants: ['retention rate in short-form video', 'video retention rate meaning'],
-        volume: 30,
+        query: 'audience retention',
+        variants: ['what is audience retention'],
+        volume: 1000,
       },
-      secondary: [{ query: 'audience retention', volume: 1000 }, { query: 'viewer retention', volume: 480 }],
+      secondary: [
+        { query: 'viewer retention', volume: 480 },
+        { query: 'video retention', volume: 390 },
+        { query: 'video retention rate', variants: ['video retention rate meaning'], volume: 30 },
+      ],
       questions: [
         {
           id: 'good',
@@ -1041,7 +1052,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['jump-cut-definition', 'talking-head-edit', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'l-cut and j-cut',
@@ -1068,8 +1079,8 @@ export const SEO_PAGES: SeoPage[] = [
         },
         {
           id: 'software',
-          label: 'Can you make L-cuts and J-cuts in CapCut or Premiere Pro?',
-          headingPhrases: ['capcut or premiere pro'],
+          label: 'Can you make L-cuts and J-cuts in CapCut or Adobe Premiere?',
+          headingPhrases: ['capcut or adobe premiere'],
         },
       ],
       ownedElsewhere: [{ query: 'jump cut', owner: '/glossary/jump-cut-definition' }],
@@ -1090,7 +1101,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['burned-in-captions-meaning', 'what-is-b-roll', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'motion graphics', volume: 74000 },
       secondary: [
@@ -1135,25 +1146,25 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'royalty-free-music-for-clips',
     title: 'Royalty-Free Music Licensing for Clips, Explained',
     metaDescription: 'Royalty-free music licensing for clips explained: where to get it, what the license covers on TikTok, Shorts and Reels, and how to avoid claims.',
-    primaryKeyword: 'royalty free music for clips',
+    primaryKeyword: 'royalty free music licensing',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['repurposing-content-meaning', 'burned-in-captions-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
-        query: 'royalty free music for clips',
-        variants: ['royalty-free music for clips', 'royalty-free music licensing for clips'],
-        volume: null,
+        query: 'royalty free music licensing',
+        variants: ['royalty-free music licensing'],
+        volume: 1300,
       },
       secondary: [
         {
-          query: 'royalty free music licensing',
-          variants: ['royalty-free music licensing'],
-          volume: 1300,
+          query: 'royalty free music for clips',
+          variants: ['royalty-free music for clips'],
+          volume: null,
         },
         {
           query: 'royalty free music for tiktok',
@@ -1206,7 +1217,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['podcast-clipping-meaning', 'vertical-video-9-16-aspect-ratio', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'repurposing content', variants: ['content repurposing'], volume: 1300 },
       secondary: [
@@ -1276,7 +1287,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['what-is-b-roll', 'repurposing-content-meaning', 'motion-graphics-short-form-video'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'faceless channel', variants: ['faceless channels'], volume: 1600 },
       secondary: [
@@ -1327,7 +1338,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'gig-vs-project-vs-retainer', 'what-is-a-clipping-marketplace'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'escrow payment', variants: ['escrow payments'], volume: 3600 },
       secondary: [
@@ -1379,7 +1390,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['escrow-payment-freelance-meaning', 'gig-vs-project-vs-retainer', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'milestone payment', variants: ['milestone payments'], volume: 1300 },
       secondary: [
@@ -1435,7 +1446,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['milestone-payment-freelance', 'escrow-payment-freelance-meaning', 'video-editing-turnaround-time'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'gig vs project vs retainer',
@@ -1486,7 +1497,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['gig-vs-project-vs-retainer', 'milestone-payment-freelance', 'talking-head-edit'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'video editing turnaround time',
@@ -1541,7 +1552,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-write-a-clipper-job-post', 'how-to-vet-a-clipper', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'how to brief a clipper', variants: ['how to brief a video editor'], volume: null },
       secondary: [
@@ -1580,7 +1591,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'creator',
     slug: 'how-to-find-a-tiktok-clipper',
     title: 'How to Find a TikTok Clipper (and Reels Clipper) Worth Hiring',
-    seoTitle: 'How to Find a TikTok Clipper',
+    seoTitle: 'How to Find a TikTok Clipper or Reels Clipper',
     metaDescription: 'Learn how to find a TikTok clipper or Reels clipper: where to look, how to judge vertical portfolios, red flags to avoid, and how to run a paid test.',
     primaryKeyword: 'find a TikTok clipper',
     searchIntent: 'informational',
@@ -1588,7 +1599,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['hire-a-tiktok-clipper', 'hire-an-instagram-reels-clipper', 'how-to-vet-a-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'find a tiktok clipper', variants: ['how to find a tiktok clipper'], volume: null },
       secondary: [
@@ -1747,7 +1758,8 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'how-to-write-a-clipper-job-post',
-    title: 'How to Write a Clipper Job Post (With Template)',
+    title: 'Clipper Job Post: How to Write a Video Editor Job Post for Clips',
+    seoTitle: 'Clipper Job Post and Video Editor Job Post Template',
     metaDescription: 'How to write a clipper job post that attracts good clippers: what to include, pay details, and a copy-paste clipper job description template.',
     primaryKeyword: 'clipper job post',
     searchIntent: 'informational',
@@ -1755,7 +1767,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-brief-a-clipper', 'how-much-to-pay-clippers', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipper job post', variants: ['clipper job posting'], volume: null },
       secondary: [
@@ -1796,26 +1808,27 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'scale-youtube-shorts-production',
-    title: 'How to Scale YouTube Shorts Production',
-    seoTitle: 'Scale YouTube Shorts Production',
-    metaDescription: 'Scale YouTube Shorts production and make Shorts faster without burning out: repurpose long videos, batch the work, use templates and delegate edits.',
-    primaryKeyword: 'scale YouTube Shorts production',
+    title: 'How Often to Post YouTube Shorts and Scale Production',
+    seoTitle: 'How Often to Post YouTube Shorts (and Scale Up)',
+    metaDescription: 'How often to post YouTube Shorts: a pace you can keep, from three a week to one a day, plus how to make Shorts faster with batches, templates and help.',
+    primaryKeyword: 'how often to post YouTube Shorts',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-hire-a-clipper', 'hire-a-youtube-clipper', 'repurpose-podcast-into-clips'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
-      primary: { query: 'scale youtube shorts production', volume: null },
+      primary: {
+        query: 'how often to post youtube shorts',
+        variants: ['how often should i post youtube shorts'],
+        volume: 110,
+      },
       secondary: [
         {
-          query: 'how often to post youtube shorts',
-          variants: [
-            'how many youtube shorts should i post',
-            'how many youtube shorts should i post per week',
-          ],
-          volume: 110,
+          query: 'how many youtube shorts should i post a day',
+          variants: ['how many shorts should i post a day', 'how many youtube shorts should i post'],
+          volume: 880,
         },
         {
           query: 'how to make youtube shorts faster',
@@ -1864,7 +1877,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'find-first-video-editing-client', 'video-editing-portfolio-no-clients'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how to become a freelance video editor',
@@ -2032,7 +2045,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['become-a-freelance-video-editor', 'how-to-price-video-editing-services', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how to find video editing clients',
@@ -2130,18 +2143,24 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'best-video-editing-software-for-clippers',
-    title: 'Best Video Editing Software for Clippers in 2026',
-    metaDescription: 'Best video editing software for clippers in 2026: CapCut, Premiere Pro, DaVinci Resolve and more, plus the best free video editing software for clipping.',
-    primaryKeyword: 'best video editing software for clippers',
+    title: 'Best Apps for Clipping Videos in 2026: Phone and Desktop',
+    seoTitle: 'Best App for Clipping Videos in 2026: 8 Compared',
+    metaDescription: 'The best app for clipping videos in 2026: free phone apps like Edits, VN and InShot, plus CapCut, Adobe Premiere, DaVinci Resolve and Final Cut Pro.',
+    primaryKeyword: 'best app for clipping videos',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'kreatli-vs-ai-clipping-tools', 'burned-in-captions-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
-      primary: { query: 'best video editing software for clippers', volume: null },
+      primary: {
+        query: 'best app for clipping videos',
+        variants: ['best apps for clipping videos'],
+        volume: 320,
+      },
       secondary: [
+        { query: 'best video editing software for clippers', volume: null },
         {
           query: 'video editing software for clipping',
           variants: ['top video editing software for clipping videos'],
@@ -2172,8 +2191,8 @@ export const SEO_PAGES: SeoPage[] = [
         },
         {
           id: 'premiere',
-          label: 'Should I learn Premiere Pro or DaVinci Resolve?',
-          headingPhrases: ['premiere pro or davinci resolve'],
+          label: 'Should I learn Adobe Premiere or DaVinci Resolve?',
+          headingPhrases: ['adobe premiere or davinci resolve'],
         },
       ],
       ownedElsewhere: [
@@ -2201,7 +2220,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'clipper',
     slug: 'fiverr-vs-upwork-for-clippers',
     title: 'Fiverr vs Upwork for Clippers: Where to Find Clipping Work',
-    seoTitle: 'Fiverr vs Upwork for Clippers',
+    seoTitle: 'Fiverr vs Upwork for Clippers: Fees, Pay and Jobs',
     metaDescription: 'Fiverr vs Upwork for clippers compared with Kreatli Marketplace: buyer intent, pay structures, competition, and where to find steady clipping work.',
     primaryKeyword: 'Fiverr vs Upwork for clippers',
     searchIntent: 'informational',
@@ -2209,7 +2228,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-upwork', 'how-to-price-video-editing-services'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'fiverr vs upwork for clippers', volume: null },
       secondary: [
@@ -2254,7 +2273,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['repurpose-podcast-into-clips', 'how-much-to-pay-clippers', 'what-is-a-clipper'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a podcast clipper', volume: null },
       secondary: [
@@ -2349,7 +2368,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-stream-clipper', 'hire-a-kick-clipper', 'hire-a-gaming-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-16',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a twitch clipper', volume: null },
       secondary: [
@@ -2401,7 +2420,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-tiktok-clipper', 'kreatli-vs-ai-clipping-tools', 'freelance-clipper-vs-in-house-editor'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a youtube clipper', volume: null },
       secondary: [{ query: 'youtube shorts clipper', variants: ['youtube shorts clippers'], volume: 260 }],
@@ -2440,7 +2459,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-twitch-clipper', 'hire-a-stream-clipper', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a gaming clipper', volume: null },
       secondary: [{ query: 'gaming clipper', variants: ['gaming clippers'], volume: 260 }],
@@ -2479,7 +2498,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-youtube-clipper', 'kreatli-vs-fiverr', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-02',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a tiktok clipper', volume: null },
       secondary: [
@@ -2524,7 +2543,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-tiktok-clipper', 'how-to-find-a-tiktok-clipper', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire an instagram reels clipper', volume: null },
       secondary: [],
@@ -2563,7 +2582,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['what-is-b-roll', 'kreatli-vs-ai-clipping-tools', 'how-much-to-pay-clippers'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a faceless channel editor', volume: null },
       secondary: [
@@ -2610,7 +2629,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-twitch-clipper', 'hire-a-kick-clipper', 'hire-a-gaming-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'stream clipper for hire', volume: null },
       secondary: [
@@ -2804,14 +2823,14 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-to-become-a-clipper',
     title: 'How to Become a Clipper: The 2026 Step-by-Step Guide',
     seoTitle: 'How to Become a Clipper (and Start Clipping) in 2026',
-    metaDescription: 'How to start clipping in 7 steps: the skills and software you need, how to build samples, and how to find fixed-pay or CPM clipping work.',
+    metaDescription: 'How to become a clipper in 7 steps: the skills and software to learn, how to build samples, and how to make money clipping videos per clip or per view.',
     primaryKeyword: 'how to become a clipper',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-much-do-clippers-make', 'get-paid-to-clip-twitch-streams', 'is-clipping-legit'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how to become a clipper',
@@ -2857,15 +2876,16 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'how-much-do-clippers-make',
-    title: 'How Much Do Clippers Make? Per Clip, Per 1,000 Views, and Per Month',
+    title: 'How Much Do Clippers Make Per Clip, View and Month?',
     seoTitle: 'How Much Do Clippers Make? Pay Per Clip and Per 1K Views',
-    metaDescription: 'How much clippers make per clip, per 1,000 views and per month, with typical rates for freelance and CPM campaign clipping and what moves the numbers.',
+    metaDescription: 'How much do clippers make, and how do clippers get paid? Typical pay per clip, per 1,000 views and per month, with worked examples for both models.',
     primaryKeyword: 'how much do clippers make',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'cpm-meaning-clipping', 'how-to-price-video-editing-services'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how much do clippers make',
@@ -2912,6 +2932,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['get-paid-to-clip-kick-streams', 'do-you-need-permission-to-clip-streams', 'how-much-do-clippers-make'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'get paid to clip twitch streams',
@@ -2949,23 +2970,20 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'get-paid-to-clip-kick-streams',
-    title: 'How to Get Paid to Clip Kick Streams',
-    metaDescription: 'How to get paid to clip on Kick: join a streamer clipping campaign or get hired to edit Kick VODs for fixed pay. Rates, rules and red flags.',
-    primaryKeyword: 'get paid to clip on Kick',
+    title: 'Kick Clipping Program: How to Get Paid to Clip Kick Streams',
+    seoTitle: 'Kick Clipping Program: How Clippers Get Paid',
+    metaDescription: 'The Kick clipping program explained: what Kick runs, who really pays clippers, typical rates per view and per clip, and how to spot a fake program.',
+    primaryKeyword: 'Kick clipping program',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
     relatedSlugs: ['get-paid-to-clip-twitch-streams', 'is-clipping-legit', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
-      primary: {
-        query: 'get paid to clip on kick',
-        variants: ['get paid to clip kick streams', 'how to get paid to clip kick streams'],
-        volume: 10,
-      },
+      primary: { query: 'kick clipping program', variants: ['kick clipping programs'], volume: 1600 },
       secondary: [
-        { query: 'kick clipping program', variants: ['kick clipping programs'], volume: 1600 },
+        { query: 'get paid to clip on kick', variants: ['get paid to clip kick streams'], volume: 10 },
         { query: 'kick clipping', variants: ['clipping kick'], volume: 1300 },
         { query: 'how much do kick clippers make', volume: 20 },
       ],
@@ -3009,6 +3027,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'get-paid-to-clip-twitch-streams', 'how-much-do-clippers-make'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'get paid to clip youtube videos',
@@ -3112,7 +3131,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-become-a-clipper', 'verified-views-meaning', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'is clipping legit', volume: 590 },
       secondary: [{ query: 'is clipping a scam', variants: ['clipping scams', 'clipping scam'], volume: 40 }],
@@ -3168,7 +3187,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-much-to-pay-clippers', 'how-to-write-a-clipper-job-post', 'how-to-vet-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'how to hire a clipper', variants: ['how to hire clippers'], volume: null },
       secondary: [
@@ -3270,7 +3289,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'how-to-verify-clip-views', 'how-much-to-pay-clippers'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'how to run a clipping campaign', volume: null },
       secondary: [
@@ -3323,7 +3342,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['verified-views-meaning', 'how-to-run-a-clipping-campaign', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how to verify clip views',
@@ -3362,20 +3381,23 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'what-is-a-clipping-campaign',
-    title: 'What Is a Clipping Campaign?',
-    metaDescription: 'A clipping campaign pays many clippers per view to post clips of a creator or brand. How clipping campaigns work, typical rates and the main risks.',
-    primaryKeyword: 'what is a clipping campaign',
+    title: 'Clipping Campaigns: What They Are and How They Work',
+    seoTitle: 'Clipping Campaigns: What They Are, How They Work',
+    metaDescription: 'Clipping campaigns pay many clippers per view to post clips of a creator or brand. How paid clipping works, typical rates, what it costs and the risks.',
+    primaryKeyword: 'clipping campaigns',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['cpm-meaning-clipping', 'payout-cap-meaning', 'verified-views-meaning'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
-      primary: { query: 'what is a clipping campaign', volume: 110 },
+      primary: { query: 'clipping campaigns', variants: ['clipping campaign'], volume: 8100 },
       secondary: [
-        { query: 'clipping campaigns', variants: ['clipping campaign'], volume: 8100 },
+        { query: 'paid clipping', volume: 2900 },
         { query: 'clipping marketing', variants: ['clip marketing'], volume: 480 },
         { query: 'paid clipping campaigns', volume: 140 },
+        { query: 'what is a clipping campaign', volume: 110 },
       ],
       questions: [
         {
@@ -3453,13 +3475,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'payout-cap-meaning',
     title: 'What Is a Payout Cap in Clipping Campaigns?',
-    metaDescription: 'A payout cap is the most a clipping campaign will pay per clip, clipper or campaign. How caps and minimum view thresholds affect what you earn.',
+    metaDescription: 'Payout cap meaning: the most a clipping campaign will pay per clip, per clipper or in total. How caps and minimum view thresholds change what you earn.',
     primaryKeyword: 'payout cap',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'verified-views-meaning', 'cpm-meaning-clipping'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'payout cap', variants: ['payout caps'], volume: 140 },
       secondary: [
@@ -3500,13 +3523,14 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'verified-views-meaning',
     title: 'What Are Verified Views in Clipping?',
-    metaDescription: 'Verified views are the clip views a campaign actually pays on after filtering invalid traffic. Why they differ from your dashboard and how to check them.',
+    metaDescription: 'What are verified views? The clip views a campaign pays for after invalid traffic is removed, why they differ from your dashboard, and how to check them.',
     primaryKeyword: 'verified views',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['payout-cap-meaning', 'what-is-a-clipping-campaign', 'cpm-meaning-clipping'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'verified views',
@@ -3618,7 +3642,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['whop-content-rewards-alternatives', 'kreatli-vs-vyro', 'how-much-do-clippers-make'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-16',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'vyro alternatives',
@@ -3658,6 +3682,7 @@ export const SEO_PAGES: SeoPage[] = [
     ctaHref: '/jobs/create',
     relatedSlugs: ['hire-a-twitch-clipper', 'hire-a-stream-clipper', 'hire-a-gaming-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'hire a kick clipper', volume: null },
       secondary: [{ query: 'kick clipper', variants: ['kick clippers'], volume: 320 }],
@@ -3823,7 +3848,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['what-is-a-clipping-campaign', 'minimum-view-threshold-meaning', 'payout-cap-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'content rewards clipping',
@@ -3927,7 +3952,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['cpm-meaning-clipping', 'watch-time-meaning', 'content-rewards-meaning'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'rpm vs cpm', variants: ['cpm vs rpm'], volume: 1000 },
       secondary: [
@@ -4019,7 +4044,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['video-retention-rate-meaning', 'rpm-vs-cpm', 'video-hook-first-3-seconds'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'watch time', volume: 33100 },
       secondary: [
@@ -4068,7 +4093,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['clipper-pay-rates', 'whop-content-rewards-alternatives', 'how-to-become-a-clipper'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-07',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'best clipping platforms', variants: ['best clipping platform'], volume: 480 },
       secondary: [
@@ -4107,7 +4132,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'alternatives',
     funnelSide: 'clipper',
     slug: 'clipfarm-alternatives',
-    title: 'ClipFarm Alternatives for Clippers',
+    title: 'Airrack ClipFarm Alternatives for Clippers',
     metaDescription: 'ClipFarm alternatives for clippers: how Airrack\'s ClipFarm works, then options for more CPM campaigns, fixed per-clip pay, or a new clipping community.',
     primaryKeyword: 'ClipFarm alternatives',
     searchIntent: 'commercial',
@@ -4115,7 +4140,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['whop-content-rewards-alternatives', 'vyro-alternatives', 'best-clipping-platforms'],
     publishedAt: '2026-10-21',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipfarm alternatives', variants: ['clipfarm alternative'], volume: null },
       secondary: [
@@ -4157,17 +4182,17 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'alternatives',
     funnelSide: 'creator',
     slug: 'nexus-clips-alternatives',
-    title: 'Nexus Clips Alternatives and Pricing: Other AI Apps or a Human Clipper',
+    title: 'Nexus Clips Alternatives and Pricing in 2026',
     seoTitle: 'Nexus Clips Alternatives and Pricing (2026)',
-    metaDescription: 'Nexus Clips pricing in 2026: the free account, the Clips and Creator plans and their usage limits, plus free alternatives and when to hire a human clipper.',
+    metaDescription: 'Nexus Clips alternatives and pricing in 2026: Clips costs $18.99 a month and Creator $34.99. See what each includes, free options, and when to hire a clipper.',
     primaryKeyword: 'Nexus Clips alternatives',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
-    notes: 'SEO-13: nexus clips alternative (20/mo), nexus clips pricing (140/mo); brand 4,400/mo is navigational. SEO-28: pricing/review/free-alternative rewrite. Plans (Free, Clips, Creator; prices not public) from nexusclips.com, checked 2026-11-26',
+    notes: 'SEO-13: nexus clips alternative (20/mo), nexus clips pricing (140/mo); brand 4,400/mo is navigational. SEO-28: pricing/review/free-alternative rewrite. Plans (Free, Clips, Creator; prices on nexusclips.com/about), checked 2026-12-24',
     relatedSlugs: ['kreatli-vs-ai-clipping-tools', 'opus-clip-alternatives', 'how-much-to-pay-clippers'],
     publishedAt: '2026-10-26',
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'nexus clips alternatives', variants: ['nexus clips alternative'], volume: null },
       secondary: [
@@ -4212,7 +4237,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'opus-clip-alternatives',
     title: 'Opus Clip Alternatives: Other AI Clippers or a Human Clipper',
     seoTitle: 'Opus Clip Alternatives and Pricing (2026)',
-    metaDescription: 'Opus Clip alternatives: what the AI clipping app costs in 2026, other AI apps like Submagic and Vizard, and when hiring a human clipper is the better buy.',
+    metaDescription: 'Opus Clip alternatives, free and paid: what OpusClip costs in 2026, how its competitors compare, and when hiring a human clipper is the better buy.',
     primaryKeyword: 'opus clip alternative',
     searchIntent: 'commercial',
     wave: 1,
@@ -4220,6 +4245,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-22: opus clip alternative (390/mo), opus clip pricing (880/mo), review/free (320/mo each). Prices from opus.pro/pricing, checked 2026-10-29',
     relatedSlugs: ['kreatli-vs-ai-clipping-tools', 'nexus-clips-alternatives', 'how-much-to-pay-clippers'],
     publishedAt: '2026-10-29',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'opus clip alternative',
@@ -4411,7 +4437,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-20: clipping side hustle (50/mo), is clipping worth it (30/mo), how to get clipping clients (10/mo). Figures from the pay and earnings guides only. SEO-60: verdict-first title and meta (pos 8.7, 0.5% CTR), two money FAQs, /clipping-jobs link',
     relatedSlugs: ['how-much-do-clippers-make', 'is-clipping-legit', 'how-to-become-a-clipper'],
     publishedAt: '2026-10-29',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipping side hustle', volume: 260 },
       secondary: [
@@ -4460,6 +4486,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-much-do-clippers-make', 'how-much-to-pay-clippers', 'best-clipping-platforms'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'clipper pay rates', variants: ['clipping pay rates'], volume: null },
       secondary: [{ query: 'clipper rates', volume: 10 }],
@@ -4498,6 +4525,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-11: "tiktok clipping" 480/mo LOW; secondary how to clip on tiktok (70), clipping on tiktok (30)',
     relatedSlugs: ['how-to-become-a-clipper', 'clipper-pay-rates', 'best-clipping-platforms'],
     publishedAt: '2026-10-26',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'tiktok clipping', variants: ['tik tok clipping'], volume: 2900 },
       secondary: [
@@ -4550,7 +4578,7 @@ export const SEO_PAGES: SeoPage[] = [
     publishedAt: '2026-11-30',
     updatedAt: '2026-12-24',
     targets: {
-      primary: { query: 'instagram clipping', variants: ['clipping instagram'], volume: 1600 },
+      primary: { query: 'instagram clipping', variants: ['clipping instagram'], volume: 880 },
       secondary: [
         { query: 'clipping on instagram', volume: 20 },
         { query: 'clipping instagram reels', volume: 10 },
@@ -4585,7 +4613,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-19: "whop clipping" 2,900/mo LOW; secondary whop clipping legit (30), how does whop clipping work (20), cpm meaning in whop (10)',
     relatedSlugs: ['kreatli-vs-whop-clips', 'content-rewards-meaning', 'clipper-pay-rates'],
     publishedAt: '2026-10-27',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'whop clipping', volume: 40500 },
       secondary: [
@@ -4689,7 +4717,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'how-much-do-youtube-editors-make',
     title: 'How Much Do YouTube Editors Make? Salary, Per Video and Per Clip',
     seoTitle: 'How Much Do YouTube Editors Make? (2026 Pay)',
-    metaDescription: 'How much YouTube editors make in 2026: salaried pay, freelance rates per long video, per-clip pay for Shorts, monthly retainers and worked examples.',
+    metaDescription: 'How much do YouTube editors make in 2026? YouTube editor salary figures, freelance rates per video, per-clip pay for Shorts and monthly retainers.',
     primaryKeyword: 'how much do youtube editors make',
     searchIntent: 'informational',
     wave: 1,
@@ -4697,6 +4725,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-29: how much do youtube editors make (320/mo) cluster ~540/mo. Salary from Salary.com (as of 2026-11-01, checked 2026-11-03); long-form and hourly ranges reuse cost-to-hire-a-video-editor; clip figures from clipper-pay-rates',
     relatedSlugs: ['clipper-pay-rates', 'how-much-do-clippers-make', 'become-a-freelance-video-editor'],
     publishedAt: '2026-11-03',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how much do youtube editors make',
@@ -4794,7 +4823,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-30: youtube reused content policy (90/mo) cluster ~290/mo. Policy facts from support.google.com/youtube/answer/1311392, 72851 and 12504220, read 2026-11-03. SEO-57: re-read 1311392 on 2026-12-08 (reused content text unchanged; July 15, 2025 update says no change), clip-first meta, checklist, two FAQs, targets',
     relatedSlugs: ['clip-channel-meaning', 'do-you-need-permission-to-clip-streams', 'get-paid-to-clip-youtube-videos'],
     publishedAt: '2026-11-03',
-    updatedAt: '2026-12-08',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'youtube reused content policy', volume: 590 },
       secondary: [
@@ -4828,7 +4857,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-27: submagic alternative (70/mo), submagic free (10/mo). Prices from submagic.co/pricing, checked 2026-11-05',
     relatedSlugs: ['opus-clip-alternatives', 'kreatli-vs-ai-clipping-tools', 'how-much-to-pay-clippers'],
     publishedAt: '2026-11-05',
-    updatedAt: '2026-12-09',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'submagic alternative', variants: ['submagic alternatives'], volume: 320 },
       secondary: [
@@ -4869,6 +4898,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-63: best clipping agency (90/mo worldwide). Vendor fees and minimums from each vendor site, checked 2026-12-07',
     relatedSlugs: ['how-to-run-a-clipping-campaign', 'how-much-to-pay-clippers', 'best-clipping-platforms'],
     publishedAt: '2026-12-07',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'best clipping agency', variants: ['best clipping agencies'], volume: 170 },
       secondary: [
@@ -4911,20 +4941,21 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'creator',
     slug: 'best-ai-clipping-tools',
-    title: 'Best AI Clip Generators in 2026',
-    seoTitle: 'Best AI Clip Generators and Clipping Tools (2026)',
-    metaDescription: 'The best AI clip generator and AI clipping tools for podcasts, streams and long videos: OpusClip, Vizard, Klap, StreamLadder and more, with 2026 prices.',
-    primaryKeyword: 'ai clip generator',
+    title: 'Best AI Clipping Tools in 2026',
+    seoTitle: 'Best AI Clipping Tools and Clip Generators (2026)',
+    metaDescription: 'The best AI clipping tools and AI clip generators for podcasts, streams and long videos: OpusClip, Vizard, Klap, StreamLadder and more, with 2026 prices.',
+    primaryKeyword: 'ai clipping tools',
     searchIntent: 'commercial',
     wave: 1,
     status: 'published',
     notes: 'SEO-64: ai clip generator (3,600/mo worldwide). Prices from each vendor pricing page, checked 2026-12-07',
     relatedSlugs: ['kreatli-vs-ai-clipping-tools', 'opus-clip-alternatives', 'best-video-editing-software-for-clippers'],
     publishedAt: '2026-12-07',
+    updatedAt: '2026-12-24',
     targets: {
-      primary: { query: 'ai clip generator', variants: ['ai clip generators'], volume: 3600 },
+      primary: { query: 'ai clipping tools', variants: ['ai clipping tool'], volume: 3600 },
       secondary: [
-        { query: 'ai clipping tools', variants: ['ai clipping tool'], volume: 3600 },
+        { query: 'ai clip generator', variants: ['ai clip generators'], volume: 3600 },
         { query: 'ai video clipper', volume: 1900 },
         { query: 'best ai clipping tool', variants: ['best ai clipping tools'], volume: 720 },
         { query: 'ai clip maker', volume: 6600 },
@@ -4952,14 +4983,15 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'vyro-clipping',
     title: 'Vyro Clipping: How It Works and What It Pays',
     metaDescription:
-      'Vyro clipping explained: how MrBeast\'s clipping platform pays per 1,000 verified views, what rates look like, and what Vyro\'s site does not say.',
+      'Vyro clipping explained: how MrBeast\'s clipping platform pays per 1,000 verified views, what rates look like, view minimums and when you get paid.',
     primaryKeyword: 'Vyro clipping',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
-    notes: 'SEO-100: vyro clipping 12,100/mo worldwide LOW. Vyro facts from vyro.com (brand FAQ) checked 2026-12-16; clipper rates only from dated third-party checks',
+    notes: 'SEO-100: vyro clipping 12,100/mo worldwide LOW. Vyro facts from vyro.com/campaigns, the help center and Creator Terms, checked 2026-12-24',
     relatedSlugs: ['kreatli-vs-vyro', 'vyro-alternatives', 'whop-clipping'],
     publishedAt: '2026-12-16',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'vyro clipping', volume: 12100 },
       secondary: [
@@ -4998,6 +5030,7 @@ export const SEO_PAGES: SeoPage[] = [
       'SEO-103: ai shorts 12,100/mo worldwide LOW (latest month 14,800). Kling 4.5 Preview facts from kling.ai, December 14, 2026. Pay ranges from the clipper pay guide.',
     relatedSlugs: ['best-ai-clipping-tools', 'scale-youtube-shorts-production', 'hire-a-youtube-clipper'],
     publishedAt: '2026-12-17',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'ai shorts', volume: 12100 },
       secondary: [
@@ -5026,7 +5059,7 @@ export const SEO_PAGES: SeoPage[] = [
       ],
       ownedElsewhere: [
         { query: 'ai clip generator', owner: '/guides/best-ai-clipping-tools' },
-        { query: 'scale youtube shorts production', owner: '/guides/scale-youtube-shorts-production' },
+        { query: 'how often to post youtube shorts', owner: '/guides/scale-youtube-shorts-production' },
         { query: 'youtube shorts clipper', owner: '/hire/hire-a-youtube-clipper' },
         { query: 'faceless youtube channel', owner: '/glossary/faceless-channel-meaning' },
         { query: 'youtube reused content policy', owner: '/guides/youtube-reused-content-policy-for-clips' },
@@ -5050,6 +5083,7 @@ export const SEO_PAGES: SeoPage[] = [
       'SEO-104: youtube automation 27,100/mo worldwide LOW. AI YouTube automation averaged 1,300 and hit 8,100 in November 2026. Owner approved the localhost preview on 17 Dec 2026.',
     relatedSlugs: ['faceless-channel-meaning', 'how-to-make-ai-shorts', 'hire-a-faceless-channel-editor'],
     publishedAt: '2026-12-17',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'youtube automation', volume: 27100 },
       secondary: [
@@ -5095,7 +5129,7 @@ export const SEO_PAGES: SeoPage[] = [
     slug: 'kling-vs-seedance',
     title: 'Kling vs Seedance: Which AI Video Model to Use',
     metaDescription:
-      'Kling vs Seedance: Kling 4.5 Preview holds a longer scene and Seedance 2.5 follows your references. Kling vs Higgsfield is about the app.',
+      'Kling vs Seedance: Kling 4.5 Preview holds a longer scene and Seedance 2.6 follows your references. Kling vs Higgsfield is about the app.',
     primaryKeyword: 'kling vs seedance',
     searchIntent: 'commercial',
     wave: 1,
@@ -5104,6 +5138,7 @@ export const SEO_PAGES: SeoPage[] = [
       'SEO-105: kling vs seedance 880/mo worldwide (1,600 in November 2026). Kling facts from kling.ai, December 14, 2026. Seedance facts from ByteDance launch post and seed.bytedance.com/seedance2_5. Owner approved the localhost preview on 18 Dec 2026.',
     relatedSlugs: ['how-to-make-ai-shorts', 'youtube-automation', 'clipper-pay-rates'],
     publishedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'kling vs seedance', volume: 880 },
       secondary: [
@@ -5153,6 +5188,7 @@ export const SEO_PAGES: SeoPage[] = [
       'SEO-106: ai youtube channel 1,300/mo worldwide (1,600 in November 2026), LOW. Same volume series as the plural. Google results checked 18 Dec 2026: Reddit and YouTube on top, thin written results under them. Owner asked to publish after the localhost preview.',
     relatedSlugs: ['youtube-automation', 'how-to-make-ai-shorts', 'clipper-pay-rates'],
     publishedAt: '2026-12-18',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'ai youtube channel', variants: ['ai youtube channels'], volume: 1300 },
       secondary: [
@@ -5205,6 +5241,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-110: video editor job description 720/mo worldwide LOW. SERP 2026-12-21: HR template sites (Glassdoor, Indeed, LinkedIn, Workable) written for studios; this page is for creators hiring one freelance editor',
     relatedSlugs: ['how-to-write-a-clipper-job-post', 'cost-to-hire-a-video-editor', 'how-to-brief-a-clipper'],
     publishedAt: '2026-12-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'video editor job description', variants: ['video editor job description template'], volume: 720 },
       secondary: [
@@ -5230,7 +5267,7 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'compare',
     funnelSide: 'creator',
     slug: 'video-editing-subscription-vs-freelancer',
-    title: 'Video Editing Subscription vs Freelancer',
+    title: 'Unlimited Video Editing Subscription vs Freelancer',
     metaDescription:
       'Video editing subscription vs freelancer: what unlimited video editing really includes, what each costs per month, and which fits short clips or long videos.',
     primaryKeyword: 'video editing subscription vs freelancer',
@@ -5241,6 +5278,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'SEO-111: 126 impressions on /compare for the primary (90d to 2026-12-18), no volume data. Subscription entry prices summarized from published plans found 2026-12-21; no vendor named',
     relatedSlugs: ['freelance-clipper-vs-in-house-editor', 'clipping-marketplace-vs-video-editor-marketplace', 'cost-to-hire-a-video-editor'],
     publishedAt: '2026-12-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'video editing subscription vs freelancer', variants: ['subscription video editing vs freelancer'], volume: null },
       secondary: [

@@ -12,7 +12,7 @@ Automation here does not mean a bot that watches the niche and prints videos wit
 
 ## How to start YouTube automation
 
-Start with one niche and one format. A niche works when the picture can carry the idea without a host, and when you can keep writing new scripts. Finance, history, science, gaming and an original character series all pass that test. A copy of someone else's channel does not.
+Start with one niche and one format. A niche works when the picture can carry the idea without a host, and when you can keep writing new scripts. Finance, history, science, gaming and an original character series all pass that test. A copy of someone else's channel does not. Be careful with money, health and legal topics: YouTube won't let a channel earn if an AI persona poses as a human expert and gives advice on them.
 
 Then run one video through every step before you try to batch ten:
 
@@ -35,7 +35,7 @@ AI helps most in three places:
 - A voice track, which you still check for wrong words
 - A generated scene, which you still reject when the character changes
 
-It helps least at the end. Choosing the take, keeping one look across a month, writing captions and posting on a schedule are the same work as any other faceless channel. For a generated anime short, the model can make a scene of up to 45 seconds. Kling 4.5 Preview, out on December 14, 2026, does that, with a cheap 480p draft before the 1080p render. You still cut the hook.
+It helps least at the end. Choosing the take, keeping one look across a month, writing captions and posting on a schedule are the same work as any other faceless channel. For a generated anime short, the model can make a scene of up to 45 seconds. Kling 4.5 Preview, out on December 14, 2026 for paying subscribers, does that, with a cheap 480p draft before the 1080p render. You still cut the hook.
 
 Use a character, a topic and footage you have the right to use. A channel of other people's clips can fail YouTube's [reused content policy](/guides/youtube-reused-content-policy-for-clips) even when you had permission. That policy looks at the whole channel. It is a monetization rule, not legal advice. The [permissions guide](/guides/do-you-need-permission-to-clip-streams) covers the general rule for other people's videos.
 
@@ -60,7 +60,7 @@ Week 1 is the test. You write one script, generate or record the voice, and edit
 
 Weeks 2 to 4 are the batch. You write the scripts. An editor takes the voice and the visual rules and returns one long video plus three shorts each week. You watch them once, post them, and write down which hook kept people.
 
-Four weeks of three shorts, at $40 a short, is $480. That $40 is the mid band, for a cleanup on footage you supplied. If the editor also builds the pictures, use the $50 to $75 band. A steady month of that work is why people move to the retainer range.
+Three weeks of three shorts, at $40 a short, is $360. The long videos cost extra. That $40 is the mid band, for a cleanup on footage you supplied. If the editor also builds the pictures, use the $50 to $75 band. A steady month of that work is why people move to the retainer range.
 
 ## FAQ
 

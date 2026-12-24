@@ -2,7 +2,7 @@
 
 How to find video editing clients when you have none yet: pick a **narrow niche**, make **samples that match it**, and **reach out to creators directly**. Don't wait for a profile to rank. Clip editing is crowded, but creators with weekly podcasts or Shorts schedules always need editors who know hooks, captions, and 9:16 video.
 
-On **Kreatli Marketplace**, you join as a clipper for free and apply to jobs that creators post. The creator sets the pay in the job post, per project, hourly, monthly, or yearly. You get paid for the edit, not for views.
+On **Kreatli Marketplace**, you join as a clipper for free and apply to jobs that creators post. The creator sets the pay in the job post, per clip, per project, hourly, monthly, or yearly. You get paid for the edit, not for views.
 
 ## Why the first client is the hardest
 
@@ -40,9 +40,9 @@ Your first price is about **proof**, not profit:
 
 | Deliverable | Starter range | After 3 happy clients |
 | --- | --- | --- |
-| Simple talking-head clip | $12 to $20 | $20 to $35 |
-| Gaming highlight | $20 to $35 | $35 to $55 |
-| Weekly batch (15 clips) | $400 to $700 | $800 to $1,400 |
+| Simple talking-head clip | $15 to $20 | $20 to $35 |
+| Gaming highlight with effects | $30 to $50 | $50 to $75 |
+| Weekly batch (15 simple clips) | $225 to $300 | $300 to $525 |
 
 Low prices forever will burn you out. Plan a **rate check after 30 days**, once delivery runs smoothly. For how to set and explain your prices, read [how to price video editing services](/guides/how-to-price-video-editing-services). For income ranges, see [how much clippers make](/guides/how-much-do-clippers-make).
 
@@ -109,7 +109,7 @@ This is paid editing work: you edit, they post. It's different from CPM clipping
 
 ### How long until I land client #1?
 
-With a tight niche and 5 good samples, **2 to 6 weeks** of steady applications is realistic. With no samples, expect months of silence.
+With a tight niche and 5 good samples, it can still take several weeks of steady applications. With no samples, expect months of silence.
 
 ### Should I work for free?
 

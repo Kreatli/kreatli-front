@@ -28,7 +28,7 @@ Content Rewards is a widely used CPM clipping platform. It started on Whop in la
 - **Approval:** the business approves or rejects each clip against its rules, and only legitimate views count. See [verified views](/glossary/verified-views-meaning).
 - **Budget:** approved clips are paid until the campaign's budget runs out or it ends.
 
-As of November 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%); Whop's earlier terms charged a 10% fee to the business instead. Rates vary by campaign, so always read a campaign's own rules before you post. For how Whop compares with hiring a clipper, see [Whop clipping vs Kreatli](/compare/kreatli-vs-whop-clips) and [what content rewards are](/glossary/content-rewards-meaning).
+As of December 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%). Brands also pay a 10% platform fee. Rates vary by campaign, so always read a campaign's own rules before you post. For how Whop compares with hiring a clipper, see [Whop clipping vs Kreatli](/compare/kreatli-vs-whop-clips) and [what content rewards are](/glossary/content-rewards-meaning).
 
 ## Why CPM pay is unpredictable
 

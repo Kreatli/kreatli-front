@@ -1,4 +1,4 @@
-# Video Editing Subscription vs Freelancer
+# Unlimited Video Editing Subscription vs Freelancer
 
 **Video editing subscription vs freelancer comes down to volume and control. A subscription suits you if you need a steady flow of videos every month and want one flat price and a team that handles the queue. A freelancer suits you if your volume goes up and down, you want to pay per clip or per video, or you need one editor who learns your style.** Short-form creators often get more for their money from a freelance clipper paid per clip.
 
@@ -25,7 +25,7 @@ This page compares the two on cost, speed, control and fit, with worked examples
 
 ## How much each costs
 
-**Subscriptions:** published entry prices for unlimited editing services we found in December 2026 ranged from about $600 to $1,500 a month, with higher plans costing more. Prices change often, so check each plan's own page.
+**Subscriptions:** entry prices we found in December 2026 ran from about $500 to $2,000 a month. The cheapest plans cap how many videos you get. Prices change often, so check each plan's own page.
 
 **Freelancers:** typical rates from our [cost to hire a video editor](/guides/cost-to-hire-a-video-editor) guide:
 
@@ -42,7 +42,7 @@ This page compares the two on cost, speed, control and fit, with worked examples
 A podcast wants 30 simple clips a month.
 
 - **Freelance clipper:** 30 clips × $25 = **$750 a month**.
-- **Subscription:** about $600 to $1,500 a month at entry level. The question is whether the queue can deliver 30 clips. If the plan allows one active request and each takes a day or two, 30 separate clips may not fit. Ask before you sign up.
+- **Subscription:** about $500 to $2,000 a month at entry level. The question is whether the queue can deliver 30 clips. If the plan allows one active request and each takes a day or two, 30 separate clips may not fit. Ask before you sign up.
 
 For short clips, a freelancer is often cheaper and faster, because clips are small, repeatable jobs.
 
@@ -51,7 +51,7 @@ For short clips, a freelancer is often cheaper and faster, because clips are sma
 A channel posts one 15-minute video a week.
 
 - **Freelancer:** 4 videos × $300 to $1,500 = **$1,200 to $6,000 a month**, depending on the edit.
-- **Subscription:** about $600 to $1,500 a month at entry level, if the plan accepts videos of that length. Some plans cap video length, so check.
+- **Subscription:** about $500 to $2,000 a month at entry level, if the plan accepts videos of that length. Some plans cap video length, so check.
 
 For long videos with a steady schedule, a subscription can cost less, as long as the length cap and turnaround fit.
 
@@ -82,7 +82,7 @@ Many creators start with one freelancer and add a second as volume grows. That k
 
 ## Where Kreatli Marketplace fits
 
-On [Kreatli Marketplace](/jobs/create), creators post clipping jobs and hire freelance clippers directly. You set the pay type when you post: per project, hourly, monthly or yearly. The clipper delivers finished files, and you post them on your own channels. Kreatli doesn't process payments, so you agree the amount and timing directly.
+On [Kreatli Marketplace](/jobs/create), creators post clipping jobs and hire freelance clippers directly. You set the pay type when you post: per clip, per project, hourly, monthly or yearly. The clipper delivers finished files, and you post them on your own channels. Kreatli doesn't process payments, so you agree the amount and timing directly.
 
 To write the post, use our [video editor job description](/guides/video-editor-job-description) template or the [clipper job post guide](/guides/how-to-write-a-clipper-job-post). For rates, see [clipper pay rates](/guides/clipper-pay-rates). Thinking about hiring someone full time instead? See [freelance clipper vs in-house editor](/compare/freelance-clipper-vs-in-house-editor).
 
@@ -90,7 +90,7 @@ To write the post, use our [video editor job description](/guides/video-editor-j
 
 ### Is a video editing subscription cheaper than a freelancer?
 
-It depends on what you make. For 30 short clips a month, a freelance clipper at $25 a clip costs about $750, often less than a subscription. For four long YouTube videos a month, a subscription at $600 to $1,500 can cost less than a freelancer at $300 to $1,500 per video.
+It depends on what you make. For 30 short clips a month, a freelance clipper at $25 a clip costs about $750, often less than a subscription. For four long YouTube videos a month, a subscription at $500 to $2,000 can cost less than a freelancer at $300 to $1,500 per video.
 
 ### Are unlimited video editing services really unlimited?
 

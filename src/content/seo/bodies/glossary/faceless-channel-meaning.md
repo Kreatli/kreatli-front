@@ -35,7 +35,7 @@ Many of these lean on [B-roll](/glossary/what-is-b-roll) and [motion graphics](/
 1. **Topic and script:** the owner or a writer picks a topic and writes the script.
 2. **Voiceover:** the owner, a hired voice artist or an AI voice tool records it.
 3. **Edit:** the editor adds visuals, B-roll, captions, sound effects and music to match the voice.
-4. **Short clips:** long videos are cut into Shorts, TikToks and Reels so new viewers find the channel. The full production line, including the AI version, is covered in [how YouTube automation works](/guides/youtube-automation).
+4. **Short clips:** long videos are cut into Shorts, TikToks and Reels so new viewers find the channel. The full production line, including the AI version, is covered in [how YouTube automation works](/guides/youtube-automation) and [how to start an AI YouTube channel](/guides/ai-youtube-channel).
 5. **Publish:** the owner uploads the video and handles titles, thumbnails and timing.
 
 Step 4 is where clippers come in. [Repurposing content](/glossary/repurposing-content-meaning) from a long faceless video into short clips is a standard way to grow these channels.
@@ -44,7 +44,7 @@ Step 4 is where clippers come in. [Repurposing content](/glossary/repurposing-co
 
 ### Platform payout rules
 
-Platforms want videos that earn money to add something new. Channels built on reused footage with light edits, or on lots of near-identical videos, may fail the review to earn ad money. Check each platform's current partner program rules (as of 2026) before you build a channel around a format.
+Platforms want videos that earn money to add something new. Channels built on reused footage with light edits, or on lots of near-identical videos, may fail the review to earn ad money. YouTube also says videos that only read out text you didn't write, such as website posts, can't earn ad money. Check each platform's current partner program rules (as of 2026) before you build a channel around a format.
 
 ### Rights to footage and music
 

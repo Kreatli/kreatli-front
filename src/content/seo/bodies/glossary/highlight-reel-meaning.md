@@ -59,7 +59,7 @@ Music, game footage, and guests can all raise copyright or permission issues. Re
 
 ## Hiring an editor for reels
 
-Reels take time, which is why streamers often hand them to an editor. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per project, hourly, monthly, or yearly), and hire a clipper who delivers finished files. If you need ongoing recaps from long streams, you can [hire a livestream editor](/hire/hire-a-stream-clipper).
+Reels take time, which is why streamers often hand them to an editor. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per clip, per project, hourly, monthly, or yearly), and hire a clipper who delivers finished files. If you need ongoing recaps from long streams, you can [hire a livestream editor](/hire/hire-a-stream-clipper).
 
 ## Related terms
 

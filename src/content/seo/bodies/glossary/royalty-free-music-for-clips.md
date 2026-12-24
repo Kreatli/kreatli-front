@@ -1,6 +1,6 @@
 # Royalty-Free Music Licensing for Clips, Explained
 
-**Royalty-free music** is music you license once (or through a subscription) and can then use in your videos without paying a royalty each time the video is played. For **clips** on TikTok, Reels, and YouTube Shorts, royalty-free music for clips usually comes from a stock music subscription, a free library with clear terms, or the audio library built into each platform.
+**Royalty-free music licensing** means you pay for a track once, or through a subscription, and can then use it in your videos without paying a royalty each time the video is played. For **clips** on TikTok, Reels, and YouTube Shorts, royalty-free music for clips usually comes from a stock music subscription, a free library with clear terms, or the audio library built into each platform.
 
 "Royalty-free" does not mean "free" or "no rules." Every track still comes with a license, and that license decides where and how you can use it. This page is general information, not legal advice. Check the actual license for any track you use.
 
@@ -49,7 +49,7 @@ Free sites often require attribution or ban commercial use, so read the terms be
 2. **Consider delivering without music.** Many creators add trending sounds in-app at upload, so the clipper delivers clean files with voice and sound effects only.
 3. **Keep a license record.** Note track name, source, and license for each clip.
 4. **Watch the source footage.** Background music in a stream or podcast recording can trigger claims even if you add nothing. Streamers playing copyrighted music is a common issue when you [clip Twitch streams](/guides/get-paid-to-clip-twitch-streams).
-5. **Respect permission for the footage itself.** Music is only one layer. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) for the footage side.
+5. **Respect permission for the footage itself.** Music is only one layer. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) and [where to get clips for edits](/guides/how-to-get-clips-for-edits) for the footage side.
 
 Include your music rules when you [write a video editing job post](/guides/how-to-write-a-clipper-job-post) so applicants can confirm they can work within them.
 

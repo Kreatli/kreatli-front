@@ -29,7 +29,7 @@ A single short can follow five steps:
 
 1. Write the character in a few lines. Face, clothes, voice, and what they want in this one scene.
 2. Prompt one scene, not a whole episode. Name the opening image, the action and the last frame.
-3. Generate a cheap draft before you pay for a final. Kling 4.5 Preview came out on December 14, 2026. One generation can run up to 45 seconds. It offers a 480p draft, then a 1080p render once the scene works. Other current models use the same draft-then-final idea. [Kling vs Seedance](/guides/kling-vs-seedance) is the short version of which job fits which model. Make a few drafts.
+3. Generate a cheap draft before you pay for a final. Kling 4.5 Preview came out on December 14, 2026, for paying Kling subscribers. One generation can run up to 45 seconds. It offers a 480p draft, then a 1080p render once the scene works. Other current models use the same draft-then-final idea. [Kling vs Seedance](/guides/kling-vs-seedance) is the short version of which job fits which model. Make a few drafts.
 4. Keep the take where the face, the clothes and the action stay put. Delete the rest before you render the final.
 5. Cut so the action is already happening in the first second. Add captions. Export a vertical 9:16 file.
 

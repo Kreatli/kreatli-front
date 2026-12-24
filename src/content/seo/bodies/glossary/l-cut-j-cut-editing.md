@@ -85,6 +85,6 @@ In an L-cut, the audio from the first shot continues after the picture changes. 
 
 Yes, especially in podcast clips, interviews, and multi-speaker edits. They are less common in fast solo clips, where jump cuts do most of the work, but they help any clip with more than one person or angle.
 
-### Can you make these cuts in CapCut or Premiere Pro?
+### Can you make these cuts in CapCut or Adobe Premiere?
 
 Yes. Most editors let you unlink or split audio from video, then extend the audio past the cut or start it earlier. The exact steps vary by app, but the idea is the same everywhere.

@@ -50,7 +50,7 @@ Native analytics show where views come from. Be cautious when:
 
 ### Very low retention
 
-Say a 30-second clip has huge views but an average watch time of one or two seconds. Then the views may not be from real people. Learn what normal looks like in [video retention rate meaning](/glossary/video-retention-rate-meaning).
+Say a 30-second clip has huge views but an average [watch time](/glossary/watch-time-meaning) of one or two seconds. Then the views may not be from real people. Learn what normal looks like in [video retention rate meaning](/glossary/video-retention-rate-meaning).
 
 ### Generic or repetitive comments
 

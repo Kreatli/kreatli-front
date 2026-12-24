@@ -42,7 +42,7 @@ export const APP_PAGE_TARGETS: Record<string, SeoPageTargets> = {
     primary: {
       query: 'hire clippers',
       variants: ['hire clipper', 'clippers for hire', 'clipper for hire'],
-      volume: 140,
+      volume: 170,
     },
     secondary: [{ query: 'hire a clipper', volume: 30 }],
     questions: [],

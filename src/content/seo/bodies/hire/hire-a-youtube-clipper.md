@@ -1,8 +1,8 @@
 # Hire a YouTube Clipper for Shorts
 
-YouTube Shorts rewards volume and retention, but cutting 15–30 vertical clips per week from long-form uploads is a full-time job on its own. If you want to **hire clippers for YouTube**, **Kreatli Marketplace** connects you with clippers who specialize in Shorts workflows: hook-first cuts, chapter-aware sourcing, and deliverables sized for your channel's upload cadence.
+YouTube Shorts rewards volume and retention, but cutting 15 to 30 vertical clips per week from long-form uploads takes more time than most creators have. If you want to **hire clippers for YouTube**, **Kreatli Marketplace** connects you with clippers who specialize in Shorts workflows: hook-first cuts, chapter-aware sourcing, and deliverables sized for your channel's upload cadence.
 
-You pay **agreed project, hourly, or monthly rates** for finished clips delivered to **you** for your YouTube channel (and other platforms if you specify). This is clipper hire, not a per-view clipping campaign.
+You pay **agreed rates per clip, project, hour, or month** for finished clips delivered to **you** for your YouTube channel (and other platforms if you specify). This is clipper hire, not a per-view clipping campaign.
 
 ## What does a YouTube Shorts clipper do?
 
@@ -22,7 +22,7 @@ Unlike a general YouTube editor who mostly works in 16:9 long-form, a Shorts cli
 | --- | --- |
 | **Format** | 9:16 vertical; check YouTube's current maximum Shorts length (as of 2026, up to 3 minutes) |
 | **Source** | Long-form uploads, live VODs, or raw project files |
-| **Volume** | 10–30 Shorts per week for active channels |
+| **Volume** | 10 to 30 Shorts per week for active channels |
 | **Extras** | Cover frames, title and description suggestions (optional) |
 | **Destination** | Your YouTube channel (you upload and schedule) |
 | **Turnaround** | 48-hour batches are common; same-day rush costs more |
@@ -35,10 +35,10 @@ A good job post saves you from sorting through dozens of irrelevant applications
 - **Source type**: long-form uploads, streams, or raw footage, and the average length
 - **Weekly volume**: target number of Shorts per week
 - **Moment selection**: whether you will send timestamps or expect the clipper to find moments
-- **Hook examples**: 2–3 Shorts (yours or others') that match the pacing you want
+- **Hook examples**: 2 to 3 Shorts (yours or others') that match the pacing you want
 - **Caption and brand rules**: fonts, colors, and anything to avoid
 - **Extras**: titles, descriptions, or cover frames if you want them
-- **Pay type and availability**: per project, hourly, or monthly; project-based, part-time, or full-time
+- **Pay type and availability**: per clip, per project, hourly, or monthly; project-based, part-time, or full-time
 
 For a ready-to-use structure, see the [clipper job post template](/guides/how-to-write-a-clipper-job-post), and once you hire, use a [clipping brief](/guides/how-to-brief-a-clipper) to keep every batch consistent.
 
@@ -46,8 +46,8 @@ For a ready-to-use structure, see the [clipper job post template](/guides/how-to
 
 | Scope | Typical price |
 | --- | --- |
-| Talking-head Short from existing footage | $15–$35 per clip |
-| Gaming highlight or motion-graphics-heavy Short | $50–$75+ per clip |
+| Talking-head Short from existing footage | $15 to $35 per clip |
+| Gaming highlight or motion-graphics-heavy Short | $50 to $75+ per clip |
 | Full VOD or long-form review plus a batch | Quoted per batch |
 | 20+ Shorts per week | Weekly or monthly retainer |
 
@@ -57,7 +57,7 @@ Channels uploading 20 or more Shorts a week usually negotiate a monthly rate ins
 
 1. **Post your job brief**: share your niche, average long-form length, target Shorts per week, and examples of hooks you like.
 2. **Review clipper profiles**: prioritize portfolios with Shorts or vertical samples, not only cinematic reels.
-3. **Run a trial batch**: 5–10 clips from one recent video.
+3. **Run a trial batch**: 5 to 10 clips from one recent video.
 4. **Agree scope and price**: commit to a weekly pipeline once quality and turnaround are proven.
 5. **Receive finished clips**: review, request revisions, and upload to YouTube on your schedule.
 
@@ -84,11 +84,11 @@ Some can, but clipping and long-form editing are different skills. For Shorts at
 
 ### How do I brief a clipper on which moments to clip?
 
-Send **timestamps or chapter markers** when you have them, plus 2–3 example Shorts that match your target pacing. Many creators share a spreadsheet with the video link, must-clip moments, and "do not use" sections such as sponsor reads.
+Send **timestamps or chapter markers** when you have them, plus 2 to 3 example Shorts that match your target pacing. Many creators share a spreadsheet with the video link, must-clip moments, and "do not use" sections such as sponsor reads.
 
 ### How much does it cost to hire clippers for YouTube Shorts?
 
-Simple talking-head Shorts typically cost **$15–$35 per clip**, while gaming or motion-heavy Shorts run **$50–$75+**. High-volume channels often switch to a weekly or monthly rate.
+Simple talking-head Shorts typically cost **$15 to $35 per clip**, while gaming or motion-heavy Shorts run **$50 to $75+**. High-volume channels often switch to a weekly or monthly rate.
 
 ### Should Shorts clippers post on my channel?
 

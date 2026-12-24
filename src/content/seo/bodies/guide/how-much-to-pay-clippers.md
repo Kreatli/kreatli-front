@@ -47,7 +47,7 @@ Retainers often come with a slightly lower per-clip rate than one-off work becau
 - Platforms and export formats
 - What counts as out of scope (thumbnails, long-form edits, posting)
 
-On Kreatli Marketplace you can post jobs with **per-month or per-year pay** for retainer-style arrangements, or **per-project and hourly** pay for trials and one-off batches. The [gig vs. project vs. retainer glossary entry](/glossary/gig-vs-project-vs-retainer) explains the trade-offs.
+On Kreatli Marketplace you can post jobs with **per-month or per-year pay** for retainer-style arrangements, or **per-clip, per-project and hourly** pay for trials and one-off batches. The [gig vs. project vs. retainer glossary entry](/glossary/gig-vs-project-vs-retainer) explains the trade-offs.
 
 ## Hourly rates
 
@@ -104,7 +104,7 @@ These are illustrative budgets, not benchmarks.
 | Creator type | Setup | Approximate monthly cost |
 | --- | --- | --- |
 | Solo podcaster | 10 clips/week × $20 | $800 |
-| Weekly streamer | 15 gaming clips/week × $45 | $2,700 |
+| Weekly streamer | 15 gaming clips/week × $55 | $3,300 |
 | Growing YouTuber | 20-clip/week retainer at $25 | $2,000 |
 | Brand launch | $1,000 CPM campaign + 10 clips/week hired at $30 | $2,200 |
 

@@ -51,7 +51,7 @@ Specific, confident answers are a good sign. Vague answers about "big creators I
 
 ## Step 4: Run a paid test clip
 
-Give your top two or three candidates the **same short source segment** and the same brief. Ask for one to three clips and pay your normal rate: simple clips typically cost **$15–$35 each**, and complex gaming or motion edits **$50–$75+**. See [how much to pay clippers](/guides/how-much-to-pay-clippers) if you are unsure what is fair. Free tests attract the wrong applicants and waste good clippers' time.
+Give your top two or three candidates the **same short source segment** and the same brief. Ask for one to three clips and pay your normal rate: simple clips typically cost **$15 to $35 each**, and complex gaming or motion edits **$50 to $75+**. See [how much to pay clippers](/guides/how-much-to-pay-clippers) if you are unsure what is fair. Free tests attract the wrong applicants and waste good clippers' time.
 
 Score each test on:
 

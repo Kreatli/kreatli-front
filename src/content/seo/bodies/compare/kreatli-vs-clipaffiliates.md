@@ -11,7 +11,7 @@ ClipAffiliates describes itself as a clipping and UGC marketplace connecting bra
 - A brand creates a campaign, uploads **source assets**, sets a **CPM** (pay per 1,000 views), and deposits a **budget**.
 - Clippers join the campaign, post clips to **their own accounts**, and earn per **verified view**. ClipAffiliates says views are verified through platform APIs before anyone is paid.
 - Brands can set a **max payout per video** and a **minimum view threshold**, and approve or reject clips during a review window.
-- ClipAffiliates lists a **9% platform fee on brand deposits**, with no subscription. A $1,000 budget costs $1,090 with the fee.
+- ClipAffiliates charges brands **9% on deposits** and takes **9% of clipper payouts**, with no subscription. A $1,000 budget costs $1,090 with the fee.
 - It also supports **UGC campaigns**, where creators make original content rather than clips.
 - Its own guides put typical clipper pay at roughly **$1 to $5 per 1,000 verified views**, with niches like finance and crypto at the higher end.
 
@@ -21,7 +21,7 @@ It is a self-serve marketplace: the brand writes the brief, sets the rules, and 
 
 **Kreatli Marketplace** is a clipping marketplace for hiring clippers directly.
 
-- A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per project, hourly, monthly, or yearly**.
+- A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per clip, per project, hourly, monthly, or yearly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on their own channels.
 - Pay is agreed upfront and **does not depend on views**.
@@ -35,7 +35,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | --- | --- | --- |
 | What "hire a clipper" means | Launch a CPM campaign that many clippers join | Choose one clipper and agree scope and pay |
 | What you pay for | Verified views on clippers' posts | Finished clips or the clipper's time |
-| Pricing | Your CPM times views, plus a 9% fee on deposits | Per project, hourly, monthly, or yearly rate |
+| Pricing | Your CPM times views, plus a 9% fee on deposits | Per clip, per project, hourly, monthly, or yearly rate |
 | Where clips are posted | Clippers' own accounts | Your own channels |
 | Who you work with | Whoever joins the campaign | A clipper you vet and select |
 | Output guarantee | Depends on who joins and what you approve | Agreed deliverables and volume |

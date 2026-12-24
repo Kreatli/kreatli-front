@@ -2,7 +2,7 @@
 
 A Twitch stream can contain dozens of clips worth posting, but the best moments are buried inside hours of VOD. To **hire a Twitch clipper**, post a clipping job on **Kreatli Marketplace** and choose from clippers and VOD editors who turn long broadcasts into Shorts, TikToks, Reels, highlight videos, and weekly content batches.
 
-This is for streamers who want the finished clips delivered to them for their own channels. You hire a clipper for agreed project, hourly, or monthly pay, define the scope, and keep control of your publishing, analytics, and audience. New to hiring? Start with the [step-by-step guide to hiring a clipper](/guides/how-to-hire-a-clipper).
+This is for streamers who want the finished clips delivered to them for their own channels. You hire a clipper for agreed pay per clip, project, hour, or month, define the scope, and keep control of your publishing, analytics, and audience. New to hiring? Start with the [step-by-step guide to hiring a clipper](/guides/how-to-hire-a-clipper).
 
 ## What does a Twitch clipper do?
 
@@ -75,7 +75,7 @@ Look for:
 - Good moment selection, not just good effects
 - Consistent exports for Shorts, TikTok, and Reels
 
-If possible, give two clippers the same short source segment as a paid test. The difference in judgment will be obvious. You can also browse clippers from the [hire clippers hub](/hire).
+If possible, give two clippers the same short source segment as a paid test. The difference in judgment will be obvious. You can also see the other hiring guides on the [hire clippers hub](/hire).
 
 ## Build a repeatable VOD pipeline
 
@@ -114,7 +114,7 @@ Your first job post should feel like the start of a production system, not a one
 
 Many people searching for a Twitch clipper want a tool, not a person. There are three options:
 
-- **Twitch's Clip button** saves a short moment from a live stream or VOD. Viewers and mods can use it too. The result is a raw horizontal clip on Twitch, not an edited Short.
+- **Twitch's Clip button** saves a short moment from a live stream or VOD. Viewers and mods can use it too. You get a clip of up to 60 seconds, in landscape and portrait, with optional captions. It still isn't edited: no hook, no tight cuts and no style of your own.
 - **AI Twitch clip makers** scan a VOD, guess the best moments, and export vertical clips with captions. They are fast and cheap, but they miss context, inside jokes and setup.
 - **A Twitch clip editor (a person)** picks the moments, keeps the setup that makes them funny, and edits each clip for TikTok, Reels and Shorts.
 

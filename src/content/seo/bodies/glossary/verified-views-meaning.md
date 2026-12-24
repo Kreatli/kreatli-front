@@ -2,7 +2,7 @@
 
 **Verified views** are the views a clipping campaign actually counts toward your payout after the platform or sponsor filters out views it considers invalid. In verified views clipping, the number on your TikTok or Shorts dashboard is not always the number you get paid on. Campaigns may exclude bot traffic, paid or incentivized views, views from non-eligible regions, or views on clips that broke the campaign rules.
 
-If a campaign pays per 1,000 views, verified views are the "views" in that formula.
+What are verified views worth? If a campaign pays per 1,000 views, they are the "views" in that formula.
 
 ## Why it matters
 
@@ -50,7 +50,7 @@ Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**, but effect
 
 ## Verified views vs. fixed-pay clipping
 
-Verification only matters when pay is tied to views. On **Kreatli Marketplace**, clippers are hired by creators at agreed per-project or per-period pay and deliver finished files to the creator, who posts them. Kreatli does not track views, and the clipper's pay does not depend on view counts. Creators may still watch retention and views to judge which edits work, but that is performance feedback, not payroll.
+Verification only matters when pay is tied to views. On **Kreatli Marketplace**, clippers are hired by creators at agreed pay per clip, project or period and deliver finished files to the creator, who posts them. Kreatli does not track views, and the clipper's pay does not depend on view counts. Creators may still watch retention and views to judge which edits work, but that is performance feedback, not payroll.
 
 Many clippers run view-based campaigns and take fixed-pay jobs at the same time. If you want steadier work, browse [clipping jobs](/clipping-jobs) alongside campaigns.
 

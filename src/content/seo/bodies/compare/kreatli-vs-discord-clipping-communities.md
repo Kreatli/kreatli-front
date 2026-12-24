@@ -1,6 +1,6 @@
 # Clipping Discord Servers vs. Kreatli Marketplace
 
-**Clipping Discord servers** are where a lot of clipping work starts: streamers recruit clippers in their own communities, campaign servers pay per view, and editor hubs swap leads and feedback. They are free and fast, but job terms, payment, and trust vary from server to server. Kreatli Marketplace keeps the clipping focus and adds structured job posts, reviewed profiles, and pay stated upfront.
+**Clipping Discord servers** are where a lot of clipping work starts: streamers recruit clippers in their own communities, campaign servers pay per view, and editor hubs swap leads and feedback. They are free and fast, but job terms, payment, and trust vary from server to server. Kreatli Marketplace keeps the clipping focus and adds structured job posts, clipper profiles in one format, and pay stated upfront.
 
 This page explains how these servers work, what to watch for, and when a marketplace is the better tool.
 
@@ -72,7 +72,7 @@ Our guide on [whether clipping is legit](/guides/is-clipping-legit) covers warni
 | Where jobs appear | Chat channels that scroll away | Job posts on a dedicated clipping jobs page |
 | Job terms | Often informal, in DMs | Pay type, rate, availability, and payment preferences stated in the post |
 | Clipper profiles | Links shared in chat | Structured profiles with skills, experience and portfolio |
-| Pay model | CPM campaigns, bounties, or informal deals | Agreed pay per project, hourly, monthly, or yearly |
+| Pay model | CPM campaigns, bounties, or informal deals | Agreed pay per clip, per project, hourly, monthly, or yearly |
 | Who posts the clips | Often the clipper, on their own accounts | The creator, on their own channels |
 | Payment | Set by each server or arranged in DMs | Arranged directly between creator and clipper; Kreatli does not process payments |
 | Finding people | Depends on who is online | Clippers browse jobs; creators review applications |

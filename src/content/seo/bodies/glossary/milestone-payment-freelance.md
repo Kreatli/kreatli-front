@@ -43,7 +43,7 @@ Write all of this down in your chat before work starts. Our guide on [how to wri
 - **Milestones:** shared risk, more check-ins, slightly more admin.
 - **Retainer:** a fixed recurring amount for ongoing work, often paid monthly. See [gig vs. project vs. retainer](/glossary/gig-vs-project-vs-retainer) for the differences.
 
-Kreatli job posts support hourly, per-project, per-month, and per-year pay types. Milestones fit inside any of them, for example a per-project rate split into three batches.
+Kreatli job posts support per-clip, hourly, per-project, per-month, and per-year pay types. Milestones fit inside any of them, for example a per-project rate split into three batches.
 
 ## Examples
 

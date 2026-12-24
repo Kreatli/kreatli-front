@@ -1,12 +1,12 @@
-# What Is a Clipping Campaign?
+# Clipping Campaigns: What They Are and How They Work
 
-A **clipping campaign** is a paid promotion where a creator, brand, or app funds a budget and invites many clippers to cut short clips from its content, post them on their own TikTok, Shorts, Reels, or X accounts, and get paid based on the views those clips earn. If you are asking "what is a clipping campaign," the short answer is: distributed, view-based promotion. Rewards are usually quoted as a rate per 1,000 views (CPM), with caps and minimum view thresholds attached.
+**Clipping campaigns** are paid promotions. A creator, brand, or app funds a budget and invites many clippers to cut short clips from its content, post them on their own TikTok, Shorts, Reels, or X accounts, and get paid for the views those clips earn. Rewards are usually quoted as a rate per 1,000 views (CPM), with caps and minimum view thresholds attached.
 
 It is a different arrangement from hiring a freelance clip editor, where you pay a fixed amount for finished clips that go on your own channel.
 
-## Why it matters
+## What is a clipping campaign for?
 
-The word "clipping" now covers two jobs, and campaigns are the reason. For **creators and brands**, a campaign buys reach across dozens or hundreds of accounts you do not own. For **clippers**, it is a way to earn from editing without a client, but income depends on how the algorithm treats each post.
+"Paid clipping" now covers two jobs, and campaigns are the reason. For **creators and brands**, a campaign buys reach across dozens or hundreds of accounts you do not own. For **clippers**, it is a way to earn from editing without a client, but income depends on how the algorithm treats each post.
 
 Knowing how campaigns work helps you:
 
@@ -39,6 +39,16 @@ Whop's earlier documentation for Content Rewards (now at contentrewards.com) des
 
 Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**, though rates vary widely by niche and sponsor. See [CPM meaning in clipping](/glossary/cpm-meaning-clipping) for how the math works.
 
+## Clipping marketing: what brands are paying for
+
+Clipping marketing means using clips as a way to get seen. A brand or creator pays for views on other people's accounts, the way it would pay for ads. There are three main differences:
+
+- **The posts look like normal videos.** They sit on real accounts, in the style those viewers already watch.
+- **You pay after the views arrive.** The rate and the budget are set first, and only counted views use up the money.
+- **You have less control.** Clippers choose the moment, the caption and the time they post, so the brief and the review step matter.
+
+It suits launches, music, podcasts and streams, where there is a lot of footage to cut. Posts made for pay usually need a paid promotion label, so put that in your rules. For a step-by-step setup, see [how to run a clipping campaign](/guides/how-to-run-a-clipping-campaign).
+
 ## Clipping campaign vs. hiring a clipper
 
 | Factor | Clipping campaign | Hiring a freelance clipper |
@@ -49,7 +59,7 @@ Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**, though rat
 | Predictability | Variable for both sides | Agreed upfront |
 | Best for | Launches, awareness, wide reach | Building your own Shorts, TikTok, Reels presence |
 
-On **Kreatli Marketplace**, creators post a job, hire a clipper, and receive finished clips to publish themselves. Pay is per project or period, not per view. Many clippers run campaigns for upside and take fixed-pay jobs for stable income, so the two models often sit side by side.
+On **Kreatli Marketplace**, creators post a job, hire a clipper, and receive finished clips to publish themselves. Pay is per clip, project or period, not per view. Many clippers run campaigns for upside and take fixed-pay jobs for stable income, so the two models often sit side by side.
 
 ## Examples
 

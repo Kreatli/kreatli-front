@@ -16,7 +16,7 @@ interface Props {
 
 const HOW_IT_WORKS = [
   {
-    title: 'For creators',
+    title: 'Hire a clipper',
     steps: [
       { title: 'Post a job', text: 'Say what you need clipped and what you pay per clip, project, hour or month.' },
       {
@@ -28,7 +28,7 @@ const HOW_IT_WORKS = [
     action: { href: '/jobs/create', label: 'Post a clipping job' },
   },
   {
-    title: 'For clippers',
+    title: 'Find clipping work',
     steps: [
       { title: 'Find a job that fits', text: 'Browse open jobs with the pay shown up front.' },
       { title: 'Apply with your best clips', text: 'Add three to five sample clips once and every creator you apply to sees them.' },

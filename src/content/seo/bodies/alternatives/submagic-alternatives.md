@@ -1,6 +1,6 @@
 # Submagic Alternatives: Apps or a Human Clipper
 
-**The main Submagic alternatives are other AI caption apps such as CapCut, AI clipping apps such as OpusClip, or hiring a human clipper who picks the moments and edits each clip by hand.** Submagic is mainly a caption and quick-edit app for short videos. As of November 2026, paid plans start at $19 a month. People look elsewhere when they want cheaper captions, a different style, or someone to do the whole clipping job for them.
+**The main Submagic alternatives are other AI caption apps such as CapCut, AI clipping apps such as OpusClip, or hiring a human clipper who picks the moments and edits each clip by hand.** Submagic is mainly a caption and quick-edit app for short videos. As of December 2026, paid plans start at $19 a month. People look elsewhere when they want cheaper captions, a different style, or someone to do the whole clipping job for them.
 
 This page covers what Submagic does, what it costs, why people switch, and how each alternative compares.
 
@@ -9,7 +9,7 @@ This page covers what Submagic does, what it costs, why people switch, and how e
 Submagic is an AI editing app for short-form video. Its main job is captions. You upload a short video, and the app:
 
 - **Adds animated captions** with emoji and keyword highlights
-- **Cuts silences and bad takes** so the clip moves faster
+- **Cuts silences and bad takes** so the clip moves faster (Pro plan and up)
 - **Adds B-roll** (extra footage placed over the speaker) and sound effects
 - **Writes a hook title** for the start of the clip
 
@@ -23,12 +23,12 @@ We checked [Submagic's pricing page](https://www.submagic.co/pricing) on Novembe
 
 | Plan | Monthly price | Yearly billing | What stands out |
 | --- | --- | --- | --- |
-| Starter | $19 per month | $12 per month | 15 videos a month, videos up to 2 minutes, 1080p export |
-| Pro | $39 per month | $23 per month | 40 videos a month, videos up to 5 minutes, premium B-roll |
-| Business | $69 per month | $41 per month | Up to 100 videos a month, videos up to 30 minutes, 4K export |
-| Custom | Contact sales | Contact sales | Custom limits, team features and API |
+| Starter | $19 per month | $12 per month | 15 videos a month, videos up to 2 minutes, 5 long videos turned into clips, 1080p export |
+| Pro | $39 per month | $23 per month | 40 videos a month, videos up to 5 minutes, 15 long videos turned into clips, premium B-roll |
+| Business | $69 per month | $41 per month | Up to 100 videos a month, videos up to 30 minutes, 37 long videos turned into clips, 4K export |
+| Custom | Contact sales | Contact sales | Custom limits and team features |
 
-Prices are per team member. All three paid plans export without a watermark. The pricing page doesn't list a free plan, but the site offers a free try with no card needed. Prices and limits change often, so check the pricing page before you sign up.
+We checked these on December 24, 2026. All three paid plans export without a watermark. The pricing page doesn't list a free plan, but the site offers a free try with no card needed. Prices and limits change often, so check the pricing page before you sign up.
 
 The video limit matters more than the price. If you post 3 clips a day, that is about 90 videos a month, which needs the Business plan.
 
@@ -36,7 +36,7 @@ The video limit matters more than the price. If you post 3 clips a day, that is 
 
 Submagic works well for many creators. These are the most common reasons people look elsewhere:
 
-- **Price for captions only.** If you only need simple captions, a free editor can do it.
+- **Price for captions only.** If you only need simple captions, a free or cheaper editor may do it.
 - **Video and length limits.** Starter covers 15 videos of up to 2 minutes. Longer videos need a higher plan.
 - **Caption styles look alike.** Popular templates show up on many channels, so clips can blend in.
 - **It doesn't pick your moments.** For most users, someone still has to find the best parts of a long video first.
@@ -48,8 +48,8 @@ Submagic works well for many creators. These are the most common reasons people 
 
 These apps also add captions and quick edits. Switching can save money or give you a different style, but the work of picking moments stays with you.
 
-- **CapCut:** a free editor with auto captions and templates. You cut the clip yourself, so it takes more time but gives you full control.
-- **Your main editor:** Premiere Pro and DaVinci Resolve Studio can make captions from speech. They take longer to style but don't limit how many videos you caption.
+- **CapCut:** a free editor with templates. Its auto captions may need the paid Pro plan, depending on the app you use. You can cut the clip yourself or let its long video to shorts tool suggest moments.
+- **Your main editor:** Adobe Premiere and DaVinci Resolve Studio can make captions from speech. They take longer to style but don't limit how many videos you caption.
 
 ### AI clipping apps
 
@@ -83,7 +83,7 @@ Many clippers already use caption apps to speed up their work. You can hire a cl
 | Who picks the moments | You, or Magic Clips | You (caption apps) or the AI (clippers) | A person who knows your audience |
 | Captions | Templates with emoji and highlights | Templates and presets | Styled for your brand and proofread |
 | Your time | Pick, review and fix every clip | Pick, review and fix every clip | Review the finished batch |
-| Best for | Fast captions on clips you already have | Free captions or long-video volume | Quality, consistency and growth |
+| Best for | Fast captions on clips you already have | Cheaper captions or long-video volume | Quality, consistency and growth |
 
 For the general trade-off, see [AI clipping tools vs. a human clipper](/compare/kreatli-vs-ai-clipping-tools).
 
@@ -107,11 +107,11 @@ Ready to hire? You can [hire a short-form video editor](/hire/hire-a-short-form-
 
 ### How much does Submagic cost?
 
-As of November 5, 2026, Submagic's pricing page lists Starter at $19 per month, Pro at $39 per month and Business at $69 per month, per team member. Yearly billing lowers these to $12, $23 and $41 a month. A Custom plan is priced by sales. Check submagic.co/pricing for current prices.
+As of December 24, 2026, Submagic's pricing page lists Starter at $19 per month, Pro at $39 per month and Business at $69 per month. Yearly billing lowers these to $12, $23 and $41 a month. A Custom plan is priced by sales. Check submagic.co/pricing for current prices.
 
 ### Is Submagic free?
 
-Submagic's pricing page doesn't list a free plan. The site offers a free try with no card needed, but regular use needs a paid plan. If you need free captions, CapCut is the most common free editor with auto captions.
+Submagic's pricing page doesn't list a free plan. The site offers a free try with no card needed, but regular use needs a paid plan. CapCut is a common free editor, but its auto captions may need the paid Pro plan, depending on the app you use.
 
 ### Is Submagic worth it?
 
@@ -119,7 +119,7 @@ Submagic is worth it if you already have clips and want animated captions and qu
 
 ### What is the best free Submagic alternative?
 
-CapCut is the most common free option. It has auto captions and templates, but you cut the clip and style the captions yourself. Most other caption and AI clipping apps have a free tier with limits, so check each app's current plan.
+CapCut is the most common free option. It has templates and a basic editor, but auto captions may need the paid Pro plan, depending on the app you use. Most other caption and AI clipping apps have a free tier with limits, so check each app's current plan.
 
 ### Is Submagic better than hiring a clipper?
 

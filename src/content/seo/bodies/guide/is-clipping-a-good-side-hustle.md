@@ -65,7 +65,7 @@ You'll see claims online of $5,000 to $20,000 a month from clipping. Those are o
 
 **It suits you if you:**
 
-- Already edit a bit, or are willing to learn CapCut or Premiere Pro
+- Already edit a bit, or are willing to learn CapCut or Adobe Premiere
 - Watch a lot of streams, podcasts or YouTube and can spot a good moment
 - Can stick to a weekly schedule
 - Are fine with a few hundred dollars a month while you build up clients
@@ -78,7 +78,7 @@ You'll see claims online of $5,000 to $20,000 a month from clipping. Those are o
 
 ## Costs and risks
 
-- **Software:** CapCut is free to start. Premiere Pro or other paid tools add a monthly cost.
+- **Software:** CapCut is free to start. Adobe Premiere or other paid tools add a monthly cost.
 - **Unpaid work on campaigns:** clips that miss the view minimum, or are rejected, earn nothing.
 - **Scams:** be careful with anyone who asks you to pay upfront or keeps asking for unpaid tests. See [is clipping legit](/guides/is-clipping-legit).
 - **Permission:** only clip content you have permission to use. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams).
@@ -122,7 +122,7 @@ As much as you choose to take on. As a rough example, a simple clip might take a
 
 ### How do you get your first clipping clients?
 
-Build a small portfolio of 5 to 10 clips, then apply to clipping jobs and message small creators who post long videos but few Shorts. Send one sample clip cut from their own video, with a clear price and turnaround.
+Build a small portfolio of 3 to 5 clips, then apply to clipping jobs and message small creators who post long videos but few Shorts. Send one sample clip cut from their own video, with a clear price and turnaround.
 
 ### Is clipping passive income?
 

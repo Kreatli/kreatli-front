@@ -28,7 +28,7 @@ Some large general freelance marketplaces build escrow into fixed-price contract
 
 ## How payment works on Kreatli Marketplace
 
-On Kreatli Marketplace, a creator's job post states the **pay type** (hourly, per project, per month, or per year) and **payment preferences**, such as cash, card, bank transfer, PayPal, or crypto. The creator and clipper then agree the details in chat and pay each other directly. Kreatli doesn't hold, route, or guarantee funds.
+On Kreatli Marketplace, a creator's job post states the **pay type** (per clip, hourly, per project, per month, or per year) and **payment preferences**, such as cash, card, bank transfer, PayPal, or crypto. The creator and clipper then agree the details in chat and pay each other directly. Kreatli doesn't hold, route, or guarantee funds.
 
 That keeps things flexible and avoids platform payment fees, but it means both sides should set up their own protections.
 
@@ -56,7 +56,7 @@ Clippers can share low-resolution or watermarked previews for approval, then sen
 
 ### Check reviews and profiles
 
-Kreatli lets creators leave reviews when a job completes, but it does not screen clippers before they join. Read past reviews and portfolios, and see [how to vet a freelance video editor](/guides/how-to-vet-a-clipper) for more checks.
+Kreatli lets creators and clippers review each other when a job completes, but it does not screen clippers before they join. Read past reviews and portfolios, and see [how to vet a freelance video editor](/guides/how-to-vet-a-clipper) for more checks.
 
 ### Choose payment methods with care
 

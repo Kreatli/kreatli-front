@@ -25,9 +25,9 @@ One thing has changed. Whop's clipping program, **Content Rewards**, moved to it
 | Option | How you get paid | Where the clips go | Best for |
 | --- | --- | --- | --- |
 | **Content Rewards** (formerly on Whop) | Mostly per 1,000 approved views | Your own accounts | Clippers whose accounts get views |
-| **Vyro, ClipAffiliates, ClipFarm** | Per 1,000 views, campaign rules apply | Your own accounts | More campaigns of the same kind |
+| **Vyro, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates), [ClipFarm](/alternatives/clipfarm-alternatives)** | Per 1,000 views, campaign rules apply | Your own accounts | More campaigns of the same kind |
 | **Discord campaign servers** | Per view or per clip, server rules apply | Usually your own accounts | Clippers in one creator's community |
-| **Kreatli Marketplace** | Agreed hourly, project, monthly or yearly pay | The creator's channels | Steady pay, and creators who want their own channels to grow |
+| **Kreatli Marketplace** | Agreed pay per clip, project, hour, month or year | The creator's channels | Steady pay, and creators who want their own channels to grow |
 | **Fiverr and Upwork** | Gig or contract price, minus fees | The client's channels | Editors who also do other video work |
 | **Clipping agencies** | Salary, retainer or a rate per clip | The client's channels | Clippers who want one employer |
 | **AI clipping tools** | They don't pay clippers | The creator's channels | Creators who need cheap first drafts |
@@ -59,7 +59,7 @@ It is a real way to earn, and one big clip can pay far more than a flat fee. The
 
 ### 1. Kreatli Marketplace: fixed pay for finished clips
 
-On **Kreatli Marketplace**, YouTubers, streamers, podcasters and brands post clipping jobs. Each job lists the skills, the schedule and the pay type: hourly, per project, per month or per year. Clippers apply or list their services.
+On **Kreatli Marketplace**, YouTubers, streamers, podcasters and brands post clipping jobs. Each job lists the skills, the schedule and the pay type: per clip, hourly, per project, per month or per year. Clippers apply or list their services.
 
 The clipper sends finished files, and the creator posts them. Pay is agreed first and is **not based on views**.
 
@@ -72,7 +72,7 @@ See [Kreatli vs. Whop clipping](/compare/kreatli-vs-whop-clips) for a direct com
 
 These are the closest match if you want a clipping website like Whop's program.
 
-- **Vyro**, unveiled by MrBeast in October 2025, lists campaigns with a rate per 1,000 views. You post on your own account and submit the link. Vyro's site says earnings stay pending until the campaign ends and a final view check runs. You can withdraw from $10, once a week, as of 2026. See [how Vyro clipping works](/guides/vyro-clipping).
+- **Vyro**, unveiled by MrBeast in October 2025, pays per 1,000 verified views on clips you post from your own connected accounts. On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views, and you can cash out once every 7 days. See [how Vyro clipping works](/guides/vyro-clipping).
 - **ClipAffiliates** also lets clippers join campaigns and earn on results.
 - **ClipFarm** is Airrack's clipping community. It runs its campaigns through Content Rewards, so it's a source of campaigns more than a separate system.
 

@@ -14,7 +14,7 @@ Vyro is the clipping platform MrBeast unveiled in October 2025. Brands and creat
 - Every post passes **compliance and fraud checks** before its views count, and off-brief posts are removed
 - Clips earn until the campaign's **budget is spent**
 
-The public site doesn't list clipper rates, payout timing, withdrawal minimums or account requirements. Those may show inside the app after you sign up. Third-party checks in 2026 put typical Vyro rates at about $1 to $3 per 1,000 views. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
+On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views. Vyro's help center says most campaigns need 5,000 views on each post, and money is usually ready 7 to 10 days after a campaign ends. You can cash out once every 7 days, through Whop. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
 
 A clip that takes off can pay well. The flip side is that income tracks views, not effort, and campaign budgets are finite. The site's [Kreatli vs. Vyro comparison](/compare/kreatli-vs-vyro) covers the head-to-head.
 
@@ -24,7 +24,7 @@ Clippers usually start looking when one of these happens:
 
 - **Good edits, low views.** A well-cut clip landed in a slow week and earned very little.
 - **Budget timing.** Popular campaigns can spend their budget quickly, so late submissions earn less.
-- **Unclear payout terms.** Vyro's public site doesn't state when clippers get paid, so some clippers want a platform that publishes it.
+- **Waiting for the money.** Earnings are usually ready 7 to 10 days after a campaign ends, so some clippers want a platform that pays sooner.
 - **Account burden.** View-based pay rewards whoever has the strongest posting accounts, not necessarily the best editor.
 - **Wanting a client.** Some clippers would rather build a relationship with one creator than chase campaigns.
 
@@ -34,7 +34,7 @@ None of these mean Vyro is a bad fit. They mean you may want a second income str
 
 ### Fixed-pay clipping marketplace: Kreatli Marketplace
 
-**Kreatli Marketplace** is a marketplace where creators hire clippers for agreed pay. Creators post jobs with the pay type (hourly, per project, per month, or per year), availability, and skills they need. You apply with a cover letter or list your services so creators can find you, then deliver finished clips to the creator, who posts them on their own channels.
+**Kreatli Marketplace** is a marketplace where creators hire clippers for agreed pay. Creators post jobs with the pay type (per clip, hourly, per project, per month, or per year), availability, and skills they need. You apply with a cover letter or list your services so creators can find you, then deliver finished clips to the creator, who posts them on their own channels.
 
 What changes compared with Vyro:
 
@@ -42,7 +42,7 @@ What changes compared with Vyro:
 - **No posting accounts needed.** Your portfolio matters more than your follower count.
 - **Repeat work.** A creator who likes your style tends to come back weekly.
 
-What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (cash, card, bank transfer, PayPal, or crypto), and you agree terms directly. Joining is free, and you can apply as soon as you confirm your email. You earn points by being active, and they can make your profile more visible.
+What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (cash, card, bank transfer, PayPal, or crypto), and you agree terms directly. Joining is free, and you can apply once you confirm your email and add a photo and a short bio. You earn points by being active, and they can make your profile more visible.
 
 Freelance clips typically pay **$15 to $35** for simple talking-head edits and **$50 to $75 or more** for complex gaming or motion work. Browse open [clipping jobs](/clipping-jobs) to see what creators are posting.
 
@@ -58,7 +58,7 @@ CPM rates commonly advertised across these platforms sit roughly between **$0.50
 
 ### Discord campaign servers
 
-Streamers and clipping groups often run campaigns in their own Discord servers. You submit links, and the server pays per view or per accepted clip under its own rules. Terms and tracking differ from server to server. Before you put in hours, ask how views are verified, when payouts happen, and what gets a clip rejected.
+Streamers and clipping groups often run campaigns in their own Discord servers. You submit links, and the server pays per view or per accepted clip under its own rules. Terms and tracking differ from server to server. We compare them with a fixed-pay job in [clipping Discord servers vs. Kreatli](/compare/kreatli-vs-discord-clipping-communities). Before you put in hours, ask how views are verified, when payouts happen, and what gets a clip rejected.
 
 ### General freelance marketplaces: Fiverr and Upwork
 
@@ -73,7 +73,7 @@ Agencies take on creator clients and pay editors to produce the work. For a clip
 | Option | Model | Who pays you | How you earn | Best for |
 | --- | --- | --- | --- | --- |
 | Vyro | CPM campaigns | Brand or creator budget | Per 1,000 verified views | Clippers with posting accounts |
-| Kreatli Marketplace | Fixed-pay clipping jobs | Creator who hires you | Agreed hourly, project, monthly, or yearly pay | Steady income, repeat clients |
+| Kreatli Marketplace | Fixed-pay clipping jobs | Creator who hires you | Agreed pay per clip, project, hour, month, or year | Steady income, repeat clients |
 | Whop Content Rewards / ClipFarm | CPM campaigns | Brand or creator budget | Per 1,000 approved views | More campaigns in the same model |
 | ClipAffiliates | CPM campaigns | Brand or creator budget | Per view, campaign rules apply | Diversifying campaign sources |
 | Discord campaign servers | CPM or bounties | Streamer or clipping group | Per view or per clip | Clippers inside one community |
@@ -96,7 +96,7 @@ A practical setup many clippers use:
 
 ### Is Vyro legit?
 
-Vyro is a real platform unveiled by MrBeast in October 2025. Its public site explains how campaigns are billed, but it doesn't list clipper rates or payout rules, so check them in the app. Like any view-based platform, earnings depend on your clips' performance and each campaign's terms, so read them before you start. For broader context, see [is clipping legit](/guides/is-clipping-legit).
+Vyro is a real platform unveiled by MrBeast in October 2025. Its campaign board shows clipper rates, and its help center explains payouts. Like any view-based platform, earnings depend on your clips' performance and each campaign's terms, so read them before you start. For broader context, see [is clipping legit](/guides/is-clipping-legit).
 
 ### What is the best Vyro alternative for clippers without followers?
 

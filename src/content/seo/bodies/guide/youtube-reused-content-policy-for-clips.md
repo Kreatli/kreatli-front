@@ -2,7 +2,7 @@
 
 YouTube's **reused content policy** is a monetization rule, not a copyright rule. If a channel mostly reposts other people's content without adding much of its own, YouTube can keep it out of the Partner Program or remove its ads. The rule looks at your **whole channel**, and it applies **even if you have permission**. For clips, the test is simple: viewers should see a clear difference between the original and your video.
 
-This guide explains the policy for clippers and clip channel owners. It is based on YouTube's help pages as read on December 8, 2026. YouTube updated a related policy on July 15, 2025. It said the reused content policy didn't change. That policy reviews content like commentary, clips, compilations and reaction videos. It is general information, not legal advice. YouTube's [channel monetization policies](https://support.google.com/youtube/answer/1311392) are the source of truth.
+This guide explains the policy for clippers and clip channel owners. It is based on YouTube's help pages as read on December 24, 2026. YouTube updated a related policy in July 2025 and again in July 2026. The newer update says channels can't earn from generic or repetitive videos, off-putting videos, or AI personas that give advice on topics like health or money. The reused content policy is a separate rule on the same page. It reviews content like commentary, clips, compilations and reaction videos. It is general information, not legal advice. YouTube's [channel monetization policies](https://support.google.com/youtube/answer/1311392) are the source of truth.
 
 ## What YouTube counts as reused content
 
@@ -64,7 +64,7 @@ A clip can pass the first test and fail the second. A streamer's written permiss
 - **Official clip channels** belong to the creator, or are run for them. They post the creator's own content. YouTube lists videos that mainly feature the uploading creator as allowed. When a creator hires a clipper to post on the creator's own channel, the content is the creator's own work.
 - **Fan clip channels** post someone else's content on a channel the clipper owns. Even with permission, YouTube treats promoting other people's content as reused content, unless the clips add real value of their own.
 
-It is also a good reason for creators to [hire a clipper](/hire) who posts on the creator's own channel. The clips build the creator's audience, and the content is clearly theirs.
+It is also a good reason for creators to [hire a clipper](/hire) and post the clips on their own channel. The clips build the creator's audience, and the content is clearly theirs.
 
 ## What a "meaningful difference" looks like in a clip
 
@@ -95,7 +95,7 @@ Turning one long video into many short ones is [repurposing content](/glossary/r
 
 Yes. YouTube's Shorts monetization policies include the same reused content rules. YouTube also says some Shorts views don't count toward revenue sharing. Its examples are unedited clips from others' movies or shows, reuploads of other creators' videos, and compilations with nothing original added.
 
-For clip channels this matters twice: the channel can be refused for the Partner Program, and non-original Shorts may not earn even on a monetized channel.
+For clip channels this matters twice: the channel can be refused for the Partner Program, and non-original Shorts may not earn even on a monetized channel. From February 1, 2027, a channel also needs 10 million qualified Shorts views in the last 90 days to earn Shorts ad money that month.
 
 ## What to do if monetization was denied for reused content
 
@@ -104,7 +104,7 @@ YouTube's guidance points to fixing the pattern across the channel, not one vide
 1. **Read the email and YouTube's policy page.** Check which policy the decision names.
 2. **Look at the channel as a reviewer would.** Find the videos with little of your own work in them.
 3. **Change the pattern.** Remove or make private the weakest reuploads, and make new uploads clearly your own.
-4. **Appeal or reapply.** YouTube's Partner Program page says you can appeal within 21 days. Or keep posting original content and reapply after 30 days. After a second rejection, the wait is 90 days.
+4. **Appeal or reapply.** YouTube's Partner Program page says you can appeal within 21 days. Or keep posting original content and reapply after 30 days. After a second rejection, the wait is 90 days. The entry rules also [go up on February 1, 2027](https://support.google.com/youtube/answer/12843009): new channels will need 1,000 subscribers plus 8,000 watch hours in a year or 20 million Shorts views in 90 days.
 
 Check YouTube's [Partner Program overview](https://support.google.com/youtube/answer/72851) for the current rules before you act, because they change.
 

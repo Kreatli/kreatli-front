@@ -19,7 +19,7 @@ Most pay figures online mix these kinds of work together. This guide splits them
 
 The salary figures come from Salary.com. The long-form and hourly ranges come from public rate guides we checked in October 2026. The Shorts and clip figures come from our [clipper pay rates](/guides/clipper-pay-rates) guide. These are market ranges, not promises of what you will earn.
 
-## Salaried YouTube editors
+## YouTube editor salary: full-time roles
 
 A salaried editor works for one channel, brand or media company and gets a set yearly wage. Salary.com puts the average US YouTube video editor salary at **$68,051 a year**, as of November 1, 2026. That is about $33 an hour. Its middle half of editors earn **$57,960 to $73,552**. The full range it shows, from the 10th to the 90th percentile, is **$48,772 to $78,561**.
 
@@ -99,7 +99,7 @@ For a step-by-step way to set your prices, see [how to price video editing servi
 ## How to find YouTube creators who pay
 
 - **Build a small portfolio first.** Three to five sample clips in one niche is enough to start.
-- **Pitch creators who already post Shorts.** They know they need clips and often post more than they can edit.
+- **Pitch creators who post long videos every week but few Shorts.** They know they need clips and often post more than they can edit.
 - **Apply to job posts.** Creators post paid work on marketplaces. You can browse open [clipping jobs](/clipping-jobs) on Kreatli Marketplace, where creators set the pay and you agree terms with them directly.
 - **Turn one-off work into a retainer.** After a few good batches, offer a monthly package.
 

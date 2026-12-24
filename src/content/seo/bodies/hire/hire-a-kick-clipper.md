@@ -1,6 +1,6 @@
 # Hire a Kick Clipper
 
-Most Kick streams produce more good moments than a streamer has time to edit. To **hire a Kick clipper**, post a clipping job on **Kreatli Marketplace** and choose from clippers who turn your Kick streams and VODs into Shorts, TikToks, Reels, and highlight videos for agreed project, hourly, or monthly pay.
+Most Kick streams produce more good moments than a streamer has time to edit. To **hire a Kick clipper**, post a clipping job on **Kreatli Marketplace** and choose from clippers who turn your Kick streams and VODs into Shorts, TikToks, Reels, and highlight videos for agreed pay per clip, project, hour, or month.
 
 This page is for streamers who want finished clips delivered to them and posted on their own channels. If you are looking for a **Kick stream clipper for hire**, you set the scope, review samples, and keep control of your accounts and analytics. If you have never hired before, start with the [step-by-step guide to hiring a clipper](/guides/how-to-hire-a-clipper).
 
@@ -62,7 +62,7 @@ Kick clipping is usually priced by clip or by batch, because review time is the 
 | YouTube highlight video | Priced by finished length and complexity |
 | Weekly or monthly stream package | Retainer billed per week or month |
 
-Simple talking-head or reaction clips typically run around **$15-$35 per clip**. Gaming edits with sound design, memes, or motion graphics often land at **$50-$75+ per clip**. For benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers).
+Simple talking-head or reaction clips typically run around **$15 to $35 per clip**. Gaming edits with sound design, memes, or motion graphics often land at **$50 to $75+ per clip**. For benchmarks, see [how much to pay clippers](/guides/how-much-to-pay-clippers).
 
 Kreatli is built for fixed-pay hiring: you pay for the work delivered, not for views. If you are weighing a view-based campaign instead, the clipper-side guide to [Kick clipping programs](/guides/get-paid-to-clip-kick-streams) explains how they work.
 
@@ -106,7 +106,7 @@ Ready to start? [Post a clipping job](/jobs/create) with your channel, a recent 
 
 ### How much does it cost to hire a Kick clipper?
 
-Simple vertical clips usually cost around $15-$35 each, and complex gaming or meme-heavy edits around $50-$75+. Full VOD review and YouTube highlight videos cost more. Many streamers switch to a weekly or monthly rate once the workflow is steady.
+Simple vertical clips usually cost around $15 to $35 each, and complex gaming or meme-heavy edits around $50 to $75+. Full VOD review and YouTube highlight videos cost more. Many streamers switch to a weekly or monthly rate once the workflow is steady.
 
 ### Can a Kick clipper post clips for me?
 

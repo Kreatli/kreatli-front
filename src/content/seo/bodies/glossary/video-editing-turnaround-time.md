@@ -6,7 +6,7 @@ It's one of the most important terms to agree before work starts, because a grea
 
 ## Why it matters for creators and clippers
 
-Short-form content is time-sensitive. A stream highlight or podcast hot take often performs best while the topic is still current. Many creators aim to post clips within 24–72 hours of the original upload or stream.
+Short-form content is time-sensitive. A stream highlight or podcast hot take often performs best while the topic is still current. Many creators aim to post clips within 24 to 72 hours of the original upload or stream.
 
 - **For creators:** turnaround determines your posting schedule and how quickly long-form content gets repurposed
 - **For clippers:** turnaround determines how many clients you can take on and what you can charge
@@ -31,9 +31,9 @@ These are typical market expectations, not fixed rules. Actual timelines depend 
 | Type of work | Typical turnaround |
 | --- | --- |
 | Simple talking-head clip with captions | Same day to 48 hours |
-| Batch of podcast clips from one episode | 1–3 days |
-| Stream highlights from a long VOD | 1–3 days, depending on VOD length |
-| Clips with heavy [motion graphics](/glossary/motion-graphics-short-form-video) | 2–5 days |
+| Batch of podcast clips from one episode | 1 to 3 days |
+| Stream highlights from a long VOD | 1 to 3 days, depending on VOD length |
+| Clips with heavy [motion graphics](/glossary/motion-graphics-short-form-video) | 2 to 5 days |
 | Rush or same-day delivery | Hours, usually at a higher rate |
 
 Reviewing source footage takes time too. Finding the best moments in a six-hour stream is a real part of the job, which is why Twitch and Kick work often takes longer than clipping a 30-minute podcast. See [hire a Twitch VOD editor](/hire/hire-a-twitch-clipper) for how creators set these expectations.
@@ -70,7 +70,7 @@ Fast video editing turnaround usually costs more. Rush work means the editor has
 
 ### What is a good turnaround time for short-form clips?
 
-For simple clips, 24–48 hours from receiving footage is a common expectation. Larger batches or graphic-heavy clips typically take two to five days. The right turnaround is the one both sides agree on in writing and the editor can reliably hit.
+For simple clips, 24 to 48 hours from receiving footage is a common expectation. Batches usually take one to three days, and graphic-heavy clips two to five. The right turnaround is the one both sides agree on in writing and the editor can reliably hit.
 
 ### How do I write turnaround time in a job post?
 

@@ -98,7 +98,7 @@ const ClippingCampaignCostCalculatorPage = () => (
           <Link as={NextLink} href="/jobs/create" color="secondary" underline="hover">
             Post a clipping job on Kreatli Marketplace
           </Link>{' '}
-          and agree project, hourly or monthly pay up front.
+          and agree pay per clip, project, hour or month up front.
         </p>
       </section>
     </StaticPageLayout>

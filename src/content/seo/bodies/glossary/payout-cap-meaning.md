@@ -2,7 +2,7 @@
 
 A **clipping payout cap** is the maximum amount a campaign will pay, either for a single clip, a single clipper, or the campaign as a whole. Once a cap is reached, extra views stop earning money even if the clip keeps going viral. Most view-based campaigns pair caps with a **minimum view threshold**, the floor a clip must clear before it earns anything.
 
-Caps and thresholds together define the real earning range of a campaign, often more than the headline rate per 1,000 views does.
+So the payout cap meaning is simple: a ceiling on what your views can earn. Caps and thresholds together define the real earning range of a campaign, often more than the headline rate per 1,000 views does.
 
 ## Why it matters
 
@@ -56,7 +56,7 @@ Use the [clipping earnings calculator](/tools/clipping-earnings-calculator) to m
 
 ## Caps vs. fixed-pay clipping
 
-Fixed-pay clipping has no view caps because pay is not tied to views. On **Kreatli Marketplace**, creators hire clippers at agreed per-project, hourly, or monthly pay, and the clipper delivers finished files for the creator to post. Freelance clips typically run **$15 to $35** for simple talking-head edits and **$50 to $75+** for complex gaming or motion work. The trade-off is no viral upside, but no zero-pay clips either.
+Fixed-pay clipping has no view caps because pay is not tied to views. On **Kreatli Marketplace**, creators hire clippers at agreed per-clip, per-project, hourly, or monthly pay, and the clipper delivers finished files for the creator to post. Freelance clips typically run **$15 to $35** for simple talking-head edits and **$50 to $75+** for complex gaming or motion work. The trade-off is no viral upside, but no zero-pay clips either.
 
 ## Related terms
 

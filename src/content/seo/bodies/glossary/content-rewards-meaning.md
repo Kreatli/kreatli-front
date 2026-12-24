@@ -26,7 +26,7 @@ Content Rewards started on Whop in late 2024 and moved to its own site, contentr
 - **Platforms.** The business chooses which platforms count, such as TikTok, YouTube Shorts, Instagram Reels, or X.
 - **Review.** The business approves or rejects each submission against its requirements. After approval, payment is based on views.
 
-As of November 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%); Whop's earlier terms charged a 10% fee to the business instead. Platforms change their terms often, so check the current documentation before you join or fund a campaign.
+As of December 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%). Brands also pay a 10% platform fee. Platforms change their terms often, so check the current documentation before you join or fund a campaign.
 
 ## The terms that shape your earnings
 
@@ -61,7 +61,7 @@ You can model scenarios like this with the [clipping earnings calculator](/tools
 | Predictability | Low | High for completed work |
 | Upside | Viral clips can pay well | Capped at the agreed rate |
 
-**Kreatli Marketplace** works on the fixed-pay side. Creators post jobs and set the pay when posting (per project, hourly, monthly, or yearly), and clippers join free and apply. Kreatli does not run content rewards or view-based campaigns and does not process payments. If you are comparing options, see [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives).
+**Kreatli Marketplace** works on the fixed-pay side. Creators post jobs and set the pay when posting (per clip, per project, hourly, monthly, or yearly), and clippers join free and apply. Kreatli does not run content rewards or view-based campaigns and does not process payments. If you are comparing options, see [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives).
 
 ## Related terms
 
@@ -79,7 +79,7 @@ It is the old name for Content Rewards, from when it ran inside Whop. Since Augu
 
 ### Are content rewards worth it for clippers?
 
-Is Content Rewards legit? It's an established platform with published rules, but each campaign sets its own terms, so read them before you start. Content rewards can be worth it if you treat them as performance income rather than a wage. Our guide on [whether clipping is legit](/guides/is-clipping-legit) has a scam checklist. Read each campaign's threshold, cap, and rules before you edit. Many clippers pair content rewards with fixed-pay jobs so they have a steady baseline.
+Is Content Rewards legit? It's an established platform with published rules, but each campaign sets its own terms, so read them before you start. Content rewards can be worth it if you treat them as performance income rather than a wage. For what that looks like hour by hour, see [is clipping a good side hustle](/guides/is-clipping-a-good-side-hustle). Our guide on [whether clipping is legit](/guides/is-clipping-legit) has a scam checklist. Read each campaign's threshold, cap, and rules before you edit. Many clippers pair content rewards with fixed-pay jobs so they have a steady baseline.
 
 ### Do content rewards pay for every view?
 

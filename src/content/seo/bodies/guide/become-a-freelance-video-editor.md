@@ -24,7 +24,7 @@ Each step is covered in more detail below.
 | Lane | Typical work | What clients care about |
 | --- | --- | --- |
 | **Short-form clipping** | Vertical clips from long videos, streams, and podcasts | Hooks, captions, speed, volume |
-| **Long-form YouTube editing** | 8–30 minute videos for a creator's main channel | Story structure, pacing, retention across the whole video |
+| **Long-form YouTube editing** | 8 to 30 minute videos for a creator's main channel | Story structure, pacing, retention across the whole video |
 | **Full podcast episodes** | Multi-camera cuts, audio cleanup, chapters | Clean audio, consistency, reliable weekly delivery |
 | **Brand and business video** | Ads, product videos, explainers, testimonials | Brand guidelines, approvals, polish |
 | **Events and weddings** | Highlight films and full-length edits | Storytelling, color, emotional tone |
@@ -51,7 +51,7 @@ Most new editors weigh these two first.
 - Faster to learn the basics and build samples
 - Lots of demand from streamers, podcasters, and YouTubers
 - Each clip is small, so you get feedback quickly
-- Income depends on volume; simple clips typically pay **$15–$35** and complex gaming or motion clips **$50–$75+**
+- Income depends on volume; simple clips typically pay **$15 to $35** and complex gaming or motion clips **$50 to $75+**
 
 **Long-form**
 
@@ -77,8 +77,8 @@ You can start for free and upgrade once paid work justifies it.
 | **DaVinci Resolve** | Free version, paid Studio version | Full editing, color and audio; the free version is enough for most client work |
 | **CapCut** | Free, with a paid tier | Fast short-form edits and captions, on desktop and phone |
 | **Shotcut** | Free and open source | Simple edits on older computers |
-| **Adobe Premiere Pro** | Subscription | The tool many agencies and long-form clients expect |
-| **Final Cut Pro** | One-time purchase, Mac only | Fast long-form editing on a Mac |
+| **Adobe Premiere** (Premiere Pro until January 2026) | Subscription | The tool many agencies and long-form clients expect |
+| **Final Cut Pro** | One-time purchase or Apple Creator Studio subscription, Mac | Fast long-form editing on a Mac |
 
 Learn one tool deeply rather than five a little. Clients care about the finished file, not the software.
 

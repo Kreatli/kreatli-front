@@ -2,7 +2,7 @@
 
 A **clipper** is a person who turns long videos, such as streams, podcasts and YouTube uploads, into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. Clippers find the best moments, cut them down to under a minute, and add captions and a strong hook. They get paid in one of two ways: a **fixed fee per clip** from the creator who hires them, or **pay per 1,000 views** when they post clips on their own accounts in a CPM campaign.
 
-This page is about video clippers. It is not about hair clippers, nail clippers, the Clipper transit card or clipping path software. If you want paid work, skip to [how clippers get paid](#how-do-clippers-get-paid) or browse open [clipping jobs](/clipping-jobs).
+In this guide, the clipper meaning is the video job. It is not about hair clippers, nail clippers, the Clipper transit card or clipping path software. If you want paid work, skip to [how clippers get paid](#how-do-clippers-get-paid) or browse open [clipping jobs](/clipping-jobs).
 
 ## What does a clipper do?
 
@@ -11,14 +11,14 @@ A clipper's job is to take one long video and get many short ones out of it. A t
 - **Watch or scan the source video.** A three-hour stream or a one-hour podcast might hold five to fifteen moments worth posting.
 - **Pick the moments.** Good clips have a clear start, a payoff, and a reason to keep watching. A funny reaction, a hot take or a clutch play all work.
 - **Cut and reframe.** The clipper trims the moment and turns the wide video into a tall 9:16 frame so it fills a phone screen. See [vertical video and the 9:16 aspect ratio](/glossary/vertical-video-9-16-aspect-ratio).
-- **Add captions and a hook.** Most short-form viewers watch with the sound off, so captions matter. The first few seconds have to stop the scroll. See [the video hook and the first 3 seconds](/glossary/video-hook-first-3-seconds).
+- **Add captions and a hook.** Many people watch with the sound off, so captions matter. The first few seconds have to stop the scroll. See [the video hook and the first 3 seconds](/glossary/video-hook-first-3-seconds).
 - **Deliver or post.** A freelance clipper sends the finished files to the creator. A campaign clipper posts the clips on their own accounts.
 
 For the full workflow on one kind of source, see [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video). For platform specifics, see [TikTok clipping](/guides/tiktok-clipping) and [Instagram clipping](/guides/instagram-clipping).
 
-Most clippers use simple tools. CapCut is the most common starting point, and Premiere Pro or DaVinci Resolve are popular once the work gets more complex. Our guide to [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares them.
+Most clippers use simple tools. CapCut is the most common starting point, and Adobe Premiere or DaVinci Resolve are popular once the work gets more complex. Our guide to [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares them.
 
-## What is a clipper in video editing vs. on social media?
+## Clipper meaning: in video editing vs. on social media
 
 You will see "clipper" used in two places, and they mean slightly different things.
 
@@ -36,7 +36,7 @@ Three terms get mixed up. They are different things.
 |---|---|---|---|
 | Clipper | Someone who cuts short-form clips out of long videos | A freelancer or campaign poster | Many 15 to 60 second vertical clips |
 | Video editor | A broad role covering long videos, ads, films and short-form | A freelancer or in-house editor | Anything from a Short to a full video |
-| Streamer clip | A moment saved with a platform's clip button, such as a Twitch clip | The viewer or streamer, in seconds | One raw, uncaptioned moment |
+| Streamer clip | A moment saved with a platform's clip button, such as a Twitch clip | The viewer or streamer, in seconds | One short moment with little or no editing |
 
 A streamer clip is raw material. A clipper turns that kind of moment into a finished short with captions and a hook. Learn more in [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video).
 
@@ -88,7 +88,7 @@ You do not need a degree or expensive gear. The short version:
 1. **Learn the basics:** cutting, reframing to 9:16, captions and hooks.
 2. **Pick your software.** CapCut is free and enough to start.
 3. **Choose a niche,** such as gaming, podcasts, streams or fitness.
-4. **Make 5 to 10 sample clips** from public content in that niche.
+4. **Make 3 to 5 sample clips** from public content in that niche.
 5. **Find paid work:** apply to clipping jobs, join a few campaigns carefully, or contact creators directly.
 
 The full walkthrough, including pricing your first jobs, is in [how to become a clipper](/guides/how-to-become-a-clipper).

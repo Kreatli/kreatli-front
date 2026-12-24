@@ -11,7 +11,7 @@ This page compares the two so you can pick the one that fits how you publish.
 | Focus | Clipping-first marketplace | General freelance marketplace |
 | How hiring works | You post a clipping job, clippers apply | You browse gigs and order a package |
 | Who sets the price | The creator, in the job post | The seller, in gig packages |
-| Pay types | Per project, hourly, monthly, or yearly | Mostly fixed-price gig tiers and custom offers |
+| Pay types | Per clip, per project, hourly, monthly, or yearly | Mostly fixed-price gig packages; some sellers offer hourly orders or subscriptions |
 | Platform fees | Kreatli does not process payments, so it takes no cut of what you pay | Fiverr keeps 20% of each order from the seller, and buyers pay a service fee on top (as of 2026) |
 | Payment handling | Agreed directly between creator and clipper | Paid through Fiverr checkout |
 | Talent pool | Clippers and short-form editors | Every kind of freelancer |
@@ -39,7 +39,7 @@ If you are experimenting with short-form and are not sure you will keep going, o
 
 Clipping is recurring work, and the gig model was designed for single orders. Creators who scale up tend to run into the same issues.
 
-- **Recurring volume.** A creator posting 15 to 30 clips a week needs the same person every week, not a fresh order each time. Gig tiers are priced for small batches.
+- **Recurring volume.** A creator posting 15 to 30 clips a week needs the same person every week. Some Fiverr sellers offer subscriptions of up to six months, but many gigs are one-off orders. Gig tiers are priced for small batches.
 - **Search noise.** A search for "video editor" mixes clippers with long-form editors, animators, and template resellers. You do the filtering.
 - **The seller sets the terms.** You adapt your needs to someone's packages, instead of describing your workflow and letting clippers respond to it.
 - **Fees shape pricing.** Because Fiverr keeps 20% of each order from the seller, part of what you spend does not reach the clipper, and many sellers price that in.
@@ -52,7 +52,7 @@ None of this makes Fiverr a bad choice. It makes it a better choice for one-off 
 Kreatli Marketplace flips the flow: you describe the job, and clippers come to you.
 
 1. **Post a clipping job** with your content type, weekly volume, platforms, style references, and turnaround. The guide to [writing a video editing job post](/guides/how-to-write-a-clipper-job-post) covers what to include.
-2. **Set the pay type and rate**: per project, hourly, monthly, or yearly. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical ranges.
+2. **Set the pay type and rate**: per clip, per project, hourly, monthly, or yearly. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical ranges.
 3. **List your payment preferences**, such as PayPal, bank transfer, or crypto, so applicants know the terms upfront.
 4. **Review applications** from clippers whose profiles show short-form samples. Kreatli does not screen clippers for you, so check those samples closely.
 5. **Run a paid test clip** with your top two or three, then hire for ongoing work.
@@ -63,7 +63,7 @@ The full process is in [how to hire a clipper](/guides/how-to-hire-a-clipper).
 
 A fair comparison includes the trade-offs:
 
-- **No platform checkout.** Kreatli does not process payments or hold escrow. You and the clipper agree how and when payment happens.
+- **No platform checkout.** Kreatli does not process payments or hold [escrow](/glossary/escrow-payment-freelance-meaning). You and the clipper agree how and when payment happens.
 - **No packaged prices to browse.** You set the rate, which means you need a rough idea of what clipping costs.
 - **A smaller, focused pool.** Kreatli is built for clippers, so it is not the place for logo design or long-form documentary editing.
 

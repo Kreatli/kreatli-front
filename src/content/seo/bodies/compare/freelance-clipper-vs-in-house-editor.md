@@ -9,7 +9,7 @@ For most growing creators, a freelance clipper is the right first hire. An in-ho
 | Factor | Freelance clipper | In-house editor |
 | --- | --- | --- |
 | What they do | Short clips from your long videos | Whatever the team needs: long videos, clips, thumbnails, more |
-| How you pay | Per project, hourly, monthly, or yearly | Salary plus payroll taxes, benefits, gear, and software |
+| How you pay | Per clip, per project, hourly, monthly, or yearly | Salary plus payroll taxes, benefits, gear, and software |
 | Cost guide | Per-clip and monthly rates (see below) | Median wage for US film and video editors was $75,420 (BLS, May 2025) |
 | Commitment | Scale up, down, or pause | Ongoing job |
 | Time to start | Days: post a job, test, hire | Weeks or months: recruit, interview, train |
@@ -88,7 +88,7 @@ If you want a team rather than one person, see the [Kreatli vs. video editing ag
 ## How to hire a freelance clipper on Kreatli
 
 1. **Post a clipping job** with your content type, weekly volume, platforms, and style examples.
-2. **Choose a pay type**: per project, hourly, monthly, or yearly. Set availability to full-time, part-time, or project-based.
+2. **Choose a pay type**: per clip, per project, hourly, monthly, or yearly. Set availability to full-time, part-time, or project-based.
 3. **List how you can pay**, such as PayPal, bank transfer, or crypto.
 4. **Review applications** from clippers whose profiles show short-form samples.
 5. **Run a paid test clip**, then hire the best fit.

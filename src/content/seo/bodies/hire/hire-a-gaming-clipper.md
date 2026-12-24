@@ -2,7 +2,7 @@
 
 Gaming highlights need timing. The best clippers know when to let gameplay breathe and when to add captions. They know when a meme helps the clip, and when an effect gets in the way. To **hire a gaming clipper**, post a clipping job on **Kreatli Marketplace**. Then choose from clippers and highlight editors who cut stream moments, ranked matches, walkthroughs, challenge videos, and short clips.
 
-Use Kreatli when you want finished edits delivered to you for your own channels: YouTube, Shorts, TikTok, Reels, or community posts. You post the job, agree pay per project, hour, or month, and choose a clipper whose samples match your game and audience. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) covers the full process.
+Use Kreatli when you want finished edits delivered to you for your own channels: YouTube, Shorts, TikTok, Reels, or community posts. You post the job, agree pay per clip, project, hour, or month, and choose a clipper whose samples match your game and audience. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) covers the full process.
 
 ## What does a gaming clipper do?
 
@@ -50,7 +50,7 @@ Pricing depends on whether you provide timestamps and how much source footage th
 | Stream recap | Best moments from one VOD |
 | Weekly package | Multiple clips plus one longer edit |
 
-Timestamped vertical clips are usually cheaper than full VOD review. Simple clips may start around **$25-$50 each**. More complex edits with subtitles, SFX, motion graphics, memes, and heavy source review can reach **$60-$100+ per clip** or a custom batch rate.
+Timestamped vertical clips are usually cheaper than full VOD review. Simple clips usually cost **$15 to $35 each**. Gaming edits with sound effects, memes or motion graphics cost **$50 to $75 or more per clip**, or a custom batch rate.
 
 For YouTube highlight videos, price by source length, finished length, revision rounds, and whether the editor must source music or assets. To compare these numbers with other clip types, see [how much to pay clippers](/guides/how-much-to-pay-clippers), or plan a monthly budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 

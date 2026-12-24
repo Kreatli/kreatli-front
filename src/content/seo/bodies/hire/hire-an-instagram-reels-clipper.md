@@ -51,7 +51,7 @@ If you are hiring for product or service content, ask for examples that show how
 
 ## Pricing and scope
 
-Simple talking-head Reels often fall around **$20-$45 per clip** depending on source quality, caption style, and turnaround. More complex edits with B-roll, product footage, motion graphics, or heavy sound design can cost **$50-$100+ per clip**.
+Simple talking-head Reels usually cost **$15 to $35 per clip**, depending on source quality, caption style, and turnaround. Reels with B-roll, product footage or branded captions cost **$30 to $50**, and heavy motion graphics or sound design **$50 to $75 or more**.
 
 For recurring output, many creators hire by batch:
 

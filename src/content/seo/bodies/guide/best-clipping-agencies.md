@@ -1,6 +1,6 @@
 # Best Clipping Agencies for Brands in 2026
 
-The best clipping agency depends on how much of the work you want to hand off. ClippingAgency.ai and OCRO Media run campaigns for you, ClipFlip offers both a managed and a self-serve option, and Content Rewards, Clipster, Cut Jam, Reach Clipping and Vyro let you launch a campaign yourself for a 10% to 20% fee. If you want clips on your own channels instead of on other people's accounts, hire a clipper directly on Kreatli Marketplace.
+The best clipping agency depends on how much of the work you want to hand off. ClippingAgency.ai and OCRO Media run campaigns for you, ClipFlip offers both a managed and a self-serve option, and Content Rewards, Clipster, Cut Jam, Reach Clipping and Vyro let you launch a campaign yourself, for a 10% to 20% fee where the fee is listed. If you want clips on your own channels instead of on other people's accounts, hire a clipper directly on Kreatli Marketplace.
 
 Every fee and minimum below comes from the vendor's own site, checked on 7 December 2026. Where a vendor doesn't publish a number, the table says "Not listed".
 
@@ -11,10 +11,10 @@ Every fee and minimum below comes from the vendor's own site, checked on 7 Decem
 | ClippingAgency.ai | Managed | Custom CPM per 1,000 verified views | Campaigns run $5,000 to $200,000+ | AI and SaaS companies | Platform APIs; failed views not billed |
 | OCRO Media | Managed | $2.50 per 1,000 views for clipping | Not listed | Streamers, music, apps, sports pages | Dashboard per campaign, bot screening, human review |
 | ClippingAgency.co | Managed | Not listed (strategy call) | Not listed | Creators, podcasters, founders | Not listed |
-| ClipFlip | Managed or self-serve | 25% fee managed, 10% self-serve | $5,000 managed, $1,000 self-serve | Brands that want either option | Platform APIs plus its own bot filter |
+| ClipFlip | Managed or self-serve | 40% fee managed, 10% self-serve | $5,000 managed, $1,000 self-serve | Brands that want either option | Platform APIs plus its own bot filter |
 | Clipster | Self-serve, optional manager | 20% fee | Not listed | Clipping, music and UGC campaigns | Account connection, flagged posts reviewed |
 | Content Rewards | Self-serve | 10% fee (8% on its Verified tier) | $1,000 | Brands that want to approve each clip | Bot score on each submission, brand approval |
-| Cut Jam | Self-serve | 10% added on top of the budget | Not listed | Small first campaigns | "Fraud-filtered", method not described |
+| Cut Jam | Self-serve | 10% added on top of the budget | Not listed | Small first campaigns | Duplicate links, account mismatches and view spikes held for review |
 | Reach Clipping | Self-serve, help with the brief | Brand fee not listed | Not listed | Brands that want help writing the brief | Views read from the platforms, bot traffic flagged |
 | Vyro | Self-serve | Not listed | $1,000 | Footage-to-clips and UGC | Account connection, fraud checks |
 | Kreatli Marketplace | Hire a clipper directly | The rate you agree with the clipper | None | Clips on your own channels | You see your own analytics |
@@ -23,7 +23,7 @@ Every fee and minimum below comes from the vendor's own site, checked on 7 Decem
 
 A **managed clipping agency** writes the brief, recruits clippers, reviews posts and reports back. You fund the campaign and approve the plan. A **self-serve clipping campaign platform** gives you the dashboard instead. You set the rate per 1,000 views and the budget, then you approve or reject clips yourself.
 
-The trade is your time against the fee. Self-serve platforms charge 10% to 20% on top of what clippers earn. A managed service costs more, either as a higher fee (ClipFlip charges 25% managed against 10% self-serve) or as a higher CPM. For a full breakdown of agency pricing models, see [clipping agency vs clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace).
+The trade is your time against the fee. Most self-serve platforms add 10% to 20% to your budget. Content Rewards takes its 10% brand fee out of the campaign budget, and charges clippers a separate 10%. A managed service costs more, either as a higher fee (ClipFlip charges 40% managed against 10% self-serve) or as a higher CPM. For a full breakdown of agency pricing models, see [clipping agency vs clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace).
 
 ## Managed clipping agencies
 
@@ -52,7 +52,7 @@ A fully managed clipping agency for creators and companies, with niche pages for
 
 ### ClipFlip
 
-ClipFlip is the clearest pick if you're unsure which model you want. Self-managed campaigns cost a 10% platform fee with a $1,000 minimum. Managed campaigns cost 25% with a $5,000 minimum. It checks views through the platforms' APIs and its own bot filter, and it caps what any single clip can earn.
+ClipFlip is the clearest pick if you're unsure which model you want. Self-managed campaigns cost a 10% platform fee with a $1,000 minimum. Managed campaigns cost 40% with a $5,000 minimum. It checks views through the platforms' APIs and its own bot filter, and it caps what any single clip can earn.
 
 ### Clipster
 
@@ -72,23 +72,24 @@ On Reach Clipping you post a campaign and creators clip it onto their own accoun
 
 ### Vyro
 
-Vyro turns your footage into clips posted by creators, or into commissioned UGC. You set a rate per 1,000 verified views and a budget cap, with a $1,000 minimum. Vyro handles submissions, approvals and payouts. The platform fee isn't listed on its site.
+Vyro turns your footage into clips posted by creators, or into commissioned UGC. You set a rate per 1,000 verified views and a budget cap, with a $1,000 minimum. Vyro handles submissions, approvals and payouts. Its campaign reports include a Vyro fee, but we couldn't find how much it is.
 
 ## Hire clippers directly
 
-Campaigns put your clips on other people's accounts. If you want clips on your own TikTok, Shorts or Reels, hire a clipper instead. On **Kreatli Marketplace** you post a clipping job with the pay per project, hour, month or year. Then you pick from the clippers who apply. Posting is free, and you work with the clipper directly.
+Campaigns put your clips on other people's accounts. If you want clips on your own TikTok, Shorts or Reels, hire a clipper instead. On **Kreatli Marketplace** you post a clipping job with the pay per clip, project, hour, month or year. Then you pick from the clippers who apply. Posting is free, and you work with the clipper directly.
 
-Kreatli doesn't process payments or hold escrow, so agree the terms in writing. Browse clippers by platform on the [hire page](/hire), or read [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical rates.
+Kreatli doesn't process payments or hold escrow, so agree the terms in writing. See the hiring guides by platform on the [hire page](/hire), or read [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical rates.
 
 ## What clipping agencies charge
 
-Most agencies and platforms charge a rate per 1,000 views plus a fee. Here is a worked example. You fund a $5,000 campaign at $1.50 per 1,000 views, which pays for about 3.3 million views.
+Most agencies and platforms charge a rate per 1,000 views plus a fee. Here is a worked example. You fund a $5,000 campaign at $1.50 per 1,000 views, which pays for about 3.3 million views when the fee is added on top. If the fee comes out of the budget, the same money buys fewer.
 
 | Option | Fee | Fee on $5,000 |
 | --- | --- | --- |
-| Cut Jam, Content Rewards (standard) or ClipFlip self-serve | 10% | $500 |
+| Cut Jam or ClipFlip self-serve | 10% | $500 |
 | Clipster | 20% | $1,000 |
-| ClipFlip managed | 25% | $1,250 |
+| Content Rewards (standard) | 10% of each payout, taken from the budget | About $455 |
+| ClipFlip managed | 40% | $2,000 |
 
 Fees also cover payouts, fraud checks and the dashboard, so the cheapest fee isn't always the cheapest campaign. Run your own numbers with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator). For setup, read [how to run a clipping campaign](/guides/how-to-run-a-clipping-campaign).
 
@@ -122,7 +123,7 @@ We left out agencies whose sites we couldn't read on that date. If you run one a
 
 ### What is the best clipping agency for a small budget?
 
-A self-serve platform. Content Rewards, ClipFlip and Vyro start at $1,000, and Cut Jam doesn't list a minimum. Managed agencies usually start higher. ClipFlip's managed option starts at $5,000, and ClippingAgency.ai says its campaigns run from $5,000.
+A self-serve platform. Content Rewards, ClipFlip and Vyro start at $1,000. Cut Jam doesn't list a minimum. Managed agencies usually start higher. ClipFlip's managed option starts at $5,000, and ClippingAgency.ai says its campaigns run from $5,000.
 
 ### Should I use a managed agency or a self-serve platform?
 

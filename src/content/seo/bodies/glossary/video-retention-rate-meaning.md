@@ -1,18 +1,18 @@
-# What Is Retention Rate in Short-Form Video?
+# What Is Audience Retention in Short-Form Video?
 
-**Retention rate** is how much of your video viewers actually watch, usually shown as a percentage of the total length or as a curve showing how many people are still watching at each second. The video retention rate meaning is simple: it measures whether your clip holds attention. In short-form, platforms tend to favor clips that keep people watching, so retention is one of the most useful numbers for judging an edit.
+**Audience retention** is how much of your video people actually watch. It is shown as a percentage of the total length, or as a curve of how many people are still watching at each second. You may also see it called viewer retention or video retention rate. They all measure whether your clip holds attention. In short-form, platforms tend to favor clips that keep people watching, so retention is one of the most useful numbers for judging an edit.
 
 A clip with a high retention rate is one people stay with; a low one means they swipe away early.
 
-## Why it matters
+## Why video retention matters
 
 Views tell you how many people saw a clip. Retention tells you whether the clip **worked**. Two clips with the same view count can perform very differently once you see where viewers left.
 
 For **creators**, retention shows which topics, hooks, and lengths your audience prefers. For **clippers**, it is direct feedback on editing choices like the opening line, pacing, and where the clip ends.
 
-Retention is also why platforms push some clips further. Short-form algorithms generally weigh watch time and completion when deciding what to recommend, though exact formulas are not public.
+Retention is also why platforms push some clips further. Short-form algorithms generally weigh [watch time](/glossary/watch-time-meaning) and completion when deciding what to recommend, though exact formulas are not public.
 
-## Key retention terms
+## Viewer retention terms to know
 
 | Term | What it means |
 | --- | --- |
@@ -61,7 +61,7 @@ These are standard parts of [talking-head edits](/glossary/talking-head-edit) an
 
 ## Retention and hiring a clipper
 
-When you hire a clipper, retention is a fair way to review results over time, though it is shaped by your audience and topic as much as the edit. On **Kreatli Marketplace**, clippers deliver finished files and creators post them, so you see the analytics on your own channel. Kreatli does not track views, and pay is agreed per project or period, not tied to retention. Share your best and worst performing clips with your editor so they can learn your audience.
+When you hire a clipper, retention is a fair way to review results over time, though it is shaped by your audience and topic as much as the edit. On **Kreatli Marketplace**, clippers deliver finished files and creators post them, so you see the analytics on your own channel. Kreatli does not track views, and pay is agreed per clip, project or period, not tied to retention. Share your best and worst performing clips with your editor so they can learn your audience.
 
 If you are hiring, [how to hire a clipper](/guides/how-to-hire-a-clipper) explains how to evaluate portfolios with retention in mind.
 

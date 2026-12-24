@@ -12,7 +12,7 @@ This page covers both sides: clippers looking for work, and creators looking to 
 | Job types | Short-form clipping jobs from creators | Every freelance category, including video |
 | Applying | Free for clippers | Each proposal costs Connects (as of 2026) |
 | Freelancer fees | Kreatli does not process payments, so it takes no cut of pay | Variable service fee of 0% to 15% per contract (as of 2026) |
-| Pay types | Per project, hourly, monthly, or yearly | Hourly or fixed-price contracts |
+| Pay types | Per clip, per project, hourly, monthly, or yearly | Hourly or fixed-price contracts |
 | Payment handling | Agreed directly between creator and clipper | Processed through Upwork |
 | Visibility boosts | Points earned by being active, not sold | Paid plans and boosted proposals |
 | Best for | Clippers and creators focused on short-form | Broad freelance work beyond clipping |
@@ -27,7 +27,7 @@ Many short-form posts are titled "video editor," "short form editor," or "TikTok
 
 ### Applying costs money
 
-On Upwork, freelancers spend **Connects** to submit proposals. As of 2026, Connects cost $0.15 each, and the number needed varies by job. That adds up when you are applying to many small clipping posts, and it pushes you to be selective before you have reviews.
+On Upwork, freelancers spend **Connects** to submit proposals. Upwork gives free accounts 10 Connects a month. As of 2026, extra Connects cost $0.15 each, and the number needed varies by job. That adds up when you are applying to many small clipping posts, and it pushes you to be selective before you have reviews.
 
 ### Fees come out of every contract
 
@@ -62,8 +62,8 @@ Upwork remains a reasonable option when:
 
 Kreatli Marketplace is built around short-form clipping, so the jobs you see are the jobs you want.
 
-- **Sign up free** at [Kreatli for professionals](/signup/professional) and build a profile with your best clip samples. You can apply for jobs as soon as you confirm your email.
-- **Browse [clipping jobs](/clipping-jobs)** where creators state the pay type (per project, hourly, monthly, or yearly), availability, and payment preferences upfront.
+- **Sign up free** at [Kreatli for professionals](/signup/professional) and build a profile with your best clip samples. You can apply for jobs once you confirm your email and add a photo and a short bio.
+- **Browse [clipping jobs](/clipping-jobs)** where creators state the pay type (per clip, per project, hourly, monthly, or yearly), availability, and payment preferences upfront.
 - **Apply without paying per application.** There are no Connects.
 - **Get paid directly** by the creator, using methods like PayPal, bank transfer, or crypto. Kreatli does not process payments or take a cut.
 - **Get seen by being active.** You earn points for things like applying and completing jobs, and they can make your profile more visible.
@@ -78,7 +78,7 @@ Creators post a job describing the content type, weekly volume, platforms, style
 
 Kreatli is narrower than Upwork on purpose. Know what that means before you switch:
 
-- **No escrow or platform payments.** Creator and clipper agree payment terms directly. Put scope, revisions, and payment timing in writing.
+- **No escrow or platform payments.** Creator and clipper agree payment terms directly, so read [what escrow does and doesn't cover](/glossary/escrow-payment-freelance-meaning). Put scope, revisions, and payment timing in writing.
 - **No built-in time tracker.** If you work hourly, agree how hours are logged.
 - **Clipping only.** If you also sell long-form or motion design work, Upwork may still be worth keeping.
 

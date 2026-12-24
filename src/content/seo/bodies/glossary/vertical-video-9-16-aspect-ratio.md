@@ -32,7 +32,7 @@ For most clips, **1080×1920 at 30 or 60 fps** in MP4 (H.264 video, AAC audio) i
 Platform limits change often, so treat these as a starting point and check each platform's current help pages before a big upload.
 
 - **YouTube Shorts:** Videos that are square or vertical can be Shorts. YouTube extended the maximum length from 60 seconds to **3 minutes** starting October 15, 2024.
-- **Instagram Reels:** Instagram raised the Reels upload limit to **3 minutes** in January 2025, up from 90 seconds.
+- **Instagram Reels:** Reels can be up to **20 minutes** long, but Instagram says Reels over **3 minutes** won't be recommended to new audiences.
 - **TikTok:** Supports 9:16 at 1080×1920 and allows videos well beyond short-form length. Upload and in-app recording limits differ, so check current limits in the app.
 
 ## Safe zones

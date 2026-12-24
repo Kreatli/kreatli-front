@@ -25,12 +25,16 @@ A short clip can have excellent retention and still produce little total time wa
 
 ## Watch time on YouTube
 
-On YouTube, the metric also plays a role in monetization eligibility. As of 2026, YouTube's help center lists two main routes into the YouTube Partner Program with ad revenue sharing:
+On YouTube, the metric also plays a role in monetization eligibility. There are two main routes into the YouTube Partner Program with ad revenue sharing, and both get harder for new channels on February 1, 2027:
 
-- **1,000 subscribers and 4,000 valid public watch hours** in the last 12 months
-- **1,000 subscribers and 10 million valid public Shorts views** in the last 90 days
+| Route (plus 1,000 subscribers) | Until January 31, 2027 | From February 1, 2027 |
+| --- | --- | --- |
+| Watch hours in the last year | 4,000 | 8,000 |
+| Shorts views in the last 90 days | 10 million | 20 million |
 
-YouTube notes that watch hours from Shorts viewed in the Shorts feed do **not** count toward the 4,000-hour threshold. That means a channel built mainly on Shorts usually qualifies through the Shorts views route, not through watch hours. Meeting a threshold also leads to a review, not automatic approval.
+Channels already in the program keep their place. The new numbers come from [YouTube's update page](https://support.google.com/youtube/answer/12843009).
+
+YouTube notes that watch hours from Shorts viewed in the Shorts feed do **not** count toward the hours route. That means a channel built mainly on Shorts usually qualifies through the Shorts views route, not through watch hours. Meeting a threshold also leads to a review, not automatic approval.
 
 YouTube also uses engaged views for Shorts RPM. See [RPM vs. CPM](/glossary/rpm-vs-cpm) for how YouTube defines its revenue metrics.
 
@@ -50,7 +54,7 @@ In view-based clipping campaigns, pay is usually tied to counted views rather th
 
 ## What it means when you hire a clipper
 
-When creators hire a clipper, time watched and retention are fair ways to review results over time, alongside topic and audience. On **Kreatli Marketplace**, creators post jobs and set the pay when posting (per project, hourly, monthly, or yearly), then post the delivered clips on their own channels, so the analytics stay with them. Kreatli does not track views, and pay is not tied to watch time.
+When creators hire a clipper, time watched and retention are fair ways to review results over time, alongside topic and audience. On **Kreatli Marketplace**, creators post jobs and set the pay when posting (per clip, per project, hourly, monthly, or yearly), then post the delivered clips on their own channels, so the analytics stay with them. Kreatli does not track views, and pay is not tied to watch time.
 
 ## Related terms
 
@@ -67,7 +71,7 @@ Views count how many times a video was watched. Watch time adds up how long all 
 
 ### Do Shorts count toward YouTube watch hours?
 
-Not for the 4,000-hour Partner Program threshold. As of 2026, YouTube says watch hours from Shorts in the Shorts feed do not count toward it. Shorts-focused channels can qualify through the 10 million Shorts views route instead.
+No. YouTube says watch hours from the Shorts feed don't count toward the Partner Program hours. Shorts channels can qualify with Shorts views instead: 10 million in 90 days, rising to 20 million for new channels on February 1, 2027.
 
 ### How can I increase watch time on short clips?
 

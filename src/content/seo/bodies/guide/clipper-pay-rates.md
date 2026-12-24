@@ -28,7 +28,7 @@ Two things push any clip up a band: **finding the moments yourself** in a raw mu
 
 ## Hourly rates
 
-Hourly pay is less common for pure clipping, because creators find it harder to budget, but it suits open-ended work like reviewing a back catalog or building caption templates. Creators on Kreatli can post hourly jobs alongside per-project, monthly, and yearly ones.
+Hourly pay is less common for pure clipping, because creators find it harder to budget, but it suits open-ended work like reviewing a back catalog or building caption templates. Creators on Kreatli can post hourly jobs alongside per-clip, per-project, monthly, and yearly ones.
 
 The useful number is your **effective hourly rate**: what you earn per clip divided by the time it takes, including source review and export.
 
@@ -58,12 +58,12 @@ In CPM campaigns you post clips on your own accounts and earn per 1,000 views at
 
 | Source | Stated rate | What it covers |
 | --- | --- | --- |
-| Vyro campaign listings (Vyro site, as of 2026) | $1.50 and $2.50 per 1,000 views | Sample campaign listings |
-| ClipFarm campaign listing (October 2026) | $0.05 to $3 per 1,000 views; most of the 48 shown paid $1 to $1.50 | Live and recent campaigns |
+| Vyro campaign board (December 24, 2026) | $0.75 to $2.10 per 1,000 views | Rates on its public listings |
+| [ClipFarm](/alternatives/clipfarm-alternatives) campaign listing (October 2026) | $0.05 to $3 per 1,000 views; most of the 48 shown paid $1 to $1.50 | Live and recent campaigns |
 | Whop's earlier Content Rewards terms | "$1 per 1000 views" | Example rate in the terms |
 | Clipping, per Bloomberg (reported by Complex, November 2025) | $300 to $1,500 per million views ($0.30 to $1.50 per 1,000) | What the agency paid editors |
 | Clipping Culture (Net Influencer, September 2025) | About $0.10 per 1,000 for simple sound-use posts; $2 to $3 for complex work | Agency rates |
-| NPR (May 2026) | $0.50 per 1,000 (Polymarket); $1 per 1,000 (MLB clips via Content Rewards); $25 per 1,000 (an AI startup) | Individual campaigns |
+| NPR (May 2026) | $0.50 per 1,000 (Polymarket); $1 per 1,000 (MLB clips, offered by an agency); $25 per 1,000 (an AI startup) | Individual campaigns |
 
 The $25 example is an outlier, not a typical rate. In the listings we checked, most campaigns clustered around $1 to $1.50 per 1,000 views.
 
@@ -73,11 +73,11 @@ To turn a rate into earnings: **(views ÷ 1,000) × rate**, then apply the campa
 
 The headline CPM rate is only part of the deal. Check these before you start:
 
-- **Minimum payout or view threshold.** Whop's earlier documentation for Content Rewards describes a minimum payout per video that decides when a clip enters review. Its example: at $3 per 1,000 views with a $6 minimum, a clip needs about 2,000 views. Vyro's site says approved posts must reach a minimum view threshold before they earn.
+- **Minimum payout or view threshold.** Whop's earlier documentation for Content Rewards describes a minimum payout per video that decides when a clip enters review. Its example: at $3 per 1,000 views with a $6 minimum, a clip needs about 2,000 views. Most Vyro campaigns need 5,000 views on each post before it earns.
 - **Maximum payout per clip.** Whop's example: a $3,000 cap at $3 per 1,000 views stops paying at 1 million views. See [payout caps](/glossary/payout-cap-meaning).
 - **Campaign budget.** Vyro pays until the campaign's budget runs out. A strong clip submitted late can earn little.
 - **Approval.** Most platforms review clips against the brief, and a rejected clip earns nothing.
-- **Fees.** As of 2026, ClipAffiliates lists a 9% fee on brand deposits (a third-party review also reports a fee on clipper payouts, so check its current pricing), and Content Rewards takes 10% of what clippers earn (as of November 2026). Vyro sets a $10 minimum withdrawal, once per week.
+- **Fees.** As of 2026, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates) takes 9% of clipper payouts and charges brands 9% on deposits. Content Rewards takes 10% of what clippers earn. On Vyro you can cash out once every 7 days. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
 
 A $3 rate with a low cap can pay less than a $1 rate with a high cap. Compare the whole package.
 
@@ -121,7 +121,7 @@ Roughly $800 to $3,500 or more per month, depending on how many clips per week, 
 
 ### Are these Kreatli's rates?
 
-No. These are market ranges from public rates and freelance norms. On Kreatli Marketplace, each creator sets the pay (per project, hourly, monthly, or yearly) when posting a job, and payment is arranged directly between creator and clipper.
+No. These are market ranges from public rates and freelance norms. On Kreatli Marketplace, each creator sets the pay (per clip, per project, hourly, monthly, or yearly) when posting a job, and payment is arranged directly between creator and clipper.
 
 ### Is per-clip pay or CPM better?
 

@@ -9,11 +9,11 @@ This guide covers how it works today, the four ways campaigns pay, fees and payo
 If you search for Whop clipping, you will find guides that describe Content Rewards as a Whop feature. That was true until mid-2026. According to Content Rewards' own help article (checked November 2026):
 
 - **Content Rewards is run by its own company,** Content Rewards Inc., and launched its own app at **contentrewards.com** in August 2026.
-- **You sign in and find campaigns there,** not in the Whop app.
+- **You sign in and find campaigns there.** Its FAQ says you can also join them inside Whop.
 - **Whop still handles the money.** Approved earnings land in your Content Rewards balance, and withdrawing moves them to your Whop balance, where Whop pays out to your bank or another method.
 - **"Whop Content Rewards" is the older name.** You'll still see it in videos, courses and older guides, including Whop's own documentation.
 
-So "Whop clipping" and "Content Rewards clipping" mean the same work. Only the place you sign in has changed.
+So "Whop clipping" and "Content Rewards clipping" mean the same work. The main place to sign in is now contentrewards.com.
 
 ## How Whop clipping works
 

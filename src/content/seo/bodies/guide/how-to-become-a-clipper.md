@@ -9,7 +9,7 @@ This guide covers both earning models, the skills and software that matter, how 
 1. Learn the core clipping skills: moment selection, pacing, captions and hooks.
 2. Pick one editor and learn it well.
 3. Choose a niche you already understand.
-4. Build a portfolio of 5 to 10 vertical clips.
+4. Build a portfolio of 3 to 5 vertical clips.
 5. Find your first paid work through jobs, campaigns or direct outreach.
 6. Price your clips per clip or per batch.
 7. Scale to retainers once you have a client or two.
@@ -29,15 +29,15 @@ A clipper watches long-form content (Twitch and Kick streams, YouTube videos, po
 
 The editing is learnable in weeks. The judgement about which moments to cut takes longer, and it is what clients actually pay for.
 
-## The two ways clippers get paid
+## How to make money clipping videos: two models
 
-"Clipper" describes two different jobs, and you should pick deliberately. Many clippers do both.
+"Clipper" describes two different jobs, so how you make money as a clipper depends on which one you pick. Many clippers do both.
 
 | | Fixed-pay freelance clipping | CPM / campaign clipping |
 | --- | --- | --- |
 | Who posts the clip | The creator, on their channel | You, on your own accounts |
 | How you earn | Per clip, per batch, hourly, or monthly retainer | Per 1,000 verified views |
-| Typical pay | $15–$35 per simple clip, $50–$75+ for complex gaming or motion work | Roughly $0.50–$3 per 1,000 views, often with payout caps and minimum view thresholds |
+| Typical pay | $15 to $35 per simple clip, $50 to $75+ for complex gaming or motion work | Roughly $0.50 to $3 per 1,000 views, often with payout caps and minimum view thresholds |
 | Income stability | Predictable once you have clients | Volatile; one clip can pay well, most pay little |
 | What you build | Client relationships and a portfolio | Your own accounts and audience-growth skills |
 
@@ -49,7 +49,7 @@ You are hired as an editor. The creator sends footage or VOD links, you deliver 
 
 A creator or brand funds a campaign. Clippers download approved footage, post clips on their own TikTok, Shorts, or Reels accounts, and get paid based on views. The upside is real if you are good at distribution, but earnings swing week to week. Read [what CPM means in clipping](/glossary/cpm-meaning-clipping) before joining one so you understand caps and view verification.
 
-For realistic numbers on both, see [how much clippers make](/guides/how-much-do-clippers-make).
+For realistic numbers on both, see [how much clippers make](/guides/how-much-do-clippers-make). To see if the hours are worth it, read [is clipping a good side hustle](/guides/is-clipping-a-good-side-hustle).
 
 ## Step 1: Learn the core clipping skills
 
@@ -66,7 +66,7 @@ Practice on content you are allowed to use: your own recordings, Creative Common
 
 ## Step 2: Pick your software
 
-Use one main editor and learn it well. **CapCut** is fast and popular for short-form work. **Premiere Pro** and **DaVinci Resolve** give more control and are common with professional clients. **Final Cut Pro** suits Mac users. AI tools can speed up first-pass moment finding, but clients still expect a human edit. Our [comparison of the best software for clip editors](/guides/best-video-editing-software-for-clippers) covers what each one handles well for short-form work.
+Use one main editor and learn it well. **CapCut** is fast and popular for short-form work. **Adobe Premiere** and **DaVinci Resolve** give more control and are common with professional clients. **Final Cut Pro** suits Mac users. AI tools can speed up first-pass moment finding, but clients still expect a human edit. Our [comparison of the best software for clip editors](/guides/best-video-editing-software-for-clippers) covers what each one handles well for short-form work.
 
 ## Step 3: Choose a niche
 
@@ -79,11 +79,11 @@ Generalists compete on price. Specialists compete on taste. Pick a lane you alre
 
 Each platform also has its own rhythm. See the platform guides for [clipping Twitch streams](/guides/get-paid-to-clip-twitch-streams), [clipping Kick streams](/guides/get-paid-to-clip-kick-streams), and [clipping YouTube videos](/guides/get-paid-to-clip-youtube-videos). For the hands-on steps of turning a YouTube video into Shorts, see [how to clip a YouTube video](/guides/how-to-clip-a-youtube-video).
 
-## Step 4: Build a portfolio of 5–10 clips
+## Step 4: Build a portfolio of 3 to 5 clips
 
 Clients rarely read long pitches. They watch samples. Build a short, focused set:
 
-- 5 to 10 vertical clips in your chosen niche
+- 3 to 5 vertical clips in your chosen niche
 - A before/after or source timestamp for a couple of them, so clients see your moment selection
 - Variety within the niche: one funny moment, one informative, one emotional or dramatic
 - Hosted somewhere easy to open on a phone (a Google Drive folder, a private YouTube playlist, or a portfolio page)
@@ -110,8 +110,8 @@ Before you start anywhere new, check our guide on [whether clipping is legit](/g
 
 Start with clear per-clip or per-batch pricing, not hourly, so clients know what they are buying. Typical freelance ranges:
 
-- **Simple talking-head or podcast clips:** $15–$35 per clip
-- **Gaming, heavy captions, sound design, or motion graphics:** $50–$75+ per clip
+- **Simple talking-head or podcast clips:** $15 to $35 per clip
+- **Gaming, heavy captions, sound design, or motion graphics:** $50 to $75+ per clip
 - **Retainers:** a monthly price for a fixed number of clips per week
 
 Include the number of revisions and your turnaround in every quote. Raise rates once you have steady clients and testimonials. For retainers, rush fees and a step-by-step way to quote, see [how much to charge for video editing](/guides/how-to-price-video-editing-services).
@@ -136,7 +136,7 @@ If you want predictable, project-based income, [join Kreatli as a clipper](/sign
 
 ### How do I become a clipper with no experience?
 
-Learn one editor, practice on footage you are allowed to use, and build 5 to 10 vertical sample clips in a single niche. Then apply to beginner-friendly clipping jobs or join a campaign to practice. Most clients care more about your samples than your background.
+Learn one editor, practice on footage you are allowed to use, and build 3 to 5 vertical sample clips in a single niche. Then apply to beginner-friendly clipping jobs or join a campaign to practice. Most clients care more about your samples than your background.
 
 ### How do I start clipping with no followers?
 
@@ -148,11 +148,11 @@ For fixed-pay freelance work, the creator who hires you is giving you permission
 
 ### Can you make a living as a clipper?
 
-Yes, many clippers earn steady income from freelance retainers, and some earn well from CPM campaigns. Income depends on your skill, niche, and how many reliable clients you have. Fixed-pay work is the more predictable route when you are starting out.
+Some clippers do, usually with several fixed-pay clients. There is no guarantee. Income depends on your skill, niche, and how many reliable clients you have. Fixed-pay work is the more predictable route when you are starting out.
 
 ### What software do clippers use?
 
-CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro are the most common editors. Many clippers also use auto-captioning or AI moment-finding tools for a first pass, then refine by hand.
+CapCut, Adobe Premiere, DaVinci Resolve, and Final Cut Pro are the most common editors. Many clippers also use auto-captioning or AI moment-finding tools for a first pass, then refine by hand.
 
 ### Is clipping better than CPM campaigns?
 

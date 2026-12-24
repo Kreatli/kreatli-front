@@ -37,7 +37,7 @@ For the full rate tables, see [clipper pay rates](/guides/clipper-pay-rates).
 7. **Check the safe zones.** TikTok's buttons, captions and username sit on top of the video. Keep faces and text out of those areas. See [safe zones for TikTok, Reels and Shorts](/glossary/short-form-video-safe-zones).
 8. **Export and deliver.** Export in vertical HD (1080 × 1920 is the usual size), name files clearly and send them in one batch.
 
-Most TikTok clippers edit in CapCut, which is free and has auto captions. Premiere Pro and DaVinci Resolve are common once the work gets more complex. Compare them in [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers).
+Most TikTok clippers edit in CapCut. It has a free version, but auto captions may need the paid Pro plan, depending on the app you use. Adobe Premiere and DaVinci Resolve are common once the work gets more complex. Compare them in [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers).
 
 ## What makes a TikTok clip work
 
@@ -52,6 +52,15 @@ Most TikTok clippers edit in CapCut, which is free and has auto captions. Premie
 Only clip content you have permission to use. When a creator hires you, they've given you their footage. Campaigns give you approved footage and rules for how to use it. Reposting other people's videos without permission can get your posts taken down. Platforms also tend to push down reposted content that adds nothing new.
 
 Read [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams) for the basics. It isn't legal advice.
+
+## How to become a clipper on TikTok
+
+1. **Pick one niche you already watch,** such as gaming, podcasts or fitness.
+2. **Learn one editor** and make 3 to 5 sample clips from footage you're allowed to use.
+3. **Choose how you want to be paid.** Fixed pay needs good samples. CPM campaigns need an account that gets views.
+4. **Apply to a job or join one campaign,** then improve with each batch.
+
+The longer version, with pricing and outreach, is in [how to become a clipper](/guides/how-to-become-a-clipper).
 
 ## Where to find TikTok clipping work
 
@@ -82,4 +91,4 @@ For fixed-pay work, your followers don't matter. Creators post the clips on thei
 
 ### What app do TikTok clippers use?
 
-Most start with CapCut because it's free and has auto captions. Premiere Pro and DaVinci Resolve are popular for more complex edits. The best app is the one that lets you deliver clean clips quickly.
+Most start with CapCut because the basic editor is free. Its auto captions may need the paid Pro plan, depending on the app you use. Adobe Premiere and DaVinci Resolve are popular for more complex edits. The best app is the one that lets you deliver clean clips quickly.

@@ -2,7 +2,7 @@
 
 Livestreams create more content than most teams can publish. If you are looking for a **stream clipper for hire**, **Kreatli Marketplace** lets you post a clipping job and hire clippers who turn Twitch, Kick, and YouTube Live VODs (plus webinars, live podcasts, and events) into Shorts, TikToks, Reels, highlight reels, and recap posts on a repeatable schedule.
 
-This page is for streamers and creators who want edited files delivered for their own channels. A streamer clipper watches your VODs, finds the moments worth posting, and sends back finished clips. You post a job, agree pay per project, hour, or month, and hire a clipper who understands long recordings, timestamps, context, and fast turnaround. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) explains each step.
+This page is for streamers and creators who want edited files delivered for their own channels. A streamer clipper watches your VODs, finds the moments worth posting, and sends back finished clips. You post a job, agree pay per clip, project, hour, or month, and hire a clipper who understands long recordings, timestamps, context, and fast turnaround. The [guide to hiring a clipper](/guides/how-to-hire-a-clipper) explains each step.
 
 ## What does a stream clipper do?
 

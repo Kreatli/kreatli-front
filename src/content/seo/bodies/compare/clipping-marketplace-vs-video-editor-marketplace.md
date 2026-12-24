@@ -47,7 +47,7 @@ That breadth is useful if you need several kinds of editing. It also means a sea
 | --- | --- | --- | --- |
 | Primary output | Short clips from your long content | Short clips posted on clippers' accounts | Any kind of edit |
 | Who posts the clip | You, on your channels | The clipper, on their accounts | You |
-| How the editor is paid | Agreed rate (per project, hourly, monthly) | Per 1,000 views from a budget | Per gig, project, or hour |
+| How the editor is paid | Agreed rate (per clip, per project, hourly, monthly) | Per 1,000 views from a budget | Per gig, project, or hour |
 | Typical buyer | Creators scaling Shorts, TikToks, Reels | Creators and brands wanting reach | Brands, agencies, all creators |
 | Applicants show | Vertical clip samples | Their posting accounts and past views | Mixed portfolios |
 | Shared vocabulary | Hooks, retention, captions, 9:16 | Views, CPM, payout caps | Varies by project |
@@ -85,7 +85,7 @@ Many creators combine them: a long-form editor for flagship videos and a dedicat
 
 ## Where Kreatli Marketplace fits
 
-Kreatli Marketplace is a **hiring-side clipping marketplace**. Creators post clipping jobs with the pay type (per project, hourly, monthly, or yearly), availability, skills, and preferred payment methods. Clippers sign up for free, build a profile with samples, and apply. Creators check those samples and choose who to hire.
+Kreatli Marketplace is a **hiring-side clipping marketplace**. Creators post clipping jobs with the pay type (per clip, per project, hourly, monthly, or yearly), availability, skills, and preferred payment methods. Clippers sign up for free, build a profile with samples, and apply. Creators check those samples and choose who to hire.
 
 Payment is arranged directly between the creator and the clipper, using the methods listed in the job, such as PayPal, bank transfer, or crypto. Kreatli does not hold escrow or process payments. Clippers earn points by being active, which can make their profile more visible.
 

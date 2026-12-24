@@ -32,7 +32,7 @@ For Shorts, YouTube calculates RPM using **engaged views**. For long-form videos
 | Per 1,000 of what | Ad impressions | Views (engaged views for Shorts) | Views that the campaign counts |
 | Before or after platform share | Before | After | Set by the sponsor |
 | Includes non-ad revenue | No | Yes | No |
-| Who sees it | Creator in YouTube Analytics | Creator in YouTube Analytics | Clipper in campaign terms |
+| Who sees it | Creator in YouTube Studio | Creator in YouTube Studio | Clipper in campaign terms |
 
 ## How clipping CPM differs
 
@@ -49,13 +49,13 @@ See [CPM meaning in clipping](/glossary/cpm-meaning-clipping) for the full formu
 
 ## Example
 
-A podcast channel sees a $10 CPM on a long-form video in YouTube Analytics. Its RPM for the same video might be much lower, because YouTube's share comes out and some views had no ads. That gap is what YouTube RPM vs. CPM looks like in practice.
+A podcast channel sees a $10 CPM on a long-form video in YouTube Studio. Its RPM for the same video might be much lower, because YouTube's share comes out and some views had no ads. That gap is what YouTube RPM vs. CPM looks like in practice.
 
 Separately, the podcast funds a clipping campaign at $2 CPM. A clipper whose clip earns 50,000 counted views is paid $100, regardless of the podcast's YouTube RPM. The two numbers have no direct connection.
 
 ## Where fixed-pay clipping fits
 
-When a creator hires a clipper on **Kreatli Marketplace**, neither RPM nor CPM sets the clipper's pay. The creator sets the pay when posting the job, per project, hourly, monthly, or yearly, and the clipper delivers files for the creator's own channels. Any RPM those clips generate belongs to the creator. Kreatli does not run CPM campaigns.
+When a creator hires a clipper on **Kreatli Marketplace**, neither RPM nor CPM sets the clipper's pay. The creator sets the pay when posting the job, per clip, per project, hourly, monthly, or yearly, and the clipper delivers files for the creator's own channels. Any RPM those clips generate belongs to the creator. Kreatli does not run CPM campaigns.
 
 ## Related terms
 

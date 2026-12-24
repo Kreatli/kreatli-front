@@ -2,7 +2,7 @@
 
 TikTok rewards posting often, but editing for trends, hooks, and on-screen text takes hours most creators don't have. When you **hire clippers for TikTok** on **Kreatli Marketplace**, you get people who know TikTok pacing: fast cuts, framing that fits trends, and vertical files made for **your** account, not a clipper's side channel.
 
-You agree the **pay upfront** (per project, hourly, monthly, or yearly). Your clipper sends finished MP4s, or project files if you ask for them. **You** post them from your TikTok. If your brief covers it, you can also post them to Reels and Shorts.
+You agree the **pay upfront** (per clip, per project, hourly, monthly, or yearly). Your clipper sends finished MP4s, or project files if you ask for them. **You** post them from your TikTok. If your brief covers it, you can also post them to Reels and Shorts.
 
 ## What does a TikTok clipper do?
 
@@ -50,9 +50,9 @@ The price of TikTok clips depends on the footage, how complex the edit is, and h
 | Scope | Typical price |
 | --- | --- |
 | Simple talking-head clip from a longer video | $15 to $35 per clip |
-| UGC-style product edit with moving text | $35 to $60 per clip |
+| UGC-style product edit with moving text | $30 to $50 per clip |
 | Complex edit with motion graphics or gaming footage | $50 to $75+ per clip |
-| Daily posting for a brand account | Monthly retainer, usually $800 to $2,500+ by volume |
+| Daily posting for a brand account | Monthly retainer, usually $800 to $3,500+ by volume |
 
 Ask for a quote on a batch, not a single clip. Batches are faster to make. To plan a monthly budget, use the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator) or read [how much to pay clippers](/guides/how-much-to-pay-clippers).
 

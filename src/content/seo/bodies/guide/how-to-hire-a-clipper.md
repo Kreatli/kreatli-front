@@ -31,7 +31,7 @@ Most bad hires start with a vague scope. Before you post anything, write down:
 - **Source content:** podcast episodes, Twitch VODs, YouTube videos, webinars
 - **Weekly volume:** for example, 15 clips per week from two episodes
 - **Platforms:** YouTube Shorts, TikTok, Instagram Reels, or all three
-- **Clip length:** for example, 20–45 seconds
+- **Clip length:** for example, 20 to 45 seconds
 - **Style:** caption style, fonts, zooms, B-roll, memes, music
 - **Who finds the moments:** you provide timestamps, or the clipper reviews full footage
 - **Turnaround:** 24 hours, 72 hours, or a weekly batch
@@ -53,7 +53,7 @@ A strong job post filters out mismatched applicants before you spend time on the
 7. **Availability:** full-time, part-time, or project-based
 8. **How to apply:** ask for two or three relevant samples and a short note on how they would approach your content
 
-On Kreatli Marketplace you can set availability, pay type (hourly, per project, per month, or per year), and your preferred payment methods directly in the job, so applicants know the terms before they write a cover letter.
+On Kreatli Marketplace you can set availability, pay type (per clip, hourly, per project, per month, or per year), and your preferred payment methods directly in the job, so applicants know the terms before they write a cover letter.
 
 ## Step 4: Vet applicants
 
@@ -113,7 +113,7 @@ Different content needs different specialists. These pages cover format-specific
 
 - [Hire a short-form video editor](/hire/hire-a-short-form-video-editor) for clips across TikTok, Reels and Shorts
 - [Hire a YouTube Shorts editor](/hire/hire-a-youtube-clipper)
-- [Hire a TikTok clipper](/hire/hire-a-tiktok-clipper)
+- [Hire a TikTok clipper](/hire/hire-a-tiktok-clipper), or read [how to find a TikTok clipper](/guides/how-to-find-a-tiktok-clipper) first
 - [Hire a podcast clip editor](/hire/hire-a-podcast-clipper)
 - [Hire a Twitch VOD editor](/hire/hire-a-twitch-clipper)
 
@@ -127,7 +127,7 @@ If you're wondering how to find clippers, start with dedicated clipping marketpl
 
 ### How much does it cost to hire a clipper?
 
-Freelance clippers typically charge **$15–$35 per clip** for simple talking-head or podcast edits and **$50–$75+** for complex gaming or motion work. Retainers for steady weekly volume often land at a slightly lower per-clip rate.
+Freelance clippers typically charge **$15 to $35 per clip** for simple talking-head or podcast edits and **$50 to $75+** for complex gaming or motion work. Retainers for steady weekly volume often land at a slightly lower per-clip rate.
 
 ### Should I give a clipper a test before hiring?
 

@@ -1,24 +1,39 @@
-# How to Get Paid to Clip Kick Streams
+# Kick Clipping Program: How to Get Paid to Clip Kick Streams
 
-You can get paid to clip on Kick in two ways. You can join a view-based clipping campaign for a Kick streamer. Or a streamer can hire you at a fixed rate to edit their VODs into Shorts, TikToks, and Reels. Kick has become one of the most clip-heavy streaming platforms, with large streamers running big clipper programs. Before you join one, it helps to know what is officially from Kick, what is run by individual streamers, and how each pays. For a comparison of fixed pay and CPM across all platforms, see [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers).
+**The Kick clipping program is Kick's own program for streamers who stream only on Kick.** Kick's help center mentions it, but doesn't list a pay rate or a sign-up for clippers (checked December 24, 2026). Most people who get paid to clip on Kick earn it in one of two ways. They join a pay-per-view campaign for a Kick streamer, or a streamer hires them at a fixed rate to cut VODs into Shorts, TikToks and Reels.
 
-## What is publicly known about Kick clipping programs (as of 2026)
+This guide covers what is official, who really pays, what they pay, and how to spot a fake. For a comparison across all platforms, see [how to make money clipping streamers](/guides/how-to-make-money-clipping-streamers).
 
-This part of the market changes fast, so treat everything below as a snapshot and check current terms before you commit time.
+## What is the Kick clipping program?
 
-### Kick's creator programs are for streamers
+People use the name for four different things. Know which one you're being offered:
 
-Kick's own pay programs, such as the **Kick Partner Program**, are for **streamers**. It grew out of the earlier Creator Incentive Program. Who qualifies depends on things like hours streamed and average viewers. They are not clipper programs. If someone tells you a clipping server is "Kick's official program," verify it through Kick's own channels.
+| What it is | Who runs it | Does it pay clippers? |
+| --- | --- | --- |
+| **Clipping Program** | Kick | It's for creators who stream only on Kick. Kick publishes no clipper rate |
+| **KICK Bounties** | Kick | Sometimes. Some challenges reward viewers for making clips, with gift cards or gifted subs |
+| **Streamer programs** | One streamer and their team | Yes, usually per view, under that streamer's rules |
+| **Kick campaigns on clipping platforms** | A campaign platform | Yes, usually per view, once you're accepted |
 
-### Streamer-run clipper programs are where most Kick clipping money comes from
+### What Kick says
 
-In 2026, the press reported that some of Kick's biggest streamers paid hundreds of clippers per view. Those clippers posted stream highlights on TikTok, YouTube Shorts, and Instagram. Reported rates in that coverage were around **$40 to $50 per 100,000 views**, which works out to $0.40 to $0.50 per 1,000 views.
+Kick's help page on [multistreaming](https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program) says the Clipping Program is "reserved for creators streaming exclusively on Kick". Streamers who also go live on Twitch or YouTube are removed from it. The page doesn't say what the program pays or how clippers join.
 
-### Claims that Kick funds some campaigns
+[KICK Bounties](https://help.kick.com/en/articles/11744042) are separate. They are short challenges with their own rules, and some ask viewers to make clips. The **Kick Partner Program** pays streamers, not clippers.
 
-Some high-profile Kick streamers have said publicly, in interviews and podcasts, that Kick itself funds or subsidizes clipping campaigns for their content. As of 2026 we have not found an official, published Kick program with a platform-wide rate for clippers. Treat those claims as reported, not confirmed, and rely on the written terms of whichever campaign you join.
+### Who really pays Kick clippers
 
-The practical takeaway: **the person or company paying you is usually a streamer, a clipping organization, or a campaign platform, not Kick directly.** Know exactly who is paying and under what rules.
+Mostly streamers. In April 2026, [Tubefilter reported](https://www.tubefilter.com/2026/04/29/n3on-spending-millions-stream-clippers-tiktok-kick/) that the streamer N3on paid more than $1.4 million to 303 clippers in five weeks, at **$40 to $50 per 100,000 views**. That is $0.40 to $0.50 per 1,000 views. Some big streamers say Kick pays for part of their clipping. Treat that as their claim, because Kick hasn't published it.
+
+There are also Kick campaigns on clipping platforms. For example, [Cutline](https://cutline.co/kick-clipping-program) listed an invite-only one on clipping.net in December 2026. Rates and rules change often, so read the campaign page itself.
+
+### How to spot a fake Kick program
+
+- **It asks you to pay to join.** Real programs pay you. Walk away.
+- **It calls itself official but can't show it.** Look for the program on kick.com, help.kick.com or Kick's own Discord.
+- **It won't name who is paying.** Ask who funds it, the rate, the view minimum and the payout date, in writing.
+
+Our [clipping legitimacy checklist](/guides/is-clipping-legit) covers the rest.
 
 ## Model 1: CPM clipping campaigns for Kick streamers
 
@@ -69,7 +84,7 @@ Keep your first message short. Show the clip, offer a small paid trial batch, an
 ## A workflow for Kick stream clips
 
 1. **Grab the footage quickly.** Download VODs or request a copy soon after the stream.
-2. **Use Kick's clip feature and community clips as markers.** They point you to moments viewers already reacted to.
+2. **Use Kick's clip button and community clips as markers.** Any logged-in viewer can save 10 to 180 seconds from a live stream or VOD, so clips point you to moments people already liked.
 3. **Skim, log, cut.** Review at speed, log timestamps, then edit the strongest moments first.
 4. **Frame for vertical.** Keep the streamer's face and the action readable at 9:16.
 5. **Caption everything.** Clear, accurate burned-in captions that do not cover faces or key on-screen info.
@@ -86,7 +101,7 @@ New to all of this? Start with [how to become a clipper](/guides/how-to-become-a
 
 ### Does Kick pay clippers directly?
 
-As of 2026, we have not found an official, published Kick program that pays clippers at a platform-wide rate. Some large streamers have said Kick funds their clipping campaigns, but most clippers are paid by streamers, clipping organizations, or campaign platforms. Check who is actually paying before you start.
+Not at a set rate that we could find. Kick runs a Clipping Program for creators who stream only on Kick, and some KICK Bounties reward viewers for making clips. Some large streamers say Kick funds their campaigns, but most clippers are paid by streamers, clipping organizations, or campaign platforms. Check who is actually paying before you start.
 
 ### How much do Kick clippers make?
 

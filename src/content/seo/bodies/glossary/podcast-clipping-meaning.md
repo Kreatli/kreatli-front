@@ -34,7 +34,7 @@ The best podcast clips share a few traits:
 - **One idea per clip.** A viewer should get the whole point without the rest of the episode.
 - **A strong first line.** Start on the claim, the question, or the punchline. Skip the warm-up.
 - **Clear faces and clean audio.** Keep the speaker in frame and cut any crosstalk that muddies the words.
-- **Readable captions.** Most people watch with the sound off, so captions carry the clip.
+- **Readable captions.** Many people watch with the sound off, so captions carry the clip.
 - **A clean ending.** Stop right after the point lands. A long fade-out loses viewers.
 
 ## Who makes podcast clips
@@ -62,7 +62,7 @@ A freelance clipper costs more per clip but picks better hooks and keeps one sty
 
 ## What podcast clipping costs
 
-Podcast clips are usually talking-head edits, so they sit at the lower end of pricing. Freelance clips typically run **$15 to $35 per clip** for simple talking-head work. Multi-cam clips with B-roll or motion graphics run **$50 to $75 or more**. Many podcasters pay per clip, per episode, or a monthly rate for a set volume. The [guide to how much to pay clippers](/guides/how-much-to-pay-clippers) breaks down each pay model.
+Podcast clips are usually talking-head edits, so they sit at the lower end of pricing. Freelance clips typically run **$15 to $35 per clip** for simple talking-head work. Clips with B-roll run **$30 to $50**, and heavy motion graphics **$50 to $75 or more**. Many podcasters pay per clip, per episode, or a monthly rate for a set volume. The [guide to how much to pay clippers](/guides/how-much-to-pay-clippers) breaks down each pay model.
 
 On **Kreatli Marketplace**, you can post a job with your episode schedule, clip volume, and pay type. The clipper delivers finished files and you post them on your own channels. For a step-by-step workflow, see [how to repurpose a podcast into clips](/guides/repurpose-podcast-into-clips).
 

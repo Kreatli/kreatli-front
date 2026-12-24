@@ -20,7 +20,7 @@ const STEPS = [
   {
     title: 'Post a clipping job',
     description:
-      'Describe your content, the clips you need each week, your style and turnaround, and set project, hourly or monthly pay.',
+      'Describe your content, the clips you need each week, your style and turnaround, and set your pay per clip, project, hour or month.',
   },
   {
     title: 'Review clippers who apply',

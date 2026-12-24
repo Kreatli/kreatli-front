@@ -19,7 +19,7 @@ For a definition of the campaign format, see [what is a clipping campaign](/glos
 
 ## Setting up a CPM campaign
 
-CPM campaigns usually run on a content rewards platform or through a community such as a Discord server. Platforms differ in fees and features, so check their current terms. Content Rewards (formerly part of Whop, now at contentrewards.com), for example, has brands set a rate per 1,000 views, fund a budget, and optionally set a minimum and maximum payout per video, then approve or reject submissions. The steps below apply to most setups.
+CPM campaigns usually run on a content rewards platform or through a community such as a [clipping Discord server](/compare/kreatli-vs-discord-clipping-communities). Platforms differ in fees and features, so check their current terms. Content Rewards (formerly part of Whop, now at contentrewards.com), for example, has brands set a rate per 1,000 views, fund a budget, and optionally set a minimum and maximum payout per video, then approve or reject submissions. The steps below apply to most setups.
 
 ### 1. Set the budget
 
@@ -31,7 +31,7 @@ Run numbers for different rates in the [clipping campaign cost calculator](/tool
 
 ### 2. Choose a rate per 1,000 views
 
-Campaigns commonly advertise roughly **$0.50–$3 per 1,000 views**. A higher rate attracts more and better clippers but spends your budget faster. A lower rate stretches the budget but may draw fewer skilled participants. Match the rate to how attractive your footage is: well-known creators with strong moments can often pay less than unknown brands.
+Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**. A higher rate attracts more and better clippers but spends your budget faster. A lower rate stretches the budget but may draw fewer skilled participants. Match the rate to how attractive your footage is: well-known creators with strong moments can often pay less than unknown brands.
 
 ### 3. Add a payout cap
 
@@ -78,8 +78,8 @@ After the first week, look at which moments and hooks performed, then update you
 If you want clips on your own channels, a "campaign" is really a production pipeline.
 
 1. **Define the scope:** source content, clips per week, platforms, style, turnaround.
-2. **Set the pay:** typically **$15–$35 per clip** for talking-head or podcast edits and **$50–$75+** for complex gaming or motion work, or a monthly retainer.
-3. **Post the job:** on Kreatli Marketplace, list the deliverables, pay type (hourly, per project, per month, or per year), and availability.
+2. **Set the pay:** typically **$15 to $35 per clip** for talking-head or podcast edits and **$50 to $75+** for complex gaming or motion work, or a monthly retainer.
+3. **Post the job:** on Kreatli Marketplace, list the deliverables, pay type (per clip, hourly, per project, per month, or per year), and availability.
 4. **Vet and test:** shortlist profiles, review samples, and run a paid test clip.
 5. **Onboard:** share a style guide, templates, and a handoff process.
 6. **Post and measure:** you publish clips and track performance in your own analytics.
@@ -122,7 +122,7 @@ There is no fixed minimum, but divide your budget by your rate per 1,000 views t
 
 ### What is a good CPM rate for a clipping campaign?
 
-Campaigns commonly advertise roughly **$0.50–$3 per 1,000 views**. Higher rates attract more clippers but spend the budget faster. Pair your rate with a payout cap and a minimum view threshold to control spend.
+Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**. Higher rates attract more clippers but spend the budget faster. Pair your rate with a payout cap and a minimum view threshold to control spend.
 
 ### How do I stop people from botting views in my campaign?
 

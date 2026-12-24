@@ -21,7 +21,7 @@ For creators, they are a scope decision. A clip with only captions and a few pun
 | Type | What it looks like | Typical use |
 | --- | --- | --- |
 | Animated captions | Word-by-word text with highlights or color pops | Almost every talking-head clip |
-| Title cards and hooks | Bold text block at the top of the frame | First 1–3 seconds |
+| Title cards and hooks | Bold text block at the top of the frame | First 1 to 3 seconds |
 | Lower-thirds | Name and title bar near the bottom | Podcasts, interviews, guests |
 | Callouts and arrows | Pointers, circles, underlines | Tutorials, gameplay moments |
 | Kinetic typography | Text that moves with the rhythm of speech | Quotes, punchlines |
@@ -45,8 +45,8 @@ If you're a clipper choosing tools, our guide to [video editing software for cli
 
 Animation is one of the biggest variables in clip pricing. As a rough guide to typical market ranges:
 
-- **Simple talking-head clips** with captions and basic zooms typically run about **$15–$35 per clip**
-- **Complex clips** with custom animation, sound design, and gameplay effects typically run **$50–$75+ per clip**
+- **Simple talking-head clips** with captions and basic zooms typically run about **$15 to $35 per clip**
+- **Complex clips** with custom animation, sound design, and gameplay effects typically run **$50 to $75+ per clip**
 
 Heavy animation also adds time, so expect longer [turnaround times](/glossary/video-editing-turnaround-time) for graphic-heavy work. If you're budgeting, [how much to pay clippers](/guides/how-much-to-pay-clippers) breaks down the factors in more detail.
 
@@ -72,7 +72,7 @@ Not always. Some raw, unpolished clips perform well because they feel authentic.
 
 ### What software do editors use for motion graphics?
 
-Many short-form editors use Premiere Pro, After Effects, DaVinci Resolve, or CapCut, often combined with caption tools and template packs. The tool matters less than consistency: pick a style for each channel and reuse it so clips look like they belong together.
+Many short-form editors use Adobe Premiere, After Effects, DaVinci Resolve, or CapCut, often combined with caption tools and template packs. The tool matters less than consistency: pick a style for each channel and reuse it so clips look like they belong together.
 
 ### How do I tell a clipper what motion graphics I want?
 

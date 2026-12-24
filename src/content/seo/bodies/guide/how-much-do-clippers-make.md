@@ -1,10 +1,10 @@
-# How Much Do Clippers Make? Per Clip, Per 1,000 Views, and Per Month
+# How Much Do Clippers Make Per Clip, View and Month?
 
-**How much do clippers make?** It depends on which model you work in. Freelance clippers paid per clip typically earn **$15–$35 for a simple talking-head clip** and **$50–$75+ for complex gaming or motion work**, while clippers in CPM campaigns earn per 1,000 views, with campaigns commonly advertising roughly **$0.50–$3 per 1,000 views**. Monthly income ranges from pocket money to a full-time wage depending on volume, skill, and which model you lean on.
+**How much do clippers make?** It depends on which model you work in. Freelance clippers paid per clip typically earn **$15 to $35 for a simple talking-head clip** and **$50 to $75+ for complex gaming or motion work**, while clippers in CPM campaigns earn per 1,000 views, with campaigns commonly advertising roughly **$0.50 to $3 per 1,000 views**. Monthly income ranges from pocket money to a full-time wage depending on volume, skill, and which model you lean on.
 
 This guide breaks down both income types with worked arithmetic so you can estimate your own numbers. To plug in your own rates, use the [clipping earnings calculator](/tools/clipping-earnings-calculator).
 
-## The two ways clippers get paid
+## How do clippers get paid? The two models
 
 Clippers earn money in two very different ways, and most confusion about "clipper income" comes from mixing them up.
 
@@ -16,7 +16,7 @@ In the freelance model, a creator hires you to edit clips and you deliver finish
 - **Per project or batch:** a price for a defined package, such as 15 clips from one podcast episode
 - **Retainer:** a monthly fee for an agreed volume, such as 20 clips per week
 
-This is how [clipping jobs on Kreatli Marketplace](/clipping-jobs) work. Creators post jobs with hourly, per-project, monthly, or yearly pay, and you agree the rate before you start.
+This is how [clipping jobs on Kreatli Marketplace](/clipping-jobs) work. Creators post jobs with per-clip, hourly, per-project, monthly, or yearly pay, and you agree the rate before you start.
 
 ### CPM pay: per 1,000 views
 
@@ -111,17 +111,17 @@ Notice the pattern: in these examples, fixed pay forms the **predictable base** 
 - **Build a portfolio that shows results.** Before-and-after edits and niche samples help you charge more.
 - **Treat CPM as upside.** Post your best moments, but do not rely on view pay for rent.
 
-If you want steady fixed-pay work, [join Kreatli as a clipper](/signup/professional) and apply to creators posting clipping jobs. You can apply as soon as you confirm your email, and you agree pay directly with each creator.
+If you want steady fixed-pay work, [join Kreatli as a clipper](/signup/professional) and apply to creators posting clipping jobs. You can apply once you confirm your email and add a photo and a short bio, and you agree pay directly with each creator.
 
 ## FAQ
 
 ### How much do clippers make per clip?
 
-Freelance clippers typically charge **$15–$35 per clip** for simple talking-head or podcast edits and **$50–$75+** for complex gaming, motion graphics, or heavy sound design work. Rates rise with niche expertise, faster turnaround, and when you must review raw footage to find the moments yourself.
+Freelance clippers typically charge **$15 to $35 per clip** for simple talking-head or podcast edits and **$50 to $75+** for complex gaming, motion graphics, or heavy sound design work. Rates rise with niche expertise, faster turnaround, and when you must review raw footage to find the moments yourself.
 
 ### How much do clippers make per 1,000 views?
 
-CPM clipping campaigns commonly advertise roughly **$0.50–$3 per 1,000 views**. Your actual take depends on minimum view thresholds, per-clip payout caps, any platform fees, and whether views are verified. A clip that does not reach the minimum typically earns nothing.
+CPM clipping campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**. Your actual take depends on minimum view thresholds, per-clip payout caps, any platform fees, and whether views are verified. A clip that does not reach the minimum typically earns nothing.
 
 ### Can you make a full-time income from clipping?
 

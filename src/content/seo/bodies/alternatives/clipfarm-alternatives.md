@@ -1,4 +1,4 @@
-# ClipFarm Alternatives for Clippers
+# Airrack ClipFarm Alternatives for Clippers
 
 The best **ClipFarm alternatives** depend on what you want to change. For more CPM campaigns, look at the wider Content Rewards marketplace, Vyro, ClipAffiliates, or a clipping agency. For pay that does not depend on views, look at fixed-pay options like **Kreatli Marketplace**, Fiverr, or Upwork. For a different community, look at streamer-run Discord servers.
 
@@ -16,9 +16,9 @@ Under the hood, ClipFarm's campaigns run on **Content Rewards**, which started o
 - You post the clip to your own account and submit the link
 - The campaign owner approves or rejects it against the brief, and you're paid based on views after approval
 
-As of November 2026, Content Rewards takes a **10% fee** from what clippers earn (some older campaigns show 7%); Whop's earlier terms charged it to the seller instead. Check the current terms for any withdrawal or processing costs on your side.
+As of December 2026, Content Rewards takes a **10% fee** from what clippers earn (some older campaigns show 7%). Brands pay their own 10% fee. Check the current terms for any withdrawal or processing costs on your side.
 
-When we checked ClipFarm's public campaign listing in October 2026, it reported 256 open or recent campaigns. Of the 48 shown on the page, rates ran from **$0.05 to $3 per 1,000 views**, and 31 of them paid **$1 to $1.50**. The lowest rates were on music-promotion and watermark campaigns. ClipFarm's Whop page showed more than 580,000 members, and its Discord about 60,000.
+When we checked ClipFarm's public campaign listing in October 2026, it reported 256 open or recent campaigns. Of the 48 shown on the page, rates ran from **$0.05 to $3 per 1,000 views**, and 31 of them paid **$1 to $1.50**. The lowest rates were on music-promotion and watermark campaigns. ClipFarm's Whop page showed more than 580,000 members, and its Discord had about 88,800 on December 24, 2026.
 
 ClipFarm is a real, established community with real campaigns. It is also a source of campaigns more than a separate system, so it shares the strengths and limits of Content Rewards.
 
@@ -45,11 +45,11 @@ ClipFarm is one community among many. Other brands and creators run Content Rewa
 
 ### Vyro
 
-Unveiled by MrBeast in October 2025. Per Vyro's site as of 2026, campaigns list a rate per 1,000 views (sample listings showed $1.50 and $2.50), you post to Instagram, TikTok, YouTube Shorts, or X, and earnings stay pending until a final view check after the campaign ends. Withdrawals start at $10, once per week. More in [Vyro alternatives](/alternatives/vyro-alternatives).
+Unveiled by MrBeast in October 2025. Per Vyro's public site (checked December 2026), campaigns pay per 1,000 verified views and you post to Instagram, TikTok, YouTube Shorts, or X from connected accounts. On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views, and most campaigns need 5,000 views on each post. More in [Vyro alternatives](/alternatives/vyro-alternatives).
 
 ### ClipAffiliates
 
-Per its site as of 2026, brands set their own CPM and budget, clippers earn per verified view, and brands get a 72-hour window to approve or reject clips. It lists a 9% fee on brand deposits (a third-party review also reports a fee on clipper payouts) and runs UGC campaigns.
+Per its site as of 2026, brands set their own CPM and budget, clippers earn per verified view, and brands get a 72-hour window to approve or reject clips. It charges brands 9% on deposits and takes 9% of clipper payouts. It also runs UGC campaigns.
 
 ### Clipping agencies
 
@@ -61,7 +61,7 @@ Leave the per-view model and get paid for the edit. Clips go to the creator, who
 
 ### Kreatli Marketplace
 
-**Kreatli Marketplace** is a clipping marketplace where creators (streamers, YouTubers, podcasters) post jobs and set the pay when they post: per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply.
+**Kreatli Marketplace** is a clipping marketplace where creators (streamers, YouTubers, podcasters) post jobs and set the pay when they post: per clip, per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply.
 
 What changes compared with ClipFarm:
 
@@ -88,7 +88,7 @@ Part of ClipFarm's appeal is the community around it. If that is what you want t
 | Option | Pay model | What changes vs. ClipFarm | Best for |
 | --- | --- | --- | --- |
 | Content Rewards (wider) | CPM | Same rules, more campaigns | Staying in the model |
-| Vyro | CPM | Big-creator campaigns, $10 weekly withdrawals | Clippers with posting accounts |
+| Vyro | CPM | Big-creator campaigns | Clippers with posting accounts |
 | ClipAffiliates | CPM and UGC | 9% brand fee, 72-hour brand review | A second campaign source |
 | Clipping agencies | Mostly CPM | Agency sets the rate and briefs | Steady briefs |
 | Discord servers | CPM or bounties | Rules set by each server | One streamer's community |
@@ -121,4 +121,4 @@ Generally yes, as long as each clip follows the rules of the campaign it is subm
 
 ### Does ClipFarm charge clippers a fee?
 
-As of November 2026, Content Rewards takes a 10% fee from what clippers earn (some older campaigns show 7%). Whop's earlier terms placed the fee on the seller, the business funding the campaign. Check the current terms before you rely on either.
+Yes. As of December 2026, Content Rewards takes 10% of what clippers earn (some older campaigns show 7%). Brands also pay their own 10% platform fee. Check the current terms before you join.

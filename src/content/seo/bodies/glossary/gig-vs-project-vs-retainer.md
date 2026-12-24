@@ -50,7 +50,7 @@ Retainers suit podcasters, streamers, and channels that upload on a schedule. Ag
 
 When creators post a job on Kreatli Marketplace, they choose a **pay type** and **availability**:
 
-- **Per-project or hourly pay** with **project-based** availability fits gigs and projects
+- **Per-clip, per-project or hourly pay** with **project-based** availability fits gigs and projects
 - **Monthly or yearly pay** with **part-time or full-time** availability fits retainers
 
 The creator and clipper agree on payment terms directly. Kreatli doesn't process payments. Pay here is for the work itself, not the views it gets, which is the main gap from view-based campaigns. See [what a clipping campaign is](/glossary/what-is-a-clipping-campaign) to compare.

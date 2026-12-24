@@ -9,13 +9,13 @@ This guide is mainly for clippers, with a short section for creators. Rates and 
 | Platform | Pay model | Example rates | Clipper fee | Payout methods | How views are checked |
 | --- | --- | --- | --- | --- | --- |
 | Clipster | CPM | Set per campaign | 5% on withdrawals | PayPal, bank, crypto, gift cards | Linked account, moderator review |
-| Vyro | CPM | $1.50 and $2.50 per 1,000 on sample listings | Not listed | Stripe or PayPal | Final view check after the campaign |
-| Content Rewards (Whop) | CPM, per post, retainer or pool | $0.50 to $2 per 1,000 on its listings | 10% (some large per-post campaigns free) | Bank, through Whop | Brand approves each clip; bot score |
-| ClipFarm | CPM (on Whop) | $0.05 to $3 per 1,000; most $1 to $1.50 | Whop's terms | Through Whop | Not listed |
-| ClipAffiliates | CPM and UGC | Set by the brand | Reported by third parties | Not listed | Brand approves within 72 hours |
-| ClipFlip | Per 1M views | $100 to $1,000 per 1M on its listings | Not listed | Crypto only | Official platform APIs, automated checks |
+| Vyro | CPM | $0.75 to $2.10 per 1,000 (24 December 2026) | Not listed | Through Whop | Compliance and fraud checks |
+| Content Rewards (formerly on Whop) | CPM, per post, retainer or pool | $0.50 to $2 per 1,000 on its listings | 10% (some large per-post campaigns free) | Bank, through Whop | Brand approves each clip; bot score |
+| ClipFarm | CPM (on Content Rewards) | $0.05 to $3 per 1,000; most $1 to $1.50 | 10% (Content Rewards' fee) | Through Whop | Not listed |
+| ClipAffiliates | CPM and UGC | Set by the brand | 9% on payouts | Not clear; check its site | Brand approves within 72 hours |
+| ClipFlip | Per 1M views | $75 to $500 per 1M (24 December 2026) | Not listed | Crypto only | Official platform APIs, automated checks |
 | Reach Clipping | CPM | $2 per 1,000 on a sample campaign | 10% | Through Whop | Read from the platforms, bot checks |
-| Cut Jam | CPM | Set by the brand | None (100% of the advertised amount) | Not listed | Automated flags, held for review |
+| Cut Jam | CPM | Set by the brand | None (100% of the advertised amount) | Stripe, PayPal or Wise | Automated flags, held for review |
 | Discord servers | CPM or bounties | Varies | Varies | Varies | Varies |
 | Fiverr / Upwork | Fixed | Agreed per order | 20% (Fiverr), 0% to 15% (Upwork) | Platform payouts | Not view-based |
 | Kreatli Marketplace | Fixed | Set by the creator in the job post | Free to join | Arranged with the creator | Not view-based |
@@ -43,15 +43,15 @@ For current market ranges in both models, see the [clipper pay rates](/guides/cl
 
 ### Vyro
 
-**How it pays:** CPM. Vyro was unveiled by MrBeast in October 2025. Per Vyro's site as of 2026, each campaign lists a rate per 1,000 views (sample listings showed $1,500 and $2,500 per million views, or **$1.50 and $2.50 per 1,000**). You post to Instagram, TikTok, YouTube Shorts, or X and submit the link. Posts must reach a minimum view threshold, earnings stay pending until a final view check after the campaign ends, and you can withdraw from **$10, once per week**, through Stripe or PayPal depending on your location.
+**How it pays:** CPM. Vyro was unveiled by MrBeast in October 2025. Per Vyro's public site (checked December 2026), each campaign sets a rate per 1,000 verified views and a budget cap. You connect your accounts, post to Instagram, TikTok, YouTube Shorts, or X, and each post goes through compliance and fraud checks. On December 24, 2026, its campaign board showed **$0.75 to $2.10 per 1,000 views**. Most campaigns need 5,000 views on each post. Money is usually ready 7 to 10 days after the campaign ends, and you can cash out once every 7 days through Whop. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
 
 - **Suits:** clippers who want campaigns from large creators
-- **Pros:** rates published on each listing, big-name campaigns (MrBeast and Mark Rober were among the first), low withdrawal minimum
+- **Pros:** big-name campaigns (MrBeast and Mark Rober were among the first), views read straight from your connected accounts
 - **Cons:** money waits for the campaign to end, budgets are finite, and its how-it-works page does not spell out a clipper fee, so read the current terms
 
-### Content Rewards (Whop)
+### Content Rewards (formerly on Whop)
 
-**How it pays:** CPM, a flat fee per post, a retainer, or a pool split by views. Content Rewards is Whop's campaign marketplace. Per its site in December 2026, live clipping listings showed rates such as **$2 per 1,000** views for a band campaign and **$0.50 per 1,000** for a game-music campaign, and each campaign sets a per-clip maximum. Every submission is reviewed by the brand, so nothing is approved automatically. You can withdraw from **$1**, and on CPM campaigns a payout lands about every 10 days (7 days of earning plus a 3-day hold). It takes a **flat 10% of what you earn**, except on per-post and retainer campaigns with budgets of $5,000 or more, which are free.
+**How it pays:** CPM, a flat fee per post, a retainer, or a pool split by views. Content Rewards started on Whop and moved to its own site in August 2026. Whop still handles payouts. Per its site in December 2026, live clipping listings showed rates such as **$2 per 1,000** views for a band campaign and **$0.50 per 1,000** for a game-music campaign, and each campaign sets a per-clip maximum. Every submission is reviewed by the brand, so nothing is approved automatically. You can withdraw from **$1**, and on CPM campaigns a payout lands about every 10 days (7 days of earning plus a 3-day hold). It takes a **flat 10% of what you earn**, except on per-post and retainer campaigns with budgets of $5,000 or more, which are free.
 
 - **Suits:** clippers who want the widest choice of brand and artist campaigns
 - **Pros:** many campaign types beyond CPM, low withdrawal minimum, payouts handled by Whop
@@ -61,7 +61,7 @@ See [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alter
 
 ### ClipFarm
 
-**How it pays:** CPM. ClipFarm is the clipping community YouTuber Airrack (Eric Decker) launched with Whop, announced on Whop's blog in August 2025. Campaigns run through Whop. Of the 48 campaigns shown on its public listing in October 2026, rates ran from **$0.05 to $3 per 1,000 views**, most paid $1 to $1.50, and the lowest rates were on music-promotion and watermark campaigns.
+**How it pays:** CPM. ClipFarm is the clipping community YouTuber Airrack (Eric Decker) launched with Whop, announced on Whop's blog in August 2025. Campaigns run through Content Rewards. Of the 48 campaigns shown on its public listing in October 2026, rates ran from **$0.05 to $3 per 1,000 views**, most paid $1 to $1.50, and the lowest rates were on music-promotion and watermark campaigns.
 
 - **Suits:** clippers who want campaigns plus a large community
 - **Pros:** branded campaigns, a big Discord and Whop community, payouts handled by Whop
@@ -71,15 +71,15 @@ More detail in [ClipFarm alternatives](/alternatives/clipfarm-alternatives).
 
 ### ClipAffiliates
 
-**How it pays:** CPM, plus UGC campaigns where you make original content. Per its site as of 2026, brands set their own CPM and budget, clippers post to their own accounts and earn per verified view, and brands get a **72-hour window** to approve or reject each clip. It states a **9% fee on brand deposits** and a **9% fee on clipper payouts**.
+**How it pays:** CPM, plus UGC campaigns where you make original content. Per its site as of 2026, brands set their own CPM and budget, clippers post to their own accounts and earn per verified view, and brands get a **72-hour window** to approve or reject each clip. It charges brands **9% on deposits** and takes **9% of clipper payouts**.
 
 - **Suits:** clippers adding a second campaign source, or who also want UGC work
 - **Pros:** fees stated openly, UGC as well as clipping, no follower minimum
-- **Cons:** earnings depend on performance, and a third-party review reports a 9% fee on clipper payouts (check its current pricing)
+- **Cons:** earnings depend on performance, and ClipAffiliates takes 9% of payouts
 
 ### ClipFlip
 
-**How it pays:** per 1 million views. Campaign listings on ClipFlip's site in December 2026 ranged from **$100 to $1,000 per million views** (10 cents to $1 per 1,000). You connect your social accounts through the platforms' official APIs, so views are tracked directly. Earnings reach your wallet once a campaign completes and views are verified. **All payouts are in crypto.**
+**How it pays:** per 1 million views. On December 24, 2026, listings on ClipFlip's site paid **$75 to $500 per million views** (about 8 to 50 cents per 1,000). You connect your social accounts through the platforms' official APIs, so views are tracked directly. Earnings reach your wallet once a campaign completes and views are verified. **All payouts are in crypto.**
 
 - **Suits:** clippers comfortable with crypto payouts who want API-tracked views
 - **Pros:** free to join, views read straight from the platforms, clear per-million rates
@@ -87,7 +87,7 @@ More detail in [ClipFarm alternatives](/alternatives/clipfarm-alternatives).
 
 ### Reach Clipping
 
-**How it pays:** CPM. Its homepage in December 2026 showed a sample campaign paying **$2 per 1,000** views from a $50,000 pool. Views are read from the platforms and checked for bot traffic, and only verified views on approved clips earn. Reach **keeps 10%** of what you earn, and payouts are processed by Whop.
+**How it pays:** CPM. Its homepage in December 2026 showed a sample campaign paying **$2 per 1,000** views from a $50,000 pool. Views are read from the platforms and checked for bot traffic, and only verified views on approved clips earn. You pay **10%** of what you earn. It goes to Reach on its own campaigns, or to Content Rewards on campaigns paid there. Payouts are processed by Whop.
 
 - **Suits:** clippers who want big-creator campaigns with platform-read views
 - **Pros:** sample rates shown up front, linked accounts across TikTok, Instagram, YouTube and X
@@ -99,7 +99,7 @@ More detail in [ClipFarm alternatives](/alternatives/clipfarm-alternatives).
 
 - **Suits:** editors who want the full advertised rate, plus direct editing projects on the same site
 - **Pros:** no stated cut from clippers on campaigns, clear fraud rules
-- **Cons:** fewer public campaign listings than the bigger platforms, payout methods and timing are not listed
+- **Cons:** fewer public campaign listings than the bigger platforms, payout timing for campaigns is not clear
 
 ### Discord campaign servers
 
@@ -111,7 +111,7 @@ More detail in [ClipFarm alternatives](/alternatives/clipfarm-alternatives).
 
 ### Clipping agencies and managed networks
 
-**How they pay:** mostly per view, at a rate the agency sets. Three examples with public figures:
+**How they pay:** mostly per view, at a rate the agency sets. Four examples, two with public figures:
 
 - **Clipping**, the startup profiled by Bloomberg in 2025, paid editors **$300 to $1,500 per million views**, as reported by Complex in November 2025.
 - **Clipping Culture**, per a September 2025 Net Influencer profile, paid about $0.10 per 1,000 views for simple sound-use posts and $2 to $3 for complex work.
@@ -136,7 +136,7 @@ See [Kreatli vs. Fiverr](/compare/kreatli-vs-fiverr) for the head-to-head.
 
 ### Kreatli Marketplace
 
-**How it pays:** fixed. Creators post clipping jobs and set the pay when they post: per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply. You deliver finished clips to the creator, who posts them on their own channels. Kreatli does not process payments or hold escrow, so payment is arranged directly between creator and clipper.
+**How it pays:** fixed. Creators post clipping jobs and set the pay when they post: per clip, per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply. You deliver finished clips to the creator, who posts them on their own channels. Kreatli does not process payments or hold escrow, so payment is arranged directly between creator and clipper.
 
 - **Suits:** clippers without big posting accounts, and anyone who wants repeat clients
 - **Pros:** paid for the edit, no posting accounts needed, retainers and ongoing work
@@ -144,7 +144,7 @@ See [Kreatli vs. Fiverr](/compare/kreatli-vs-fiverr) for the head-to-head.
 
 ## How we picked these clipping websites
 
-Every platform here had to meet four tests in late 2026:
+We looked for four things in late 2026. Where a platform doesn't publish one, the table says so:
 
 1. **Public rules.** It publishes how clippers are paid, on its own site.
 2. **Real payouts.** It names a payout method, or pays through a known processor like Whop or Stripe.
@@ -156,7 +156,7 @@ Sites that sell views to brands but don't take clippers, and AI tools that don't
 ## What did not make the list
 
 - **OpenClip** is clip-production software for repurposing your own videos. It does not pay clippers.
-- **FindClout** mainly sells pay-per-view distribution to brands through networks of account operators. It is closer to a page network than an open clipping marketplace.
+- **FindClout** mainly sells pay-per-view distribution to brands through networks of account operators. Clippers can apply, but FindClout chooses who gets onto each campaign.
 - **AI tools** like OpusClip speed up first cuts but do not pay you.
 
 ## How to choose
@@ -185,7 +185,7 @@ No single platform pays the most. CPM earnings depend on the campaign rate, caps
 
 ### Do clipping platforms charge clippers fees?
 
-Some do. As of 2026, ClipAffiliates lists a 9% fee on brand deposits and a third-party review reports one on clipper payouts, Clipster takes 5% on withdrawals, Fiverr keeps 20% of each order, and Upwork charges 0% to 15%. Kreatli is free to join.
+Some do. As of 2026, ClipAffiliates takes 9% of clipper payouts, Clipster takes 5% on withdrawals, Fiverr keeps 20% of each order, and Upwork charges 0% to 15%. Kreatli is free to join.
 
 ### Can I use more than one clipping platform?
 
@@ -193,4 +193,4 @@ Yes. Many clippers run CPM campaigns on two platforms and keep one or two fixed-
 
 ### Is Kreatli Marketplace a CPM platform?
 
-No. Kreatli does not run CPM or per-view campaigns. Creators post jobs with fixed pay per project, per hour, per month, or per year, and payment is arranged directly between creator and clipper.
+No. Kreatli does not run CPM or per-view campaigns. Creators post jobs with fixed pay per clip, per project, per hour, per month, or per year, and payment is arranged directly between creator and clipper.

@@ -57,7 +57,7 @@ One note: "clipping service" also means two unrelated things. **Press clipping s
 
 On **Kreatli Marketplace**, creators (streamers, YouTubers, podcasters, and brands) hire clippers directly:
 
-- Post a **clipping job** with deliverables, style references, availability, and a pay type: **per project, hourly, monthly, or yearly**.
+- Post a **clipping job** with deliverables, style references, availability, and a pay type: **per clip, per project, hourly, monthly, or yearly**.
 - Review applications and profiles. You check the samples and choose who to hire.
 - Work **directly** with your clipper on briefs, feedback, and turnaround.
 - Receive finished files and post them on **your own channels**.

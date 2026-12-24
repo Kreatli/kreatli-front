@@ -157,7 +157,7 @@ This makes the project feel professional from the first day. It also gives you o
 
 ## Free clipping brief template (copy and paste)
 
-Copy this template into a doc, Notion page, or your first message to a new clipper. Fill in every bracket. If a line does not apply, write "n/a" so the clipper knows you did not forget it. You can also [download the clipping brief template](/templates/clipping-brief-template.txt) as a text file.
+Copy this template into a doc, Notion page, or your first message to a new clipper. Fill in every bracket. It also works as a video editing brief template for longer videos. If a line does not apply, write "n/a" so the clipper knows you did not forget it. You can also [download the clipping brief template](/templates/clipping-brief-template.txt) as a text file.
 
 ```text
 CLIPPING BRIEF

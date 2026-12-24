@@ -73,7 +73,7 @@ Here is how one job might look. A podcaster sends you a 30-minute episode and wa
 
 Step 2 is where beginners slip. Play the clip to someone who hasn't seen the episode. If they ask "who is that?" or "what are they talking about?", add a line of text or pick another moment.
 
-CapCut is free and enough for all five steps. AI tools can suggest moments for step 1, but check each one yourself. Our guide to [video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares the options.
+CapCut is free and enough for most of these steps, though auto captions may need the paid Pro plan, depending on the app you use. AI tools can suggest moments for step 1, but check each one yourself. Our guide to [video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares the options.
 
 ## Do you need permission to clip YouTube videos?
 

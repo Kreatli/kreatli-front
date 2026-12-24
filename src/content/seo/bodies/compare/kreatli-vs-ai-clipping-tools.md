@@ -33,7 +33,7 @@ A **clipper** is a short-form editor who turns long videos into Shorts, TikToks,
 | --- | --- | --- |
 | Output | Draft clips ranked by the tool | Finished clips chosen and edited for your audience |
 | Speed | Minutes per video | Agreed turnaround per job |
-| Pricing | Monthly subscription with usage limits | Per project, hourly, monthly, or yearly rate |
+| Pricing | Monthly subscription with usage limits | Per clip, per project, hourly, monthly, or yearly rate |
 | Moment selection | Pattern-based highlight detection | Editorial judgment and knowledge of your audience |
 | Context and setup | Can cut too early or too late | Trims setup deliberately |
 | Brand consistency | Templates you configure | A person who learns your style |
@@ -79,7 +79,7 @@ Many clippers already use AI tools this way to speed up first cuts. When you hir
 
 ## Hiring a human clipper on Kreatli
 
-**Kreatli Marketplace** is a clipping marketplace where creators hire clippers directly. You post a job with your source content, volume, and style references, choose a pay type (per project, hourly, monthly, or yearly), and review applications from clippers, whose profiles list their skills, experience and portfolio. The clipper delivers finished files, and you post them on your own channels. Kreatli does not process payments; you and the clipper agree terms and payment method directly.
+**Kreatli Marketplace** is a clipping marketplace where creators hire clippers directly. You post a job with your source content, volume, and style references, choose a pay type (per clip, per project, hourly, monthly, or yearly), and review applications from clippers, whose profiles list their skills, experience and portfolio. The clipper delivers finished files, and you post them on your own channels. Kreatli does not process payments; you and the clipper agree terms and payment method directly.
 
 For a full walkthrough, read [how to hire a clipper](/guides/how-to-hire-a-clipper), browse the [hiring pages by format](/hire), or [post a clipping job](/jobs/create) for free.
 
