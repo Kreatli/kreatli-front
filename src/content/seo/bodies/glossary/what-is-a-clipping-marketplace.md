@@ -1,6 +1,6 @@
 # What Is a Clipping Marketplace?
 
-A **clipping marketplace** is a website that connects people who need short video clips with people who make them. The name covers two very different models, and picking the wrong one is one of the most common mistakes creators and editors make.
+A **clipping marketplace** is a website that connects people who need short video clips with people who make them. The name covers two very different models, so check which one you are looking at before you sign up.
 
 Some marketplaces pay clippers **per view** through content-rewards campaigns. Others, like **Kreatli Marketplace**, are **video editor marketplaces**, where creators hire freelance clippers for a fixed fee.
 
@@ -13,7 +13,22 @@ Some marketplaces pay clippers **per view** through content-rewards campaigns. O
 | Content-rewards marketplace | Clippers who post | Views, CPM or campaign rules | Clips on the clipper's own accounts |
 | Editor marketplace (Kreatli) | Hired freelance editors | A fixed price per job | Clips for the creator's channel |
 
-Creators who want a steady flow of Shorts need the second model. So do editors who want income they can plan around. Content-rewards marketplaces help with getting views, not with hiring an editor.
+Want a steady flow of Shorts on your own channel? You need the second model. So do editors who want income they can plan around. Content-rewards sites help you get views. They don't help you hire an editor.
+
+## Clipping marketplace vs. clipping agency
+
+A **clipping agency** does the work for you. It finds the clippers, writes the brief, checks the clips and sends you a report. You pay a monthly fee or fund a campaign, and that price includes the agency's own time.
+
+On a **clipping marketplace**, you do that part yourself. You post the job, pick a clipper and give feedback. There is no manager in the middle, so more of your budget goes on the clips.
+
+| | Clipping agency | Clipping marketplace |
+| --- | --- | --- |
+| Who finds the clipper | The agency | You |
+| Who checks the clips | The agency | You |
+| What you pay for | Clips plus management | The clips |
+| Good fit if | You have no time to manage it | You want to choose who edits |
+
+For prices and a checklist, see [clipping agency vs. clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace).
 
 ## Examples
 
@@ -44,7 +59,7 @@ It does not run CPM campaigns or pay editors per 1,000 views. For a side-by-side
 
 ### Is Fiverr a clipping marketplace?
 
-Fiverr is a **general freelance marketplace** with video editing gigs, including some clipping packages. It isn't built for clipping. Quality varies a lot, and its gig model suits one-off orders better than weekly clips. Kreatli Marketplace is built for creators hiring clippers.
+Fiverr is a **general freelance marketplace**. It has video editing gigs, and some of them are for clips. But it isn't built for clipping. Quality varies a lot, and gigs suit one-off orders better than weekly clips. Kreatli Marketplace is built for creators hiring clippers.
 
 ### Can one marketplace do both models?
 
@@ -52,7 +67,11 @@ Some companies offer both, but the way **pay works** stays different. Content re
 
 ### What is a clipping agency?
 
-A clipping agency is a company that manages clipping for you: it sources clippers, runs the brief and review, and reports results, usually for a campaign budget or retainer. A clipping marketplace skips that layer, so you hire a clipper directly and manage the work yourself. For costs and when each fits, see [clipping agency vs. clipping marketplace](/compare/clipping-agency-vs-clipping-marketplace).
+A clipping agency is a company that runs clipping for you. It finds the clippers, handles the brief and review, and reports the results. You usually pay a monthly fee or a campaign budget. With a clipping marketplace, you hire a clipper directly and manage the work yourself.
+
+### What is a clipping platform?
+
+A clipping platform is any site where clippers find paid work. Most run campaigns that pay per 1,000 views. Others are marketplaces where a creator hires you at an agreed rate. To compare them, see our list of the [best clipping platforms](/guides/best-clipping-platforms).
 
 ### How do I hire a clipper on an editor marketplace?
 

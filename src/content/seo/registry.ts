@@ -522,7 +522,7 @@ export const SEO_PAGES: SeoPage[] = [
     funnelSide: 'both',
     slug: 'what-is-a-clipping-marketplace',
     title: 'What Is a Clipping Marketplace?',
-    metaDescription: 'A clipping marketplace connects creators with people who make short-form clips. Learn the two business models behind the term and how to pick one.',
+    metaDescription: 'What is a clipping marketplace, and what is a clipping agency? How each one works, who does the managing, what you pay for and how to pick.',
     primaryKeyword: 'what is a clipping marketplace',
     searchIntent: 'informational',
     wave: 1,
@@ -530,11 +530,16 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Short, definitional — target featured snippet',
     relatedSlugs: ['what-is-a-clipper', 'cpm-meaning-clipping', 'clipping-marketplace-vs-video-editor-marketplace'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-10-26',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'what is a clipping marketplace', volume: null },
       secondary: [{ query: 'what is a clipping agency', volume: 110 }],
       questions: [
+        {
+          id: 'agency',
+          label: 'What is a clipping agency?',
+          headingPhrases: ['what is a clipping agency'],
+        },
         {
           id: 'fiverr',
           label: 'Is Fiverr a clipping marketplace?',
@@ -553,6 +558,8 @@ export const SEO_PAGES: SeoPage[] = [
       ],
       ownedElsewhere: [
         { query: 'clipping marketplace', owner: '/compare/clipping-marketplace-vs-video-editor-marketplace' },
+        { query: 'clipping agency', owner: '/compare/clipping-agency-vs-clipping-marketplace' },
+        { query: 'clipping platform', owner: '/guides/best-clipping-platforms' },
       ],
       exceptions: [
         {
