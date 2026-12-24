@@ -4246,21 +4246,21 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'guide',
     funnelSide: 'clipper',
     slug: 'how-to-clip-a-youtube-video',
-    title: 'How to Clip a YouTube Video (and Turn It Into Shorts, TikToks and Reels)',
-    seoTitle: 'How to Clip a YouTube Video for Shorts and TikTok',
-    metaDescription: 'How to clip a YouTube video with the Clip button, what its limits are, and how clippers turn YouTube videos into Shorts, TikToks and Reels.',
+    title: 'How to Clip a YouTube Video on a Phone or Computer',
+    metaDescription: 'How to clip a YouTube video, or just part of it, with the YouTube Clip button. Plus fixes for a missing button and how to turn a clip into a Short.',
     primaryKeyword: 'how to clip a youtube video',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
-    notes: 'SEO-24: how to clip a youtube video (4,400/mo) cluster. Clip button limits from YouTube Help (answer 10332730), checked 2026-10-29',
+    notes: 'SEO-24: how to clip a youtube video (4,400/mo) cluster. Clip button limits from YouTube Help (answer 10332730), checked 2026-10-29. SEO-34: rebuilt 2026-12-24 with a choice table, missing-button checks and remix rules (YouTube Help 10332730, 57741, 10623810)',
     relatedSlugs: ['get-paid-to-clip-youtube-videos', 'how-to-become-a-clipper', 'do-you-need-permission-to-clip-streams'],
     publishedAt: '2026-10-29',
+    updatedAt: '2026-12-24',
     targets: {
       primary: {
         query: 'how to clip a youtube video',
         variants: ['how to clip youtube videos', 'how to clip youtube video'],
-        volume: 8100,
+        volume: 9900,
       },
       secondary: [
         {
@@ -4268,11 +4268,16 @@ export const SEO_PAGES: SeoPage[] = [
           variants: ['how to clip part of a youtube video'],
           volume: 390,
         },
-        { query: 'how to make a clip on youtube', volume: 260 },
+        { query: 'how to make a clip on youtube', volume: 320 },
         { query: 'youtube clip button', volume: 140 },
         { query: 'how to clip a youtube video on iphone', volume: 140 },
       ],
       questions: [
+        {
+          id: 'missing',
+          label: 'Why is the YouTube Clip button missing?',
+          headingPhrases: ['clip button missing'],
+        },
         {
           id: 'length',
           label: 'How long can a YouTube clip be?',

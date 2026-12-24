@@ -8,6 +8,7 @@ const creatorLinks = [
   { href: '/hire', label: 'Hire clippers for YouTube, Twitch, Kick and TikTok' },
   { href: '/guides/how-to-hire-a-clipper', label: 'How to hire a clipper, step by step' },
   { href: '/guides/how-much-to-pay-clippers', label: 'How much to pay clippers' },
+  { href: '/guides/how-to-clip-a-youtube-video', label: 'How to clip a YouTube video' },
   { href: '/tools/clipping-campaign-cost-calculator', label: 'Clipping campaign cost calculator' },
   { href: '/compare/clipping-agency-vs-clipping-marketplace', label: 'Hiring through an agency vs. a marketplace' },
 ];

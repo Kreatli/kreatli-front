@@ -1,117 +1,127 @@
-# How to Clip a YouTube Video (and Turn It Into Shorts, TikToks and Reels)
+# How to Clip a YouTube Video on a Phone or Computer
 
-**To clip a YouTube video, open the video, select Clip (under the video on mobile, or in the More menu on a computer), drag the slider to pick 5 to 60 seconds, and select Share clip.** That gives you a link to that moment, not a video file. If you want to post the clip on YouTube Shorts, TikTok or Reels, you need the source video, the owner's permission and a vertical edit. That second kind of clipping is what clippers do, and this guide covers both.
+**To clip a YouTube video, open it, select Clip (under the video on a phone, or in the More menu on a computer), drag the slider to pick 5 to 60 seconds, and select Share clip.** You get a link to that moment, not a video file. To post the moment as your own Short, TikTok or Reel, you need a different method, and usually the owner's permission. This guide helps you pick the right one.
 
-## Quick answer: the YouTube Clip button
+We checked every step on YouTube Help in December 2026.
 
-YouTube has a built-in **Clip** tool. We checked YouTube Help in October 2026. Here's how it works.
+## Which way to clip do you need?
+
+| What you want | Use this | What you get | Limit |
+| --- | --- | --- | --- |
+| Send a friend one moment | **Clip** button | A link that loops the moment | 5 to 60 seconds |
+| Point to the start of a long part | **Share**, then **Start at** | A link that starts at that time | No end point |
+| Use part of a video in your own Short | **Remix** in the YouTube app | A Short that credits the original | The video must allow remixing |
+| Post on TikTok, Reels or Shorts as a new video | The source file and a video editor | A vertical video file | You need permission |
+
+## How to clip part of a YouTube video with the Clip button
 
 **On a computer:**
 
 1. Sign in and open the video.
-2. Select the **More** button (three dots) under the video, then **Clip**.
-3. Add a title, up to 140 characters.
-4. Drag the slider to choose the part you want, from 5 to 60 seconds.
-5. Select **Share clip**, then copy the link, embed it, or share it to a social network or by email.
+2. Select **More** (three dots) under the video, then **Clip**.
+3. Add a title of up to 140 characters.
+4. Drag the slider to choose 5 to 60 seconds.
+5. Select **Share clip**. Then copy the link, embed it, or send it by email or social media.
 
-**On a phone (Android or iPhone):**
+**On an iPhone or Android phone:**
 
-1. Open the video.
-2. Swipe the buttons under the video to the right and tap **Clip**.
-3. Drag the slider to choose your section.
-4. Tap **Share clip**.
+1. Open the video in the YouTube app.
+2. Slide the row of buttons under the video until you see **Clip**, and tap it.
+3. Drag the slider to choose your part.
+4. Tap **Share clip** and pick how to send it.
 
-**The limits:**
+To find a clip again, open **Your clips** in the You section. Clips are public, and the video's creator can see every clip made from their videos. If the original video is deleted or made private, your clip goes too.
 
-- A clip is **5 to 60 seconds** long.
-- It's a **share link** that plays inside YouTube. It isn't a file you can upload elsewhere.
-- Clipping is **on by default**, but creators can turn it off for their channel.
-- You can't clip a live stream that has no DVR (rewind).
-- If the original video is deleted or made private, the clip is removed too.
-- Clips are public to anyone who can watch the original video, and the creator can see every clip made from their videos.
+## Need more than 60 seconds? Use a timestamp link
 
-## The Clip button vs. actually clipping a video
+The Clip button stops at 60 seconds. For a longer part, link to the moment it starts:
 
-The word "clip" means two different things here.
+1. On a computer, select **Share** under the video.
+2. Check **Start at** and type the time, such as 2:30.
+3. Copy the link.
 
-| | YouTube Clip button | Clipping for Shorts, TikTok and Reels |
+The video starts there and keeps playing, so tell people when to stop.
+
+## Why is the YouTube Clip button missing?
+
+Work through these in order:
+
+| Check | Why it matters | What to do |
 | --- | --- | --- |
-| What you get | A share link to 5 to 60 seconds of the video | A new vertical video file |
-| Where it plays | Inside YouTube, on the original video | Posted as its own Short, TikTok or Reel |
-| Format | Same as the original, usually wide 16:9 | Reframed to tall 9:16 |
-| Editing | None, just start and end points | Hook, captions, cuts, zooms |
-| Who it's for | Viewers sharing a favorite moment | Creators and the clippers they hire |
-| Permission | Built in, creators can turn it off | Needs the owner's OK |
+| Are you signed in? | YouTube's steps start with signing in | Sign in and reload the page |
+| Is the button hidden? | On a phone it can sit off the edge of the screen | Slide the row of buttons, or look under **More** on a computer |
+| Did the creator turn clips off? | Clipping is on by default, but a creator can switch it off | Use a timestamp link instead |
+| Is it a live stream? | You can't clip a stream without DVR (rewind) | Wait for the finished video, or use a timestamp link |
 
-If you just want to send a friend a funny moment, the Clip button is all you need. If you want a clip that gets views on its own, you need to edit one.
+If you own the channel, open YouTube Studio and go to **Settings, Channel, Advanced settings**. Then check **Allow viewers to clip my content**.
 
-## How clippers turn a YouTube video into Shorts, TikToks and Reels
+## Own the channel? See which moments people clip
 
-This is the workflow clippers use when a YouTuber or podcaster hires them.
+Working out how to make a clip on YouTube from your own video? First check what viewers have already clipped. It's a free list of moments people wanted to share:
 
-### 1. Get the source file and permission
+1. Open **YouTube Studio** and select **Content**.
+2. Select the video, then **Clips** in the left menu.
+3. Look at how many views each clip has and who made it.
 
-Clippers work from the original file, sent by the creator they work for, or from their own videos. This gives the best quality and makes it clear you're allowed to use it. Don't rip other people's videos with downloaders. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams), and [how to get clips for edits](/guides/how-to-get-clips-for-edits) for footage you can practice on.
+If several people clipped the same minute, start there for your next Short. You can also show the best ones on your channel's Home tab by adding the **Top community clips** section under **Customization**.
 
-### 2. Find the moments
+## How to turn a YouTube clip into a Short
 
-A 30-minute video often has 5 to 15 moments worth posting. Look for a clear start, a payoff, and a reason to keep watching: a strong opinion, a story, a funny reaction or a useful tip. Write down the timestamps as you watch.
+There are two ways to do this inside YouTube:
 
-### 3. Cut and reframe to 9:16
+- **Your own video:** you can turn a whole clip into a Short.
+- **Someone else's video:** you can remix it if the video allows it. In the app, tap **Share**, **Remix**, then **Cut**. Your Short links back to the original video.
 
-Trim each moment tight, usually 15 to 60 seconds. Then reframe the wide video into a tall frame so it fills a phone screen, keeping the speaker's face in the center. See [vertical video and the 9:16 aspect ratio](/glossary/vertical-video-9-16-aspect-ratio).
+Creators can turn remixing off at any time, so don't build a channel on it. If you plan to earn from Shorts made with other people's videos, read [YouTube's reused content policy for clips](/guides/youtube-reused-content-policy-for-clips) first.
 
-### 4. Add a hook and captions
+## How to clip a YouTube video for TikTok and Reels
 
-The first seconds decide if people keep watching. Start on the most interesting line, or add a short text hook. Most short-form viewers watch with the sound off, so add captions too. See [the video hook and the first 3 seconds](/glossary/video-hook-first-3-seconds).
+A YouTube clip link can't be uploaded anywhere else. For TikTok or Reels you need a new file, made from the source video. Use your own video, or ask the creator for the original file. Don't rip other people's videos with a downloader.
 
-### 5. Export and deliver
+Here is how one job might look. A podcaster sends you a 30-minute episode and wants six clips:
 
-Export at 1080 x 1920. A freelance clipper sends the files to the creator, who posts them on their own channels. On YouTube itself, only the owner of a video can turn one of its clips into a Short.
+| Step | What you do | Result |
+| --- | --- | --- |
+| 1. Mark moments | Read the transcript and note strong opinions, stories and laughs | 10 timestamps |
+| 2. Cut the list | Drop any moment that needs the rest of the episode to make sense | 6 timestamps |
+| 3. Trim | Start on the best line and remove pauses | 6 cuts of 20 to 50 seconds |
+| 4. Reframe | Change wide 16:9 to tall [9:16](/glossary/vertical-video-9-16-aspect-ratio), with the speaker's face centered | 6 vertical clips |
+| 5. Finish | Add captions and a short [hook](/glossary/video-hook-first-3-seconds) | 6 files at 1080 x 1920 |
+
+Step 2 is where beginners slip. Play the clip to someone who hasn't seen the episode. If they ask "who is that?" or "what are they talking about?", add a line of text or pick another moment.
+
+CapCut is free and enough for all five steps. AI tools can suggest moments for step 1, but check each one yourself. Our guide to [video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares the options.
 
 ## Do you need permission to clip YouTube videos?
 
-Yes, if you're posting clips as your own videos. The Clip button is allowed because YouTube built it in and creators can turn it off. Re-uploading someone else's video as a Short or TikTok is a different thing, and copyright rules apply. This isn't legal advice.
+Not for the Clip button, because YouTube built it in and creators can turn it off. Posting someone else's video as your own file is different. Copyright rules apply, even if you credit them. The safe choices are your own videos, a creator who hired you, or a campaign that invites clips. See [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams). This isn't legal advice.
 
-The simple rule clippers follow: clip your own videos, or videos from a creator who hired you or gave you written permission. Some creators also run open clipping campaigns that invite people to post clips. Read the campaign's rules first. More detail is in [do you need permission to clip streams](/guides/do-you-need-permission-to-clip-streams).
+## Can you get paid for it?
 
-## Tools for clipping YouTube videos
-
-You can clip with two kinds of tools:
-
-- **Manual editors** like CapCut (free), Premiere Pro or DaVinci Resolve. You pick and cut every moment yourself, with full control over hooks, captions and pacing.
-- **AI first-pass tools** like OpusClip. They suggest moments, reframe them and add captions in minutes. Most clippers still review and fix each clip before it goes out.
-
-Many clippers use both: an AI tool to find candidates, then an editor to finish them. Our guide to [the best video editing software for clippers](/guides/best-video-editing-software-for-clippers) compares the main options, and [Opus Clip alternatives](/alternatives/opus-clip-alternatives) covers the AI apps.
-
-## Getting paid to clip YouTube videos
-
-If you enjoy this work, YouTubers and podcasters pay clippers to do it for them. Freelance clips typically pay **$15 to $35** each for simple talking-head or podcast edits, and **$50 to $75 or more** for complex work. Steady clients often move to a monthly retainer. See [clipper pay rates](/guides/clipper-pay-rates) for the full breakdown.
-
-To find YouTube clipping work, read [how to get paid to clip YouTube videos](/guides/get-paid-to-clip-youtube-videos), browse [clipping jobs](/clipping-jobs), or start with [how to become a clipper](/guides/how-to-become-a-clipper) if you're new.
+Yes. YouTubers and podcasters hire clippers to do the job shown above. Simple clips usually pay **$15 to $35** each, so that six-clip episode at $25 a clip would be $150. Read [how to get paid to clip YouTube videos](/guides/get-paid-to-clip-youtube-videos), or browse open [clipping jobs](/clipping-jobs).
 
 ## FAQ
 
-### Why can't I clip a YouTube video?
+### How do I clip a YouTube video on iPhone?
 
-The most common reason is that the creator turned clipping off for their channel. You also can't clip a live stream without DVR (rewind). The Clip button may also be missing on some video types, such as Shorts or videos made for kids, and you may need to be signed in.
+Open the video in the YouTube app and slide the row of buttons under it until you see Clip. Tap it, drag the slider to choose 5 to 60 seconds, then tap Share clip. The steps are the same on Android.
 
 ### How long can a YouTube clip be?
 
-A YouTube clip can be 5 to 60 seconds long, as of October 2026. For longer moments, you need to edit the source video yourself or share a timestamp link to the full video.
+A YouTube clip can be 5 to 60 seconds long, as of December 2026. For a longer part, use Share and Start at to copy a link that begins at a set time.
 
 ### Can I download a YouTube clip?
 
-No. A YouTube clip is a share link that plays inside YouTube, not a downloadable file. To make a video file, clippers work from the original video sent by the creator they work for, or from their own uploads.
+No. A YouTube clip is a link that plays on YouTube, not a file. To get a video file, work from the original video, either your own or one the creator sends you.
 
 ### Can I post someone else's YouTube clip on TikTok?
 
-Only with the owner's permission. Re-uploading someone else's video as your own TikTok, Short or Reel can break copyright rules and get your post removed. Clippers get permission from the creator they work for, or join an official clipping campaign. See our permissions guide for more.
+Only with the owner's permission. Posting someone else's video as your own can break copyright rules and get it taken down. Clippers get permission from the creator who hires them or from a campaign's rules.
 
 ### How do clippers get paid for YouTube clips?
 
-Most freelance clippers are paid a fixed fee per clip, per batch or per month by the YouTuber they work for, typically $15 to $35 per simple clip. Others join view-based clipping campaigns and earn per 1,000 views on clips they post themselves.
+Most are paid a fixed price per clip, per batch or per month by the creator, typically $15 to $35 for a simple clip. Others join campaigns that pay per 1,000 views on clips they post themselves.
 
 ### What's the best way to clip a YouTube video for Shorts?
 
-Start from the original file, cut a 15 to 60 second moment, reframe it to 9:16, add a hook in the first seconds and captions, then export at 1080 x 1920. CapCut is a free way to start.
+If it's your video, make a clip and turn it into a Short, or edit the source file for more control. Keep one idea per Short, start on the strongest line, use a tall 9:16 frame and add captions.
