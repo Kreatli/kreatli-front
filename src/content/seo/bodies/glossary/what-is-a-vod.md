@@ -1,4 +1,4 @@
-# What Is a VOD? (Video on Demand for Streamers and Clippers)
+# What Is a VOD? Meaning for Streamers
 
 A **VOD**, short for *video on demand*, is a recorded video that people can watch whenever they choose instead of at a scheduled time. If you are asking **what is a VOD** in streaming, it usually means the saved recording of a past livestream, which Twitch calls a **past broadcast**. For clippers, the VOD meaning is practical: it is the raw footage that clips, highlights, and Shorts are cut from.
 
@@ -10,21 +10,25 @@ For **clippers**, the VOD is where the work begins. Watching a stream live and c
 
 VODs also expire on some platforms. If no one saves or cuts the footage in time, those moments are gone for good.
 
-## How VODs work on major platforms
+## What does VOD mean on Twitch?
 
-Platform rules change, so check current help pages before you rely on a storage window.
+On Twitch, a VOD is the saved recording of a past stream. Twitch calls it a **past broadcast**. You can watch it after the stream ends, but only if the streamer turned on **Store Past Broadcasts** before going live. If they didn't, Twitch says the recording can't be recovered.
 
-### Twitch
+How long a Twitch VOD stays up depends on the streamer's account:
 
-As of 2026, Twitch's help center says past broadcasts are only saved when the streamer has **Store past broadcasts** turned on. Storage time depends on the account:
+| Account | How long VODs are kept |
+| --- | --- |
+| Most streamers | 7 days |
+| Affiliates | 14 days |
+| Most Partners, plus Prime and Turbo users | 60 days |
 
-- **7 days** for most broadcasters
-- **14 days** for Affiliates
-- **60 days** for most Partners, and for Prime and Turbo users
+After that, Twitch deletes the VOD. For streams in 2K or in Twitch's dual format, the 2K or vertical version goes after 7 days. The standard version stays for the rest of the time.
 
-After that, past broadcasts are deleted automatically. Streamers can turn parts of a VOD into **Highlights**, which stay up longer. Since 2025, though, Twitch limits Highlights and uploads to 100 hours of storage per channel.
+Streamers can save parts of a VOD as **Highlights**, which don't expire. Highlights and uploads share a limit of 100 hours per channel.
 
-### YouTube
+We checked these rules on [Twitch's help page](https://help.twitch.tv/s/article/video-on-demand) in December 2026. They can change, so check again before you rely on them.
+
+## How VODs work on YouTube
 
 YouTube archives live streams on the channel automatically after they end, as long as the stream is under 12 hours. Longer streams may not be fully captured, and YouTube recommends keeping a local recording as a backup.
 
@@ -70,7 +74,7 @@ VOD stands for video on demand. On streaming platforms it usually means the save
 
 ### How long do Twitch VODs last?
 
-As of 2026, Twitch keeps past broadcasts for 7 days for most broadcasters, 14 days for Affiliates, and 60 days for most Partners and Prime or Turbo users. They are only saved if the streamer has the storage setting turned on, so check the channel's settings and Twitch's help center for current rules.
+As of December 2026, Twitch keeps past broadcasts for 7 days for most streamers, 14 days for Affiliates, and 60 days for most Partners and Prime or Turbo users. They are only saved if the streamer turned on Store Past Broadcasts before the stream.
 
 ### Can I clip someone else's VOD?
 

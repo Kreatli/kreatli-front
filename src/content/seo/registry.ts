@@ -3672,25 +3672,27 @@ export const SEO_PAGES: SeoPage[] = [
     type: 'glossary',
     funnelSide: 'both',
     slug: 'what-is-a-vod',
-    title: 'What Is a VOD? (Video on Demand for Streamers and Clippers)',
-    seoTitle: 'What Is a VOD? Video on Demand for Streamers',
+    title: 'What Is a VOD? Meaning for Streamers',
+    seoTitle: 'What Is a VOD? Meaning on Twitch and YouTube',
     metaDescription:
-      'What is a VOD? The VOD meaning (video on demand) for Twitch and YouTube streams, how long VODs last, and how clippers turn them into Shorts.',
+      'What is a VOD? The VOD meaning (video on demand) on Twitch and YouTube, how many days Twitch keeps VODs, and how clippers turn them into Shorts.',
     primaryKeyword: 'what is a VOD',
     searchIntent: 'informational',
     wave: 1,
     status: 'published',
     relatedSlugs: ['highlight-reel-meaning', 'clip-channel-meaning', 'what-is-a-clipper'],
     publishedAt: '2026-10-21',
+    updatedAt: '2026-12-24',
     targets: {
       primary: { query: 'what is a vod', variants: ['what is vod'], volume: 4400 },
       secondary: [
         { query: 'vod meaning', variants: ['what does vod mean'], volume: 18100 },
         { query: 'what does vod stand for', volume: 3600 },
-        { query: 'what does vod mean on twitch', variants: ['what does vod stand for twitch'], volume: 110 },
+        { query: 'what does vod mean on twitch', variants: ['what does vod stand for twitch'], volume: 140 },
       ],
       questions: [
         { id: 'stand-for', label: 'What does VOD stand for?', headingPhrases: ['what does vod stand for'] },
+        { id: 'twitch', label: 'What does VOD mean on Twitch?', headingPhrases: ['what does vod mean on twitch'] },
         {
           id: 'twitch-length',
           label: 'How long do Twitch VODs last?',
