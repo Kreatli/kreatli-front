@@ -15,7 +15,7 @@ Long-form content is full of filler: "um," breaths, false starts and tangents. V
 
 Done poorly, these edits feel jarring or cheap. Done well, they are invisible, or intentionally stylistic.
 
-## How jump cuts work
+## Jump cut definition: how jump cuts work
 
 The editor keeps one camera angle and deletes sections of the timeline:
 
@@ -60,10 +60,10 @@ This is the fastest way to edit; cutaways take more time but look smoother.
 
 Not in short-form. They are a **genre convention** for vertical talking-head content. Documentary and cinematic work avoids them; TikTok and YouTube Shorts embrace them. Match the style to the platform.
 
-### How many jump cuts belong in a 60-second clip?
+### How many cuts belong in a 60-second clip?
 
 There is no fixed rule. Fast-paced commentary might have **15 to 25 cuts**; a thoughtful monologue might use **5 to 8** with longer holds. If the clip feels seasick, add B-roll or zoom variation, or give moments more breathing room.
 
-### Should creators film differently for jump-cut editing?
+### Should creators film differently for this kind of editing?
 
 Yes. **Pause briefly** between key points so editors have clean cut points. Avoid rocking in your chair, because movement makes jumps more obvious. Multiple takes of the same line give editors options without ugly splices.
