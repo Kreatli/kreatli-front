@@ -16,6 +16,7 @@ const clipperLinks = [
   { href: '/clipping-jobs', label: 'Find clipping jobs from creators' },
   { href: '/guides/how-to-become-a-clipper', label: 'How to become a clipper' },
   { href: '/guides/how-much-do-clippers-make', label: 'How much clippers make' },
+  { href: '/guides/instagram-clipping', label: 'How Instagram clipping works and pays' },
   { href: '/tools/clipping-earnings-calculator', label: 'Clipping earnings calculator' },
   { href: '/alternatives/whop-content-rewards-alternatives', label: 'Whop clipping alternatives compared' },
 ];
