@@ -75,6 +75,8 @@ npm run seo:facts -- --next 8         # the 8 oldest checks: this week's batch
   - Something wrong: don't record it. File a `rewrite` ticket (High; Urgent if readers would follow a step that no longer
     works) with the wrong sentence, the correct fact and the source. A wrong fact doesn't wait for the 28-day hold.
   - Couldn't open the source: don't record it. Say so in the report.
+- **New year (first runs in January):** `npm run seo:year` lists headlines that still say last year. It should list
+  nothing. If it lists pages, the 1 January update didn't run: report it first in the summary.
 - **Commit:** `scripts/facts/fact-checks.json`, `src/content/seo/registry.ts` and `src/content/seo/appPages.ts` (the
   two volume files, only the `volume:` numbers `seo:targets` changed), after `npm run seo:test` passes, as
   `chore(seo): weekly fact checks and volumes`.

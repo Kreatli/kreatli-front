@@ -20,6 +20,7 @@
     "seo:volumes": "npx tsx scripts/seo-volumes.ts",
     "seo:targets": "npx tsx scripts/seo-target-volumes.ts",
     "seo:facts": "npx tsx scripts/seo-facts.ts",
+    "seo:year": "npx tsx scripts/seo-year.ts",
     "seo:onpage": "npx tsx scripts/onpage/cli.mjs",
     "seo:gate": "npx tsx scripts/seo-gate.ts",
     "seo:rank": "npx tsx scripts/rank/report.mjs",

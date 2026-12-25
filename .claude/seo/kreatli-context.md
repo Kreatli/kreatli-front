@@ -44,6 +44,9 @@ Use the figures in these pages and link to them. Don't invent new ones:
   refuses an edited page without a current one, and the weekly run rechecks the 8 oldest (`npm run seo:facts`).
 - Claims we know are out of date are in the same file under `retired`, and QA refuses them on every page.
 - Check the live product, not only its help article. When two pages disagree, the live source decides.
+- **The year in titles** moves on each January: recheck the prices and rates on the pages `npm run seo:year` lists, then
+  `npm run seo:year -- --write`. Dates that record a check ("as of December 2026") stay until the fact is checked again,
+  and always name the month.
 - Kreatli's own pay types, in this order: per clip, per project, hourly, monthly or yearly. Clippers can apply once they
   confirm their email and add a photo and a short bio.
 

@@ -33,6 +33,7 @@ Never add baseline keys to pass; exceptions need the owner's OK and a ticket (`t
 | Number ranges | any "$15-$35" or "5–10" (write "to") | |
 | Fact check (`scripts/facts/fact-checks.json`) | page names outside products and has no record; or the record is over 90 days old or past its recheck date, on a page you edited | the same, on a page you didn't edit |
 | Retired claim | the page repeats something we know is out of date | |
+| Headline year | a title, meta description, heading or opening answer still says a past year, on a page you edited | the same, on a page you didn't edit |
 | Not published? | | the page says a company "doesn't publish" its prices, rates or terms |
 | Keyword in title | < half the topic words | some topic words missing |
 | Broken internal links | any link to a missing or unpublished page | |

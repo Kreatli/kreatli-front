@@ -14,6 +14,7 @@ import { getPageUrl } from '../src/content/seo/paths';
 import { SEO_PAGES } from '../src/content/seo/registry';
 import { SeoPage, SeoPageTargets, SeoSearchGroup } from '../src/content/seo/types';
 import { ageInDays, needsFactCheck, outsideMentions, readFacts, retiredClaimsIn } from './lib/facts';
+import { oldHeadlineYear, rollBody, rollHeadline, rollRegistry } from './lib/year';
 import { replaceVolume } from './seo-target-volumes';
 
 const norm = (text: string) =>
@@ -201,4 +202,19 @@ test('tables scroll inside their own box, so pages never scroll sideways on a ph
     const wrapped = html.match(/<div class="[^"]*overflow-x-auto[^"]*"><table/g)?.length ?? 0;
     assert.equal(wrapped, tables, pathOf(page));
   });
+});
+
+test('the headline year moves on, and dates of checks and events stay', () => {
+  assert.equal(rollHeadline('Clipper Pay Rates in 2026 (2026 Pay)', 2026, 2027), 'Clipper Pay Rates in 2027 (2027 Pay)');
+  ['As of 2026', 'as of December 2026', 'On December 24, 2026', 'late 2026', 'mid-2026', '2026-12-24'].forEach((text) =>
+    assert.equal(rollHeadline(text, 2026, 2027), text));
+  const body = '# Rates in 2026\n\nRates in 2026 vary.\n\n## Is it worth it in 2026?\n\nIt launched in 2026.';
+  assert.equal(
+    rollBody(body, 2026, 2027),
+    '# Rates in 2027\n\nRates in 2027 vary.\n\n## Is it worth it in 2027?\n\nIt launched in 2026.',
+  );
+  const entry = "    title: 'Rates in 2026',\n    updatedAt: '2026-12-24',\n    notes: 'checked in 2026',";
+  assert.equal(rollRegistry(entry, 2026, 2027), entry.replace('Rates in 2026', 'Rates in 2027'));
+  assert.equal(oldHeadlineYear(['Rates in 2026'], '', 2027), 2026);
+  assert.equal(oldHeadlineYear(['Rates in 2027'], '', 2027), undefined);
 });

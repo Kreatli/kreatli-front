@@ -31,6 +31,7 @@ import { SeoPage, SeoPageType } from '../src/content/seo/types';
 import { ageInDays, isStale, needsFactCheck, notPublishedClaims, outsideMentions, readFacts, retiredClaimsIn } from './lib/facts';
 import { keywordCoverage } from './lib/keywords';
 import { loadRedirects } from './lib/redirects';
+import { oldHeadlineYear } from './lib/year';
 
 type Level = 'pass' | 'warn' | 'fail';
 
@@ -285,6 +286,16 @@ export const checkPage = (page: SeoPage, editing = true): CheckResult[] => {
 
   // Facts
   results.push(...checkFacts(page, raw, editing));
+
+  // "Best Clipping Platforms in 2026" looks out of date from January
+  const questions = page.targets?.questions.map(({ label }) => label) ?? [];
+  const oldYear = oldHeadlineYear([page.title, page.seoTitle ?? '', page.metaDescription, ...questions], raw);
+  const oldYearLevel: Level = editing ? 'fail' : 'warn';
+  add(
+    'headline year',
+    oldYear ? oldYearLevel : 'pass',
+    oldYear ? `still says ${oldYear}. Recheck the figures, then npm run seo:year -- --write` : 'no past year',
+  );
 
   // Freshness
   if (!page.updatedAt && !page.publishedAt) add('dates', 'warn', 'no publishedAt or updatedAt');
