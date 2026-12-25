@@ -31,7 +31,7 @@ Royalty-free music licensing uses a few terms that are easy to mix up:
 
 ### Platform audio libraries
 
-Each major platform offers music you can add inside the app or studio, for example YouTube's Audio Library in YouTube Studio, TikTok's Commercial Music Library for business use, and Meta's Sound Collection for Facebook and Instagram. These are often the safest choice for content posted on that same platform, but the terms usually apply only there. A track cleared inside one app is not automatically cleared for another platform or an ad. Check each library's current terms as of 2026.
+Each major platform offers music you can add inside the app or studio, for example YouTube's Audio Library in YouTube Studio, TikTok's Commercial Music Library for business use, and Meta's Sound Collection for Facebook and Instagram. These are often the safest choice for content posted on that same platform, but the terms usually apply only there. A track cleared inside one app is not automatically cleared for another platform or an ad. Check each library's current terms as of December 2026.
 
 A practical point: many popular trending sounds are available to personal accounts but may be restricted for business accounts or branded content.
 

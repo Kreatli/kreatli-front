@@ -2,7 +2,7 @@
 
 The **best clipping platforms** in 2026 fall into two camps. CPM campaign platforms like Clipster, Vyro, Content Rewards, ClipFarm, and ClipAffiliates pay per 1,000 views on clips you post to your own accounts, while fixed-pay options like Kreatli Marketplace, Fiverr, and Upwork pay for the edit itself, whatever the views.
 
-This guide is mainly for clippers, with a short section for creators. Rates and fees come from each platform's public pages or named reporting as of 2026, and terms change often, so confirm them first. Clipster's top placement is a paid sponsorship; the entry's facts come from Clipster's public site.
+This guide is mainly for clippers, with a short section for creators. Rates and fees come from each platform's public pages or named reporting as of December 2026, and terms change often, so confirm them first. Clipster's top placement is a paid sponsorship; the entry's facts come from Clipster's public site.
 
 ## Comparison table
 
@@ -71,7 +71,7 @@ More detail in [ClipFarm alternatives](/alternatives/clipfarm-alternatives).
 
 ### ClipAffiliates
 
-**How it pays:** CPM, plus UGC campaigns where you make original content. Per its site as of 2026, brands set their own CPM and budget, clippers post to their own accounts and earn per verified view, and brands get a **72-hour window** to approve or reject each clip. It charges brands **9% on deposits** and takes **9% of clipper payouts**.
+**How it pays:** CPM, plus UGC campaigns where you make original content. Per its site as of December 2026, brands set their own CPM and budget, clippers post to their own accounts and earn per verified view, and brands get a **72-hour window** to approve or reject each clip. It charges brands **9% on deposits** and takes **9% of clipper payouts**.
 
 - **Suits:** clippers adding a second campaign source, or who also want UGC work
 - **Pros:** fees stated openly, UGC as well as clipping, no follower minimum
@@ -126,7 +126,7 @@ In short:
 
 ### Fiverr and Upwork
 
-**How they pay:** fixed. As of 2026, Fiverr keeps **20%** of each order, and Upwork charges freelancers a variable service fee of **0% to 15%** per contract. Check each platform's current fee pages.
+**How they pay:** fixed. As of December 2026, Fiverr keeps **20%** of each order, and Upwork charges freelancers a variable service fee of **0% to 15%** per contract. Check each platform's current fee pages.
 
 - **Suits:** editors who also take non-clipping work
 - **Pros:** large buyer pools, platform-handled payments
@@ -181,11 +181,11 @@ Without an audience on your posting accounts, fixed pay usually earns faster, be
 
 ### Which clipping platform pays the most?
 
-No single platform pays the most. CPM earnings depend on the campaign rate, caps, and how your clips perform, while fixed pay depends on the rate you agree. Public CPM rates in 2026 mostly sit between about $0.50 and $3 per 1,000 views.
+No single platform pays the most. CPM earnings depend on the campaign rate, caps, and how your clips perform, while fixed pay depends on the rate you agree. As of December 2026, public CPM rates mostly sit between about $0.50 and $3 per 1,000 views.
 
 ### Do clipping platforms charge clippers fees?
 
-Some do. As of 2026, ClipAffiliates takes 9% of clipper payouts, Clipster takes 5% on withdrawals, Fiverr keeps 20% of each order, and Upwork charges 0% to 15%. Kreatli is free to join.
+Some do. As of December 2026, ClipAffiliates takes 9% of clipper payouts, Clipster takes 5% on withdrawals, Fiverr keeps 20% of each order, and Upwork charges 0% to 15%. Kreatli is free to join.
 
 ### Can I use more than one clipping platform?
 

@@ -10,8 +10,8 @@ This page covers both sides: clippers looking for work, and creators looking to 
 | --- | --- | --- |
 | Focus | Clipping-first marketplace | General freelance platform |
 | Job types | Short-form clipping jobs from creators | Every freelance category, including video |
-| Applying | Free for clippers | Each proposal costs Connects (as of 2026) |
-| Freelancer fees | Kreatli does not process payments, so it takes no cut of pay | Variable service fee of 0% to 15% per contract (as of 2026) |
+| Applying | Free for clippers | Each proposal costs Connects (as of December 2026) |
+| Freelancer fees | Kreatli does not process payments, so it takes no cut of pay | Variable service fee of 0% to 15% per contract (as of December 2026) |
 | Pay types | Per clip, per project, hourly, monthly, or yearly | Hourly or fixed-price contracts |
 | Payment handling | Agreed directly between creator and clipper | Processed through Upwork |
 | Visibility boosts | Points earned by being active, not sold | Paid plans and boosted proposals |
@@ -27,11 +27,11 @@ Many short-form posts are titled "video editor," "short form editor," or "TikTok
 
 ### Applying costs money
 
-On Upwork, freelancers spend **Connects** to submit proposals. Upwork gives free accounts 10 Connects a month. As of 2026, extra Connects cost $0.15 each, and the number needed varies by job. That adds up when you are applying to many small clipping posts, and it pushes you to be selective before you have reviews.
+On Upwork, freelancers spend **Connects** to submit proposals. Upwork gives free accounts 10 Connects a month. As of December 2026, extra Connects cost $0.15 each, and the number needed varies by job. That adds up when you are applying to many small clipping posts, and it pushes you to be selective before you have reviews.
 
 ### Fees come out of every contract
 
-As of 2026, Upwork charges freelancers a **variable service fee from 0% to 15%**, set per contract and shown before you submit a proposal. On a modest per-clip rate, that cut is noticeable.
+As of December 2026, Upwork charges freelancers a **variable service fee from 0% to 15%**, set per contract and shown before you submit a proposal. On a modest per-clip rate, that cut is noticeable.
 
 ### You compete with every video editor
 
@@ -100,7 +100,7 @@ A clipping-focused marketplace like Kreatli Marketplace is the closest alternati
 
 ### How much does Upwork charge freelancers?
 
-As of 2026, Upwork charges freelancers a variable service fee of 0% to 15% per contract, and Connects used to submit proposals cost $0.15 each. Upwork changes its pricing from time to time, so check its current fee pages.
+As of December 2026, Upwork charges freelancers a variable service fee of 0% to 15% per contract, and Connects used to submit proposals cost $0.15 each. Upwork changes its pricing from time to time, so check its current fee pages.
 
 ### Do I need Connects or credits to apply on Kreatli?
 

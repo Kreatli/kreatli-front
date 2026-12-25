@@ -44,7 +44,7 @@ Step 4 is where clippers come in. [Repurposing content](/glossary/repurposing-co
 
 ### Platform payout rules
 
-Platforms want videos that earn money to add something new. Channels built on reused footage with light edits, or on lots of near-identical videos, may fail the review to earn ad money. YouTube also says videos that only read out text you didn't write, such as website posts, can't earn ad money. Check each platform's current partner program rules (as of 2026) before you build a channel around a format.
+Platforms want videos that earn money to add something new. Channels built on reused footage with light edits, or on lots of near-identical videos, may fail the review to earn ad money. YouTube also says videos that only read out text you didn't write, such as website posts, can't earn ad money. Check each platform's current partner program rules (as of December 2026) before you build a channel around a format.
 
 ### Rights to footage and music
 

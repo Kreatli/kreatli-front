@@ -12,7 +12,7 @@ For **clippers**, the word "CPM" in a campaign brief is not the same as YouTube'
 
 ## What is RPM on YouTube?
 
-In short, the YouTube RPM meaning is what a creator keeps per 1,000 views. As of 2026, YouTube's help center defines both terms like this:
+In short, the YouTube RPM meaning is what a creator keeps per 1,000 views. As of December 2026, YouTube's help center defines both terms like this:
 
 - **CPM** is the cost per 1,000 ad impressions, measured before YouTube's revenue share. YouTube also reports **playback-based CPM**, which is what advertisers pay per 1,000 playbacks where an ad was shown.
 - **RPM** is how much a creator has earned per 1,000 video views. It includes revenue from several sources, including ads, channel memberships, YouTube Premium revenue, Super Chat, and Super Stickers.

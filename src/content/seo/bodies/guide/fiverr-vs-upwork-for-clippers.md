@@ -111,7 +111,7 @@ Yes. Keep the same niche and the same samples across all of them so buyers see a
 
 ### Which platform has the lowest fees for clippers?
 
-Kreatli Marketplace takes no cut, because creators pay you directly. As of 2026, Upwork charges 0% to 15% and Fiverr keeps 20%. Compare your **net pay per clip**, not the headline rate. Include platform fees, proposal costs, and time spent on revisions. A higher rate with less friction often nets more than a cheaper, high-volume gig.
+Kreatli Marketplace takes no cut, because creators pay you directly. As of December 2026, Upwork charges 0% to 15% and Fiverr keeps 20%. Compare your **net pay per clip**, not the headline rate. Include platform fees, proposal costs, and time spent on revisions. A higher rate with less friction often nets more than a cheaper, high-volume gig.
 
 ### Does Kreatli pay clippers per view?
 

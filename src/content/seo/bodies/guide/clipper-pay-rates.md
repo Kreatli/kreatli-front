@@ -6,7 +6,7 @@ These are **market ranges** drawn from public rates and freelance norms, not Kre
 
 ## Clipper pay rates at a glance
 
-| Pay type | Typical range (as of 2026) | Paid for |
+| Pay type | Typical range (as of December 2026) | Paid for |
 | --- | --- | --- |
 | Simple clip (talking head, podcast, captions) | $15 to $35 per clip | The edit |
 | Mid-level clip (B-roll, zooms, branded captions) | $30 to $50 per clip | The edit |
@@ -77,7 +77,7 @@ The headline CPM rate is only part of the deal. Check these before you start:
 - **Maximum payout per clip.** Whop's example: a $3,000 cap at $3 per 1,000 views stops paying at 1 million views. See [payout caps](/glossary/payout-cap-meaning).
 - **Campaign budget.** Vyro pays until the campaign's budget runs out. A strong clip submitted late can earn little.
 - **Approval.** Most platforms review clips against the brief, and a rejected clip earns nothing.
-- **Fees.** As of 2026, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates) takes 9% of clipper payouts and charges brands 9% on deposits. Content Rewards takes 10% of what clippers earn. On Vyro you can cash out once every 7 days. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
+- **Fees.** As of December 2026, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates) takes 9% of clipper payouts and charges brands 9% on deposits. Content Rewards takes 10% of what clippers earn. On Vyro you can cash out once every 7 days. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
 
 A $3 rate with a low cap can pay less than a $1 rate with a high cap. Compare the whole package.
 
@@ -113,7 +113,7 @@ For simple talking-head or podcast clips, $15 to $35 is typical. Complex gaming 
 
 ### How much do clipping campaigns pay per 1,000 views?
 
-Most advertised rates in 2026 sit around $0.50 to $3 per 1,000 views, with many campaigns near $1. Your real earnings depend on minimum thresholds, payout caps, approval, fees, and whether the budget lasts.
+As of December 2026, most advertised rates sit around $0.50 to $3 per 1,000 views, with many campaigns near $1. Your real earnings depend on minimum thresholds, payout caps, approval, fees, and whether the budget lasts.
 
 ### What is a typical monthly retainer for a clipper?
 

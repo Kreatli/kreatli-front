@@ -6,7 +6,7 @@ Many creators end up using both. The useful question is which steps you want sof
 
 ## What AI clipping tools do
 
-AI clipping tools take a long video, such as a podcast, stream VOD, webinar, or YouTube upload, and return a batch of short vertical clips. Using OpusClip as the best-known example, its pricing page lists these features as of 2026:
+AI clipping tools take a long video, such as a podcast, stream VOD, webinar, or YouTube upload, and return a batch of short vertical clips. Using OpusClip as the best-known example, its pricing page lists these features as of December 2026:
 
 - **Automatic highlight detection** and an **AI virality score** on paid plans to rank clips
 - **Animated captions**, with a watermark on the free plan
@@ -14,7 +14,7 @@ AI clipping tools take a long video, such as a podcast, stream VOD, webinar, or 
 - **Brand templates** for consistent caption styles and layouts
 - **Direct posting** to YouTube Shorts, TikTok, and Instagram on paid plans, with more platforms and a scheduler on higher tiers
 
-OpusClip lists a **free plan**, **Starter at $15 per month**, **Pro at $29 per month**, and a custom **Business** tier as of 2026, with usage limited by monthly processing credits. Similar tools, such as Vizard, follow the same pattern of self-serve software priced by usage. For a tool-by-tool list with prices, see the [best AI clip generators](/guides/best-ai-clipping-tools). Comparing a specific app? See [Opus Clip alternatives](/alternatives/opus-clip-alternatives) or [Nexus Clips alternatives](/alternatives/nexus-clips-alternatives).
+OpusClip lists a **free plan**, **Starter at $15 per month**, **Pro at $29 per month**, and a custom **Business** tier as of December 2026, with usage limited by monthly processing credits. Similar tools, such as Vizard, follow the same pattern of self-serve software priced by usage. For a tool-by-tool list with prices, see the [best AI clip generators](/guides/best-ai-clipping-tools). Comparing a specific app? See [Opus Clip alternatives](/alternatives/opus-clip-alternatives) or [Nexus Clips alternatives](/alternatives/nexus-clips-alternatives).
 
 ## What a human clipper does
 
@@ -91,7 +91,7 @@ For simple talking-head content and creators with time to review drafts, often y
 
 ### How much does OpusClip cost compared with hiring a clipper?
 
-As of 2026, OpusClip lists a free plan, Starter at $15 per month, and Pro at $29 per month, with usage limits. Freelance clippers typically charge $15 to $35 per simple clip and $50 to $75 or more for complex work, but that rate includes the editing time you would otherwise spend yourself.
+As of December 2026, OpusClip lists a free plan, Starter at $15 per month, and Pro at $29 per month, with usage limits. Freelance clippers typically charge $15 to $35 per simple clip and $50 to $75 or more for complex work, but that rate includes the editing time you would otherwise spend yourself.
 
 ### Do human clippers use AI tools?
 

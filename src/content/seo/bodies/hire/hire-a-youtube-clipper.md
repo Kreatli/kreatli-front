@@ -20,7 +20,7 @@ Unlike a general YouTube editor who mostly works in 16:9 long-form, a Shorts cli
 
 | Deliverable | Typical spec |
 | --- | --- |
-| **Format** | 9:16 vertical; check YouTube's current maximum Shorts length (as of 2026, up to 3 minutes) |
+| **Format** | 9:16 vertical; check YouTube's current maximum Shorts length (as of December 2026, up to 3 minutes) |
 | **Source** | Long-form uploads, live VODs, or raw project files |
 | **Volume** | 10 to 30 Shorts per week for active channels |
 | **Extras** | Cover frames, title and description suggestions (optional) |

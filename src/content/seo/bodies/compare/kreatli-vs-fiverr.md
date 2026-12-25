@@ -12,7 +12,7 @@ This page compares the two so you can pick the one that fits how you publish.
 | How hiring works | You post a clipping job, clippers apply | You browse gigs and order a package |
 | Who sets the price | The creator, in the job post | The seller, in gig packages |
 | Pay types | Per clip, per project, hourly, monthly, or yearly | Mostly fixed-price gig packages; some sellers offer hourly orders or subscriptions |
-| Platform fees | Kreatli does not process payments, so it takes no cut of what you pay | Fiverr keeps 20% of each order from the seller, and buyers pay a service fee on top (as of 2026) |
+| Platform fees | Kreatli does not process payments, so it takes no cut of what you pay | Fiverr keeps 20% of each order from the seller, and buyers pay a service fee on top (as of December 2026) |
 | Payment handling | Agreed directly between creator and clipper | Paid through Fiverr checkout |
 | Talent pool | Clippers and short-form editors | Every kind of freelancer |
 | Best for | Ongoing weekly clip pipelines | One-off packaged edits |
@@ -95,7 +95,7 @@ If you want a dedicated clipper for your own channels, a clipping-focused hiring
 
 ### How much does Fiverr take from each order?
 
-As of 2026, Fiverr keeps 20% of each order from the seller, and buyers pay a separate service fee on top of the gig price. Fees can change, so check Fiverr's current pricing before you budget.
+As of December 2026, Fiverr keeps 20% of each order from the seller, and buyers pay a separate service fee on top of the gig price. Fees can change, so check Fiverr's current pricing before you budget.
 
 ### Does Kreatli take a cut of what I pay my clipper?
 

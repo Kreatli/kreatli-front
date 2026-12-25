@@ -6,7 +6,7 @@ Both are legitimate. They buy different things, and they cost money in different
 
 ## How ClipAffiliates works
 
-ClipAffiliates describes itself as a clipping and UGC marketplace connecting brands with clippers. Based on its own site and brand guides, as of 2026:
+ClipAffiliates describes itself as a clipping and UGC marketplace connecting brands with clippers. Based on its own site and brand guides, as of December 2026:
 
 - A brand creates a campaign, uploads **source assets**, sets a **CPM** (pay per 1,000 views), and deposits a **budget**.
 - Clippers join the campaign, post clips to **their own accounts**, and earn per **verified view**. ClipAffiliates says views are verified through platform APIs before anyone is paid.
@@ -90,7 +90,7 @@ In a sense. On ClipAffiliates you fund a campaign and any clipper who joins can 
 
 ### How much does a clipping campaign cost on ClipAffiliates?
 
-It depends on your CPM and the views you want. As of 2026, ClipAffiliates lists a 9% fee on brand deposits, so a $1,000 payout budget costs $1,090. Its guides cite typical clipper pay of about $1 to $5 per 1,000 verified views. Check its current terms before budgeting.
+It depends on your CPM and the views you want. As of December 2026, ClipAffiliates lists a 9% fee on brand deposits, so a $1,000 payout budget costs $1,090. Its guides cite typical clipper pay of about $1 to $5 per 1,000 verified views. Check its current terms before budgeting.
 
 ### Is hiring a clipper cheaper than running a clipping campaign?
 

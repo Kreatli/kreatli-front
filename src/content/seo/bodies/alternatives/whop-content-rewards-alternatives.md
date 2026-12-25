@@ -87,7 +87,7 @@ Some streamers and clipping groups run campaigns in Discord. They post a brief, 
 Both pay for work, not views. Clipping is one small part of a much bigger site, so you compete with every kind of video editor.
 
 - **Fiverr:** sellers list packages, and Fiverr keeps about **20%** of each order.
-- **Upwork:** freelancers send proposals. The fee is **0% to 15%** per contract as of 2026.
+- **Upwork:** freelancers send proposals. The fee is **0% to 15%** per contract as of December 2026.
 
 Both charge buyers fees too. See [Fiverr vs. Upwork for video editors](/guides/fiverr-vs-upwork-for-clippers).
 

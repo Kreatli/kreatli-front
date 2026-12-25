@@ -126,7 +126,7 @@ With strong samples, $15 to $20 per simple clip is a fair start for your first f
 
 ### How much do video editors charge per clip?
 
-For short-form clips in 2026, typical rates are $15 to $35 for simple clips, $30 to $50 for mid-level edits and $50 to $75 or more for complex work such as gaming or motion graphics.
+For short-form clips, typical rates are $15 to $35 for simple clips, $30 to $50 for mid-level edits and $50 to $75 or more for complex work such as gaming or motion graphics.
 
 ### Should I charge hourly or per clip?
 

@@ -46,7 +46,7 @@ There are two main models. Many clippers try both before settling on one.
 
 ### 1. Fixed pay: per clip, per batch, or monthly
 
-A creator hires the clipper, agrees on what they need, and pays for the finished work. The clips go on the **creator's** channels. Typical 2026 rates:
+A creator hires the clipper, agrees on what they need, and pays for the finished work. The clips go on the **creator's** channels. Typical rates:
 
 | Work | Typical pay |
 |---|---|

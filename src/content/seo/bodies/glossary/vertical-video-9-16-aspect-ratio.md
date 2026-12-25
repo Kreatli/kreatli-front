@@ -27,7 +27,7 @@ Getting the format right affects:
 
 For most clips, **1080×1920 at 30 or 60 fps** in MP4 (H.264 video, AAC audio) is a safe export setting.
 
-## Platform specs (as of 2026)
+## Platform specs (as of December 2026)
 
 Platform limits change often, so treat these as a starting point and check each platform's current help pages before a big upload.
 

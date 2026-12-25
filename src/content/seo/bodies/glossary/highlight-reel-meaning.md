@@ -25,7 +25,7 @@ They show up in a few forms:
 
 A reel is usually horizontal and several minutes long when it goes on YouTube as a regular video. A single clip is usually vertical and short. Many editors build both from the same VOD: individual vertical clips for short-form, then a longer compilation for the main channel.
 
-On Twitch, **Highlights** are also a specific feature. Streamers can save selected parts of a past broadcast as a Highlight so it stays on the channel after the full VOD is deleted. As of 2026, Twitch caps Highlights and uploads at 100 hours of storage per channel, so streamers tend to keep only the reels that matter most.
+On Twitch, **Highlights** are also a specific feature. Streamers can save selected parts of a past broadcast as a Highlight so it stays on the channel after the full VOD is deleted. As of December 2026, Twitch caps Highlights and uploads at 100 hours of storage per channel, so streamers tend to keep only the reels that matter most.
 
 ## How editors build one
 

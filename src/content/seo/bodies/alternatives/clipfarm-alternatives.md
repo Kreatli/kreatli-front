@@ -2,7 +2,7 @@
 
 The best **ClipFarm alternatives** depend on what you want to change. For more CPM campaigns, look at the wider Content Rewards marketplace, Vyro, ClipAffiliates, or a clipping agency. For pay that does not depend on views, look at fixed-pay options like **Kreatli Marketplace**, Fiverr, or Upwork. For a different community, look at streamer-run Discord servers.
 
-This page explains how ClipFarm works as of 2026, why clippers look elsewhere, and which option fits each goal.
+This page explains how ClipFarm works as of December 2026, why clippers look elsewhere, and which option fits each goal.
 
 ## What ClipFarm is and how it works
 
@@ -49,7 +49,7 @@ Unveiled by MrBeast in October 2025. Per Vyro's public site (checked December 20
 
 ### ClipAffiliates
 
-Per its site as of 2026, brands set their own CPM and budget, clippers earn per verified view, and brands get a 72-hour window to approve or reject clips. It charges brands 9% on deposits and takes 9% of clipper payouts. It also runs UGC campaigns.
+Per its site as of December 2026, brands set their own CPM and budget, clippers earn per verified view, and brands get a 72-hour window to approve or reject clips. It charges brands 9% on deposits and takes 9% of clipper payouts. It also runs UGC campaigns.
 
 ### Clipping agencies
 
@@ -73,7 +73,7 @@ What to know going in: there is no viral upside, you have to win jobs, and Kreat
 
 ### Fiverr and Upwork
 
-Both pay for work rather than views. As of 2026, Fiverr keeps 20% of each order, and Upwork charges freelancers a variable 0% to 15% per contract. You compete with every kind of video editor, not just clippers, so a niche portfolio helps.
+Both pay for work rather than views. As of December 2026, Fiverr keeps 20% of each order, and Upwork charges freelancers a variable 0% to 15% per contract. You compete with every kind of video editor, not just clippers, so a niche portfolio helps.
 
 ## If you want a different community
 

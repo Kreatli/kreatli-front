@@ -62,7 +62,7 @@ Streamers and clipping groups often run campaigns in their own Discord servers. 
 
 ### General freelance marketplaces: Fiverr and Upwork
 
-Both pay for work rather than views. **Fiverr** suits clear packages ("5 podcast clips, 48-hour delivery") and keeps roughly 20% of each order. **Upwork** is proposal-based, with a variable freelancer service fee of 0% to 15% per contract as of 2026. The trade-off is competition: you are up against every kind of video editor, not just clippers. Check each platform's current fees.
+Both pay for work rather than views. **Fiverr** suits clear packages ("5 podcast clips, 48-hour delivery") and keeps roughly 20% of each order. **Upwork** is proposal-based, with a variable freelancer service fee of 0% to 15% per contract as of December 2026. The trade-off is competition: you are up against every kind of video editor, not just clippers. Check each platform's current fees.
 
 ### Clipping agencies
 

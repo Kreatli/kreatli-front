@@ -32,7 +32,7 @@ The bottom area is often the largest no-go zone, because post descriptions can e
 
 Exact safe zone sizes are not always published for regular organic posts, and third-party templates often disagree with each other. Some official guidance does exist on the advertising side.
 
-As of 2026, TikTok's Ads Help Center publishes downloadable safe zone files for some ad formats. For its TopView placement, TikTok notes that the in-feed safe zone is more restrictive than the open-screen one, that the safe zone size depends on caption length and add-ons, and that it may not cover all devices. TikTok recommends previewing ads to check placement.
+As of December 2026, TikTok's Ads Help Center publishes downloadable safe zone files for some ad formats. For its TopView placement, TikTok notes that the in-feed safe zone is more restrictive than the open-screen one, that the safe zone size depends on caption length and add-ons, and that it may not cover all devices. TikTok recommends previewing ads to check placement.
 
 Those points carry over to organic clips as a rule of thumb: longer descriptions take more space, and devices differ. Treat any single pixel template as a starting point, not a guarantee.
 
