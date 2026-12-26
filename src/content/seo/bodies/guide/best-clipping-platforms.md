@@ -136,7 +136,7 @@ See [Kreatli vs. Fiverr](/compare/kreatli-vs-fiverr) for the head-to-head.
 
 ### Kreatli Marketplace
 
-**How it pays:** fixed. Creators post clipping jobs and set the pay when they post: per clip, per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply. You deliver finished clips to the creator, who posts them on their own channels. Kreatli does not process payments or hold escrow, so payment is arranged directly between creator and clipper.
+**How it pays:** fixed. Creators post clipping jobs and set the pay when they post: per clip, per project, hourly, or monthly. Clippers sign up free, build a profile with samples, and apply. You deliver finished clips to the creator, who posts them on their own channels. Kreatli does not process payments or hold escrow, so payment is arranged directly between creator and clipper.
 
 - **Suits:** clippers without big posting accounts, and anyone who wants repeat clients
 - **Pros:** paid for the edit, no posting accounts needed, retainers and ongoing work
@@ -193,4 +193,4 @@ Yes. Many clippers run CPM campaigns on two platforms and keep one or two fixed-
 
 ### Is Kreatli Marketplace a CPM platform?
 
-No. Kreatli does not run CPM or per-view campaigns. Creators post jobs with fixed pay per clip, per project, per hour, per month, or per year, and payment is arranged directly between creator and clipper.
+No. Kreatli does not run CPM or per-view campaigns. Creators post jobs with fixed pay per clip, per project, per hour, or per month, and payment is arranged directly between creator and clipper.

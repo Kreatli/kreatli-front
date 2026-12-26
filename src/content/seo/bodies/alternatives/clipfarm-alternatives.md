@@ -61,7 +61,7 @@ Leave the per-view model and get paid for the edit. Clips go to the creator, who
 
 ### Kreatli Marketplace
 
-**Kreatli Marketplace** is a clipping marketplace where creators (streamers, YouTubers, podcasters) post jobs and set the pay when they post: per clip, per project, hourly, monthly, or yearly. Clippers sign up free, build a profile with samples, and apply.
+**Kreatli Marketplace** is a clipping marketplace where creators (streamers, YouTubers, podcasters) post jobs and set the pay when they post: per clip, per project, hourly, or monthly. Clippers sign up free, build a profile with samples, and apply.
 
 What changes compared with ClipFarm:
 

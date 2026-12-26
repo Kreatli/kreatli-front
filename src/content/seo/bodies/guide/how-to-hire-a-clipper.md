@@ -53,7 +53,7 @@ A strong job post filters out mismatched applicants before you spend time on the
 7. **Availability:** full-time, part-time, or project-based
 8. **How to apply:** ask for two or three relevant samples and a short note on how they would approach your content
 
-On Kreatli Marketplace you can set availability, pay type (per clip, hourly, per project, per month, or per year), and your preferred payment methods directly in the job, so applicants know the terms before they write a cover letter.
+On Kreatli Marketplace you can set availability, pay type (per clip, hourly, per project, or per month), and your preferred payment methods directly in the job, so applicants know the terms before they write a cover letter.
 
 ## Step 4: Vet applicants
 

@@ -2,7 +2,7 @@
 
 How to find video editing clients when you have none yet: pick a **narrow niche**, make **samples that match it**, and **reach out to creators directly**. Don't wait for a profile to rank. Clip editing is crowded, but creators with weekly podcasts or Shorts schedules always need editors who know hooks, captions, and 9:16 video.
 
-On **Kreatli Marketplace**, you join as a clipper for free and apply to jobs that creators post. The creator sets the pay in the job post, per clip, per project, hourly, monthly, or yearly. You get paid for the edit, not for views.
+On **Kreatli Marketplace**, you join as a clipper for free and apply to jobs that creators post. The creator sets the pay in the job post, per clip, per project, hourly, or monthly. You get paid for the edit, not for views.
 
 ## Why the first client is the hardest
 

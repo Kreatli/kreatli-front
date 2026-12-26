@@ -4,7 +4,10 @@ import { FieldPath, FieldValues, useController, UseControllerProps } from 'react
 
 type Props<TFieldValues extends FieldValues, TName extends FieldPath<TFieldValues>> =
   Pick<UseControllerProps<TFieldValues, TName>, 'control' | 'name' | 'rules'> &
-  Pick<SelectProps, 'children' | 'className' | 'label' | 'placeholder' | 'size'>;
+  Pick<SelectProps, 'children' | 'className' | 'label' | 'placeholder' | 'size'> & {
+    /** Lets people clear the field by choosing the selected option again. */
+    isClearable?: boolean;
+  };
 
 /**
  * A form select with one choice. Don't use register() on Select: validation then reads the hidden <select>, which
@@ -13,6 +16,7 @@ type Props<TFieldValues extends FieldValues, TName extends FieldPath<TFieldValue
 export const SelectField = <TFieldValues extends FieldValues, TName extends FieldPath<TFieldValues>>({
   children,
   control,
+  isClearable = false,
   name,
   rules,
   ...props
@@ -20,7 +24,7 @@ export const SelectField = <TFieldValues extends FieldValues, TName extends Fiel
   const { field, fieldState } = useController({ control, name, rules });
 
   const handleSelectionChange = (keys: Selection) => {
-    field.onChange(Array.from(keys)[0]);
+    field.onChange(Array.from(keys)[0] ?? '');
   };
 
   return (
@@ -28,7 +32,7 @@ export const SelectField = <TFieldValues extends FieldValues, TName extends Fiel
       {...props}
       ref={field.ref}
       name={field.name}
-      disallowEmptySelection
+      disallowEmptySelection={!isClearable}
       selectedKeys={field.value ? [field.value] : []}
       isInvalid={!!fieldState.error}
       errorMessage={fieldState.error?.message}

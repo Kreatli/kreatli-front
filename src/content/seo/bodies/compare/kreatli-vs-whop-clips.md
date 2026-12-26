@@ -26,7 +26,7 @@ In short, the business buys **views on other people's accounts**, with Content R
 
 **Kreatli Marketplace** is a clipping marketplace where creators (streamers, YouTubers, podcasters, and brands) hire clippers directly.
 
-- A creator posts a **clipping job** with deliverables, skills, availability (full-time, part-time, or project-based), and a pay type: **per clip, per project, hourly, monthly, or yearly**.
+- A creator posts a **clipping job** with deliverables, skills, availability (full-time, part-time, or project-based), and a pay type: **per clip, per project, hourly, or monthly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on **their own channels**.
 - Pay is agreed upfront and **does not depend on views**.
@@ -39,7 +39,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | Factor | Whop Content Rewards | Kreatli Marketplace |
 | --- | --- | --- |
 | What the creator pays for | Approved views, plus an optional flat fee per approved clip | The clipping work itself |
-| Pay basis | Rate per 1,000 views set by the business | Per clip, per project, hourly, monthly, or yearly |
+| Pay basis | Rate per 1,000 views set by the business | Per clip, per project, hourly, or monthly |
 | Where clips are posted | Clippers' own accounts | The creator's own channels |
 | Who does the work | Any clipper who joins and gets approved | A clipper you pick after reviewing samples |
 | Output | Whatever the campaign attracts and you approve | Agreed deliverables and weekly volume |
@@ -106,7 +106,7 @@ Both sides pay. As of December 2026, the brand pays Content Rewards 10% of each 
 
 ### Does Kreatli pay clippers per view?
 
-No. On Kreatli Marketplace the creator and clipper agree pay upfront, per clip, per project, hourly, monthly, or yearly. Kreatli does not process the payment; the two sides settle it directly using the payment preference listed on the job.
+No. On Kreatli Marketplace the creator and clipper agree pay upfront, per clip, per project, hourly, or monthly. Kreatli does not process the payment; the two sides settle it directly using the payment preference listed on the job.
 
 ### Do I need followers to earn on Whop or Kreatli?
 

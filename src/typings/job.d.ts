@@ -27,6 +27,12 @@ export namespace Job {
     paymentType: Payment.Type;
     paymentValue: number;
     paymentValueTo: number;
+    /** Monthly jobs only. Missing on jobs posted before it existed. */
+    clipsPerMonth?: number;
+    /** Monthly jobs only. */
+    turnaround?: Payment.Turnaround;
+    /** What the creator pays for one test clip. Missing when there is no paid test. */
+    testClipPay?: number;
     platforms?: Clipping.Platform[];
     reviews: {
       creator: Review | null;

@@ -16,7 +16,7 @@ In the freelance model, a creator hires you to edit clips and you deliver finish
 - **Per project or batch:** a price for a defined package, such as 15 clips from one podcast episode
 - **Retainer:** a monthly fee for an agreed volume, such as 20 clips per week
 
-This is how [clipping jobs on Kreatli Marketplace](/clipping-jobs) work. Creators post jobs with per-clip, hourly, per-project, monthly, or yearly pay, and you agree the rate before you start.
+This is how [clipping jobs on Kreatli Marketplace](/clipping-jobs) work. Creators post jobs with per-clip, hourly, per-project, or monthly pay, and you agree the rate before you start.
 
 ### CPM pay: per 1,000 views
 

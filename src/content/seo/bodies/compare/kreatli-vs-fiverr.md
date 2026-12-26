@@ -11,7 +11,7 @@ This page compares the two so you can pick the one that fits how you publish.
 | Focus | Clipping-first marketplace | General freelance marketplace |
 | How hiring works | You post a clipping job, clippers apply | You browse gigs and order a package |
 | Who sets the price | The creator, in the job post | The seller, in gig packages |
-| Pay types | Per clip, per project, hourly, monthly, or yearly | Mostly fixed-price gig packages; some sellers offer hourly orders or subscriptions |
+| Pay types | Per clip, per project, hourly, or monthly | Mostly fixed-price gig packages; some sellers offer hourly orders or subscriptions |
 | Platform fees | Kreatli does not process payments, so it takes no cut of what you pay | Fiverr keeps 20% of each order from the seller, and buyers pay a service fee on top (as of December 2026) |
 | Payment handling | Agreed directly between creator and clipper | Paid through Fiverr checkout |
 | Talent pool | Clippers and short-form editors | Every kind of freelancer |
@@ -52,7 +52,7 @@ None of this makes Fiverr a bad choice. It makes it a better choice for one-off 
 Kreatli Marketplace flips the flow: you describe the job, and clippers come to you.
 
 1. **Post a clipping job** with your content type, weekly volume, platforms, style references, and turnaround. The guide to [writing a video editing job post](/guides/how-to-write-a-clipper-job-post) covers what to include.
-2. **Set the pay type and rate**: per clip, per project, hourly, monthly, or yearly. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical ranges.
+2. **Set the pay type and rate**: per clip, per project, hourly, or monthly. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for typical ranges.
 3. **List your payment preferences**, such as PayPal, bank transfer, or crypto, so applicants know the terms upfront.
 4. **Review applications** from clippers whose profiles show short-form samples. Kreatli does not screen clippers for you, so check those samples closely.
 5. **Run a paid test clip** with your top two or three, then hire for ongoing work.

@@ -21,7 +21,7 @@ It is a self-serve marketplace: the brand writes the brief, sets the rules, and 
 
 **Kreatli Marketplace** is a clipping marketplace for hiring clippers directly.
 
-- A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per clip, per project, hourly, monthly, or yearly**.
+- A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per clip, per project, hourly, or monthly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on their own channels.
 - Pay is agreed upfront and **does not depend on views**.
@@ -35,7 +35,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | --- | --- | --- |
 | What "hire a clipper" means | Launch a CPM campaign that many clippers join | Choose one clipper and agree scope and pay |
 | What you pay for | Verified views on clippers' posts | Finished clips or the clipper's time |
-| Pricing | Your CPM times views, plus a 9% fee on deposits | Per clip, per project, hourly, monthly, or yearly rate |
+| Pricing | Your CPM times views, plus a 9% fee on deposits | Per clip, per project, hourly, or monthly rate |
 | Where clips are posted | Clippers' own accounts | Your own channels |
 | Who you work with | Whoever joins the campaign | A clipper you vet and select |
 | Output guarantee | Depends on who joins and what you approve | Agreed deliverables and volume |

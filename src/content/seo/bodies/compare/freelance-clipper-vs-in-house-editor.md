@@ -9,7 +9,7 @@ For most growing creators, a freelance clipper is the right first hire. An in-ho
 | Factor | Freelance clipper | In-house editor |
 | --- | --- | --- |
 | What they do | Short clips from your long videos | Whatever the team needs: long videos, clips, thumbnails, more |
-| How you pay | Per clip, per project, hourly, monthly, or yearly | Salary plus payroll taxes, benefits, gear, and software |
+| How you pay | Per clip, per project, hourly, or monthly | Salary plus payroll taxes, benefits, gear, and software |
 | Cost guide | Per-clip and monthly rates (see below) | Median wage for US film and video editors was $75,420 (BLS, May 2025) |
 | Commitment | Scale up, down, or pause | Ongoing job |
 | Time to start | Days: post a job, test, hire | Weeks or months: recruit, interview, train |
@@ -88,7 +88,7 @@ If you want a team rather than one person, see the [Kreatli vs. video editing ag
 ## How to hire a freelance clipper on Kreatli
 
 1. **Post a clipping job** with your content type, weekly volume, platforms, and style examples.
-2. **Choose a pay type**: per clip, per project, hourly, monthly, or yearly. Set availability to full-time, part-time, or project-based.
+2. **Choose a pay type**: per clip, per project, hourly, or monthly. Set availability to full-time, part-time, or project-based.
 3. **List how you can pay**, such as PayPal, bank transfer, or crypto.
 4. **Review applications** from clippers whose profiles show short-form samples.
 5. **Run a paid test clip**, then hire the best fit.
@@ -107,7 +107,7 @@ The US Bureau of Labor Statistics reports a median yearly wage of $75,420 for fi
 
 ### Can a freelance clipper work like a part-time team member?
 
-Yes. Many creators keep the same clipper every week on a monthly or yearly deal. On Kreatli you can set the pay type to monthly or yearly in your job post. You can also set availability to part-time or full-time.
+Yes. Many creators keep the same clipper every week on a monthly deal. On Kreatli you can set the pay type to monthly in your job post. You can also set availability to part-time or full-time.
 
 ### When should I switch from a freelance clipper to an in-house editor?
 
@@ -115,4 +115,4 @@ Think about switching when three things are true. Your editing volume is high an
 
 ### Can I hire a freelance clipper full time through Kreatli?
 
-Yes. Creators can post clipping jobs with full-time availability and a monthly or yearly pay type. You and the clipper agree on payment directly, since Kreatli does not process payments.
+Yes. Creators can post clipping jobs with full-time availability and a monthly pay type. You and the clipper agree on payment directly, since Kreatli does not process payments.

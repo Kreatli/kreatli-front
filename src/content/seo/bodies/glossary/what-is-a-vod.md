@@ -57,7 +57,7 @@ Using someone else's VOD without permission is risky. Our guide on [whether you 
 
 ## VOD editing as paid work
 
-Many streamers do not have time to scrub through hours of footage after every stream. That is why VOD editing is one of the most common clipping jobs. On **Kreatli Marketplace**, creators post jobs and set the pay when posting, whether per clip, per project, hourly, monthly, or yearly. Clippers join free and apply. If you are a streamer, you can [hire a Twitch VOD editor](/hire/hire-a-twitch-clipper). If you edit, browse open [clipping jobs](/clipping-jobs).
+Many streamers do not have time to scrub through hours of footage after every stream. That is why VOD editing is one of the most common clipping jobs. On **Kreatli Marketplace**, creators post jobs and set the pay when posting, whether per clip, per project, hourly, or monthly. Clippers join free and apply. If you are a streamer, you can [hire a Twitch VOD editor](/hire/hire-a-twitch-clipper). If you edit, browse open [clipping jobs](/clipping-jobs).
 
 ## Related terms
 

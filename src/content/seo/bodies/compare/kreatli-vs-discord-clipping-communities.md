@@ -72,7 +72,7 @@ Our guide on [whether clipping is legit](/guides/is-clipping-legit) covers warni
 | Where jobs appear | Chat channels that scroll away | Job posts on a dedicated clipping jobs page |
 | Job terms | Often informal, in DMs | Pay type, rate, availability, and payment preferences stated in the post |
 | Clipper profiles | Links shared in chat | Structured profiles with skills, experience and portfolio |
-| Pay model | CPM campaigns, bounties, or informal deals | Agreed pay per clip, per project, hourly, monthly, or yearly |
+| Pay model | CPM campaigns, bounties, or informal deals | Agreed pay per clip, per project, hourly, or monthly |
 | Who posts the clips | Often the clipper, on their own accounts | The creator, on their own channels |
 | Payment | Set by each server or arranged in DMs | Arranged directly between creator and clipper; Kreatli does not process payments |
 | Finding people | Depends on who is online | Clippers browse jobs; creators review applications |

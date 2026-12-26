@@ -54,7 +54,7 @@ In view-based clipping campaigns, pay is usually tied to counted views rather th
 
 ## What it means when you hire a clipper
 
-When creators hire a clipper, time watched and retention are fair ways to review results over time, alongside topic and audience. On **Kreatli Marketplace**, creators post jobs and set the pay when posting (per clip, per project, hourly, monthly, or yearly), then post the delivered clips on their own channels, so the analytics stay with them. Kreatli does not track views, and pay is not tied to watch time.
+When creators hire a clipper, time watched and retention are fair ways to review results over time, alongside topic and audience. On **Kreatli Marketplace**, creators post jobs and set the pay when posting (per clip, per project, hourly, or monthly), then post the delivered clips on their own channels, so the analytics stay with them. Kreatli does not track views, and pay is not tied to watch time.
 
 ## Related terms
 

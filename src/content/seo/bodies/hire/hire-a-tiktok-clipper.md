@@ -2,7 +2,7 @@
 
 TikTok rewards posting often, but editing for trends, hooks, and on-screen text takes hours most creators don't have. When you **hire clippers for TikTok** on **Kreatli Marketplace**, you get people who know TikTok pacing: fast cuts, framing that fits trends, and vertical files made for **your** account, not a clipper's side channel.
 
-You agree the **pay upfront** (per clip, per project, hourly, monthly, or yearly). Your clipper sends finished MP4s, or project files if you ask for them. **You** post them from your TikTok. If your brief covers it, you can also post them to Reels and Shorts.
+You agree the **pay upfront** (per clip, per project, hourly, or monthly). Your clipper sends finished MP4s, or project files if you ask for them. **You** post them from your TikTok. If your brief covers it, you can also post them to Reels and Shorts.
 
 ## What does a TikTok clipper do?
 

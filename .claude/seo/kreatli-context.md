@@ -47,7 +47,7 @@ Use the figures in these pages and link to them. Don't invent new ones:
 - **The year in titles** moves on each January: recheck the prices and rates on the pages `npm run seo:year` lists, then
   `npm run seo:year -- --write`. Dates that record a check ("as of December 2026") stay until the fact is checked again,
   and always name the month.
-- Kreatli's own pay types, in this order: per clip, per project, hourly, monthly or yearly. Clippers can apply once they
+- Kreatli's own pay types, in this order: per clip, per project, hourly or monthly. Clippers can apply once they
   confirm their email and add a photo and a short bio.
 
 ## Claims to avoid

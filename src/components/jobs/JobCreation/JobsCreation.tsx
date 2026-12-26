@@ -2,7 +2,6 @@ import { Accordion, AccordionItem, Button, Progress, Selection } from '@nextui-o
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
-import { omit } from 'ramda';
 import React from 'react';
 import { useForm } from 'react-hook-form';
 
@@ -12,6 +11,7 @@ import { trackConversion } from '../../../lib/analytics';
 import { requestJobOfferCreation } from '../../../services/job';
 import { canPostJobs } from '../../../utils/canPostJobs';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
+import { getJobOfferPayload } from '../../../utils/getJobOfferPayload';
 import { clearJobDraft, getJobDraft, saveJobDraft } from '../../../utils/jobDraft';
 import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
@@ -26,7 +26,7 @@ import { JobsCreationStep5 } from './JobsCreationStep5';
 const FIELDS_BY_STEP = [
   ['title', 'shortDescription', 'description'],
   ['skills', 'platforms', 'niches'],
-  ['paymentType', 'paymentPreferences', 'paymentValue', 'paymentValueTo'],
+  ['paymentType', 'paymentPreferences', 'paymentValue', 'paymentValueTo', 'clipsPerMonth', 'turnaround', 'testClipPay'],
   ['availability', 'availabilityDuration', 'location'],
   ['additionalInformation'],
 ] as const;
@@ -154,7 +154,7 @@ export const JobsCreation = () => {
   });
 
   const onSubmit = (data: DefaultValues) => {
-    mutate(data.availabilityDuration ? data : omit(['availabilityDuration'], data));
+    mutate(getJobOfferPayload(data));
   };
 
   const progressValue = React.useMemo(() => {
@@ -178,7 +178,7 @@ export const JobsCreation = () => {
     {
       title: 'Step 3 - Payment and Budget',
       subtitle:
-        "Be transparent about the budget for the job, whether it's a flat rate or an hourly rate. Specify how payment will be made and when it will be paid",
+        'Be transparent about the budget for the job, whether you pay per clip, per project, by the hour or by the month',
       render: <JobsCreationStep3 control={control} errors={errors} />,
     },
     {

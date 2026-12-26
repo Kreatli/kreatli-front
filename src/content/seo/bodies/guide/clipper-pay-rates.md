@@ -28,7 +28,7 @@ Two things push any clip up a band: **finding the moments yourself** in a raw mu
 
 ## Hourly rates
 
-Hourly pay is less common for pure clipping, because creators find it harder to budget, but it suits open-ended work like reviewing a back catalog or building caption templates. Creators on Kreatli can post hourly jobs alongside per-clip, per-project, monthly, and yearly ones.
+Hourly pay is less common for pure clipping, because creators find it harder to budget, but it suits open-ended work like reviewing a back catalog or building caption templates. Creators on Kreatli can post hourly jobs alongside per-clip, per-project, and monthly ones.
 
 The useful number is your **effective hourly rate**: what you earn per clip divided by the time it takes, including source review and export.
 
@@ -121,7 +121,7 @@ Roughly $800 to $3,500 or more per month, depending on how many clips per week, 
 
 ### Are these Kreatli's rates?
 
-No. These are market ranges from public rates and freelance norms. On Kreatli Marketplace, each creator sets the pay (per clip, per project, hourly, monthly, or yearly) when posting a job, and payment is arranged directly between creator and clipper.
+No. These are market ranges from public rates and freelance norms. On Kreatli Marketplace, each creator sets the pay (per clip, per project, hourly, or monthly) when posting a job, and payment is arranged directly between creator and clipper.
 
 ### Is per-clip pay or CPM better?
 

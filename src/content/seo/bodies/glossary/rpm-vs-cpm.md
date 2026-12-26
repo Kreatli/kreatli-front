@@ -55,7 +55,7 @@ Separately, the podcast funds a clipping campaign at $2 CPM. A clipper whose cli
 
 ## Where fixed-pay clipping fits
 
-When a creator hires a clipper on **Kreatli Marketplace**, neither RPM nor CPM sets the clipper's pay. The creator sets the pay when posting the job, per clip, per project, hourly, monthly, or yearly, and the clipper delivers files for the creator's own channels. Any RPM those clips generate belongs to the creator. Kreatli does not run CPM campaigns.
+When a creator hires a clipper on **Kreatli Marketplace**, neither RPM nor CPM sets the clipper's pay. The creator sets the pay when posting the job, per clip, per project, hourly, or monthly, and the clipper delivers files for the creator's own channels. Any RPM those clips generate belongs to the creator. Kreatli does not run CPM campaigns.
 
 ## Related terms
 

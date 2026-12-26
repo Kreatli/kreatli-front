@@ -59,7 +59,7 @@ It is a real way to earn, and one big clip can pay far more than a flat fee. The
 
 ### 1. Kreatli Marketplace: fixed pay for finished clips
 
-On **Kreatli Marketplace**, YouTubers, streamers, podcasters and brands post clipping jobs. Each job lists the skills, the schedule and the pay type: per clip, hourly, per project, per month or per year. Clippers apply or list their services.
+On **Kreatli Marketplace**, YouTubers, streamers, podcasters and brands post clipping jobs. Each job lists the skills, the schedule and the pay type: per clip, hourly, per project or per month. Clippers apply or list their services.
 
 The clipper sends finished files, and the creator posts them. Pay is agreed first and is **not based on views**.
 

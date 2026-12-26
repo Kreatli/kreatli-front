@@ -77,6 +77,11 @@ export const VALIDATION_RULES = {
     min: { value: 1, message: 'Enter an amount of at least $1' },
     max: { value: 999999999, message: 'This amount is too high' },
   },
+  CLIPS_PER_MONTH: {
+    required: REQUIRED_MESSAGE,
+    min: { value: 1, message: 'Enter at least 1 clip' },
+    max: { value: 1000, message: 'Enter up to 1,000 clips' },
+  },
   SHORT_TEXT: {
     required: REQUIRED_MESSAGE,
     maxLength: getMaxLength(200),

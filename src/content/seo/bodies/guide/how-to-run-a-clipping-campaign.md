@@ -79,7 +79,7 @@ If you want clips on your own channels, a "campaign" is really a production pipe
 
 1. **Define the scope:** source content, clips per week, platforms, style, turnaround.
 2. **Set the pay:** typically **$15 to $35 per clip** for talking-head or podcast edits and **$50 to $75+** for complex gaming or motion work, or a monthly retainer.
-3. **Post the job:** on Kreatli Marketplace, list the deliverables, pay type (per clip, hourly, per project, per month, or per year), and availability.
+3. **Post the job:** on Kreatli Marketplace, list the deliverables, pay type (per clip, hourly, per project, or per month), and availability.
 4. **Vet and test:** shortlist profiles, review samples, and run a paid test clip.
 5. **Onboard:** share a style guide, templates, and a handoff process.
 6. **Post and measure:** you publish clips and track performance in your own analytics.

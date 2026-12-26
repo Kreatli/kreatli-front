@@ -1,12 +1,19 @@
-import { Input, Select, Selection, SelectItem } from '@nextui-org/react';
+import { Select, Selection, SelectItem, Switch } from '@nextui-org/react';
 import React from 'react';
-import { Control, Controller, FieldErrors, useController } from 'react-hook-form';
-import { NumericFormat } from 'react-number-format';
+import { Control, FieldErrors, useController } from 'react-hook-form';
 
-import { PAYMENT_PREFERENCE_OPTIONS, PAYMENT_TYPE_OPTIONS, PAYMENT_TYPE_SHORTS } from '../../../constants/payment';
+import {
+  PAYMENT_PREFERENCE_OPTIONS,
+  PAYMENT_TYPE_OPTIONS,
+  PAYMENT_TYPE_SHORTS,
+  PAYMENT_TYPES,
+  TYPICAL_RATES,
+} from '../../../constants/payment';
 import { VALIDATION_RULES } from '../../../constants/validationRules';
 import { SelectField } from '../../various/SelectField';
 import { DefaultValues } from './constants';
+import { MoneyField } from './MoneyField';
+import { MonthlyFields } from './MonthlyFields';
 
 interface Props {
   control: Control<DefaultValues>;
@@ -16,6 +23,9 @@ interface Props {
 export const JobsCreationStep3 = ({ control, errors }: Props) => {
   const { field: paymentTypeField } = useController({ control, name: 'paymentType' });
   const { field: paymentPreferencesField } = useController({ control, name: 'paymentPreferences' });
+  const { field: hasTestClipField } = useController({ control, name: 'hasTestClip' });
+
+  const typicalRates = TYPICAL_RATES[paymentTypeField.value];
 
   const handlePaymentPreferencesChange = (keys: Selection) => {
     paymentPreferencesField.onChange(Array.from(keys));
@@ -51,66 +61,46 @@ export const JobsCreationStep3 = ({ control, errors }: Props) => {
           </SelectItem>
         ))}
       </Select>
-      <Controller
-        render={({ field }) => (
-          <NumericFormat
-            value={field.value || ''}
-            onValueChange={({ floatValue }) => field.onChange(floatValue)}
-            onBlur={field.onBlur}
-            customInput={Input}
-            allowNegative={false}
-            thousandSeparator
-            decimalScale={0}
-            prefix="$"
-            min={1}
-            label="Budget from ($)"
-            placeholder="Specify your minimum budget"
-            endContent={
-              <span className="pointer-events-none whitespace-nowrap text-small text-foreground-500">
-                {PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
-              </span>
-            }
-            fullWidth
-            isInvalid={!!errors.paymentValue}
-            errorMessage={errors.paymentValue?.message}
-          />
-        )}
+      <MoneyField
+        control={control}
         name="paymentValue"
-        control={control}
         rules={VALIDATION_RULES.NUMBER}
+        label="Budget from ($)"
+        placeholder="Specify your minimum budget"
+        suffix={PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
       />
-      <Controller
-        render={({ field }) => (
-          <NumericFormat
-            value={field.value || ''}
-            onValueChange={({ floatValue }) => field.onChange(floatValue)}
-            onBlur={field.onBlur}
-            customInput={Input}
-            allowNegative={false}
-            thousandSeparator
-            decimalScale={0}
-            prefix="$"
-            min={1}
-            label="Budget to ($)"
-            placeholder="Specify your maximum budget"
-            endContent={
-              <span className="pointer-events-none whitespace-nowrap text-small text-foreground-500">
-                {PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
-              </span>
-            }
-            fullWidth
-            isInvalid={!!errors.paymentValueTo}
-            errorMessage={errors.paymentValueTo?.message}
-          />
-        )}
-        name="paymentValueTo"
+      <MoneyField
         control={control}
+        name="paymentValueTo"
         rules={{
           ...VALIDATION_RULES.NUMBER,
           validate: (value, { paymentValue }) =>
-            value >= paymentValue || 'Must be greater than or equal to the minimum budget',
+            Number(value) >= paymentValue || 'Must be greater than or equal to the minimum budget',
         }}
+        label="Budget to ($)"
+        placeholder="Specify your maximum budget"
+        suffix={PAYMENT_TYPE_SHORTS[paymentTypeField.value]}
       />
+      {typicalRates && <p className="sm:col-span-2 text-sm text-foreground-500">{typicalRates}</p>}
+      {paymentTypeField.value === PAYMENT_TYPES.PER_MONTH && <MonthlyFields control={control} />}
+      <div className="sm:col-span-2">
+        <Switch color="secondary" isSelected={hasTestClipField.value} onValueChange={hasTestClipField.onChange}>
+          Pay for a test clip first
+        </Switch>
+        <p className="mt-1 text-sm text-foreground-500">
+          Try a clipper on one clip before you commit. You pay them directly: Kreatli doesn&apos;t hold or guarantee the
+          money.
+        </p>
+      </div>
+      {hasTestClipField.value && (
+        <MoneyField
+          control={control}
+          name="testClipPay"
+          rules={VALIDATION_RULES.NUMBER}
+          label="Pay for the test clip ($)"
+          placeholder="For example, $25"
+        />
+      )}
     </div>
   );
 };

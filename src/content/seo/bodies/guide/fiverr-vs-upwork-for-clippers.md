@@ -11,7 +11,7 @@ This guide compares the three from a clipper's point of view: who the buyers are
 | **Focus** | General freelance gigs | Broad freelance contracts | Clipping and short-form editing |
 | **How you get work** | Buyers order your packaged gig | You send proposals to job posts | You apply to clipping jobs creators post |
 | **Buyer intent** | Mixed, many one-off orders | Mixed, many non-clip editing jobs | Creators looking for clips specifically |
-| **Pay structure** | Per order, set by your gig tiers; subscriptions and hourly orders on some gigs | Hourly or fixed price | Set by the creator: per clip, per project, hourly, monthly, or yearly |
+| **Pay structure** | Per order, set by your gig tiers; subscriptions and hourly orders on some gigs | Hourly or fixed price | Set by the creator: per clip, per project, hourly, or monthly |
 | **Payments** | Processed by the platform, with a fee taken from earnings | Processed by the platform, with a service fee | Arranged directly between creator and clipper |
 | **Competition** | High, global, often price-driven | High, with a proposal grind | Smaller pool, all clip-focused |
 
@@ -115,4 +115,4 @@ Kreatli Marketplace takes no cut, because creators pay you directly. As of Decem
 
 ### Does Kreatli pay clippers per view?
 
-No. Creators on Kreatli Marketplace post jobs with pay they set: per clip, per project, hourly, monthly, or yearly. You deliver finished clips and the creator posts them. Per-view clipping campaigns, which pay roughly $0.50 to $3 per 1,000 views, are a separate model.
+No. Creators on Kreatli Marketplace post jobs with pay they set: per clip, per project, hourly, or monthly. You deliver finished clips and the creator posts them. Per-view clipping campaigns, which pay roughly $0.50 to $3 per 1,000 views, are a separate model.

@@ -47,7 +47,7 @@ Mass-posting low-effort clips across many accounts is often called [clip farming
 
 ## Where Kreatli Marketplace fits
 
-Many creators prefer an official clip channel because the audience stays theirs. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per clip, per project, hourly, monthly, or yearly), and hire a clipper who delivers finished clips for the creator's own accounts. Kreatli does not run view-based campaigns. Clippers join free and can browse [clipping jobs](/clipping-jobs) for this kind of work.
+Many creators prefer an official clip channel because the audience stays theirs. On **Kreatli Marketplace**, creators post a job, set the pay when posting (per clip, per project, hourly, or monthly), and hire a clipper who delivers finished clips for the creator's own accounts. Kreatli does not run view-based campaigns. Clippers join free and can browse [clipping jobs](/clipping-jobs) for this kind of work.
 
 ## Related terms
 

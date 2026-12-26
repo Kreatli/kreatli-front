@@ -34,7 +34,7 @@ None of these mean Vyro is a bad fit. They mean you may want a second income str
 
 ### Fixed-pay clipping marketplace: Kreatli Marketplace
 
-**Kreatli Marketplace** is a marketplace where creators hire clippers for agreed pay. Creators post jobs with the pay type (per clip, hourly, per project, per month, or per year), availability, and skills they need. You apply with a cover letter or list your services so creators can find you, then deliver finished clips to the creator, who posts them on their own channels.
+**Kreatli Marketplace** is a marketplace where creators hire clippers for agreed pay. Creators post jobs with the pay type (per clip, hourly, per project, or per month), availability, and skills they need. You apply with a cover letter or list your services so creators can find you, then deliver finished clips to the creator, who posts them on their own channels.
 
 What changes compared with Vyro:
 
@@ -42,7 +42,7 @@ What changes compared with Vyro:
 - **No posting accounts needed.** Your portfolio matters more than your follower count.
 - **Repeat work.** A creator who likes your style tends to come back weekly.
 
-What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (cash, card, bank transfer, PayPal, or crypto), and you agree terms directly. Joining is free, and you can apply once you confirm your email and add a photo and a short bio. You earn points by being active, and they can make your profile more visible.
+What to know going in: there is no viral upside, you have to win jobs, and Kreatli does not process payments or hold escrow. Creators state payment preferences (card, bank transfer, PayPal, Wise, or crypto), and you agree terms directly. Joining is free, and you can apply once you confirm your email and add a photo and a short bio. You earn points by being active, and they can make your profile more visible.
 
 Freelance clips typically pay **$15 to $35** for simple talking-head edits and **$50 to $75 or more** for complex gaming or motion work. Browse open [clipping jobs](/clipping-jobs) to see what creators are posting.
 

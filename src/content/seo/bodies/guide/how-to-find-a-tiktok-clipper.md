@@ -30,7 +30,7 @@ If you search for a TikTok video editor for hire, you'll land in one of these pl
 
 ### Clipping marketplaces
 
-A clipping-focused marketplace saves the most sorting time because everyone there works on short vertical clips. On **Kreatli Marketplace** you can post a job with your pay type (per clip, per project, hourly, monthly, or yearly) and let clippers apply, or browse clipper profiles yourself. Kreatli does not screen clippers for you, so check their samples before you hire.
+A clipping-focused marketplace saves the most sorting time because everyone there works on short vertical clips. On **Kreatli Marketplace** you can post a job with your pay type (per clip, per project, hourly, or monthly) and let clippers apply, or browse clipper profiles yourself. Kreatli does not screen clippers for you, so check their samples before you hire.
 
 ### General freelance sites
 

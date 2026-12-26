@@ -82,7 +82,7 @@ Many creators start with one freelancer and add a second as volume grows. That k
 
 ## Where Kreatli Marketplace fits
 
-On [Kreatli Marketplace](/jobs/create), creators post clipping jobs and hire freelance clippers directly. You set the pay type when you post: per clip, per project, hourly, monthly or yearly. The clipper delivers finished files, and you post them on your own channels. Kreatli doesn't process payments, so you agree the amount and timing directly.
+On [Kreatli Marketplace](/jobs/create), creators post clipping jobs and hire freelance clippers directly. You set the pay type when you post: per clip, per project, hourly or monthly. The clipper delivers finished files, and you post them on your own channels. Kreatli doesn't process payments, so you agree the amount and timing directly.
 
 To write the post, use our [video editor job description](/guides/video-editor-job-description) template or the [clipper job post guide](/guides/how-to-write-a-clipper-job-post). For rates, see [clipper pay rates](/guides/clipper-pay-rates). Thinking about hiring someone full time instead? See [freelance clipper vs in-house editor](/compare/freelance-clipper-vs-in-house-editor).
 
