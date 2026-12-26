@@ -71,6 +71,8 @@ export const FileUploader = <T extends FieldValues>({ control, name, status, rul
   );
 
   const { isDragActive, getRootProps, getInputProps } = useDropzone({
+    // The browser's newer file picker can refuse to open without telling anyone, so a click seems to do nothing.
+    useFsAccessApi: false,
     accept: {
       'image/png': ['.png'],
       'image/jpeg': ['.jpeg', '.jpg'],

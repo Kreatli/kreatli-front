@@ -140,6 +140,8 @@ export const AvatarUploader = <T extends FieldValues>({ control, name, rules, st
   }, [clearSelection, crop, imageDimensions, mutate, previewUrl, selectedFile]);
 
   const { isDragActive, getRootProps, getInputProps } = useDropzone({
+    // The browser's newer file picker can refuse to open without telling anyone, so a click seems to do nothing.
+    useFsAccessApi: false,
     accept: {
       'image/png': ['.png'],
       'image/jpeg': ['.jpeg', '.jpg'],
