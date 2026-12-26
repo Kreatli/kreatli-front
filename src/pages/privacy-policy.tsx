@@ -15,7 +15,7 @@ export default function HomePage() {
       <div className="max-w-screen-lg mx-auto px-6">
         <h1 className="text-2xl font-semibold mb-2">Privacy Policy</h1>
         <p className="text-foreground-500 mb-2">
-          Last updated: January 20, 2024
+          Last updated: December 26, 2026
         </p>
         <p className="text-foreground-500 mb-2">
           This Privacy Policy describes Our policies and procedures on the
@@ -132,10 +132,64 @@ export default function HomePage() {
           not limited to:
         </p>
         <ul className="list-disc list-inside mb-2 text-foreground-500">
-          <li>Email address</li>
-          <li>First name and last name</li>
-          <li>Usage Data</li>
+          <li>
+            <span className="font-semibold">Account details:</span> your email address, name, country and, if
+            you sign up with email, your password, which we store only in scrambled (hashed) form.
+          </li>
+          <li>
+            <span className="font-semibold">Creator profile:</span> your channel link, photo, description and
+            social links. If you give us a YouTube channel, we also store its public details, such as its name,
+            description, country, topics and subscriber, view and video counts.
+          </li>
+          <li>
+            <span className="font-semibold">Clipper profile:</span> your photo, bio, skills, portfolio and
+            social links, sample clips, past work and certificates.
+          </li>
+          <li>
+            <span className="font-semibold">Jobs and applications:</span> the jobs you post, the applications
+            and sample clips you send, who was hired, and reviews.
+          </li>
+          <li>
+            <span className="font-semibold">Messages and posts:</span> chat messages, posts, comments and the
+            files you upload.
+          </li>
+          <li>
+            <span className="font-semibold">Job alerts:</span> your email address, whether you confirmed it, and
+            when we last emailed you. You don&apos;t need an account for this.
+          </li>
+          <li>
+            <span className="font-semibold">Contact form:</span> your name, email address and message.
+          </li>
+          <li>
+            <span className="font-semibold">Usage Data:</span> described below.
+          </li>
         </ul>
+        <h4 className="text-medium font-semibold mt-2 mb-2">Signing in with Google or YouTube</h4>
+        <p className="text-foreground-500 mb-2">
+          If you choose &quot;Continue with Google&quot;, Google sends us your email address, whether it is
+          confirmed, and basic profile details such as your name and picture. We use your email address to find
+          or create your account, and your name to fill in the sign-up form. We never see your Google password.
+        </p>
+        <p className="text-foreground-500 mb-2">
+          If you choose to sign in with YouTube, you also give us read-only access to your YouTube account. We
+          use it once, when you sign up, to read your channel&apos;s details listed above and add them to your
+          profile. We can&apos;t change anything on your channel, and we don&apos;t keep the access Google gives
+          us after you sign in.
+        </p>
+        <p className="text-foreground-500 mb-2">
+          This feature uses YouTube API Services, so the{' '}
+          <Link href="https://www.youtube.com/t/terms" target="_blank" rel="noreferrer">
+            YouTube Terms of Service
+          </Link>{' '}
+          and the{' '}
+          <Link href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">
+            Google Privacy Policy
+          </Link>{' '}
+          also apply. You can remove our access at any time in your{' '}
+          <Link href="https://myaccount.google.com/connections" target="_blank" rel="noreferrer">
+            Google account settings
+          </Link>. To have the details we already stored deleted, contact us.
+        </p>
         <h4 className="text-medium font-semibold mt-2 mb-2">Usage Data</h4>
         <p className="text-foreground-500 mb-2">
           Usage Data is collected automatically when using the Service.
@@ -224,18 +278,8 @@ export default function HomePage() {
             provide You with those services.
           </li>
           <li>
-            <span className="font-semibold">
-              Cookies Policy / Notice Acceptance Cookies
-            </span>
-            Type: Persistent Cookies
-            <br />
-            Administered by: Us
-            <br />
-            Purpose: These Cookies identify if users have accepted the use of
-            cookies on the Website.
-          </li>
-          <li>
             <span className="font-semibold">Functionality Cookies</span>
+            <br />
             Type: Persistent Cookies
             <br />
             Administered by: Us
@@ -246,12 +290,42 @@ export default function HomePage() {
             with a more personal experience and to avoid You having to re-enter
             your preferences every time You use the Website.
           </li>
+          <li>
+            <span className="font-semibold">Analytics and Advertising Cookies</span>
+            <br />
+            Type: Persistent Cookies
+            <br />
+            Administered by: Amplitude, Google and Reddit
+            <br />
+            Purpose: These Cookies show us how people find and use the Website, and whether our adverts work.
+          </li>
         </ul>
         <p className="text-foreground-500 mb-2">
-          For more information about the cookies we use and your choices
-          regarding cookies, please visit our Cookies Policy or the Cookies
-          section of our Privacy Policy.
+          We also use your browser&apos;s local storage, which works like a cookie. It keeps you signed in,
+          saves job drafts, and remembers the first page you visited and the site that sent you here. You can
+          clear it, and block cookies, in your browser settings.
         </p>
+        <h4 className="text-medium font-semibold mt-2 mb-2">Analytics, session recordings and advertising</h4>
+        <ul className="list-disc list-inside mb-2 text-foreground-500">
+          <li>
+            <span className="font-semibold">Amplitude</span> records the pages you visit, what you click and
+            events such as signing up or posting a job. When you are signed in, this is linked to your account
+            ID.
+          </li>
+          <li>
+            <span className="font-semibold">Amplitude session recordings</span> let us replay how a visit
+            looked, so we can find and fix problems. What you type into form fields is hidden, but other text on
+            the page is not. This can include your profile and messages shown in a chat.
+          </li>
+          <li>
+            <span className="font-semibold">Google Analytics and Google Tag Manager</span> measure visits to the
+            Website.
+          </li>
+          <li>
+            <span className="font-semibold">Reddit Pixel</span> tells us, and Reddit, when someone visits or
+            signs up, so we can measure our adverts on Reddit.
+          </li>
+        </ul>
         <h3 className="text-large font-semibold mt-3 mb-2">
           Use of Your Personal Data
         </h3>
@@ -280,13 +354,9 @@ export default function HomePage() {
             other contract with Us through the Service.
           </li>
           <li>
-            <span className="font-semibold">To contact You:</span> To contact
-            You by email, telephone calls, SMS, or other equivalent forms of
-            electronic communication, such as a mobile application&apos;s push
-            notifications regarding updates or informative communications
-            related to the functionalities, products or contracted services,
-            including the security updates, when necessary or reasonable for
-            their implementation.
+            <span className="font-semibold">To contact You</span> by email about your account, jobs, applications,
+            messages and security, and to send job alerts if you turned them on. Every job alert email has an
+            unsubscribe link.
           </li>
           <li>
             <span className="font-semibold">To provide You</span> with news,
@@ -321,9 +391,10 @@ export default function HomePage() {
         </p>
         <ul className="list-disc list-inside mb-2 text-foreground-500">
           <li>
-            <span className="font-semibold">With Service Providers:</span> We
-            may share Your personal information with Service Providers to
-            monitor and analyze the use of our Service, to contact You.
+            <span className="font-semibold">With Service Providers</span> that run parts of the Service for us:
+            Vercel (website hosting), Amazon Web Services (server hosting), Cloudinary (uploaded pictures and
+            files), Google (sign-in, email and analytics), Amplitude (analytics and session recordings) and Reddit
+            (advert measurement).
           </li>
           <li>
             <span className="font-semibold">For business transfers:</span> We
@@ -346,15 +417,21 @@ export default function HomePage() {
             certain products, services or promotions.
           </li>
           <li>
-            <span className="font-semibold">With other users:</span> when You
-            share personal information or otherwise interact in the public areas
-            with other users, such information may be viewed by all users and
-            may be publicly distributed outside. If You interact with other
-            users or register through a Third-Party Social Media Service, Your
-            contacts on the Third-Party Social Media Service may see Your name,
-            profile, pictures and description of Your activity. Similarly, other
-            users will be able to view descriptions of Your activity,
-            communicate with You and view Your profile.
+            <span className="font-semibold">With other users:</span> signed-in members can see your profile, posts
+            and the certificates you choose to share. The creator of a job sees the applications sent to it, and
+            the people in a chat see its messages. Other members can&apos;t see your email address on your
+            profile.
+          </li>
+          <li>
+            <span className="font-semibold">With everyone, when you post a job:</span> while a job is open, anyone
+            can see it without an account, and it can appear in search engines. This includes the job&apos;s text,
+            budget and number of applications, and your name and picture. We automatically hide links, email
+            addresses and international phone numbers in the text, but this can miss some, so please don&apos;t
+            put private details in a job. Search engines may show a copy for a while after the job closes.
+          </li>
+          <li>
+            <span className="font-semibold">Clipper profiles</span> can only be seen by signed-in members. We will
+            tell clippers before that changes.
           </li>
           <li>
             <span className="font-semibold">With Your consent</span>: We may
@@ -411,15 +488,16 @@ export default function HomePage() {
           Personal Data that We have collected about You.
         </p>
         <p className="text-foreground-500 mb-2">
-          Our Service may give You the ability to delete certain information
-          about You from within the Service.
+          You can change most of your profile yourself after signing in. To delete your account, or to get a
+          copy of or correct your data, email us at support@kreatli.com from the address on your account.
         </p>
         <p className="text-foreground-500 mb-2">
-          You may update, amend, or delete Your information at any time by
-          signing in to Your Account, if you have one, and visiting the account
-          settings section that allows you to manage Your personal information.
-          You may also contact Us to request access to, correct, or delete any
-          personal information that You have provided to Us.
+          Depending on where you live, you may also have the right to object to or limit how we use your data,
+          to move it to another service, and to withdraw consent you gave. You can complain to your local data
+          protection authority. In Poland this is the{' '}
+          <Link href="https://uodo.gov.pl/en" target="_blank" rel="noreferrer">
+            Personal Data Protection Office (UODO)
+          </Link>.
         </p>
         <p className="text-foreground-500 mb-2">
           Please note, however, that We may need to retain certain information
