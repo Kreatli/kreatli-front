@@ -12,9 +12,12 @@ import { requestJobApplicationCreation } from '../../../services/job';
 import { Common } from '../../../typings/common';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { Icon } from '../../various/Icon';
+import { BoostField, getCanBoost } from './BoostField';
 
 interface Props {
   jobOfferId: Common.Id;
+  /** Boosts still free on this job. Missing until the API supports them. */
+  boostSlotsLeft?: number;
   onCancel: () => void;
   onSuccess: () => void;
 }
@@ -31,7 +34,7 @@ const DEFAULT_VALUES = {
 
 type DefaultValues = typeof DEFAULT_VALUES;
 
-export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) => {
+export const JobApplicationForm = ({ jobOfferId, boostSlotsLeft, onCancel, onSuccess }: Props) => {
   const {
     control,
     formState: { errors },
@@ -41,21 +44,27 @@ export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) =
   const { fields, append, remove } = useFieldArray({ control, name: 'sampleClips' });
   const { currentUser } = useSession();
   const profileClipsCount = currentUser?.role === 'professional' ? currentUser.clipSamples?.length ?? 0 : 0;
+  const pro = currentUser?.role === 'professional' ? currentUser.pro : undefined;
+  const [wantsBoost, setWantsBoost] = React.useState(false);
+  const isBoosted = wantsBoost && getCanBoost(pro, boostSlotsLeft);
   const pushNotification = useNotifications((state) => state.pushNotification);
 
   const queryClient = useQueryClient();
-  const { mutate, isPending } = useMutation({
+  const { mutate, isPending, isSuccess } = useMutation({
     mutationFn: requestJobApplicationCreation,
-    onSuccess: (jobOffer) => {
+    onSuccess: (jobOffer, [, application]) => {
       pushNotification({
-        message: 'You applied. The creator can now see your profile and message you.',
+        message: application.isBoosted
+          ? 'You applied with a boost. The creator sees it above the others.'
+          : 'You applied. The creator can now see your profile and message you.',
         color: 'success',
         icon: 'success',
       });
-      trackConversion('clipper_applied', { job_offer_id: jobOfferId });
+      trackConversion('clipper_applied', { job_offer_id: jobOfferId, is_boosted: !!application.isBoosted });
       queryClient.refetchQueries({ queryKey: ['user'] });
       queryClient.invalidateQueries({ queryKey: ['job-offers'] });
-      queryClient.setQueryData(['job-offer', jobOfferId], jobOffer);
+      // The reply has no boost count. Keeping it stops the boost box vanishing while the form closes.
+      queryClient.setQueryData(['job-offer', jobOfferId], { ...jobOffer, boostSlotsLeft });
       onSuccess();
     },
     onError: (error: any) => {
@@ -64,11 +73,21 @@ export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) =
         color: 'danger',
         icon: 'error',
       });
+
+      if (isBoosted) {
+        // Someone may have just taken the last boost, or it was used in another tab.
+        setWantsBoost(false);
+        queryClient.refetchQueries({ queryKey: ['user'] });
+        queryClient.refetchQueries({ queryKey: ['job-offer', jobOfferId] });
+      }
     },
   });
 
   const onSubmit = ({ coverLetter, sampleClips }: DefaultValues) => {
-    mutate([jobOfferId, { coverLetter, sampleClips: sampleClips.map(({ url }) => url).filter(Boolean) }]);
+    mutate([
+      jobOfferId,
+      { coverLetter, sampleClips: sampleClips.map(({ url }) => url).filter(Boolean), ...(isBoosted && { isBoosted }) },
+    ]);
   };
 
   return (
@@ -126,6 +145,15 @@ export const JobApplicationForm = ({ jobOfferId, onCancel, onSuccess }: Props) =
           </Button>
         )}
       </div>
+      {pro && boostSlotsLeft !== undefined && (
+        <BoostField
+          pro={pro}
+          slotsLeft={boostSlotsLeft}
+          isSelected={isBoosted}
+          isDisabled={isPending || isSuccess}
+          onChange={setWantsBoost}
+        />
+      )}
       <div className="flex justify-end gap-2 mt-6 mb-2">
         <Button variant="light" color="secondary" onClick={onCancel}>Cancel</Button>
         <Button type="submit" color="secondary" isLoading={isPending}>

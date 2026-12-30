@@ -6,6 +6,7 @@ import { COUNTRY_LABELS } from '../../../constants/countries';
 import { Public } from '../../../typings/public';
 import { User } from '../../../typings/user';
 import { getUserSkills } from '../../../utils/user';
+import { ProBadge } from '../../pro/ProBadge';
 import { Avatar } from '../../various/Avatar';
 import { TierImage } from '../../various/TierImage';
 import styles from './ProfessionalListing.module.scss';
@@ -21,7 +22,8 @@ export const ProfessionalListingCards = ({ cards }: Props) => {
   return (
     <>
       {cards.map((user) => (
-        <Card key={user._id} className={styles.card} isHoverable>
+        <Card key={user._id} className={user.isPro ? styles.proCard : undefined} isHoverable>
+          {user.isPro && <ProBadge isShort className="absolute left-3 top-3 z-20 shadow-medium" />}
           <Avatar
             src={user.avatarUrl}
             name={user.name}

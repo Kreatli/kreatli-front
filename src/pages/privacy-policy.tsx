@@ -3,6 +3,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
 import { PageHead } from '../components/seo/PageHead';
+import { IS_PRO_OPEN } from '../constants/pro';
 
 export default function HomePage() {
   return (
@@ -15,7 +16,7 @@ export default function HomePage() {
       <div className="max-w-screen-lg mx-auto px-6">
         <h1 className="text-2xl font-semibold mb-2">Privacy Policy</h1>
         <p className="text-foreground-500 mb-2">
-          Last updated: December 26, 2026
+          Last updated: December 30, 2026
         </p>
         <p className="text-foreground-500 mb-2">
           This Privacy Policy describes Our policies and procedures on the
@@ -157,6 +158,13 @@ export default function HomePage() {
             <span className="font-semibold">Job alerts:</span> your email address, whether you confirmed it, and
             when we last emailed you. You don&apos;t need an account for this.
           </li>
+          {IS_PRO_OPEN && (
+            <li>
+              <span className="font-semibold">Clipper Pro:</span> if you buy it, whether your plan is active, when
+              it started, renews or ends, which applications you boosted, and the customer and plan numbers Stripe
+              gives us. You type your card details on Stripe&apos;s page. We never get your full card number.
+            </li>
+          )}
           <li>
             <span className="font-semibold">Contact form:</span> your name, email address and message.
           </li>
@@ -403,6 +411,17 @@ export default function HomePage() {
             financing, or acquisition of all or a portion of Our business to
             another company.
           </li>
+          {IS_PRO_OPEN && (
+            <li>
+              <span className="font-semibold">With Stripe, if you buy Clipper Pro:</span> we send Stripe your name,
+              email address and account ID, so it can take your payments. Stripe also uses payment data for its own
+              legal duties and to prevent fraud, as its{' '}
+              <Link href="https://stripe.com/privacy" target="_blank" rel="noreferrer">
+                privacy policy
+              </Link>{' '}
+              explains.
+            </li>
+          )}
           <li>
             <span className="font-semibold">With Affiliates:</span> We may share
             Your information with Our affiliates, in which case we will require
@@ -422,6 +441,13 @@ export default function HomePage() {
             the people in a chat see its messages. Other members can&apos;t see your email address on your
             profile.
           </li>
+          {IS_PRO_OPEN && (
+            <li>
+              <span className="font-semibold">With other users, if you have Clipper Pro:</span> members see a
+              &quot;Pro&quot; badge on your profile, and creators see which of your applications to them are boosted.
+              They can&apos;t see your payments.
+            </li>
+          )}
           <li>
             <span className="font-semibold">With everyone, when you post a job:</span> while a job is open, anyone
             can see it without an account, and it can appear in search engines. This includes the job&apos;s text,
@@ -450,6 +476,12 @@ export default function HomePage() {
           your data to comply with applicable laws), resolve disputes, and
           enforce our legal agreements and policies.
         </p>
+        {IS_PRO_OPEN && (
+          <p className="text-foreground-500 mb-2">
+            If you buy Clipper Pro, we keep payment records for as long as tax and accounting law requires, even if you
+            delete your account.
+          </p>
+        )}
         <p className="text-foreground-500 mb-2">
           The Company will also retain Usage Data for internal analysis
           purposes. Usage Data is generally retained for a shorter period of

@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next';
 import React from 'react';
 import { useForm } from 'react-hook-form';
 
+import { ARE_PROMOTIONS_OPEN } from '../../../constants/promotion';
 import { useNotifications } from '../../../hooks/useNotifications';
 import { useSession } from '../../../hooks/useSession';
 import { trackConversion } from '../../../lib/analytics';
@@ -26,7 +27,17 @@ import { JobsCreationStep5 } from './JobsCreationStep5';
 const FIELDS_BY_STEP = [
   ['title', 'shortDescription', 'description'],
   ['skills', 'platforms', 'niches'],
-  ['paymentType', 'paymentPreferences', 'paymentValue', 'paymentValueTo', 'clipsPerMonth', 'turnaround', 'testClipPay'],
+  [
+    'paymentType',
+    'paymentPreferences',
+    'paymentValue',
+    'paymentValueTo',
+    'clipsPerMonth',
+    'turnaround',
+    'testClipPay',
+    'maxPayPerClip',
+    'minViews',
+  ],
   ['availability', 'availabilityDuration', 'location'],
   ['additionalInformation'],
 ] as const;
@@ -128,7 +139,7 @@ export const JobsCreation = () => {
 
   const { mutate, isPending, isSuccess } = useMutation({
     mutationFn: requestJobOfferCreation,
-    onSuccess: () => {
+    onSuccess: (jobOffer) => {
       pushNotification({
         message: 'Your job is live for the next 30 days',
         color: 'success',
@@ -141,7 +152,11 @@ export const JobsCreation = () => {
       }
 
       queryClient.refetchQueries({ queryKey: ['user'] });
-      router.push(`/profile/${currentUserId}/jobs`);
+      router.push({
+        pathname: `/profile/${currentUserId}/jobs`,
+        // My jobs offers to promote the job they just posted.
+        query: ARE_PROMOTIONS_OPEN ? { posted: jobOffer._id } : {},
+      });
     },
     onError: (error) => {
       trackConversion('job_create_failed', { reason: getErrorMessage(error) });

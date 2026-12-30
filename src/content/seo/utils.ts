@@ -1,3 +1,4 @@
+import { IS_PRO_OPEN } from '../../constants/pro';
 import { SEO_PAGES } from './registry';
 import { SeoPage, SeoPageType } from './types';
 
@@ -43,6 +44,7 @@ export const estimateReadTimeMinutes = (body: string): number => {
 export const STATIC_SITE_PATHS = [
   '/',
   '/clipping-jobs',
+  ...(IS_PRO_OPEN ? ['/pro'] : []),
   '/tools',
   '/tools/clipping-earnings-calculator',
   '/tools/clipping-campaign-cost-calculator',

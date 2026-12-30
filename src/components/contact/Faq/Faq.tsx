@@ -1,6 +1,8 @@
 import { Accordion, AccordionItem } from '@nextui-org/react';
 import React from 'react';
 
+import { IS_PRO_OPEN, PRO_BOOSTS_PER_MONTH, PRO_PRICE_USD } from '../../../constants/pro';
+
 export const faqItems = [
   {
     question: 'How do I join Kreatli Marketplace?',
@@ -12,7 +14,7 @@ export const faqItems = [
   },
   {
     question: 'Does it cost anything to post a job or apply?',
-    answer: 'No. Posting a job, applying and chatting are free. Creators can post as many jobs as they like. There is a monthly limit on applications and connection requests, which grows as you move up the tiers.',
+    answer: `No. Posting a job, applying and chatting are free. Creators can post as many jobs as they like. There is a monthly limit on applications and connection requests, which grows as you move up the tiers.${IS_PRO_OPEN ? ' Clippers can also buy Clipper Pro, which is optional.' : ''}`,
   },
   {
     question: 'How do I find work as a clipper?',
@@ -24,7 +26,7 @@ export const faqItems = [
   },
   {
     question: 'What are tiers?',
-    answer: 'Tiers show how active you are on Kreatli Marketplace. You earn points for things like posting, applying and completing jobs. Higher tiers raise your monthly limits and make your profile or jobs more visible.',
+    answer: 'Tiers show how active you are on Kreatli Marketplace. You earn points for things like posting, applying and completing jobs. Higher tiers raise your monthly limits, and clippers with more points show higher in the clipper search.',
   },
   {
     question: 'Can I buy points?',
@@ -34,10 +36,26 @@ export const faqItems = [
     question: 'Is my personal information safe on Kreatli Marketplace?',
     answer: 'Absolutely. We prioritize the security and privacy of our users. Your personal information is kept confidential and is only used for platform-related interactions within the clipping marketplace.',
   },
-  {
-    question: 'What is Kreatli Marketplace Premium?',
-    answer: 'A paid plan we are working on. It is not available yet, and you do not need it to post jobs or apply.',
-  },
+  ...(IS_PRO_OPEN
+    ? [
+      {
+        question: 'What is Clipper Pro?',
+        answer:
+          `An optional plan for clippers that costs $${PRO_PRICE_USD} a month. You get ${PRO_BOOSTS_PER_MONTH} ` +
+          'boosted applications a month, shown above the others with a "Boosted" label, a "Pro" badge, and a review ' +
+          'of your profile and clips when you join. You do not need it to apply or get hired. Cancel at any time.',
+      },
+      {
+        question: 'Do "Pro" and "Boosted" mean Kreatli recommends a clipper?',
+        answer: 'No. They mean the clipper pays for Clipper Pro. Look at their clips and reviews as you would for anyone else.',
+      },
+    ]
+    : [
+      {
+        question: 'What is Kreatli Marketplace Premium?',
+        answer: 'A paid plan we are working on. It is not available yet, and you do not need it to post jobs or apply.',
+      },
+    ]),
 ];
 
 export const Faq = () => {

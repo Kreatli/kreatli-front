@@ -54,6 +54,7 @@ export namespace Api {
     | '/professional/:id/job-applications'
     | '/professional/job-applications'
     | '/professionals'
+    | '/promotions/availability'
     | '/members'
     | '/rejected-users'
     | '/unverified-users'
@@ -89,6 +90,7 @@ export namespace Api {
     | '/job-offer/:id/application/:id/reject'
     | '/job-offer/:id/cancel'
     | '/job-offer/:id/complete'
+    | '/job-offer/:id/promotion'
     | '/job-offer/:id/renew'
     | '/job-offer/:id/review'
     | '/notifications/mark-all-read'
@@ -96,6 +98,8 @@ export namespace Api {
     | '/post/:id/comment'
     | '/post/:id/comment/:id/like'
     | '/post/:id/like'
+    | '/pro/checkout'
+    | '/pro/portal'
     | '/unverified-users/:id/accept'
     | '/unverified-users/:id/reject'
     | '/unverified-users/reject'
@@ -188,6 +192,11 @@ export namespace Api {
     '/professionals': {
       professionals: User.Professional[];
       professionalsCount: number;
+    };
+    '/promotions/availability': {
+      slotsLeft: number;
+      /** When a spot next frees up. Only sent when none are left. */
+      nextFreeAt?: string;
     };
     '/job-offer/:id': Job.Offer;
     '/job-offer/:id/others': Job.Offer[];
@@ -298,11 +307,15 @@ export namespace Api {
     '/job-offer/:id/application': {
       coverLetter: string;
       sampleClips?: string[];
+      isBoosted?: boolean;
     };
     '/job-alerts': { email: string };
     '/job-alerts/confirm': { token: string };
     '/job-alerts/unsubscribe': { token: string };
     '/job-offer/:id/complete': Job.OfferReviewPayload;
+    '/job-offer/:id/promotion': {};
+    '/pro/checkout': {};
+    '/pro/portal': {};
     '/job-offer/:id/review': Job.OfferReviewPayload;
     '/post': Feed.PostPayload;
     '/post/:id/like': {};
@@ -374,6 +387,9 @@ export namespace Api {
     '/job-offer/:id/cancel': Job.Offer;
     '/job-offer/:id/renew': Job.Offer;
     '/job-offer/:id/complete': Job.Offer;
+    '/job-offer/:id/promotion': { url: string };
+    '/pro/checkout': { url: string };
+    '/pro/portal': { url: string };
     '/job-offer/:id/review': Job.Offer;
     '/job-offer/:id/application': Job.Offer;
     '/job-offer/:id/application/:id/reject': Job.Offer;

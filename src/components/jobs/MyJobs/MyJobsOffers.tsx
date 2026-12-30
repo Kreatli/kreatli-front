@@ -14,6 +14,7 @@ import { canPostJobs } from '../../../utils/canPostJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { Icon } from '../../various/Icon';
+import { PromotionNotice } from '../JobPromotion';
 import styles from './MyJobs.module.scss';
 import { MyJobsOffer } from './MyJobsOffer';
 import { MyJobsSkeleton } from './MyJobsSkeleton';
@@ -135,6 +136,7 @@ export const MyJobsOffers = () => {
           </Button>
         </ProfileUnverifiedTooltip>
       </div>
+      <PromotionNotice onPromoted={refetch} />
       <Tabs
         aria-label="My jobs"
         selectedKey={selectedTab}

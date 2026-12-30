@@ -3,11 +3,11 @@ import { useQuery } from '@tanstack/react-query';
 import NextLink from 'next/link';
 import React from 'react';
 
-import { VISITOR_JOBS_LIMIT } from '../../../constants/visitorJobs';
 import { useSession } from '../../../hooks/useSession';
 import { requestPublicJobOffers } from '../../../services/public';
 import { Public } from '../../../typings/public';
 import { setPostAuthRedirect } from '../../../utils/postAuthRedirect';
+import { getShortJobList } from '../../../utils/promotedJobs';
 import { JobCard } from '../JobCard';
 
 interface Props {
@@ -20,7 +20,7 @@ export const LatestJobs = ({ initialJobs }: Props) => {
   const { isSignedIn } = useSession();
   // The page itself is rebuilt every few minutes; this shows a job that was posted or closed since then.
   const { data } = useQuery({ queryKey: ['public-job-offers'], queryFn: () => requestPublicJobOffers() });
-  const jobs = (data?.jobOffers ?? initialJobs).slice(0, VISITOR_JOBS_LIMIT);
+  const jobs = getShortJobList(data?.jobOffers ?? initialJobs);
 
   if (jobs.length === 0) {
     return null;

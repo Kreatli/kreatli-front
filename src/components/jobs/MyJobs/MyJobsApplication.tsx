@@ -11,6 +11,7 @@ import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { ClipSamples } from '../../profile/ClipSamples';
 import { Icon } from '../../various/Icon';
 import { Rating } from '../../various/Rating';
+import { hasActiveBoost } from '../JobApplications/sortByBoost';
 import { JobCard } from '../JobCard';
 import { JobReviewModal } from '../JobReviewModal';
 
@@ -90,14 +91,21 @@ export const MyJobsApplication = ({ jobOffer, onCancel, onComplete }: Props) => 
 
   const cardHeader = (
     <div className="flex items-center justify-between h-[32px] -mt-2 mb-2">
-      <Chip
-        radius="sm"
-        size="sm"
-        variant="flat"
-        color={chipColor}
-      >
-        {chipLabel}
-      </Chip>
+      <div className="flex items-center gap-2">
+        <Chip
+          radius="sm"
+          size="sm"
+          variant="flat"
+          color={chipColor}
+        >
+          {chipLabel}
+        </Chip>
+        {hasActiveBoost(jobApplication) && (
+          <Chip radius="sm" size="sm" variant="bordered" color="secondary">
+            Boosted
+          </Chip>
+        )}
+      </div>
       {dropdownMenu.length > 0 && (
         <Dropdown isDisabled={isCanceling}>
           <DropdownTrigger>

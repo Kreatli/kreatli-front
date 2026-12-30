@@ -77,6 +77,11 @@ export const VALIDATION_RULES = {
     min: { value: 1, message: 'Enter an amount of at least $1' },
     max: { value: 999999999, message: 'This amount is too high' },
   },
+  RATE_PER_1000_VIEWS: {
+    required: REQUIRED_MESSAGE,
+    min: { value: 0.01, message: 'Enter an amount above $0' },
+    max: { value: 1000, message: 'Enter the rate for 1,000 views, up to $1,000' },
+  },
   CLIPS_PER_MONTH: {
     required: REQUIRED_MESSAGE,
     min: { value: 1, message: 'Enter at least 1 clip' },

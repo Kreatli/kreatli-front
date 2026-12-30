@@ -1,7 +1,8 @@
 let initPromise: Promise<void> | null = null;
 
 export function initAmplitude(): Promise<void> {
-  if (typeof window === 'undefined') {
+  // Previews with sample data turn analytics off, so test clicks don't end up in the real numbers.
+  if (typeof window === 'undefined' || process.env.NEXT_PUBLIC_DISABLE_ANALYTICS === 'true') {
     return Promise.resolve();
   }
 

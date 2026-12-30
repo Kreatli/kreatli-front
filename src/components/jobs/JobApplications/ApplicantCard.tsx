@@ -14,6 +14,7 @@ import { ClipSamples } from '../../profile/ClipSamples';
 import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { JobApplicationButtons } from './JobApplicationButtons';
+import { hasActiveBoost } from './sortByBoost';
 
 interface Props {
   application: Job.Application;
@@ -68,9 +69,16 @@ export const ApplicantCard = ({ application, jobOfferId, jobOfferStatus, onRejec
           </Link>
           <p className="text-tiny text-foreground-500">Applied {formatRelativeTime(creationDate)}</p>
         </div>
-        <Chip size="sm" variant="flat" color={JOB_APPLICATION_STATUS_COLORS[status]}>
-          {JOB_APPLICATION_STATUS_LABELS[status]}
-        </Chip>
+        <div className="flex flex-col items-end gap-1">
+          <Chip size="sm" variant="flat" color={JOB_APPLICATION_STATUS_COLORS[status]}>
+            {JOB_APPLICATION_STATUS_LABELS[status]}
+          </Chip>
+          {hasActiveBoost(application) && (
+            <Chip size="sm" variant="bordered" color="secondary">
+              Boosted
+            </Chip>
+          )}
+        </div>
       </div>
       <dl className="flex flex-col gap-3">
         <Row label="Rating">{getRating(professional.rating)}</Row>

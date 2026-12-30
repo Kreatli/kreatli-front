@@ -14,6 +14,8 @@ export namespace Job {
     applicationsCount: number;
     availability: Availability.Type;
     availabilityDuration?: Availability.ProjectBase;
+    /** Only for clippers. Missing until the API supports boosts. */
+    boostSlotsLeft?: number;
     creationDate: Date;
     creator: User.ShortInfoCreator;
     description: string;
@@ -33,6 +35,16 @@ export namespace Job {
     turnaround?: Payment.Turnaround;
     /** What the creator pays for one test clip. Missing when there is no paid test. */
     testClipPay?: number;
+    /** Per-view jobs only. The most one clip can earn. */
+    maxPayPerClip?: number;
+    /** Per-view jobs only. Views a clip needs before it pays anything. */
+    minViews?: number;
+    /** The creator paid to show this job above the others. */
+    isPromoted?: boolean;
+    /** Only the job's creator gets this. */
+    promotedUntil?: string;
+    /** Counted since the promotion started. Only the job's creator gets this. */
+    promotionStats?: { views: number; applications: number };
     platforms?: Clipping.Platform[];
     reviews: {
       creator: Review | null;
@@ -48,6 +60,8 @@ export namespace Job {
     _id: Common.Id;
     creationDate: Date;
     coverLetter: string;
+    /** The clipper used a Clipper Pro boost on this application. Missing until the API supports boosts. */
+    isBoosted?: boolean;
     professional: User.Applicant;
     sampleClips?: string[];
     status: 'pending' | 'hired' | 'rejected' | 'canceled';
@@ -68,9 +82,13 @@ export namespace Job {
     | 'applications'
     | 'creator'
     | 'applicationsCount'
+    | 'boostSlotsLeft'
     | 'creationDate'
     | 'expiresAt'
     | 'isExpired'
+    | 'isPromoted'
+    | 'promotedUntil'
+    | 'promotionStats'
     | 'status'
     | 'hiredProfessional'
     | 'reviews'

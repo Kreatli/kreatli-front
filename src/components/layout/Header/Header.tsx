@@ -23,6 +23,7 @@ import { useRouter } from 'next/router';
 import React from 'react';
 
 import LogoIcon from '../../../assets/images/logo.svg';
+import { IS_PRO_OPEN } from '../../../constants/pro';
 import { useLocalStorage } from '../../../hooks/useLocalStorage';
 import { useSession } from '../../../hooks/useSession';
 import { useSignUpCreatorModal } from '../../../hooks/useSignUpCreatorModal';
@@ -141,6 +142,11 @@ export const Header = () => {
     },
   ];
 
+  const proStatus = currentUser?.role === 'professional' ? currentUser.pro?.status : undefined;
+  const isProMember = proStatus === 'active' || proStatus === 'past_due';
+  // Members can always get to their plan, even if Pro is closed to new ones.
+  const hasProLink = isProMember || (IS_PRO_OPEN && currentUser?.role === 'professional');
+
   const signedSections = [
     [
       {
@@ -177,11 +183,19 @@ export const Header = () => {
       },
     ],
     [
-      {
-        label: 'Kreatli Marketplace Premium',
-        key: 'kreatli-premium',
-        description: 'Coming soon',
-      },
+      hasProLink
+        ? {
+            as: NextLink,
+            href: '/pro',
+            label: 'Clipper Pro',
+            key: 'clipperPro',
+            description: isProMember ? 'See your boosts and plan' : 'Get your applications seen first',
+          }
+        : {
+            label: 'Kreatli Marketplace Premium',
+            key: 'kreatli-premium',
+            description: 'Coming soon',
+          },
       ...commonItems,
       {
         label: 'Sign out',

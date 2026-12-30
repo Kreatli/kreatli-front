@@ -14,7 +14,7 @@ This page covers both sides: clippers looking for work, and creators looking to 
 | Freelancer fees | Kreatli does not process payments, so it takes no cut of pay | Variable service fee of 0% to 15% per contract (as of December 2026) |
 | Pay types | Per clip, per project, hourly, or monthly | Hourly or fixed-price contracts |
 | Payment handling | Agreed directly between creator and clipper | Processed through Upwork |
-| Visibility boosts | Points earned by being active, not sold | Paid plans and boosted proposals |
+| Visibility boosts | Points you earn by being active, plus an optional $9 a month plan with 3 boosted applications | Paid plans and boosted proposals |
 | Best for | Clippers and creators focused on short-form | Broad freelance work beyond clipping |
 
 ## Finding clipping jobs on Upwork: what clippers run into
@@ -67,6 +67,7 @@ Kreatli Marketplace is built around short-form clipping, so the jobs you see are
 - **Apply without paying per application.** There are no Connects.
 - **Get paid directly** by the creator, using methods like PayPal, bank transfer, or crypto. Kreatli does not process payments or take a cut.
 - **Get seen by being active.** You earn points for things like applying and completing jobs, and they can make your profile more visible.
+- **Pay for a boost only if you want one.** [Clipper Pro](/pro) costs $9 a month and shows 3 of your applications a month above the others, with a "Boosted" label. You don't need it to apply or get hired.
 
 If you are new, start with [how to become a clipper](/guides/how-to-become-a-clipper), and use the [clipping earnings calculator](/tools/clipping-earnings-calculator) to see what a client load could pay. For typical rates, see [how much clippers make](/guides/how-much-do-clippers-make).
 
@@ -104,7 +105,7 @@ As of December 2026, Upwork charges freelancers a variable service fee of 0% to 
 
 ### Do I need Connects or credits to apply on Kreatli?
 
-No. Clippers can sign up and apply to clipping jobs for free. There is nothing to buy to boost your visibility either: you earn points by being active.
+No. Clippers can sign up and apply to clipping jobs for free. You can pay $9 a month for Clipper Pro, which shows 3 of your applications a month above the others. It's optional, and creators see every application either way.
 
 ### Can I use Upwork and Kreatli at the same time?
 

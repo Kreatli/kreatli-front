@@ -8,7 +8,14 @@ export namespace Public {
   export interface JobOffer
     extends Omit<
       Job.Offer,
-      'additionalInformation' | 'applications' | 'creator' | 'hasApplied' | 'hiredProfessional' | 'reviews'
+      | 'additionalInformation'
+      | 'applications'
+      | 'creator'
+      | 'hasApplied'
+      | 'hiredProfessional'
+      | 'promotedUntil'
+      | 'promotionStats'
+      | 'reviews'
     > {
     creator: Pick<User.ShortInfoCreator, 'avatarUrl' | 'name' | 'tier'>;
   }
@@ -16,7 +23,17 @@ export namespace Public {
   export interface Professional
     extends Pick<
       User.Professional,
-      '_id' | 'avatarUrl' | 'country' | 'description' | 'isVerified' | 'name' | 'role' | 'skillLevels' | 'skills' | 'tier'
+      | '_id'
+      | 'avatarUrl'
+      | 'country'
+      | 'description'
+      | 'isPro'
+      | 'isVerified'
+      | 'name'
+      | 'role'
+      | 'skillLevels'
+      | 'skills'
+      | 'tier'
     > {
     experiences: Omit<User.Professional['experiences'][number], 'companyUrl'>[];
     clipSamplesCount?: number;

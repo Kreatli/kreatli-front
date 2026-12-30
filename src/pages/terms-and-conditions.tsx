@@ -1,7 +1,9 @@
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
+import { ProTerms } from '../components/pro/ProTerms';
 import { PageHead } from '../components/seo/PageHead';
+import { IS_PRO_OPEN } from '../constants/pro';
 
 export default function HomePage() {
   return (
@@ -228,6 +230,8 @@ export default function HomePage() {
           accuracy; nor do we promise to ensure that the website remains available or that the material on the website
           is kept up to date.
         </p>
+
+        {IS_PRO_OPEN && <ProTerms />}
 
         <h2 className="text-xl font-semibold mt-4 mb-2">Disclaimer</h2>
 

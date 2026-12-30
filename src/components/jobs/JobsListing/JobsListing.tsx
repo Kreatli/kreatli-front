@@ -4,7 +4,6 @@ import { useInfiniteQuery } from '@tanstack/react-query';
 import NextLink from 'next/link';
 import React from 'react';
 
-import { VISITOR_JOBS_LIMIT } from '../../../constants/visitorJobs';
 import { useBodyScroll } from '../../../hooks/useBodyScroll';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useDebounce } from '../../../hooks/useDebounce';
@@ -16,6 +15,7 @@ import { Api } from '../../../typings/api';
 import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
 import { canPostJobs } from '../../../utils/canPostJobs';
+import { getShortJobList, hasActivePromotion, pinPromotedJobs } from '../../../utils/promotedJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { GuestActions } from '../../various/GuestActions';
@@ -101,8 +101,9 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
   const cards = React.useMemo(() => {
     const jobOffers = data?.pages.flatMap((page) => page.jobOffers) ?? [];
 
-    return isSignedIn ? jobOffers : jobOffers.slice(0, VISITOR_JOBS_LIMIT);
+    return isSignedIn ? pinPromotedJobs(jobOffers) : getShortJobList(jobOffers);
   }, [data?.pages, isSignedIn]);
+  const hasPromotedJobs = cards.some(hasActivePromotion);
   const jobsCount = data?.pages[0]?.jobOffersCount ?? 0;
 
   const { setIsScrollDisabled } = useBodyScroll();
@@ -172,7 +173,10 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         <div className="mb-6">
           <h1 className="text-3xl font-semibold mb-2">Open jobs from creators</h1>
           {!currentUser && (
-            <p className="text-foreground-500">These are the newest ones. Sign up free to see every open job and apply.</p>
+            <p className="text-foreground-500">
+              {hasPromotedJobs ? 'These are some of them.' : 'These are the newest ones.'} Sign up free to see every open
+              job and apply.
+            </p>
           )}
         </div>
         <div className="flex gap-4 mb-6">
@@ -228,6 +232,9 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
           </div>
         ) : (
           <LazyList isLoading={isFetchingNextPage} hasMore={isSignedIn && hasNextPage} onLoadMore={fetchNextPage}>
+            {hasPromotedJobs && (
+              <p className="mb-3 text-sm text-foreground-500">Promoted jobs paid to be shown first.</p>
+            )}
             <div className={styles.cards}>
               {cards.map((card) => (
                 <JobCard key={card._id} jobOffer={card} />
@@ -239,7 +246,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
         {!isSignedIn && !isSessionLoading && (
           <div className="mt-6">
             <GuestActions
-              label={jobsCount > VISITOR_JOBS_LIMIT ? `Sign up free to see all ${jobsCount} jobs` : 'Sign up free to apply'}
+              label={jobsCount > cards.length ? `Sign up free to see all ${jobsCount} jobs` : 'Sign up free to apply'}
               accountType="professional"
               returnTo="/jobs"
             />

@@ -10,6 +10,7 @@ import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
 import { User } from '../../../typings/user';
 import { formatRelativeTime } from '../../../utils/dates';
+import { hasActivePromotion } from '../../../utils/promotedJobs';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { Avatar } from '../../various/Avatar';
 import { BottomBar } from '../../various/BottomBar';
@@ -20,6 +21,7 @@ import { TierImage } from '../../various/TierImage';
 import { JobApplicationModal } from '../JobApplicationModal';
 import { JobFeatures } from '../JobFeatures';
 import { JobOthers } from '../JobOthers';
+import { PromotedLabel } from '../JobPromotion/PromotedLabel';
 import { SimilarJobs } from '../SimilarJobs';
 import styles from './JobPage.module.scss';
 
@@ -45,6 +47,7 @@ export const JobPage = (props: Props) => {
   const { _id: creatorId, youtube } = creator as Partial<User.ShortInfoCreator>;
   const additionalInformation =
     'additionalInformation' in memberDetails ? memberDetails.additionalInformation : undefined;
+  const boostSlotsLeft = 'boostSlotsLeft' in memberDetails ? memberDetails.boostSlotsLeft : undefined;
   const hasApplied = 'hasApplied' in memberDetails && memberDetails.hasApplied;
 
   const isMobile = useBreakpointValue({ SM: false }, true);
@@ -130,9 +133,12 @@ export const JobPage = (props: Props) => {
               )}
             </p>
           )}
-          <p className="text-sm text-foreground-500" suppressHydrationWarning>
-            Posted {relativeCreationDate}
-          </p>
+          <div className="mb-2 flex items-center gap-2">
+            {hasActivePromotion(props) && <PromotedLabel />}
+            <p className="text-sm text-foreground-500" suppressHydrationWarning>
+              Posted {relativeCreationDate}
+            </p>
+          </div>
           <h1 className="text-2xl font-semibold mb-2">{title}</h1>
           <JobFeatures jobOffer={props} />
           <div className={styles.tags}>
@@ -160,6 +166,7 @@ export const JobPage = (props: Props) => {
           jobOfferId={id}
           title={title}
           shortDescription={shortDescription}
+          boostSlotsLeft={boostSlotsLeft}
           onClose={onClose}
         />
       )}

@@ -11,6 +11,7 @@ import { Icon } from '../../various/Icon';
 import { Rating } from '../../various/Rating';
 import { JobApplications } from '../JobApplications';
 import { JobCard } from '../JobCard';
+import { CloseJobModal, JobPromotion } from '../JobPromotion';
 import { JobReviewModal } from '../JobReviewModal';
 
 interface Props {
@@ -34,11 +35,13 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
   ));
   const hiredProfessional = hiredApplication?.professional;
   const { isOpen, onOpen, onClose } = useDisclosure();
+  const { isOpen: isCloseOpen, onOpen: onCloseOpen, onClose: onCloseClose } = useDisclosure();
   const { pushNotification } = useNotifications();
 
   const { mutate: mutateCancel, isPending: isCanceling } = useMutation({
     mutationFn: requestJobOfferCancel,
     onSuccess: () => {
+      onCloseClose();
       onCancel?.();
       pushNotification({
         message: 'The job was closed',
@@ -66,7 +69,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
 
   const handleAction = () => {
     if (isPosted) {
-      return mutateCancel(jobOffer._id);
+      return jobOffer.isPromoted ? onCloseOpen() : mutateCancel(jobOffer._id);
     }
 
     onOpen();
@@ -146,6 +149,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
           </Button>
         </div>
       )}
+      {isPosted && <JobPromotion jobOffer={jobOffer} />}
       {jobOffer.applications.length > 0
         ? (
           <JobApplications
@@ -177,6 +181,12 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
         hideCreator
         header={cardHeader}
         footer={cardFooter}
+      />
+      <CloseJobModal
+        isLoading={isCanceling}
+        isOpen={isCloseOpen}
+        onClose={onCloseClose}
+        onConfirm={() => mutateCancel(jobOffer._id)}
       />
       {shouldShowReviewModal && (
         <JobReviewModal

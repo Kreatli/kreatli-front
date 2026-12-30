@@ -16,6 +16,8 @@ interface Props {
     | 'availabilityDuration'
     | 'clipsPerMonth'
     | 'location'
+    | 'maxPayPerClip'
+    | 'minViews'
     | 'niches'
     | 'paymentType'
     | 'paymentValue'
@@ -28,6 +30,8 @@ interface Props {
 
 // Budgets are whole dollars, so "$1 – $130" and not "$1.00 – $130.00".
 const paymentFormatter = new Intl.NumberFormat('en', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 });
+// Per-view rates have cents, so "$1.50" and not "$1.5".
+const rateFormatter = new Intl.NumberFormat('en', { style: 'currency', currency: 'USD' });
 
 export const JobFeatures = ({ jobOffer }: Props) => {
   const {
@@ -35,6 +39,8 @@ export const JobFeatures = ({ jobOffer }: Props) => {
     availabilityDuration,
     clipsPerMonth,
     location,
+    maxPayPerClip,
+    minViews,
     niches,
     paymentType,
     paymentValue,
@@ -44,10 +50,12 @@ export const JobFeatures = ({ jobOffer }: Props) => {
     turnaround,
   } = jobOffer;
 
+  const hasCents = !Number.isInteger(paymentValue) || !Number.isInteger(paymentValueTo);
+  const amountFormatter = hasCents ? rateFormatter : paymentFormatter;
   const payment =
     paymentValue === paymentValueTo
-      ? paymentFormatter.format(paymentValue)
-      : paymentFormatter.formatRange(paymentValue, paymentValueTo);
+      ? amountFormatter.format(paymentValue)
+      : amountFormatter.formatRange(paymentValue, paymentValueTo);
 
   const availabilityTitle = availabilityDuration
     ? `${AVAILABILITY_LABELS[availability]} (${DURATION_LABELS[availabilityDuration]})`
@@ -56,6 +64,8 @@ export const JobFeatures = ({ jobOffer }: Props) => {
   const paymentDetails = [
     clipsPerMonth && `${clipsPerMonth} ${clipsPerMonth === 1 ? 'clip' : 'clips'}`,
     turnaround && `${TURNAROUND_LABELS[turnaround]} turnaround`,
+    maxPayPerClip && `up to ${paymentFormatter.format(maxPayPerClip)} a clip`,
+    minViews && `pays from ${minViews.toLocaleString('en')} views`,
   ].filter(Boolean);
 
   const source = [

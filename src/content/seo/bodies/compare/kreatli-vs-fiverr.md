@@ -99,7 +99,7 @@ As of December 2026, Fiverr keeps 20% of each order from the seller, and buyers 
 
 ### Does Kreatli take a cut of what I pay my clipper?
 
-No. Kreatli does not process payments, so payment goes directly from the creator to the clipper using the methods you agree on. Clippers do not pay to apply or to be seen.
+No. Kreatli does not process payments, so payment goes directly from the creator to the clipper using the methods you agree on. Clippers apply for free. They can choose to pay for Clipper Pro, which shows some of their applications higher. Those have a "Boosted" label, so you can tell.
 
 ### Is it safe to pay a clipper outside a platform?
 

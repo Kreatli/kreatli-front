@@ -4,6 +4,7 @@ import React from 'react';
 import { COUNTRY_LABELS } from '../../../constants/countries';
 import { SKILL_LABELS_FOR_PROFESSIONAL, SKILL_LEVEL_LABELS } from '../../../constants/skills';
 import { Public } from '../../../typings/public';
+import { ProBadge } from '../../pro/ProBadge';
 import { Avatar } from '../../various/Avatar';
 import { GuestActions } from '../../various/GuestActions';
 import { Tag } from '../../various/Tag';
@@ -23,6 +24,7 @@ export const PublicProfessionalProfile = ({ professional }: Props) => {
     description,
     experiences,
     hasPortfolio,
+    isPro,
     isVerified,
     name,
     skillLevels,
@@ -46,7 +48,8 @@ export const PublicProfessionalProfile = ({ professional }: Props) => {
         <div className="flex-1">
           <h1 className="text-3xl font-semibold">
             {name}
-            <TierImage tier={tier} className="w-10 h-10" isInline />
+            <TierImage tier={tier} className="w-10 h-10" isInline />{' '}
+            {isPro && <ProBadge className="align-middle" />}
           </h1>
           <p className="text-small text-foreground-500">{COUNTRY_LABELS[country]}</p>
         </div>

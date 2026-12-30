@@ -3,6 +3,7 @@ import React from 'react';
 
 import { requestCreatorJobs } from '../../../services/creator';
 import { Common } from '../../../typings/common';
+import { pinPromotedJobs } from '../../../utils/promotedJobs';
 import { JobCard } from '../../jobs/JobCard';
 import { EmptyState } from '../../various/EmptyState';
 import { PostedJobsSkeleton } from './PostedJobsSkeleton';
@@ -32,7 +33,7 @@ export const PostedJobs = ({ id }: Props) => {
       )}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {shouldShowSkeleton && <PostedJobsSkeleton />}
-        {data?.map((jobOffer) => (
+        {pinPromotedJobs(data ?? []).map((jobOffer) => (
           <JobCard
             key={jobOffer._id}
             hideCreator

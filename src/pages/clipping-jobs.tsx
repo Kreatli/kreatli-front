@@ -7,10 +7,10 @@ import React from 'react';
 import { LatestJobs } from '../components/jobs/LatestJobs';
 import { PageHead } from '../components/seo/PageHead';
 import { StaticPageLayout } from '../components/tools/StaticPageLayout';
-import { VISITOR_JOBS_LIMIT } from '../constants/visitorJobs';
 import { breadcrumbSchema, faqSchema } from '../content/seo/schema';
 import { requestPublicJobOffers } from '../services/public';
 import { Public } from '../typings/public';
+import { getShortJobList } from '../utils/promotedJobs';
 import { getPublicData, PUBLIC_PAGE_REVALIDATE_SECONDS } from '../utils/publicPage';
 
 const PATH = '/clipping-jobs';
@@ -252,7 +252,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
 
 export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => ({
   props: {
-    latestJobs: (await getPublicData(requestPublicJobOffers))?.jobOffers.slice(0, VISITOR_JOBS_LIMIT) ?? [],
+    latestJobs: getShortJobList((await getPublicData(requestPublicJobOffers))?.jobOffers ?? []),
     ...(await serverSideTranslations(locale ?? 'en', ['common', 'signIn', 'signUp'])),
   },
   revalidate: PUBLIC_PAGE_REVALIDATE_SECONDS,

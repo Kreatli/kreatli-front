@@ -2,10 +2,11 @@ import { Button, Modal, ModalBody, ModalContent, ModalFooter } from '@nextui-org
 import NextLink from 'next/link';
 import React from 'react';
 
+import { IS_PRO_OPEN } from '../../../../constants/pro';
 import { useBreakpointValue } from '../../../../hooks/useBreakpointValue';
 import { useTiersModal } from '../../../../hooks/useTiersModal';
+import { ClipperPro } from './ClipperPro';
 import { EarningPoints } from './EarningPoints';
-import { KreatliPremium } from './KreatliPremium';
 import { TierLegend } from './TierLegend';
 import { TierStructure } from './TierStructure';
 
@@ -32,7 +33,7 @@ export const DashboardTiersModal = () => {
             <div className="md:flex-[4] lg:flex-[7] flex flex-col gap-5">
               <div className="flex flex-col lg:flex-row gap-5">
                 <EarningPoints />
-                <KreatliPremium />
+                {IS_PRO_OPEN && <ClipperPro />}
               </div>
               <TierLegend />
             </div>

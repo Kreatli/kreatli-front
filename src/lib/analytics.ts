@@ -11,7 +11,12 @@ export type ConversionEvent =
   | 'job_form_step_completed'
   | 'job_create_failed'
   | 'job_created'
-  | 'clipper_applied';
+  | 'clipper_applied'
+  | 'promotion_opened'
+  | 'promotion_checkout_started'
+  | 'promotion_started'
+  | 'pro_checkout_started'
+  | 'pro_started';
 
 interface Touch {
   path: string;

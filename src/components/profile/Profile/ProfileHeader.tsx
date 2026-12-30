@@ -5,6 +5,7 @@ import React from 'react';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
 import { User } from '../../../typings/user';
+import { ProBadge } from '../../pro/ProBadge';
 import { Avatar } from '../../various/Avatar';
 import { Icon } from '../../various/Icon';
 import { TierImage } from '../../various/TierImage';
@@ -41,7 +42,8 @@ export const ProfileHeader = ({ user }: Props) => {
         {youtubeUsername && <p className="text-small text-foreground-500">{youtubeUsername}</p>}
         <h2 className="text-3xl font-semibold">
           {name}
-          <TierImage tier={tier} className="w-10 h-10" isInline />
+          <TierImage tier={tier} className="w-10 h-10" isInline />{' '}
+          {role === 'professional' && user.isPro && <ProBadge className="align-middle" />}
         </h2>
         <Link
           as={NextLink}

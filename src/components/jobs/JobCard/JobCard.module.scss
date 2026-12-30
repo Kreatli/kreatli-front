@@ -3,6 +3,13 @@
   width: 100%;
 }
 
+.promoted {
+  border: 2px solid hsl(var(--nextui-secondary));
+  background-color: hsl(var(--nextui-secondary-50));
+  // The usual grey text is too faint on this background.
+  --nextui-foreground-500: var(--nextui-foreground-600);
+}
+
 .content {
   flex: 1;
 }

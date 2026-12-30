@@ -10,11 +10,19 @@ interface Props {
   jobOfferId: Common.Id;
   title: string;
   shortDescription: string;
+  boostSlotsLeft?: number;
   isOpen: boolean;
   onClose: () => void;
 }
 
-export const JobApplicationModal = ({ jobOfferId, title, shortDescription, isOpen, onClose }: Props) => {
+export const JobApplicationModal = ({
+  jobOfferId,
+  title,
+  shortDescription,
+  boostSlotsLeft,
+  isOpen,
+  onClose,
+}: Props) => {
   const { currentUser } = useSession();
   const incompleteUser =
     currentUser?.role === 'professional' && !(currentUser.avatarUrl && currentUser.description) ? currentUser : null;
@@ -37,7 +45,12 @@ export const JobApplicationModal = ({ jobOfferId, title, shortDescription, isOpe
           ) : (
             <>
               <p className="text-foreground-500">{shortDescription}</p>
-              <JobApplicationForm jobOfferId={jobOfferId} onSuccess={onClose} onCancel={onClose} />
+              <JobApplicationForm
+                jobOfferId={jobOfferId}
+                boostSlotsLeft={boostSlotsLeft}
+                onSuccess={onClose}
+                onCancel={onClose}
+              />
             </>
           )}
         </ModalBody>

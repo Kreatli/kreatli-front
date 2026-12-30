@@ -3,6 +3,7 @@ import React from 'react';
 
 import { requestJobOfferOthers } from '../../../services/job';
 import { Common } from '../../../typings/common';
+import { pinPromotedJobs } from '../../../utils/promotedJobs';
 import { JobCard } from '../JobCard';
 import styles from './JobOthers.module.scss';
 
@@ -34,7 +35,7 @@ export const JobOthers = ({ id, creatorName }: Props) => {
     <div className={styles.wrapper}>
       <h3 className="text-xl font-semibold mt-8 mb-2">Other jobs from {creatorName}</h3>
       <div className={styles.cards}>
-        {data.map((jobOffer) => (
+        {pinPromotedJobs(data).map((jobOffer) => (
           <JobCard key={jobOffer._id} jobOffer={jobOffer} />
         ))}
       </div>

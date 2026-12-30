@@ -19,6 +19,8 @@ export const DEFAULT_VALUES = {
   turnaround: '' as Payment.Turnaround | '',
   hasTestClip: false,
   testClipPay: 0,
+  maxPayPerClip: 0,
+  minViews: 0,
   availability: '' as Availability.Type,
   availabilityDuration: '' as Availability.ProjectBase,
   location: 'remote',

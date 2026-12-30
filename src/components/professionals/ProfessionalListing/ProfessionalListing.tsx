@@ -163,6 +163,11 @@ export const ProfessionalListing = ({ initialProfessionals }: Props) => {
             )}
           </div>
         )}
+        {cards.some(({ isPro }) => isPro) && (
+          <p className="mb-4 text-sm text-foreground-500">
+            Clippers marked &quot;Pro&quot; pay for Clipper Pro. It is not a recommendation from Kreatli.
+          </p>
+        )}
         {shouldShowEmptyState ? (
           <EmptyState
             title="No clippers match"

@@ -54,6 +54,7 @@ import MailIcon from '../../../assets/icons/mail.svg';
 import MedalIcon from '../../../assets/icons/medal.svg';
 import MoonIcon from '../../../assets/icons/moon.svg';
 import PaypalIcon from '../../../assets/icons/paypal.svg';
+import PinIcon from '../../../assets/icons/pin.svg';
 import PlusIcon from '../../../assets/icons/plus.svg';
 import RankingIcon from '../../../assets/icons/ranking.svg';
 import ReplyIcon from '../../../assets/icons/reply.svg';
@@ -137,6 +138,7 @@ const ICONS = {
   medal: MedalIcon,
   moon: MoonIcon,
   paypal: PaypalIcon,
+  pin: PinIcon,
   plus: PlusIcon,
   ranking: RankingIcon,
   reply: ReplyIcon,

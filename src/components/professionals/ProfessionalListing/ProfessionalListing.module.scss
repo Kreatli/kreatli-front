@@ -24,6 +24,11 @@
   }
 }
 
+.proCard {
+  // Not a border: that would push the content out of line with the other cards.
+  outline: 2px solid hsl(var(--nextui-secondary));
+}
+
 .cardBody {
   text-align: center;
   border-radius: var(--nextui-radius-large) var(--nextui-radius-large) 0 0;

@@ -10,7 +10,9 @@ import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
 import { User } from '../../../typings/user';
 import { formatRelativeTime } from '../../../utils/dates';
+import { hasActivePromotion } from '../../../utils/promotedJobs';
 import { JobFeatures } from '../JobFeatures';
+import { PromotedBanner } from '../JobPromotion/PromotedLabel';
 import styles from './JobCard.module.scss';
 
 interface Props {
@@ -32,9 +34,11 @@ export const JobCard = (props: Props) => {
 
   const isCompleted = jobOffer.status === 'completed';
   const hasFooter = !!footer;
+  const isPromoted = hasActivePromotion(jobOffer);
 
   const { currentUser } = useSession();
-  const isProfessional = currentUser?.role === 'professional';
+  // On a promoted job, visitors get the button too.
+  const canSeeApplyButton = currentUser?.role === 'professional' || (isPromoted && !currentUser);
 
   const relativeCreationDate = React.useMemo(() => {
     return formatRelativeTime(creationDate);
@@ -45,7 +49,7 @@ export const JobCard = (props: Props) => {
   }, [skills]);
 
   const cardTitle = (
-    <h3 className="text-xl font-semibold">
+    <h3 className={cx('font-semibold', isPromoted ? 'text-2xl' : 'text-xl')}>
       {title} {skillEmojis}
     </h3>
   );
@@ -63,7 +67,8 @@ export const JobCard = (props: Props) => {
 
   // TODO: on press instead of link ? to leave isPressable effect
   const card = (
-    <Card className={cx(styles.card, className)} isHoverable={!hasFooter}>
+    <Card className={cx(styles.card, { [styles.promoted]: isPromoted }, className)} isHoverable={!hasFooter}>
+      {isPromoted && <PromotedBanner />}
       <CardBody className="p-5">
         {header}
         {!hideCreator && (
@@ -75,7 +80,7 @@ export const JobCard = (props: Props) => {
             ) : (
               creatorBlock
             )}
-            {shouldWrapInLink && isProfessional && (
+            {shouldWrapInLink && canSeeApplyButton && (
               <Button as="div" className={styles.applyButton} color="secondary" isDisabled={hasApplied} size="sm">
                 {hasApplied ? 'Applied' : 'View and apply'}
               </Button>

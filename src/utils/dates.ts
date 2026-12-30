@@ -82,3 +82,8 @@ export const formatNotificationTime = (dateString: Date) => {
 
   return dateToCompare.toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric' });
 };
+
+/** A plain date, like "January 29". */
+export const formatDay = (dateString: Date | string) => {
+  return new Date(dateString).toLocaleDateString('en', { day: 'numeric', month: 'long' });
+};

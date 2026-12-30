@@ -6,29 +6,36 @@ import { NumericFormat } from 'react-number-format';
 import { DefaultValues } from './constants';
 
 type Props = Pick<
-UseControllerProps<DefaultValues, 'paymentValue' | 'paymentValueTo' | 'testClipPay'>,
+UseControllerProps<DefaultValues, 'maxPayPerClip' | 'paymentValue' | 'paymentValueTo' | 'testClipPay'>,
 'control' | 'name' | 'rules'
 > & {
   label: string;
   placeholder: string;
   suffix?: string;
+  /** Per-view rates are often under a dollar or two, so they need cents. */
+  hasCents?: boolean;
 };
 
-/** A whole-dollar amount in the job form. */
-export const MoneyField = ({ control, label, name, placeholder, rules, suffix }: Props) => {
+/** An amount in the job form, in whole dollars unless it needs cents. */
+export const MoneyField = ({ control, hasCents = false, label, name, placeholder, rules, suffix }: Props) => {
   const { field, fieldState } = useController({ control, name, rules });
 
   return (
     <NumericFormat
       value={field.value || ''}
-      onValueChange={({ floatValue }) => field.onChange(floatValue)}
+      onValueChange={({ floatValue }, { source }) => {
+        // It also reports its own rounding, which would overwrite the amount when the pay type changes.
+        if (String(source) === 'event') {
+          field.onChange(floatValue);
+        }
+      }}
       onBlur={field.onBlur}
       customInput={Input}
       allowNegative={false}
       thousandSeparator
-      decimalScale={0}
+      decimalScale={hasCents ? 2 : 0}
       prefix="$"
-      min={1}
+      min={hasCents ? 0.01 : 1}
       label={label}
       placeholder={placeholder}
       endContent={

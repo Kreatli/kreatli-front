@@ -68,7 +68,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Lead with vetting + no 20% flat seller cut',
     relatedSlugs: ['clipping-marketplace-vs-video-editor-marketplace', 'kreatli-vs-upwork'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     targets: {
       primary: { query: 'fiverr alternative for hiring clippers', volume: null },
       secondary: [{ query: 'fiverr clipper', variants: ['fiverr clippers'], volume: 40 }],
@@ -104,7 +104,7 @@ export const SEO_PAGES: SeoPage[] = [
     notes: 'Upwork\'s Connects system is the pain point to address',
     relatedSlugs: ['kreatli-vs-fiverr', 'kreatli-vs-discord-clipping-communities'],
     publishedAt: '2026-07-01',
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     targets: {
       primary: { query: 'upwork alternative for clippers', volume: null },
       secondary: [

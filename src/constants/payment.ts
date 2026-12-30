@@ -1,9 +1,12 @@
+import { ARE_PROMOTIONS_OPEN } from './promotion';
+
 export const PAYMENT_TYPES = {
   PER_CLIP: 'per-clip',
   HOURLY: 'per-hour',
   PER_PROJECT: 'per-project',
   PER_MONTH: 'per-month',
   PER_YEAR: 'per-year',
+  PER_1000_VIEWS: 'per-1000-views',
 };
 
 // Yearly pay is no longer offered, but older jobs still have it.
@@ -12,6 +15,7 @@ export const PAYMENT_TYPE_OPTIONS = [
   { label: 'Project', value: PAYMENT_TYPES.PER_PROJECT },
   { label: 'Hourly', value: PAYMENT_TYPES.HOURLY },
   { label: 'Monthly', value: PAYMENT_TYPES.PER_MONTH },
+  ...(ARE_PROMOTIONS_OPEN ? [{ label: 'Per 1,000 views', value: PAYMENT_TYPES.PER_1000_VIEWS }] : []),
 ];
 
 export const PAYMENT_TYPE_SHORTS = {
@@ -20,6 +24,7 @@ export const PAYMENT_TYPE_SHORTS = {
   [PAYMENT_TYPES.HOURLY]: 'per hour',
   [PAYMENT_TYPES.PER_MONTH]: 'per month',
   [PAYMENT_TYPES.PER_YEAR]: 'per year',
+  [PAYMENT_TYPES.PER_1000_VIEWS]: 'per 1,000 views',
 };
 
 /** Shown as a guide in the job form. Same figures as /guides/clipper-pay-rates: change them together. */
@@ -27,6 +32,7 @@ export const TYPICAL_RATES: Partial<Record<string, string>> = {
   [PAYMENT_TYPES.PER_CLIP]:
     'Typical rates: $15 to $35 for a simple clip, $30 to $50 for mid-level edits, $50 to $75+ for complex ones.',
   [PAYMENT_TYPES.PER_MONTH]: 'Typical monthly deals run from about $800 to $3,500+, depending on how many clips you need.',
+  [PAYMENT_TYPES.PER_1000_VIEWS]: 'Typical rates: about $0.50 to $3 per 1,000 views.',
 };
 
 const TURNAROUNDS = {

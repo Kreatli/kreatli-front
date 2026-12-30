@@ -77,8 +77,21 @@ export namespace User {
     youtube?: YoutubeInfo;
   }
 
+  export interface Pro {
+    /** 'none' means they never paid. */
+    status: 'none' | 'active' | 'past_due' | 'canceled';
+    boostsLeft: number;
+    currentPeriodEnd?: string;
+    /** Set when they have canceled but still have time left. */
+    endsAt?: string;
+  }
+
   export interface Professional extends Base {
     role: 'professional';
+    /** Pays for Clipper Pro. Everyone can see it. Missing until the API supports it. */
+    isPro?: boolean;
+    /** Clipper Pro. Only on their own account, and missing until the API supports it. */
+    pro?: Pro;
     clipSamples?: ClipSample[];
     portfolioUrl?: string;
     twitterUrl?: string;
