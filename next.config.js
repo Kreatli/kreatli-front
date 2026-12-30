@@ -9,6 +9,11 @@ const nextConfig = {
   },
   experimental: {
     scrollRestoration: true,
+    // Pages rebuilt after a deploy read their texts from these files. Without this, Vercel leaves the files out and the
+    // sign-in and sign-up windows show codes such as "sign_in_to_account".
+    outputFileTracingIncludes: {
+      '/**': ['./public/locales/**/*.json'],
+    },
   },
   env: {
     API_URL: process.env.API_URL,
