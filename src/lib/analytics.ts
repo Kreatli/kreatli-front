@@ -15,6 +15,7 @@ export type ConversionEvent =
   | 'promotion_opened'
   | 'promotion_checkout_started'
   | 'promotion_started'
+  | 'pro_offer_clicked'
   | 'pro_checkout_started'
   | 'pro_started';
 

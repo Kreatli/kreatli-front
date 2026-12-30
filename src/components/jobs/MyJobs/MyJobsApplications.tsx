@@ -5,6 +5,7 @@ import React from 'react';
 
 import { requestCurrentProfessionalJobs } from '../../../services/professional';
 import { Job } from '../../../typings/job';
+import { ProOffer } from '../../pro/ProOffer';
 import { EmptyState } from '../../various/EmptyState';
 import styles from './MyJobs.module.scss';
 import { MyJobsApplication } from './MyJobsApplication';
@@ -78,6 +79,7 @@ export const MyJobsApplications = () => {
 
   return (
     <>
+      <ProOffer placement="my_applications" className="mb-6" />
       <h3 className="text-2xl font-semibold mb-4">My job applications</h3>
       <Tabs selectedKey={selectedTab} aria-label="My job applications" className="mb-4" onSelectionChange={handleSelectionChange}>
         <Tab key="pending" title="Pending" />

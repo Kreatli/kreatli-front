@@ -16,6 +16,7 @@ import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
 import { canPostJobs } from '../../../utils/canPostJobs';
 import { getShortJobList, hasActivePromotion, pinPromotedJobs } from '../../../utils/promotedJobs';
+import { ProOffer } from '../../pro/ProOffer';
 import { ProfileUnverifiedTooltip } from '../../profile/Profile/ProfileUnverifiedTooltip';
 import { EmptyState } from '../../various/EmptyState';
 import { GuestActions } from '../../various/GuestActions';
@@ -225,6 +226,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             </div>
           )}
         </div>
+        {isSignedIn && <ProOffer placement="jobs" className="mb-6" />}
         {shouldShowEmptyState ? (
           // EmptyState fills its parent, so without a box of its own it pushes what follows over the footer.
           <div>
@@ -252,6 +254,7 @@ export const JobsListing = ({ initialJobOffers }: Props) => {
             />
           </div>
         )}
+        {!isSignedIn && !isSessionLoading && <ProOffer placement="jobs" className="mt-6" />}
         {!isCreator && !isSessionLoading && (
           <div className="mt-6">
             <JobAlertForm email={currentUser?.email} />

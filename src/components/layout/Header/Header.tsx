@@ -24,9 +24,11 @@ import React from 'react';
 
 import LogoIcon from '../../../assets/images/logo.svg';
 import { IS_PRO_OPEN } from '../../../constants/pro';
+import { ARE_PROMOTIONS_OPEN } from '../../../constants/promotion';
 import { useLocalStorage } from '../../../hooks/useLocalStorage';
 import { useSession } from '../../../hooks/useSession';
 import { useSignUpCreatorModal } from '../../../hooks/useSignUpCreatorModal';
+import { trackConversion } from '../../../lib/analytics';
 import { Layout } from '../../../typings/layout';
 import { LazySignInModal } from '../../auth/SignInModal/LazySignInModal';
 import { Avatar } from '../../various/Avatar';
@@ -49,6 +51,33 @@ export const Header = () => {
   React.useEffect(() => {
     setIsNavbarOpen(false);
   }, [router.pathname]);
+
+  const proStatus = currentUser?.role === 'professional' ? currentUser.pro?.status : undefined;
+  const isProMember = proStatus === 'active' || proStatus === 'past_due';
+  // Members can always get to their plan, even if Pro is closed to new ones.
+  const hasProLink = isProMember || (IS_PRO_OPEN && currentUser?.role === 'professional');
+
+  // What we sell, so it stands out from the rest of the menu.
+  const paidItems = [
+    ...(hasProLink || (IS_PRO_OPEN && !currentUser)
+      ? [
+          {
+            label: 'Clipper Pro',
+            href: '/pro',
+            onClick: () => !isProMember && trackConversion('pro_offer_clicked', { placement: 'menu' }),
+          },
+        ]
+      : []),
+    ...(ARE_PROMOTIONS_OPEN && currentUser?.role === 'creator'
+      ? [
+          {
+            label: 'Promote a job',
+            href: `/profile/${currentUser._id}/jobs`,
+            onClick: undefined,
+          },
+        ]
+      : []),
+  ];
 
   const navigationItems = [
     ...(isSignedIn
@@ -141,11 +170,6 @@ export const Header = () => {
       key: 'contact',
     },
   ];
-
-  const proStatus = currentUser?.role === 'professional' ? currentUser.pro?.status : undefined;
-  const isProMember = proStatus === 'active' || proStatus === 'past_due';
-  // Members can always get to their plan, even if Pro is closed to new ones.
-  const hasProLink = isProMember || (IS_PRO_OPEN && currentUser?.role === 'professional');
 
   const signedSections = [
     [
@@ -240,7 +264,7 @@ export const Header = () => {
       onMenuOpenChange={setIsNavbarOpen}
     >
       <NavbarContent>
-        <NavbarMenuToggle className="sm:hidden w-11 h-11" aria-label="Toggle navigation" />
+        <NavbarMenuToggle className="md:hidden w-11 h-11" aria-label="Toggle navigation" />
         <NavbarItem>
           <NavbarBrand>
             <NextLink href="/" aria-label="Kreatli Marketplace">
@@ -255,10 +279,23 @@ export const Header = () => {
         </NavbarItem>
       </NavbarContent>
       {navigationItems.length > 0 && (
-        <NavbarContent justify="center" className="hidden sm:flex">
+        <NavbarContent justify="center" className="hidden md:flex gap-3 lg:gap-4">
           {navigationItems.map(({ label, ...rest }) => (
             <NavbarItem key={label} isActive={router.pathname === rest.href}>
               <Link as={NextLink} color="foreground" {...rest}>
+                {label}
+              </Link>
+            </NavbarItem>
+          ))}
+          {paidItems.map(({ label, ...rest }) => (
+            <NavbarItem key={label} isActive={router.asPath === rest.href}>
+              <Link
+                as={NextLink}
+                color="secondary"
+                className="gap-1 whitespace-nowrap rounded-full bg-secondary-100 ring-1 ring-secondary-300 px-3 py-1.5 font-semibold text-secondary-600"
+                {...rest}
+              >
+                <Icon icon="star" size={16} className="max-lg:hidden" />
                 {label}
               </Link>
             </NavbarItem>
@@ -334,6 +371,20 @@ export const Header = () => {
         )}
       </NavbarContent>
       <NavbarMenu className="pt-4">
+        {paidItems.map(({ label, ...rest }) => (
+          <NavbarMenuItem key={label}>
+            <Link
+              as={NextLink}
+              color="secondary"
+              className="w-full min-h-11 gap-2 rounded-large bg-secondary-100 px-3 font-semibold text-secondary-600"
+              size="lg"
+              {...rest}
+            >
+              <Icon icon="star" size={18} />
+              {label}
+            </Link>
+          </NavbarMenuItem>
+        ))}
         {mobileItems.map(({ label, href }) => (
           <NavbarMenuItem key={label}>
             <Link as={NextLink} href={href} color="foreground" className="w-full min-h-11" size="lg">

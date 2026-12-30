@@ -4,6 +4,7 @@ import { useRouter } from 'next/router';
 import React from 'react';
 
 import { Feed } from '../../../typings/feed';
+import { ProOffer } from '../../pro/ProOffer';
 import { Icon } from '../../various/Icon';
 
 const FILTER_LABELS = {
@@ -58,6 +59,7 @@ export const SideMenu = () => {
           </div>
         </CardBody>
       </Card>
+      <ProOffer placement="feed" isNarrow className="max-md:hidden" />
     </div>
   );
 };

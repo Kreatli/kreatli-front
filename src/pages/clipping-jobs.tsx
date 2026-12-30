@@ -5,6 +5,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
 import { LatestJobs } from '../components/jobs/LatestJobs';
+import { ProOffer } from '../components/pro/ProOffer';
 import { PageHead } from '../components/seo/PageHead';
 import { StaticPageLayout } from '../components/tools/StaticPageLayout';
 import { breadcrumbSchema, faqSchema } from '../content/seo/schema';
@@ -221,6 +222,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
             </li>
           ))}
         </ol>
+        <ProOffer placement="clipping_jobs" className="mt-2" />
       </section>
 
       <section className="mt-12 flex flex-col gap-4 text-foreground-600">

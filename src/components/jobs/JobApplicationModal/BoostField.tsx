@@ -2,7 +2,8 @@ import { Checkbox, Link } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
-import { IS_PRO_OPEN, PRO_BOOSTS_PER_JOB, PRO_BOOSTS_PER_MONTH } from '../../../constants/pro';
+import { IS_PRO_OPEN, PRO_BOOSTS_PER_JOB, PRO_BOOSTS_PER_MONTH, PRO_PRICE_USD } from '../../../constants/pro';
+import { trackConversion } from '../../../lib/analytics';
 import { User } from '../../../typings/user';
 import { formatDay } from '../../../utils/dates';
 
@@ -17,8 +18,8 @@ interface Props {
 export const getCanBoost = (pro?: User.Pro, slotsLeft = 0) => pro?.status === 'active' && pro.boostsLeft > 0 && slotsLeft > 0;
 
 // Opens in a new tab, so a half-written application isn't lost.
-const ProLink = ({ children }: { children: string }) => (
-  <Link as={NextLink} href="/pro" target="_blank" color="secondary" underline="always" size="sm">
+const ProLink = ({ children, onClick }: { children: string; onClick?: () => void }) => (
+  <Link as={NextLink} href="/pro" target="_blank" color="secondary" underline="always" size="sm" onClick={onClick}>
     {children}
   </Link>
 );
@@ -47,7 +48,11 @@ const getNote = ({ status, currentPeriodEnd, endsAt }: User.Pro, slotsLeft: numb
 
   return IS_PRO_OPEN ? (
     <>
-      Want the creator to see you sooner? Boosted applications show above the others. <ProLink>See Clipper Pro</ProLink>
+      <strong className="text-foreground">Want the creator to see you sooner?</strong> Clipper Pro
+      lets you boost {PRO_BOOSTS_PER_MONTH} applications a month above the others. It costs ${PRO_PRICE_USD} a month.{' '}
+      <ProLink onClick={() => trackConversion('pro_offer_clicked', { placement: 'application_form' })}>
+        See Clipper Pro
+      </ProLink>
     </>
   ) : null;
 };
@@ -70,5 +75,5 @@ export const BoostField = ({ pro, slotsLeft, isSelected, isDisabled, onChange }:
 
   const note = getNote(pro, slotsLeft);
 
-  return note ? <p className="mt-6 text-sm text-foreground-600">{note}</p> : null;
+  return note ? <p className="mt-6 rounded-large bg-secondary-50 p-4 text-sm text-foreground-600">{note}</p> : null;
 };

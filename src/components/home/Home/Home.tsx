@@ -6,6 +6,7 @@ import { Public } from '../../../typings/public';
 import { Faq } from '../../contact/Faq';
 import { JobAlertForm } from '../../jobs/JobAlertForm';
 import { LatestJobs } from '../../jobs/LatestJobs';
+import { ProOffer } from '../../pro/ProOffer';
 import { ExploreLinks } from '../ExploreLinks';
 import { Hero } from '../Hero';
 import { TextLinear } from '../TextLinear';
@@ -77,6 +78,7 @@ export const Home = ({ latestJobs }: Props) => {
             </Card>
           ))}
         </div>
+        <ProOffer placement="home" className="mt-6" />
       </section>
       <ExploreLinks />
       <section className="container max-w-screen-md mx-auto px-6 mb-16">
