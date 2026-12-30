@@ -87,12 +87,16 @@ export const PromoteJobModal = ({ jobOfferId, isOpen, onClose }: Props) => {
       return (
         <>
           <p>All {PROMOTION_SLOTS} promoted spots are taken right now, so you can&apos;t buy one yet.</p>
-          {data.nextFreeAt && (
-            <p>
-              The next one should open on <strong>{formatDay(data.nextFreeAt)}</strong>. Your job stays live in the
-              normal list.
-            </p>
-          )}
+          <p>
+            {data.nextFreeAt ? (
+              <>
+                The next one should open on <strong>{formatDay(data.nextFreeAt)}</strong>.
+              </>
+            ) : (
+              'Someone is paying for the last one. Look again in half an hour, in case they change their mind.'
+            )}{' '}
+            Your job stays live in the normal list.
+          </p>
         </>
       );
     }
@@ -115,13 +119,16 @@ export const PromoteJobModal = ({ jobOfferId, isOpen, onClose }: Props) => {
         <Checkbox color="secondary" isSelected={hasAcceptedRules} onValueChange={setHasAcceptedRules}>
           <span className="text-sm">
             My job follows these rules and the{' '}
-            <Link as={NextLink} href="/terms-and-conditions" target="_blank" color="secondary" underline="always" size="sm">
+            <Link as={NextLink} href="/terms-and-conditions#promoted-jobs" target="_blank" color="secondary" underline="always" size="sm">
               terms
             </Link>
             . Kreatli can remove it without a refund if it doesn&apos;t.
           </span>
         </Checkbox>
-        <p className="text-sm text-foreground-500">If you close the job early, we don&apos;t refund the days you haven&apos;t used.</p>
+        <p className="text-sm text-foreground-500">
+          Closing the job or hiring a clipper for it ends the promotion. We don&apos;t refund the days you haven&apos;t
+          used. To work with several clippers, message them instead of hiring.
+        </p>
       </>
     );
   };

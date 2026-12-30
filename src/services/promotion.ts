@@ -9,3 +9,13 @@ export const requestPromotionAvailability = async () => {
 export const requestPromotionCheckout = async (jobOfferId: Common.Id) => {
   return api.post(`/job-offer/${jobOfferId}/promotion`, {}).then((res) => res.data);
 };
+
+/** For admins. Takes the job off the top without a refund. */
+export const requestPromotionRemove = async (jobOfferId: Common.Id, reason: string) => {
+  return api.post(`/job-offer/${jobOfferId}/promotion/remove`, { reason }).then((res) => res.data);
+};
+
+/** Counts a view for a promoted job. The API leaves out repeat visits, bots and the job's creator. */
+export const requestPromotionView = async (jobOfferId: Common.Id) => {
+  await api.post(`/job-offer/${jobOfferId}/view`, {});
+};

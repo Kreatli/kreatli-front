@@ -20,6 +20,7 @@ interface Props {
   application: Job.Application;
   jobOfferId: Common.Id;
   jobOfferStatus: Job.Offer['status'];
+  isPromoted?: boolean;
   onReject?: () => void;
   onHire?: () => void;
 }
@@ -39,7 +40,7 @@ const getRating = (rating: User.Applicant['rating']) =>
     : 'No reviews yet');
 
 /** Shows every applicant's facts in the same order, so they can be compared side by side. */
-export const ApplicantCard = ({ application, jobOfferId, jobOfferStatus, onReject, onHire }: Props) => {
+export const ApplicantCard = ({ application, isPromoted, jobOfferId, jobOfferStatus, onReject, onHire }: Props) => {
   const { _id: applicationId, coverLetter, creationDate, professional, sampleClips = [], status } = application;
   const [isLetterOpen, setIsLetterOpen] = React.useState(false);
 
@@ -124,6 +125,7 @@ export const ApplicantCard = ({ application, jobOfferId, jobOfferStatus, onRejec
           <JobApplicationButtons
             jobOfferId={jobOfferId}
             jobApplicationId={applicationId}
+            isPromoted={isPromoted}
             onHire={onHire}
             onReject={onReject}
           />

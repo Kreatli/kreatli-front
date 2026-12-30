@@ -91,8 +91,10 @@ export namespace Api {
     | '/job-offer/:id/cancel'
     | '/job-offer/:id/complete'
     | '/job-offer/:id/promotion'
+    | '/job-offer/:id/promotion/remove'
     | '/job-offer/:id/renew'
     | '/job-offer/:id/review'
+    | '/job-offer/:id/view'
     | '/notifications/mark-all-read'
     | '/post'
     | '/post/:id/comment'
@@ -314,6 +316,8 @@ export namespace Api {
     '/job-alerts/unsubscribe': { token: string };
     '/job-offer/:id/complete': Job.OfferReviewPayload;
     '/job-offer/:id/promotion': {};
+    '/job-offer/:id/promotion/remove': { reason: string };
+    '/job-offer/:id/view': {};
     '/pro/checkout': {};
     '/pro/portal': {};
     '/job-offer/:id/review': Job.OfferReviewPayload;
@@ -388,6 +392,8 @@ export namespace Api {
     '/job-offer/:id/renew': Job.Offer;
     '/job-offer/:id/complete': Job.Offer;
     '/job-offer/:id/promotion': { url: string };
+    '/job-offer/:id/promotion/remove': { message: string };
+    '/job-offer/:id/view': void;
     '/pro/checkout': { url: string };
     '/pro/portal': { url: string };
     '/job-offer/:id/review': Job.Offer;

@@ -5,6 +5,7 @@ import React from 'react';
 import { SKILL_LABELS_FOR_PROFESSIONAL } from '../../../constants/skills';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
+import { requestPromotionView } from '../../../services/promotion';
 import { Common } from '../../../typings/common';
 import { Job } from '../../../typings/job';
 import { Public } from '../../../typings/public';
@@ -22,6 +23,7 @@ import { JobApplicationModal } from '../JobApplicationModal';
 import { JobFeatures } from '../JobFeatures';
 import { JobOthers } from '../JobOthers';
 import { PromotedLabel } from '../JobPromotion/PromotedLabel';
+import { RemovePromotion } from '../JobPromotion/RemovePromotion';
 import { SimilarJobs } from '../SimilarJobs';
 import styles from './JobPage.module.scss';
 
@@ -57,6 +59,14 @@ export const JobPage = (props: Props) => {
   const isOpenJob = status === 'posted' && !isExpired;
   const isMyJob = !!creatorId && creatorId === currentUser?._id;
   const isProfessional = currentUser?.role === 'professional';
+  const isPromoted = hasActivePromotion(props);
+
+  React.useEffect(() => {
+    if (id && isPromoted) {
+      // Only a number for the creator, so nothing on this page depends on it.
+      requestPromotionView(id).catch(() => undefined);
+    }
+  }, [id, isPromoted]);
 
   const relativeCreationDate = React.useMemo(() => {
     return formatRelativeTime(creationDate);
@@ -133,11 +143,12 @@ export const JobPage = (props: Props) => {
               )}
             </p>
           )}
-          <div className="mb-2 flex items-center gap-2">
-            {hasActivePromotion(props) && <PromotedLabel />}
+          <div className="mb-2 flex flex-wrap items-center gap-2">
+            {isPromoted && <PromotedLabel />}
             <p className="text-sm text-foreground-500" suppressHydrationWarning>
               Posted {relativeCreationDate}
             </p>
+            {id && isPromoted && currentUser?.role === 'admin' && <RemovePromotion jobOfferId={id} />}
           </div>
           <h1 className="text-2xl font-semibold mb-2">{title}</h1>
           <JobFeatures jobOffer={props} />

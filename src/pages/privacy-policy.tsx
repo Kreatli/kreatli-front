@@ -4,6 +4,7 @@ import React from 'react';
 
 import { PageHead } from '../components/seo/PageHead';
 import { IS_PRO_OPEN } from '../constants/pro';
+import { ARE_PROMOTIONS_OPEN } from '../constants/promotion';
 
 export default function HomePage() {
   return (
@@ -163,6 +164,14 @@ export default function HomePage() {
               <span className="font-semibold">Clipper Pro:</span> if you buy it, whether your plan is active, when
               it started, renews or ends, which applications you boosted, and the customer and plan numbers Stripe
               gives us. You type your card details on Stripe&apos;s page. We never get your full card number.
+            </li>
+          )}
+          {ARE_PROMOTIONS_OPEN && (
+            <li>
+              <span className="font-semibold">Promoted jobs:</span> if you promote a job, which job, when it starts and
+              ends, and the payment number Stripe gives us. When someone opens a promoted job, we count the visit. To
+              count each person once a day, we turn their account ID, or their IP address and browser type, into a
+              scrambled code. It changes every day and we delete it after about two days.
             </li>
           )}
           <li>
@@ -422,6 +431,12 @@ export default function HomePage() {
               explains.
             </li>
           )}
+          {ARE_PROMOTIONS_OPEN && (
+            <li>
+              <span className="font-semibold">With Stripe, if you promote a job:</span> we send Stripe your email
+              address, your account ID, and the job&apos;s title and ID, so it can take your payment.
+            </li>
+          )}
           <li>
             <span className="font-semibold">With Affiliates:</span> We may share
             Your information with Our affiliates, in which case we will require
@@ -481,6 +496,9 @@ export default function HomePage() {
             If you buy Clipper Pro, we keep payment records for as long as tax and accounting law requires, even if you
             delete your account.
           </p>
+        )}
+        {ARE_PROMOTIONS_OPEN && (
+          <p className="text-foreground-500 mb-2">The same goes for the payment records of promoted jobs.</p>
         )}
         <p className="text-foreground-500 mb-2">
           The Company will also retain Usage Data for internal analysis

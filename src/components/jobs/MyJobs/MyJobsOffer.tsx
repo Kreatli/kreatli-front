@@ -156,6 +156,7 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
             jobOfferId={jobOffer._id}
             jobOfferStatus={jobOffer.status}
             applications={jobOffer.applications}
+            isPromoted={jobOffer.isPromoted}
             onHire={onHire}
             onReject={onReject}
           />

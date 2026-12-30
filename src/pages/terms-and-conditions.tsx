@@ -1,9 +1,11 @@
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import React from 'react';
 
+import { PromotionTerms } from '../components/jobs/JobPromotion/PromotionTerms';
 import { ProTerms } from '../components/pro/ProTerms';
 import { PageHead } from '../components/seo/PageHead';
 import { IS_PRO_OPEN } from '../constants/pro';
+import { ARE_PROMOTIONS_OPEN } from '../constants/promotion';
 
 export default function HomePage() {
   return (
@@ -232,6 +234,7 @@ export default function HomePage() {
         </p>
 
         {IS_PRO_OPEN && <ProTerms />}
+        {ARE_PROMOTIONS_OPEN && <PromotionTerms />}
 
         <h2 className="text-xl font-semibold mt-4 mb-2">Disclaimer</h2>
 

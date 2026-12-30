@@ -9,6 +9,7 @@ interface Props {
   jobOfferId: Common.Id;
   jobOfferStatus: Job.Offer['status'];
   applications: Job.Application[];
+  isPromoted?: boolean;
   onReject?: () => void;
   onHire?: () => void;
 }

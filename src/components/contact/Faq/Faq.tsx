@@ -2,6 +2,12 @@ import { Accordion, AccordionItem } from '@nextui-org/react';
 import React from 'react';
 
 import { IS_PRO_OPEN, PRO_BOOSTS_PER_MONTH, PRO_PRICE_USD } from '../../../constants/pro';
+import {
+  ARE_PROMOTIONS_OPEN,
+  PROMOTION_DAYS,
+  PROMOTION_PRICE_USD,
+  PROMOTION_SLOTS,
+} from '../../../constants/promotion';
 
 export const faqItems = [
   {
@@ -14,7 +20,7 @@ export const faqItems = [
   },
   {
     question: 'Does it cost anything to post a job or apply?',
-    answer: `No. Posting a job, applying and chatting are free. Creators can post as many jobs as they like. There is a monthly limit on applications and connection requests, which grows as you move up the tiers.${IS_PRO_OPEN ? ' Clippers can also buy Clipper Pro, which is optional.' : ''}`,
+    answer: `No. Posting a job, applying and chatting are free. Creators can post as many jobs as they like. There is a monthly limit on applications and connection requests, which grows as you move up the tiers.${IS_PRO_OPEN ? ' Clippers can also buy Clipper Pro, which is optional.' : ''}${ARE_PROMOTIONS_OPEN ? ` Creators can pay $${PROMOTION_PRICE_USD} to promote a job, which is optional too.` : ''}`,
   },
   {
     question: 'How do I find work as a clipper?',
@@ -22,7 +28,7 @@ export const faqItems = [
   },
   {
     question: 'How do clippers get paid?',
-    answer: 'The creator sets the pay when they post the job: per clip, project, hour, month or year. You agree the details in chat, and the creator pays you directly. Kreatli Marketplace does not hold the money, so agree when and how you get paid before you start.',
+    answer: `The creator sets the pay when they post the job: per clip, project, hour${ARE_PROMOTIONS_OPEN ? ', 1,000 views' : ''}, month or year. You agree the details in chat, and the creator pays you directly. Kreatli Marketplace does not hold the money, so agree when and how you get paid before you start.`,
   },
   {
     question: 'What are tiers?',
@@ -36,6 +42,17 @@ export const faqItems = [
     question: 'Is my personal information safe on Kreatli Marketplace?',
     answer: 'Absolutely. We prioritize the security and privacy of our users. Your personal information is kept confidential and is only used for platform-related interactions within the clipping marketplace.',
   },
+  ...(ARE_PROMOTIONS_OPEN
+    ? [
+      {
+        question: 'What does "Promoted" on a job mean?',
+        answer:
+          `The creator paid $${PROMOTION_PRICE_USD} to show the job above others for ${PROMOTION_DAYS} days. At most ` +
+          `${PROMOTION_SLOTS} jobs are promoted at a time. It is not a recommendation from Kreatli, so check the pay ` +
+          'and the details as you would for any other job.',
+      },
+    ]
+    : []),
   ...(IS_PRO_OPEN
     ? [
       {
