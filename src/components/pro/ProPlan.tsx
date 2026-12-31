@@ -6,6 +6,7 @@ import React from 'react';
 
 import { IS_PRO_OPEN, PRO_BOOSTS_PER_MONTH, PRO_PRICE_USD } from '../../constants/pro';
 import { useNotifications } from '../../hooks/useNotifications';
+import { useOnPageRestore } from '../../hooks/useOnPageRestore';
 import { useSession } from '../../hooks/useSession';
 import { trackConversion } from '../../lib/analytics';
 import { requestProCheckout, requestProPortal } from '../../services/pro';
@@ -22,7 +23,7 @@ const PATIENCE_MS = 30000;
 const useStripePage = (request: () => Promise<{ url: string }>, onOpen?: () => void) => {
   const queryClient = useQueryClient();
   const pushNotification = useNotifications((state) => state.pushNotification);
-  const { mutate, isPending, isSuccess } = useMutation({
+  const { mutate, isPending, isSuccess, reset } = useMutation({
     mutationFn: request,
     onSuccess: ({ url }) => {
       onOpen?.();
@@ -34,6 +35,9 @@ const useStripePage = (request: () => Promise<{ url: string }>, onOpen?: () => v
       queryClient.refetchQueries({ queryKey: ['user'] });
     },
   });
+
+  // Back from Stripe with the browser's own button.
+  useOnPageRestore(reset);
 
   return { open: () => mutate(), isOpening: isPending || isSuccess };
 };

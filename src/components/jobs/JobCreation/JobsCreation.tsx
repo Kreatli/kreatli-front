@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next';
 import React from 'react';
 import { useForm } from 'react-hook-form';
 
+import { IS_PER_VIEW_PAY_OPEN } from '../../../constants/payment';
 import { ARE_PROMOTIONS_OPEN } from '../../../constants/promotion';
 import { useNotifications } from '../../../hooks/useNotifications';
 import { useSession } from '../../../hooks/useSession';
@@ -192,8 +193,7 @@ export const JobsCreation = () => {
     },
     {
       title: 'Step 3 - Payment and Budget',
-      subtitle:
-        'Be transparent about the budget for the job, whether you pay per clip, per project, by the hour or by the month',
+      subtitle: `Be transparent about the budget for the job, whether you pay per clip, per project, ${IS_PER_VIEW_PAY_OPEN ? 'per 1,000 views, ' : ''}by the hour or by the month`,
       render: <JobsCreationStep3 control={control} errors={errors} />,
     },
     {

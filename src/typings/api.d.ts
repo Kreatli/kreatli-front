@@ -54,6 +54,7 @@ export namespace Api {
     | '/professional/:id/job-applications'
     | '/professional/job-applications'
     | '/professionals'
+    | '/job-offer/:id/promotion'
     | '/promotions/availability'
     | '/members'
     | '/rejected-users'
@@ -194,6 +195,9 @@ export namespace Api {
     '/professionals': {
       professionals: User.Professional[];
       professionalsCount: number;
+    };
+    '/job-offer/:id/promotion': {
+      status: 'held' | 'expired' | 'active' | 'ended' | 'removed' | 'refund-due' | null;
     };
     '/promotions/availability': {
       slotsLeft: number;

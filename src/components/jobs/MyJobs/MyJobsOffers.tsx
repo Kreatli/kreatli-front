@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/indent */
 import { sendGTMEvent } from '@next/third-parties/google';
 import { Button, Pagination, Tab, Tabs } from '@nextui-org/react';
-import { keepPreviousData, useQuery } from '@tanstack/react-query';
+import { keepPreviousData, useQuery, useQueryClient } from '@tanstack/react-query';
 import cx from 'classnames';
 import NextLink from 'next/link';
 import React from 'react';
@@ -26,6 +26,7 @@ export const MyJobsOffers = () => {
   const [selectedTab, setSelectedTab] = React.useState<Job.Offer['status']>('posted');
 
   const { currentUser, currentUserId } = useSession();
+  const queryClient = useQueryClient();
   const isMobile = useBreakpointValue({ SM: false }, true);
 
   const getCurrentCreatorJobs = () => {
@@ -34,7 +35,7 @@ export const MyJobsOffers = () => {
 
   const query = { selectedTab, page };
 
-  const { data, isFetching, refetch } = useQuery({
+  const { data, isFetching } = useQuery({
     queryKey: ['creator', 'job-offers', query],
     queryFn: getCurrentCreatorJobs,
     meta: {
@@ -42,6 +43,9 @@ export const MyJobsOffers = () => {
     },
     placeholderData: keepPreviousData,
   });
+
+  // The list and the notice above it.
+  const refresh = () => queryClient.invalidateQueries({ queryKey: ['creator'] });
 
   const handleSelectionChange = (key: React.Key) => {
     setPage(1);
@@ -60,6 +64,7 @@ export const MyJobsOffers = () => {
   };
 
   const handleJobOfferHire = () => {
+    refresh();
     setPage(1);
     setSelectedTab('ongoing');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -136,7 +141,7 @@ export const MyJobsOffers = () => {
           </Button>
         </ProfileUnverifiedTooltip>
       </div>
-      <PromotionNotice onPromoted={refetch} />
+      <PromotionNotice onPromoted={refresh} />
       <Tabs
         aria-label="My jobs"
         selectedKey={selectedTab}
@@ -155,11 +160,11 @@ export const MyJobsOffers = () => {
           <MyJobsOffer
             key={jobOffer._id}
             jobOffer={jobOffer}
-            onCancel={refetch}
+            onCancel={refresh}
             onComplete={handleJobOfferComplete}
             onHire={handleJobOfferHire}
-            onReject={refetch}
-            onRenew={refetch}
+            onReject={refresh}
+            onRenew={refresh}
           />
         ))}
       </div>

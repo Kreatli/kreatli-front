@@ -41,7 +41,8 @@ export const PromotionTerms = () => (
     <Text>
       We don&apos;t promise a number of views, applications or hires. If your job gets fewer than{' '}
       {PROMOTION_MIN_APPLICATIONS} applications in its first {PROMOTION_DAYS} days, we promote it for another{' '}
-      {PROMOTION_DAYS} days for free, once. The job has to be open for this.
+      {PROMOTION_DAYS} days for free, once. The job has to be open for this. Withdrawn
+      applications don&apos;t count.
     </Text>
 
     <Heading>Rules for promoted jobs</Heading>

@@ -6,6 +6,7 @@ import { JOB_OFFER_STATUS_COLORS, JOB_OFFER_STATUS_LABELS } from '../../../const
 import { useNotifications } from '../../../hooks/useNotifications';
 import { requestJobOfferCancel, requestJobOfferRenew } from '../../../services/job';
 import { Job } from '../../../typings/job';
+import { formatDay } from '../../../utils/dates';
 import { getErrorMessage } from '../../../utils/getErrorMessage';
 import { Icon } from '../../various/Icon';
 import { Rating } from '../../various/Rating';
@@ -60,9 +61,14 @@ export const MyJobsOffer = ({ jobOffer, onCancel, onComplete, onHire, onReject, 
 
   const { mutate: mutateRenew, isPending: isRenewing } = useMutation({
     mutationFn: requestJobOfferRenew,
-    onSuccess: () => {
+    onSuccess: ({ expiresAt }) => {
       onRenew?.();
-      pushNotification({ message: 'Your job is open for another 30 days', color: 'success', icon: 'success' });
+      pushNotification({
+        // Not always 30 days from now: a promoted job can already be open for longer.
+        message: expiresAt ? `Your job is open until ${formatDay(expiresAt)}` : 'Your job is open for another 30 days',
+        color: 'success',
+        icon: 'success',
+      });
     },
     onError: (error: any) => pushNotification({ message: getErrorMessage(error), color: 'danger', icon: 'error' }),
   });

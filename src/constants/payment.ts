@@ -1,4 +1,8 @@
-import { ARE_PROMOTIONS_OPEN } from './promotion';
+/**
+ * Lets creators pay per 1,000 views. Leave it off until the API supports it and the guides are updated: many of them
+ * say that Kreatli has no per-view pay.
+ */
+export const IS_PER_VIEW_PAY_OPEN = process.env.NEXT_PUBLIC_PER_VIEW_PAY_OPEN === 'true';
 
 export const PAYMENT_TYPES = {
   PER_CLIP: 'per-clip',
@@ -15,7 +19,7 @@ export const PAYMENT_TYPE_OPTIONS = [
   { label: 'Project', value: PAYMENT_TYPES.PER_PROJECT },
   { label: 'Hourly', value: PAYMENT_TYPES.HOURLY },
   { label: 'Monthly', value: PAYMENT_TYPES.PER_MONTH },
-  ...(ARE_PROMOTIONS_OPEN ? [{ label: 'Per 1,000 views', value: PAYMENT_TYPES.PER_1000_VIEWS }] : []),
+  ...(IS_PER_VIEW_PAY_OPEN ? [{ label: 'Per 1,000 views', value: PAYMENT_TYPES.PER_1000_VIEWS }] : []),
 ];
 
 export const PAYMENT_TYPE_SHORTS = {

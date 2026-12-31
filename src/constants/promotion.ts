@@ -1,6 +1,6 @@
 /**
- * Shows the "Promote" button and per-view pay, with their terms. Leave it off until the API that supports both is
- * live and has a price from Stripe (see "Promoted jobs" in its README).
+ * Shows the "Promote" button and its terms. Leave it off until the API that supports it is live and has a price from
+ * Stripe (see "Promoted jobs" in its README).
  */
 export const ARE_PROMOTIONS_OPEN = process.env.NEXT_PUBLIC_PROMOTIONS_OPEN === 'true';
 

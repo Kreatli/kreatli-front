@@ -20,6 +20,7 @@ import {
   PROMOTION_SLOTS,
 } from '../../../constants/promotion';
 import { useNotifications } from '../../../hooks/useNotifications';
+import { useOnPageRestore } from '../../../hooks/useOnPageRestore';
 import { trackConversion } from '../../../lib/analytics';
 import { requestPromotionAvailability, requestPromotionCheckout } from '../../../services/promotion';
 import { Common } from '../../../typings/common';
@@ -35,7 +36,7 @@ interface Props {
 const BENEFITS = [
   `Shown above other jobs for ${PROMOTION_DAYS} days, with a "Promoted" label`,
   'Views and applications counted for you in My jobs',
-  `Fewer than ${PROMOTION_MIN_APPLICATIONS} applications? It runs another ${PROMOTION_DAYS} days free`,
+  `Fewer than ${PROMOTION_MIN_APPLICATIONS} applications? It runs another ${PROMOTION_DAYS} days free, once`,
 ];
 
 const RULES = [
@@ -57,7 +58,7 @@ export const PromoteJobModal = ({ jobOfferId, isOpen, onClose }: Props) => {
     staleTime: 0,
   });
 
-  const { mutate, isPending, isSuccess } = useMutation({
+  const { mutate, isPending, isSuccess, reset } = useMutation({
     mutationFn: requestPromotionCheckout,
     onSuccess: ({ url }) => {
       trackConversion('promotion_checkout_started', { job_offer_id: jobOfferId });
@@ -69,6 +70,9 @@ export const PromoteJobModal = ({ jobOfferId, isOpen, onClose }: Props) => {
       refetch();
     },
   });
+
+  // Back from the payment page with the browser's own button.
+  useOnPageRestore(reset);
 
   const isLoading = isFetching && !data;
   const isSoldOut = !!data && data.slotsLeft === 0;

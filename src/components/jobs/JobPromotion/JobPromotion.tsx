@@ -41,16 +41,22 @@ export const JobPromotion = ({ jobOffer }: Props) => {
           <Stat label="Applications" value={applications} />
         </dl>
         <p className="text-sm text-foreground-600">
-          {applications < PROMOTION_MIN_APPLICATIONS &&
-            `Fewer than ${PROMOTION_MIN_APPLICATIONS} applications by then? We extend it for free. `}
+          {promotionStats?.isExtended && 'These are your free extra days. '}
+          {promotionStats?.isExtended === false &&
+            applications < PROMOTION_MIN_APPLICATIONS &&
+            `Fewer than ${PROMOTION_MIN_APPLICATIONS} applications by then? We extend it for free, once. `}
           Hiring a clipper closes the job, so if you want to work with several, message them instead.
         </p>
       </div>
     );
   }
 
-  if (!ARE_PROMOTIONS_OPEN || isExpired || isConfirmingPayment) {
+  if (!ARE_PROMOTIONS_OPEN || isConfirmingPayment) {
     return null;
+  }
+
+  if (isExpired) {
+    return <p className="text-sm text-foreground-600">Renew this job first if you want to promote it.</p>;
   }
 
   const handleOpen = () => {

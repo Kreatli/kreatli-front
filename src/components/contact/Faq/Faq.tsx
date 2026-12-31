@@ -1,6 +1,7 @@
 import { Accordion, AccordionItem } from '@nextui-org/react';
 import React from 'react';
 
+import { IS_PER_VIEW_PAY_OPEN } from '../../../constants/payment';
 import { IS_PRO_OPEN, PRO_BOOSTS_PER_MONTH, PRO_PRICE_USD } from '../../../constants/pro';
 import {
   ARE_PROMOTIONS_OPEN,
@@ -28,7 +29,7 @@ export const faqItems = [
   },
   {
     question: 'How do clippers get paid?',
-    answer: `The creator sets the pay when they post the job: per clip, project, hour${ARE_PROMOTIONS_OPEN ? ', 1,000 views' : ''}, month or year. You agree the details in chat, and the creator pays you directly. Kreatli Marketplace does not hold the money, so agree when and how you get paid before you start.`,
+    answer: `The creator sets the pay when they post the job: per clip, project, hour${IS_PER_VIEW_PAY_OPEN ? ', 1,000 views' : ''}, month or year. You agree the details in chat, and the creator pays you directly. Kreatli Marketplace does not hold the money, so agree when and how you get paid before you start.`,
   },
   {
     question: 'What are tiers?',

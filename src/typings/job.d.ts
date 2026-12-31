@@ -44,7 +44,7 @@ export namespace Job {
     /** Only the job's creator gets this. */
     promotedUntil?: string;
     /** Counted since the promotion started. Only the job's creator gets this. */
-    promotionStats?: { views: number; applications: number };
+    promotionStats?: { views: number; applications: number; isExtended: boolean };
     platforms?: Clipping.Platform[];
     reviews: {
       creator: Review | null;

@@ -10,6 +10,11 @@ export const requestPromotionCheckout = async (jobOfferId: Common.Id) => {
   return api.post(`/job-offer/${jobOfferId}/promotion`, {}).then((res) => res.data);
 };
 
+/** What became of the creator's last payment for a job. Null when there never was one. */
+export const requestPromotionStatus = async (jobOfferId: Common.Id) => {
+  return api.get(`/job-offer/${jobOfferId}/promotion`).then((res) => res.data);
+};
+
 /** For admins. Takes the job off the top without a refund. */
 export const requestPromotionRemove = async (jobOfferId: Common.Id, reason: string) => {
   return api.post(`/job-offer/${jobOfferId}/promotion/remove`, { reason }).then((res) => res.data);
