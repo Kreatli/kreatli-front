@@ -42,7 +42,7 @@ export const ProTerms = () => (
     <Heading>How we order applications and profiles</Heading>
     <Text>
       Paying for Clipper Pro changes the order in one place only: a creator sees boosted applications first, with the
-      earliest boost on top. The other applications follow in the order they were sent. The clipper search is ordered by
+      earliest boost on top. The other applications follow, with the newest first. The clipper search is ordered by
       activity points, which you can&apos;t buy, and the &quot;Pro&quot; badge does not change that order. Neither the
       badge nor a boost is a recommendation from us.
     </Text>
