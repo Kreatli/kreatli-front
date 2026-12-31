@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  src: local('Arial');
+  ascent-override: 109.21%;
+  descent-override: 42.66%;
+  line-gap-override: 0%;
+  size-adjust: 93.76%;
+}
+
 * {
   box-sizing: border-box;
   padding: 0;
@@ -9,7 +18,7 @@
 }
 
 html {
-  // The actual font face comes from next/font in _app.tsx.
+  // The actual font face comes from src/fonts/sourceSans.ts, set in _app.tsx.
   font-family: sans-serif;
   letter-spacing: 0.25px;
 }

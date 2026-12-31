@@ -6,7 +6,6 @@ import { NextUIProvider } from '@nextui-org/react';
 import { GoogleOAuthProvider } from '@react-oauth/google';
 import { Query, QueryCache, QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import type { AppProps } from 'next/app';
-import { Source_Sans_3 as SourceSans3 } from 'next/font/google';
 import Script from 'next/script';
 import { appWithTranslation } from 'next-i18next';
 import React from 'react';
@@ -18,16 +17,9 @@ import { Footer } from '../components/layout/Footer';
 import { Header } from '../components/layout/Header';
 import { DefaultHead } from '../components/seo/DefaultHead';
 import { Notifications } from '../components/various/Notifications';
+import { SOURCE_SANS_FONT_FAMILY } from '../fonts/sourceSans';
 import { useNotifications } from '../hooks/useNotifications';
 import { getErrorMessage } from '../utils/getErrorMessage';
-
-// Self-hosted by next/font: no render-blocking request to Google Fonts and no layout shift on swap.
-const sourceSans = SourceSans3({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-  display: 'swap',
-});
 
 interface QueryErrorMeta {
   showErrorNotification?: boolean;
@@ -73,7 +65,7 @@ const App = ({ Component, pageProps }: AppProps) => {
       <style jsx global>
         {`
           html {
-            font-family: ${sourceSans.style.fontFamily};
+            font-family: ${SOURCE_SANS_FONT_FAMILY};
           }
         `}
       </style>
