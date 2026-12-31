@@ -92,7 +92,7 @@ Part of ClipFarm's appeal is the community around it. If that is what you want t
 | ClipAffiliates | CPM and UGC | 9% brand fee, 72-hour brand review | A second campaign source |
 | Clipping agencies | Mostly CPM | Agency sets the rate and briefs | Steady briefs |
 | Discord servers | CPM or bounties | Rules set by each server | One streamer's community |
-| Kreatli Marketplace | Fixed | Paid for the edit, no views needed | Steady pay, repeat clients |
+| Kreatli Marketplace | Fixed, or per 1,000 views on some jobs | Fixed-pay jobs need no views | Steady pay, repeat clients |
 | Fiverr / Upwork | Fixed | Broader editing work, platform fees | Editors who take mixed work |
 
 For a full ranking with pros and cons, see [the best clipping platforms](/guides/best-clipping-platforms).

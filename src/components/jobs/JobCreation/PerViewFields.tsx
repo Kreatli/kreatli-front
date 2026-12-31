@@ -34,6 +34,10 @@ export const PerViewFields = ({ control }: Props) => {
         label="Most you pay for one clip (optional)"
         placeholder="For example, $250"
       />
+      <p className="sm:col-span-2 text-sm text-foreground-500">
+        Kreatli lists your job, but doesn&apos;t count views or handle payments. In the description, say whose account
+        the clips go on, how you&apos;ll check the views and when you&apos;ll pay.
+      </p>
     </>
   );
 };

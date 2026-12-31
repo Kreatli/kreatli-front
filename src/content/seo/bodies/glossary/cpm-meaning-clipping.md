@@ -4,7 +4,7 @@
 
 > **CPM vs. fixed pay, in short:** CPM pays per 1,000 views on clips you post yourself, so earnings swing with reach. Fixed pay is a set price per clip (typically $15 to $35 for a simple clip), agreed before you start. See [clipper pay rates](/guides/clipper-pay-rates) for both.
 
-CPM pay is tied to views, not to the editing work. That is the opposite of hiring a freelance clipper on **Kreatli Marketplace**, where the pay is agreed before the work starts and doesn't change with views.
+CPM pay is tied to views, not to the editing work. Fixed pay is the opposite: the price is agreed before the work starts and doesn't change with views. On **Kreatli Marketplace**, creators can post jobs that pay either way.
 
 ## How CPM pay works in clipping
 
@@ -44,7 +44,7 @@ The rate is only part of the story. What you take home depends on:
 
 ## CPM vs. fixed pay per clip
 
-| | CPM / content rewards | Fixed pay (Kreatli Marketplace) |
+| | CPM / content rewards | Fixed pay |
 | --- | --- | --- |
 | What you're paid for | Views on your posts | The finished clips |
 | Who posts the clip | You, on your own account | The creator, on their channel |
@@ -80,7 +80,7 @@ Divide the views by 1,000 and multiply by the rate. For example, 250,000 views a
 
 ### Do creators pay CPM when hiring a clipper?
 
-Not on Kreatli Marketplace. When you hire a clipper there, you agree a fixed price for the clips, and the clipper doesn't earn per view on your channel. CPM only applies to content-rewards campaigns, where clippers post on their own accounts.
+Sometimes. When you hire a clipper for your own channel, a fixed price per clip or per month is simpler. CPM is mostly used in content-rewards campaigns, where clippers post on their own accounts. On Kreatli Marketplace you can post a job either way. If you pay per 1,000 views, you and the clipper agree how to check them, because Kreatli doesn't count views.
 
 ### Can clippers do both CPM campaigns and freelance work?
 

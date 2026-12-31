@@ -25,7 +25,7 @@ On December 24, 2026, Vyro's campaign board showed rates from $0.75 to $2.10 per
 - Creators post a **clipping job** with deliverables, skills, availability, and a pay type: **per clip, per project, hourly, or monthly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on their own channels.
-- Pay is agreed before work starts and **does not depend on views**.
+- Pay is agreed before work starts. Fixed pay **does not depend on views**; some jobs pay per 1,000 views instead.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and the two sides settle directly.
 
 Joining and posting jobs is free. Clippers earn points by being active, which can make their profile more visible.
@@ -35,7 +35,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | Factor | Vyro | Kreatli Marketplace |
 | --- | --- | --- |
 | Model | CPM clipping campaigns | Hiring a clipper for agreed pay |
-| Clipper earns | Per 1,000 verified views | Per clip, project, hour, month, or year |
+| Clipper earns | Per 1,000 verified views | Per clip, project, hour, or month; per 1,000 views on some jobs |
 | Where clips live | Clipper's own social accounts | Creator's own channels |
 | Who decides what counts | Vyro's compliance and fraud checks, plus the campaign brief | Creator and clipper agree deliverables upfront |
 | When clippers get paid | Usually 7 to 10 days after the campaign ends | On the schedule creator and clipper agree |

@@ -82,17 +82,17 @@ const FAQS = [
   {
     question: 'How do you get paid to clip videos?',
     answer:
-      'There are two ways. A creator can hire you to edit clips for their own channels at an agreed rate per clip, project or month, which is how work on Kreatli Marketplace is paid. Or you can join a CPM campaign and earn per 1,000 views on clips you post on your own accounts. Hired work pays whether or not a clip goes viral; campaigns depend on views.',
+      'There are two ways. A creator can hire you at a fixed rate per clip, project, hour or month. Or you can earn per 1,000 views, usually on clips you post on your own accounts. Fixed pay is the same whether or not a clip goes viral; per-view pay depends on views. Jobs on Kreatli Marketplace can pay either way, and each one shows its pay type.',
   },
   {
     question: 'What are clipping jobs?',
     answer:
-      'Clipping jobs, also called clipper jobs, are short-form video editing jobs: a creator pays you to turn their long videos, streams or podcasts into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. On Kreatli Marketplace the creator pays you for the editing work and posts the clips on their own channels.',
+      'Clipping jobs, also called clipper jobs, are short-form video editing jobs: a creator pays you to turn their long videos, streams or podcasts into short vertical clips for TikTok, YouTube Shorts and Instagram Reels. On Kreatli Marketplace each job says what you deliver and how you are paid.',
   },
   {
     question: 'How do clipping jobs pay?',
     answer:
-      'Creators on Kreatli Marketplace set pay per clip, project, hour, month or year when they post a job, so your income does not depend on how many views a clip gets. Freelance clippers typically charge $15 to $35 for a simple clip and $50 to $75 or more for complex gaming or motion graphics work.',
+      'Creators on Kreatli Marketplace set the pay when they post a job: a fixed rate per clip, project, hour or month, or a rate per 1,000 views. The creator pays you directly. Kreatli does not count views or hold the money, so agree how views are checked before you take a per-view job. Freelance clippers typically charge $15 to $35 for a simple clip and $50 to $75 or more for complex gaming or motion graphics work.',
   },
   {
     question: 'Are clipping jobs legit?',
@@ -116,7 +116,7 @@ const FAQS = [
   {
     question: 'What is the difference between clipping jobs and clipping campaigns?',
     answer:
-      'When you take a job, you are hired to edit clips for a creator at an agreed rate. In a CPM clipping campaign you post clips on your own accounts and are paid per 1,000 views, often with view minimums and payout caps.',
+      'When you take a job, one creator hires you on terms you both agree. In a CPM clipping campaign, many clippers post clips on their own accounts and are paid per 1,000 views, often with view minimums and payout caps. Some jobs on Kreatli Marketplace also pay per 1,000 views, so check the pay type before you apply.',
   },
 ];
 
@@ -128,7 +128,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
   <>
     <PageHead
       title="Clipping Jobs: Get Paid to Clip Streams & Videos | Kreatli"
-      description="Find remote clipping jobs and clipper jobs from streamers, YouTubers and podcasters. Get paid per clip, project, hour or month, not per view."
+      description="Find remote clipping jobs and clipper jobs from streamers, YouTubers and podcasters. Get paid per clip, project, hour or month, or per 1,000 views."
       path={PATH}
       ogImageTitle="Clipping jobs: get paid to clip streams and videos"
       jsonLd={[breadcrumbSchema(BREADCRUMBS), faqSchema(FAQS)]}
@@ -142,8 +142,8 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
         <>
           <p>
             Kreatli Marketplace is where streamers, YouTubers and podcasters post clipping jobs online and hire clippers
-            to turn their long videos into Shorts, TikToks and Reels. You get paid to clip at a rate agreed up front,
-            not per view. New to this?{' '}
+            to turn their long videos into Shorts, TikToks and Reels. You get paid to clip at a rate agreed up front:
+            per clip, project, hour or month, or per 1,000 views. New to this?{' '}
             <Link as={NextLink} href="/glossary/what-is-a-clipper" color="secondary" underline="hover">
               Here is what a clipper does
             </Link>
@@ -238,7 +238,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
             payout cap
           </Link>{' '}
           and a minimum view threshold. Jobs give you predictable income; campaigns can pay more on a viral clip but
-          often pay little for most clips.
+          often pay little for most clips. Some jobs here pay per 1,000 views too, and each one shows its pay type.
         </p>
         <p>
           Compare both with the{' '}

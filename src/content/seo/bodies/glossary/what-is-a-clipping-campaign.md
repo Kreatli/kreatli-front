@@ -59,7 +59,7 @@ It suits launches, music, podcasts and streams, where there is a lot of footage 
 | Predictability | Variable for both sides | Agreed upfront |
 | Best for | Launches, awareness, wide reach | Building your own Shorts, TikTok, Reels presence |
 
-On **Kreatli Marketplace**, creators post a job, hire a clipper, and receive finished clips to publish themselves. Pay is per clip, project or period, not per view. Many clippers run campaigns for upside and take fixed-pay jobs for stable income, so the two models often sit side by side.
+On **Kreatli Marketplace**, creators post a job and hire a clipper directly. The creator sets the pay: a fixed rate per clip, project or month, or a rate per 1,000 views. Kreatli does not run the campaign, count views or handle payouts. Many clippers run campaigns for upside and take fixed-pay jobs for stable income, so the two models often sit side by side.
 
 ## Examples
 

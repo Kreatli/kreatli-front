@@ -24,7 +24,7 @@ It is a self-serve marketplace: the brand writes the brief, sets the rules, and 
 - A creator posts a **clipping job** with deliverables, skills, availability, and a pay type: **per clip, per project, hourly, or monthly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on their own channels.
-- Pay is agreed upfront and **does not depend on views**.
+- Pay is agreed upfront. Fixed pay **does not depend on views**; some jobs pay per 1,000 views instead.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and the two sides settle directly.
 
 Joining and posting jobs is free. Clippers earn points by being active, which can make their profile more visible.
@@ -35,7 +35,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | --- | --- | --- |
 | What "hire a clipper" means | Launch a CPM campaign that many clippers join | Choose one clipper and agree scope and pay |
 | What you pay for | Verified views on clippers' posts | Finished clips or the clipper's time |
-| Pricing | Your CPM times views, plus a 9% fee on deposits | Per clip, per project, hourly, or monthly rate |
+| Pricing | Your CPM times views, plus a 9% fee on deposits | Per clip, per project, hourly, or monthly rate; per 1,000 views on some jobs |
 | Where clips are posted | Clippers' own accounts | Your own channels |
 | Who you work with | Whoever joins the campaign | A clipper you vet and select |
 | Output guarantee | Depends on who joins and what you approve | Agreed deliverables and volume |
@@ -76,7 +76,7 @@ The [step-by-step guide to hiring a clipper](/guides/how-to-hire-a-clipper) cove
 
 ## For clippers choosing between them
 
-On ClipAffiliates, as on any CPM platform, your income depends on views. Accounts that already get reach earn the most, and a strong edit that underperforms can earn little. On Kreatli, you are paid for the edit itself, so a portfolio matters more than a following, but you need to win jobs and there is no viral upside. Plenty of clippers do both.
+On ClipAffiliates, as on any CPM platform, your income depends on views. Accounts that already get reach earn the most, and a strong edit that underperforms can earn little. On a fixed-pay Kreatli job, you are paid for the edit itself, so a portfolio matters more than a following, but you need to win jobs and there is no viral upside. Plenty of clippers do both.
 
 ## Getting started on Kreatli
 
@@ -98,7 +98,7 @@ They buy different things. A campaign buys views on other people's accounts, whi
 
 ### Does Kreatli take a fee from campaign budgets?
 
-No. Kreatli does not run CPM campaigns or process payments. Posting a job is free, and creators pay clippers directly using the payment method listed on the job, such as PayPal, bank transfer, or crypto.
+No. Kreatli does not run CPM campaigns, count views or process payments. Posting a job is free, even if it pays per 1,000 views, and creators pay clippers directly using the payment method listed on the job, such as PayPal, bank transfer, or crypto.
 
 ### Can I use ClipAffiliates and Kreatli together?
 

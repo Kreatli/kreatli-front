@@ -7,9 +7,12 @@ the agent's output, so the next run gets it right (step 8 of the loop: teach the
 
 - **Site:** https://marketplace.kreatli.com. This is not kreatli.com, which is a different product.
 - **Model:** a marketplace where creators hire **clippers**, the editors who turn long videos into short
-  vertical clips. Pay is **fixed per clip, per batch or monthly**, and the clips go on the creator's own channels.
-- **Not a CPM platform.** Kreatli does not run pay-per-view campaigns. Always explain CPM/content-rewards
-  clipping (Whop, Vyro, ClipFarm, ClipAffiliates) fairly, but make clear it is a different model.
+  vertical clips. The main message is **fixed pay** for clips on the creator's own channels.
+- **Per-view jobs are listed, not run.** A creator can post a job that pays per 1,000 views. Kreatli only lists it: the
+  two sides count the views and pay each other outside the marketplace. Never write that Kreatli tracks views, pays out
+  or runs campaigns, and never write that jobs here don't pay per view.
+- **Not a CPM platform.** Always explain CPM/content-rewards clipping (Whop, Vyro, ClipFarm, ClipAffiliates) fairly, but
+  make clear those platforms run the campaign, and Kreatli doesn't.
 
 ## The two audiences (registry `funnelSide`)
 
@@ -47,7 +50,7 @@ Use the figures in these pages and link to them. Don't invent new ones:
 - **The year in titles** moves on each January: recheck the prices and rates on the pages `npm run seo:year` lists, then
   `npm run seo:year -- --write`. Dates that record a check ("as of December 2026") stay until the fact is checked again,
   and always name the month.
-- Kreatli's own pay types, in this order: per clip, per project, hourly or monthly. Clippers can apply once they
+- Kreatli's own pay types, in this order: per clip, per project, hourly, monthly or per 1,000 views. Clippers can apply once they
   confirm their email and add a photo and a short bio.
 
 ## Claims to avoid

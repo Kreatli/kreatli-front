@@ -1,8 +1,9 @@
 /**
- * Lets creators pay per 1,000 views. Leave it off until the API supports it and the guides are updated: many of them
- * say that Kreatli has no per-view pay.
+ * Lets creators pay per 1,000 views. Kreatli only lists these jobs: views are counted and paid outside the marketplace.
+ * To stop offering it, set NEXT_PUBLIC_PER_VIEW_PAY_OPEN=false in Vercel and redeploy. The pages that mention it, like
+ * /hire and /clipping-jobs, need a text change too.
  */
-export const IS_PER_VIEW_PAY_OPEN = process.env.NEXT_PUBLIC_PER_VIEW_PAY_OPEN === 'true';
+export const IS_PER_VIEW_PAY_OPEN = process.env.NEXT_PUBLIC_PER_VIEW_PAY_OPEN !== 'false';
 
 export const PAYMENT_TYPES = {
   PER_CLIP: 'per-clip',

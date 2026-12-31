@@ -2,6 +2,7 @@ import { Button, Link, Tooltip, useDisclosure } from '@nextui-org/react';
 import NextLink from 'next/link';
 import React from 'react';
 
+import { PAYMENT_TYPES } from '../../../constants/payment';
 import { SKILL_LABELS_FOR_PROFESSIONAL } from '../../../constants/skills';
 import { useBreakpointValue } from '../../../hooks/useBreakpointValue';
 import { useSession } from '../../../hooks/useSession';
@@ -38,6 +39,7 @@ export const JobPage = (props: Props) => {
     description,
     isExpired,
     paymentPreferences,
+    paymentType,
     shortDescription,
     skills,
     status,
@@ -152,6 +154,12 @@ export const JobPage = (props: Props) => {
           </div>
           <h1 className="text-2xl font-semibold mb-2">{title}</h1>
           <JobFeatures jobOffer={props} />
+          {paymentType === PAYMENT_TYPES.PER_1000_VIEWS && (
+            <p className="mt-2 text-sm text-foreground-500">
+              Kreatli doesn&apos;t count views or handle payments. Before you start, agree with the creator how views
+              are checked and when you get paid.
+            </p>
+          )}
           <div className={styles.tags}>
             {skills.map((skill) => (
               <Tag key={skill} disabled>

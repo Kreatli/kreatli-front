@@ -61,7 +61,7 @@ You can model scenarios like this with the [clipping earnings calculator](/tools
 | Predictability | Low | High for completed work |
 | Upside | Viral clips can pay well | Capped at the agreed rate |
 
-**Kreatli Marketplace** works on the fixed-pay side. Creators post jobs and set the pay when posting (per clip, per project, hourly, or monthly), and clippers join free and apply. Kreatli does not run content rewards or view-based campaigns and does not process payments. If you are comparing options, see [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives).
+**Kreatli Marketplace** is a hiring marketplace, not a content rewards platform. Creators post jobs and set the pay when posting (per clip, per project, hourly, monthly, or per 1,000 views), and clippers join free and apply. Kreatli does not run campaigns, count views or process payments. If you are comparing options, see [Whop Content Rewards alternatives](/alternatives/whop-content-rewards-alternatives).
 
 ## Related terms
 

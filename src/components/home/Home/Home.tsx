@@ -19,7 +19,7 @@ const HOW_IT_WORKS = [
   {
     title: 'Hire a clipper',
     steps: [
-      { title: 'Post a job', text: 'Say what you need clipped and what you pay per clip, project, hour or month.' },
+      { title: 'Post a job', text: 'Say what you need clipped and what you pay per clip, project, hour, month or 1,000 views.' },
       {
         title: 'Compare the people who apply',
         text: 'Clippers confirm their email and list their skills, experience and portfolio. Look through their work first, side by side.',
@@ -33,7 +33,7 @@ const HOW_IT_WORKS = [
     steps: [
       { title: 'Find a job that fits', text: 'Browse open jobs with the pay shown up front.' },
       { title: 'Apply with your best clips', text: 'Add three to five sample clips once and every creator you apply to sees them.' },
-      { title: 'Get hired for fixed pay', text: 'Your pay is agreed before you start and does not depend on views.' },
+      { title: 'Get hired', text: 'Agree the pay before you start. It can be a fixed rate or a rate per 1,000 views.' },
     ],
     action: { href: '/jobs', label: 'Find clipping work' },
   },

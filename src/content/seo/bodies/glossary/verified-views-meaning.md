@@ -50,7 +50,7 @@ Campaigns commonly advertise roughly **$0.50 to $3 per 1,000 views**, but effect
 
 ## Verified views vs. fixed-pay clipping
 
-Verification only matters when pay is tied to views. On **Kreatli Marketplace**, clippers are hired by creators at agreed pay per clip, project or period and deliver finished files to the creator, who posts them. Kreatli does not track views, and the clipper's pay does not depend on view counts. Creators may still watch retention and views to judge which edits work, but that is performance feedback, not payroll.
+Verification only matters when pay is tied to views. With fixed pay per clip, project or month, a creator may still watch retention and views to judge which edits work, but that is performance feedback, not payroll. On **Kreatli Marketplace**, creators can post fixed-pay jobs or jobs that pay per 1,000 views. Kreatli does not track views, so on a per-view job the creator and clipper agree which views count and how to check them.
 
 Many clippers run view-based campaigns and take fixed-pay jobs at the same time. If you want steadier work, browse [clipping jobs](/clipping-jobs) alongside campaigns.
 

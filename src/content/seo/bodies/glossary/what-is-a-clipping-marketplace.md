@@ -2,7 +2,7 @@
 
 A **clipping marketplace** is a website that connects people who need short video clips with people who make them. The name covers two very different models, so check which one you are looking at before you sign up.
 
-Some marketplaces pay clippers **per view** through content-rewards campaigns. Others, like **Kreatli Marketplace**, are **hiring marketplaces**, where creators hire freelance clippers for a fixed fee.
+Some marketplaces pay clippers **per view** through content-rewards campaigns. Others, like **Kreatli Marketplace**, are **hiring marketplaces**, where creators post jobs and hire freelance clippers.
 
 ## Why it matters for creators and clippers
 
@@ -44,10 +44,10 @@ Kreatli Marketplace is a **hiring marketplace built for clipping**:
 
 1. Creators **post jobs** with their niche, how many clips they need and the style they want
 2. Clip editors **apply** with portfolios of short-form work
-3. Both sides agree on **what's included and the fixed price** before editing starts
+3. Both sides agree on **what's included and the pay** before editing starts
 4. Finished clips are delivered for the creator to post on their own channels
 
-It does not run CPM campaigns or pay editors per 1,000 views. For a side-by-side breakdown, see the compare page below.
+It does not run CPM campaigns, count views or handle payments. A creator can post a job that pays per 1,000 views, but the two sides check the views and settle up themselves. For a side-by-side breakdown, see the compare page below.
 
 ## Related terms
 

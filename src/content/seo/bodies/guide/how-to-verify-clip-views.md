@@ -90,7 +90,7 @@ Apply rules consistently. Clippers talk to each other, and fair enforcement keep
 
 ## How the hired model avoids the problem
 
-View fraud is a risk specific to paying per view. When you **hire** a clipper on Kreatli Marketplace, you pay for the deliverable: a finished clip, a batch, or a monthly retainer. The clipper hands you the files, and you post them on your own channels.
+View fraud is a risk specific to paying per view. When you **hire** a clipper at a fixed rate on Kreatli Marketplace, you pay for the deliverable: a finished clip, a batch, or a monthly retainer. The clipper hands you the files, and you post them on your own channels.
 
 That changes the incentives:
 
@@ -98,7 +98,7 @@ That changes the incentives:
 - Your analytics come straight from your own accounts
 - Nobody gains anything by inflating views
 
-Kreatli does not track views, because the hired model does not need it. You judge your clipper on quality, reliability, and how the clips perform on your channels. If verification work is taking over your campaign, consider [hiring a dedicated clipper](/guides/how-to-hire-a-clipper) for some or all of your output, and [post a clipping job](/jobs/create) to start.
+If you post a job that pays per 1,000 views instead, Kreatli does not track the views, so the checks above are yours to do. With fixed pay, you judge your clipper on quality, reliability, and how the clips perform on your channels. If verification work is taking over your campaign, consider [hiring a dedicated clipper](/guides/how-to-hire-a-clipper) for some or all of your output, and [post a clipping job](/jobs/create) to start.
 
 ## FAQ
 
@@ -116,7 +116,7 @@ No. Screenshots are easy to edit and show nothing about whether views are real. 
 
 ### Does Kreatli verify clip views?
 
-Kreatli does not track or verify views. On Kreatli Marketplace you hire clippers at an agreed rate, per clip, project, or period. You post the clips on your own channels. So there are no outside view counts to check.
+No. Kreatli does not track or verify views. If you hire a clipper at a fixed rate and post the clips on your own channels, there are no outside view counts to check. If your job pays per 1,000 views, agree with the clipper how you will check them, and check them yourself before you pay.
 
 ### What is a holding period in clipping campaigns?
 

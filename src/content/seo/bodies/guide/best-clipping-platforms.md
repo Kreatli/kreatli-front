@@ -18,7 +18,7 @@ This guide is mainly for clippers, with a short section for creators. Rates and 
 | Cut Jam | CPM | Set by the brand | None (100% of the advertised amount) | Stripe, PayPal or Wise | Automated flags, held for review |
 | Discord servers | CPM or bounties | Varies | Varies | Varies | Varies |
 | Fiverr / Upwork | Fixed | Agreed per order | 20% (Fiverr), 0% to 15% (Upwork) | Platform payouts | Not view-based |
-| Kreatli Marketplace | Fixed | Set by the creator in the job post | Free to join | Arranged with the creator | Not view-based |
+| Kreatli Marketplace | Fixed, or per 1,000 views on some jobs | Set by the creator in the job post | Free to join | Arranged with the creator | Not checked by Kreatli |
 
 Rates and fees above are as stated on each platform's own pages in late 2026. Agencies are covered below; they set their own rates.
 
@@ -193,4 +193,4 @@ Yes. Many clippers run CPM campaigns on two platforms and keep one or two fixed-
 
 ### Is Kreatli Marketplace a CPM platform?
 
-No. Kreatli does not run CPM or per-view campaigns. Creators post jobs with fixed pay per clip, per project, per hour, or per month, and payment is arranged directly between creator and clipper.
+No. Kreatli does not run campaigns, count views, or handle payouts. Creators post jobs and set the pay: per clip, per project, per hour, per month, or per 1,000 views. The creator and clipper arrange the payment, and any view checks, directly.

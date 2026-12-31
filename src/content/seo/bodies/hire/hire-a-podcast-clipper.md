@@ -1,6 +1,6 @@
 # Hire a Podcast Clipper
 
-If you want to **hire a podcast clipper**, post a clipping job on **Kreatli Marketplace**, review clippers who specialize in talking-head and interview shorts, and receive finished vertical clips ready for your TikTok, Reels, and YouTube Shorts. You agree pay per clip, project, hour, or month upfront, so your costs do not depend on how many views a clip gets.
+If you want to **hire a podcast clipper**, post a clipping job on **Kreatli Marketplace**, review clippers who specialize in talking-head and interview shorts, and receive finished vertical clips ready for your TikTok, Reels, and YouTube Shorts. Agree a fixed rate per clip, project, hour, or month upfront, and your costs do not depend on how many views a clip gets.
 
 This is **labor hire**: your clipper delivers clips to **you**, and you publish on **your channels**. It is not a CPM clipping campaign where someone posts on their own account and earns per 1,000 views. If that distinction matters for your workflow, see [clipping marketplace vs. video editor marketplace](/compare/clipping-marketplace-vs-video-editor-marketplace).
 

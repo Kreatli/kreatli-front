@@ -29,7 +29,7 @@ In short, the business buys **views on other people's accounts**, with Content R
 - A creator posts a **clipping job** with deliverables, skills, availability (full-time, part-time, or project-based), and a pay type: **per clip, per project, hourly, or monthly**.
 - Clippers apply with a cover letter or list their services. Profiles list their skills, experience and portfolio.
 - The clipper delivers **finished files**, and the creator posts them on **their own channels**.
-- Pay is agreed upfront and **does not depend on views**.
+- Pay is agreed upfront. Fixed pay **does not depend on views**; some jobs pay per 1,000 views instead.
 - Kreatli **does not process payments or hold escrow**. Jobs list payment preferences such as PayPal, bank transfer, or crypto, and creator and clipper settle terms directly.
 
 Joining and posting jobs is free. Clippers earn points by being active, which can make their profile more visible.
@@ -39,7 +39,7 @@ Joining and posting jobs is free. Clippers earn points by being active, which ca
 | Factor | Whop Content Rewards | Kreatli Marketplace |
 | --- | --- | --- |
 | What the creator pays for | Approved views, plus an optional flat fee per approved clip | The clipping work itself |
-| Pay basis | Rate per 1,000 views set by the business | Per clip, per project, hourly, or monthly |
+| Pay basis | Rate per 1,000 views set by the business | Per clip, per project, hourly, or monthly; per 1,000 views on some jobs |
 | Where clips are posted | Clippers' own accounts | The creator's own channels |
 | Who does the work | Any clipper who joins and gets approved | A clipper you pick after reviewing samples |
 | Output | Whatever the campaign attracts and you approve | Agreed deliverables and weekly volume |
@@ -60,13 +60,13 @@ Rights also work differently. Content Rewards' terms give it and the brand a las
 
 **Whop:** total spend is roughly views paid, divided by 1,000, times your rate, plus any flat fees and the payment processing fee. The brand's 10% platform fee comes out of the campaign budget. Clippers pay a separate 10% of what they earn. Before that fee, a $1,000 payout budget at $1 per 1,000 views buys up to about 1 million approved views, if clippers deliver them. You control the most you can spend, not the least. A campaign with weak clips may underspend, and a hot one can use up its budget fast. Model a budget with the [clipping campaign cost calculator](/tools/clipping-campaign-cost-calculator).
 
-**Kreatli:** you pay for clips, not views. Freelance clips typically run **$15 to $35** for simple talking-head or podcast edits and **$50 to $75 or more** for complex gaming or motion work, with retainers often landing a little lower per clip. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for sample budgets.
+**Kreatli:** with fixed pay, you pay for clips, not views. Freelance clips typically run **$15 to $35** for simple talking-head or podcast edits and **$50 to $75 or more** for complex gaming or motion work, with retainers often landing a little lower per clip. See [how much to pay clippers](/guides/how-much-to-pay-clippers) for sample budgets.
 
 ## Which pays clippers better?
 
 It depends on your accounts. On Whop, a clip that takes off can earn far more than a flat fee. But a clip under the minimum earns nothing, and a campaign can run out of budget before yours is approved. You also need posting accounts that reliably get views.
 
-On Kreatli, you are paid the agreed rate whether the clip goes viral or not, and a creator who likes your work tends to come back weekly. The trade-offs are no viral upside and the need to win jobs. Compare a CPM month against a fixed-rate month with the [clipping earnings calculator](/tools/clipping-earnings-calculator).
+On a fixed-pay Kreatli job, you are paid the agreed rate whether the clip goes viral or not, and a creator who likes your work tends to come back weekly. The trade-offs are no viral upside and the need to win jobs. Compare a CPM month against a fixed-rate month with the [clipping earnings calculator](/tools/clipping-earnings-calculator).
 
 ## When Whop Content Rewards is the better choice
 
@@ -106,7 +106,7 @@ Both sides pay. As of December 2026, the brand pays Content Rewards 10% of each 
 
 ### Does Kreatli pay clippers per view?
 
-No. On Kreatli Marketplace the creator and clipper agree pay upfront, per clip, per project, hourly, or monthly. Kreatli does not process the payment; the two sides settle it directly using the payment preference listed on the job.
+Some jobs do pay per view, but Kreatli never pays clippers itself. The creator sets the pay on the job: per clip, per project, hourly, monthly, or per 1,000 views. Kreatli does not count views or process the payment. The two sides agree how views are checked and settle up directly, using the payment preference listed on the job.
 
 ### Do I need followers to earn on Whop or Kreatli?
 

@@ -61,7 +61,7 @@ These are standard parts of [talking-head edits](/glossary/talking-head-edit) an
 
 ## Retention and hiring a clipper
 
-When you hire a clipper, retention is a fair way to review results over time, though it is shaped by your audience and topic as much as the edit. On **Kreatli Marketplace**, clippers deliver finished files and creators post them, so you see the analytics on your own channel. Kreatli does not track views, and pay is agreed per clip, project or period, not tied to retention. Share your best and worst performing clips with your editor so they can learn your audience.
+When you hire a clipper, retention is a fair way to review results over time, though it is shaped by your audience and topic as much as the edit. On **Kreatli Marketplace**, clippers deliver finished files and creators post them, so you see the analytics on your own channel. Kreatli does not track views or tie pay to retention. Share your best and worst performing clips with your editor so they can learn your audience.
 
 If you are hiring, [how to hire a clipper](/guides/how-to-hire-a-clipper) explains how to evaluate portfolios with retention in mind.
 

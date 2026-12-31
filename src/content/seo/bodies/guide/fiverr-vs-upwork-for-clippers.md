@@ -115,4 +115,4 @@ Kreatli Marketplace takes no cut, because creators pay you directly. As of Decem
 
 ### Does Kreatli pay clippers per view?
 
-No. Creators on Kreatli Marketplace post jobs with pay they set: per clip, per project, hourly, or monthly. You deliver finished clips and the creator posts them. Per-view clipping campaigns, which pay roughly $0.50 to $3 per 1,000 views, are a separate model.
+Kreatli does not pay clippers itself. Creators on Kreatli Marketplace set the pay when they post a job: per clip, per project, hourly, monthly, or per 1,000 views. If a job pays per view, agree with the creator how views are checked and when you get paid. Kreatli does not count views or handle payments. Per-view pay is commonly about $0.50 to $3 per 1,000 views.

@@ -20,7 +20,7 @@ const STEPS = [
   {
     title: 'Post a clipping job',
     description:
-      'Describe your content, the clips you need each week, your style and turnaround, and set your pay per clip, project, hour or month.',
+      'Describe your content, the clips you need each week, your style and turnaround, and set your pay per clip, project, hour, month or 1,000 views.',
   },
   {
     title: 'Review clippers who apply',
@@ -41,6 +41,7 @@ const PAY_MODELS = [
   { label: 'Clip with B-roll, zooms and branded captions', rate: '$30–$50 per clip' },
   { label: 'Gaming highlight with sound effects and memes', rate: '$50–$75+ per clip' },
   { label: 'Ongoing weekly volume', rate: 'Monthly retainer' },
+  { label: 'Clips paid by views', rate: '$0.50–$3 per 1,000 views' },
 ];
 
 const FAQS = [
@@ -107,7 +108,7 @@ const HireClippersPage = ({ pages }: Props) => (
           <p>
             Kreatli Marketplace connects streamers, YouTubers and podcasters with clippers who turn long videos into
             Shorts, TikToks and Reels. Post a clipping job, set the pay, and hire a clipper whose samples match your
-            style. You pay for the editing work, not per view.
+            style. You can pay per clip, project, hour or month, or per 1,000 views.
           </p>
           <div className="flex flex-wrap gap-3">
             <Button as={NextLink} href="/jobs/create" color="secondary" size="lg">

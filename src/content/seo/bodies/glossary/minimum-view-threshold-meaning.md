@@ -64,7 +64,7 @@ If you post ten clips and six land below 10,000 views, only four earn. That is w
 
 ## Thresholds and fixed-pay clipping
 
-Thresholds only exist where pay depends on views. On **Kreatli Marketplace**, creators post jobs and set the pay when posting, per clip, per project, hourly, or monthly. The clipper delivers finished files and the creator posts them, so there is no threshold to clear. Kreatli does not run view-based campaigns.
+Thresholds only exist where pay depends on views. With a fixed rate per clip, project, hour or month, there is no threshold to clear. On **Kreatli Marketplace**, creators can post jobs with fixed pay or pay per 1,000 views. A per-view job can show how many views a clip needs before it pays. Kreatli does not count the views, so agree how to check them before you start.
 
 ## Related terms
 
