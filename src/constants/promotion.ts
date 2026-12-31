@@ -1,8 +1,8 @@
 /**
- * Shows the "Promote" button and its terms. Leave it off until the API that supports it is live and has a price from
- * Stripe (see "Promoted jobs" in its README).
+ * Lets creators promote a job. To stop selling it, set NEXT_PUBLIC_PROMOTIONS_OPEN=false in Vercel and redeploy. Jobs
+ * that are already promoted stay on top until their days are over.
  */
-export const ARE_PROMOTIONS_OPEN = process.env.NEXT_PUBLIC_PROMOTIONS_OPEN === 'true';
+export const ARE_PROMOTIONS_OPEN = process.env.NEXT_PUBLIC_PROMOTIONS_OPEN !== 'false';
 
 // The API sets the real price and limits; these are only shown in the copy.
 export const PROMOTION_PRICE_USD = 99;
