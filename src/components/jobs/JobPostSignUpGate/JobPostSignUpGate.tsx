@@ -26,13 +26,13 @@ export const JobPostSignUpGate = () => {
     <div className="container max-w-screen-sm mx-auto px-6 py-8">
       <div className="text-center mb-8">
         <Chip variant="flat" color="secondary" classNames={{ content: 'font-semibold' }}>
-          For creators
+          For creators and brands
         </Chip>
         <h1 className="text-4xl font-semibold mt-4 mb-3">
-          Post your <TextLinear>clipping job</TextLinear>
+          Post your <TextLinear>video job</TextLinear>
         </h1>
         <p className="text-lg text-foreground-500">
-          Create a free creator account to post your job and hear from clippers. It&apos;s free to post.
+          Hire someone for clips, video editing or AI video. It&apos;s free to post, and people who want the job apply.
         </p>
       </div>
 

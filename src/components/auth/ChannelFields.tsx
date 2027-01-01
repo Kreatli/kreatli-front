@@ -21,7 +21,7 @@ export const getChannelPayload = ({ channelUrl, name }: ChannelFieldValues) => (
   ...(isYoutubeUrl(channelUrl) ? {} : { name }),
 });
 
-/** Any channel works: Twitch, Kick, YouTube or a podcast page. */
+/** Any link works: Twitch, Kick, YouTube, a podcast page or the website of a brand or shop. */
 export const ChannelFields = ({ form, isDisabled }: Props) => {
   const {
     formState: { errors },
@@ -35,18 +35,18 @@ export const ChannelFields = ({ form, isDisabled }: Props) => {
     <>
       <Input
         type="url"
-        label="Link to your channel"
+        label="Link to your channel or website"
         size="sm"
         isDisabled={isDisabled}
-        placeholder="https://twitch.tv/mychannel"
-        description="YouTube, Twitch, Kick, a podcast page or anywhere else you publish"
+        placeholder="https://mychannel.com"
+        description="Your YouTube, Twitch, Kick or podcast page. No channel? Use your shop or company website"
         isInvalid={!!errors.channelUrl}
         errorMessage={errors.channelUrl?.message}
         {...register('channelUrl', VALIDATION_RULES.URL.REQUIRED)}
       />
       {isNameNeeded && (
         <Input
-          label="Your name or channel name"
+          label="Your name, channel or brand name"
           size="sm"
           isDisabled={isDisabled}
           isInvalid={!!errors.name}

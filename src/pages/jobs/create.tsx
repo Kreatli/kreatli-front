@@ -35,8 +35,8 @@ const JobsCreate = () => {
     return isSignedOut ? (
       <>
         <Head>
-          <title>Post a clipping job | Kreatli Marketplace</title>
-          <meta name="description" content="Create a free creator account to post a clipping job on Kreatli Marketplace." />
+          <title>Post a clipping or AI video job | Kreatli Marketplace</title>
+          <meta name="description" content="Create a free account to post a clipping, video editing or AI video job on Kreatli Marketplace. For creators and brands." />
         </Head>
         <JobPostSignUpGate />
       </>
