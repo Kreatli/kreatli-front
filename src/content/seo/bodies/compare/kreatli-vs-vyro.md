@@ -16,7 +16,7 @@ Per Vyro's public site (checked December 2026):
 - Every post passes **compliance and fraud checks** before its views count. Off-brief posts are removed, and brands aren't charged for flagged views.
 - Clips earn until the campaign's **budget is spent**. Unused budget goes back to the brand.
 
-On December 24, 2026, Vyro's campaign board showed rates from $0.75 to $2.10 per 1,000 views. Most campaigns need 5,000 views on each post, and money is usually ready 7 to 10 days after a campaign ends. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
+On January 1, 2027, Vyro's campaign board showed rates from $0.70 to $2 per 1,000 views. Most campaigns need 5,000 views on each post, and money is usually ready 7 to 10 days after a campaign ends. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
 
 ## What Kreatli Marketplace is
 

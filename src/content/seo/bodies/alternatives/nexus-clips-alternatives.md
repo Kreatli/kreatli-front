@@ -1,10 +1,10 @@
-# Nexus Clips Alternatives and Pricing in 2026
+# Nexus Clips Alternatives and Pricing in 2027
 
-**Nexus Clips costs $18.99 a month or $89.99 a year for the Clips plan, and $34.99 a month for the Creator plan, as of December 2026.** A free account lets you preview clips without a card. The main Nexus Clips alternatives are other AI clipping apps, such as OpusClip, or hiring a human clipper who picks the moments and edits each clip in your style. Many creators combine the two.
+**Nexus Clips costs $18.99 a month or $89.99 a year for the Clips plan, and $34.99 a month for the Creator plan, as of January 2027.** A free account lets you preview clips without a card. The main Nexus Clips alternatives are other AI clipping apps, such as OpusClip, or hiring a human clipper who picks the moments and edits each clip in your style. Many creators combine the two.
 
 ## How much does Nexus Clips cost?
 
-Nexus Clips has a free account and two paid plans. The prices are on its [About page](https://nexusclips.com/about), which we checked on December 24, 2026. They are in US dollars, for the United States.
+Nexus Clips has a free account and two paid plans. The prices are on its [About page](https://nexusclips.com/about), which we checked on January 1, 2027. They are in US dollars, for the United States.
 
 | Plan | Who it's for (per the Nexus Clips site) | What it includes | Price |
 | --- | --- | --- | --- |
@@ -20,9 +20,9 @@ A few more details from the site:
 - **Refunds.** You can ask for a refund within 7 days of your first paid charge, but only if you haven't used the service since. Renewals aren't refunded for a change of mind.
 - **Cancelling.** You cancel from Profile, then Settings, then Subscription plan. Paid access lasts until the end of the period you paid for.
 
-The plans have changed more than once this year, so check the About page before you pay. If you're comparing costs, look at the monthly usage as well as the price. Usage is what decides how many videos you can actually clip.
+The plans have changed more than once in 2026, so check the About page before you pay. If you're comparing costs, look at the monthly usage as well as the price. Usage is what decides how many videos you can actually clip.
 
-For comparison, as of December 2026 OpusClip listed a free plan, Starter at $15 per month and Pro at $29 per month. See [Opus Clip alternatives](/alternatives/opus-clip-alternatives) for the full plan table.
+For comparison, as of January 2027 OpusClip listed a free plan, Starter at $15 per month and Pro at $29 per month. See [Opus Clip alternatives](/alternatives/opus-clip-alternatives) for the full plan table.
 
 ## What Nexus Clips does
 
@@ -68,7 +68,7 @@ The searches that bring people to this page are mostly "Nexus Clips free alterna
 
 There's no fully free way to get finished clips at volume, but these options cost little or nothing to try:
 
-- **OpusClip's free plan.** As of December 2026, it needs no card. Free clips carry a watermark, can't be edited, are kept for 3 days and are limited to 1080p.
+- **OpusClip's free plan.** As of January 2027, it needs no card. Free clips carry a watermark, can't be edited, are kept for 3 days and are limited to 1080p.
 - **Free tries from other AI apps.** Many AI clipping apps let you try them free, with limits, but not all have a free plan. Submagic, for example, offers a free try but no free plan (see [Submagic alternatives](/alternatives/submagic-alternatives)). Check each app's current plan page, because free limits change often.
 - **CapCut.** A free editor. You can cut the moments yourself or let its long video to shorts tool suggest them. Its auto captions may need the paid Pro plan, depending on the app you use.
 
@@ -96,7 +96,7 @@ Many creators use both. An AI app surfaces candidate moments, and a clipper choo
 
 | | Nexus Clips | Other AI apps (e.g. OpusClip) | Human clipper |
 | --- | --- | --- | --- |
-| Cost | Free account; Clips $18.99 a month, Creator $34.99 a month (Dec 2026) | Free plans; OpusClip paid plans from $15 a month (Dec 2026) | About $15 to $75+ per clip, or a monthly retainer |
+| Cost | Free account; Clips $18.99 a month, Creator $34.99 a month (Jan 2027) | Free plans; OpusClip paid plans from $15 a month (Jan 2027) | About $15 to $75+ per clip, or a monthly retainer |
 | Free download? | No, previews only | Often, with a watermark | Agreed per job |
 | Speed | Minutes per video | Minutes per video | Same day to a few days per batch |
 | Who picks the moments | The AI | The AI | A person who knows your audience |
@@ -126,7 +126,7 @@ Ready to hire? Our guide on [how to hire a clipper](/guides/how-to-hire-a-clippe
 
 ### How much does Nexus Clips cost?
 
-As of December 2026, the Clips plan costs $18.99 a month or $89.99 a year, and the Creator plan costs $34.99 a month. The free account needs no card and lets you preview clips.
+As of January 2027, the Clips plan costs $18.99 a month or $89.99 a year, and the Creator plan costs $34.99 a month. The free account needs no card and lets you preview clips.
 
 ### Is Nexus Clips free?
 
@@ -142,7 +142,7 @@ No. As of November 2026, each Nexus Clips plan includes a monthly amount of AI u
 
 ### Is there a free Nexus Clips alternative?
 
-Yes. As of December 2026, Vizard has a free plan with 60 credits a month and no watermark, OpusClip has one with a watermark and short file storage, and CapCut is a free editor. Many other AI apps offer a limited free try. Free options cost time instead of money, so they suit testing more than steady posting.
+Yes. As of January 2027, Vizard has a free plan with 60 credits a month and no watermark, OpusClip has one with a watermark and short file storage, and CapCut is a free editor. Many other AI apps offer a limited free try. Free options cost time instead of money, so they suit testing more than steady posting.
 
 ### What is the best Nexus Clips alternative?
 

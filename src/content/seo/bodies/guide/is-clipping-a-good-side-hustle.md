@@ -96,7 +96,7 @@ The full walkthrough is in [how to become a clipper](/guides/how-to-become-a-cli
 
 ## FAQ
 
-### Is clipping worth it in 2026?
+### Is clipping worth it in 2027?
 
 It can be, if you treat it as real part-time work. Fixed-pay clients typically pay $15 to $35 per simple clip, which can work out to a fair hourly rate once you're fast. It's not worth it if you expect passive or fast money.
 

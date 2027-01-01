@@ -168,7 +168,7 @@ const ClippingJobsPage = ({ latestJobs }: Props) => (
       relatedLinks={[
         { href: '/guides/how-to-become-a-clipper', label: 'How to become a clipper' },
         { href: '/guides/how-much-do-clippers-make', label: 'How much do clippers make?' },
-        { href: '/guides/clipper-pay-rates', label: 'Clipper pay rates in 2026' },
+        { href: '/guides/clipper-pay-rates', label: 'Clipper pay rates in 2027' },
         { href: '/guides/tiktok-clipping', label: 'TikTok clipping: how it works and pays' },
         { href: '/guides/instagram-clipping', label: 'Instagram clipping: how it works and pays' },
         { href: '/tools/clipping-earnings-calculator', label: 'Clipping earnings calculator' },

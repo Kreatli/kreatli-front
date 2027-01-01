@@ -1,8 +1,8 @@
-# Best Clipping Agencies for Brands in 2026
+# Best Clipping Agencies for Brands in 2027
 
 The best clipping agency depends on how much of the work you want to hand off. ClippingAgency.ai and OCRO Media run campaigns for you, ClipFlip offers both a managed and a self-serve option, and Content Rewards, Clipster, Cut Jam, Reach Clipping and Vyro let you launch a campaign yourself, for a 10% to 20% fee where the fee is listed. If you want clips on your own channels instead of on other people's accounts, hire a clipper directly on Kreatli Marketplace.
 
-Every fee and minimum below comes from the vendor's own site, checked on 7 December 2026. Where a vendor doesn't publish a number, the table says "Not listed".
+Every fee and minimum below comes from the vendor's own site, checked on 1 January 2027. Where a vendor doesn't publish a number, the table says "Not listed".
 
 ## Comparison table
 
@@ -14,7 +14,7 @@ Every fee and minimum below comes from the vendor's own site, checked on 7 Decem
 | ClipFlip | Managed or self-serve | 40% fee managed, 10% self-serve | $5,000 managed, $1,000 self-serve | Brands that want either option | Platform APIs plus its own bot filter |
 | Clipster | Self-serve, optional manager | 20% fee | Not listed | Clipping, music and UGC campaigns | Account connection, flagged posts reviewed |
 | Content Rewards | Self-serve | 10% fee (8% on its Verified tier) | $1,000 | Brands that want to approve each clip | Bot score on each submission, brand approval |
-| Cut Jam | Self-serve | 10% added on top of the budget | Not listed | Small first campaigns | Duplicate links, account mismatches and view spikes held for review |
+| Cut Jam | Self-serve | 10% added on top of the budget | $5,000 | Brands with a bigger first budget | Duplicate links, account mismatches and view spikes held for review |
 | Reach Clipping | Self-serve, help with the brief | Brand fee not listed | Not listed | Brands that want help writing the brief | Views read from the platforms, bot traffic flagged |
 | Vyro | Self-serve | Not listed | $1,000 | Footage-to-clips and UGC | Account connection, fraud checks |
 | Kreatli Marketplace | Hire a clipper directly | The rate you agree with the clipper | None | Clips on your own channels | You see your own analytics |
@@ -64,7 +64,7 @@ Content Rewards is the campaign marketplace that pays clippers through Whop, tho
 
 ### Cut Jam
 
-Cut Jam adds a 10% fee on top of your budget, so a $1,000 campaign costs $1,100. You set the rate per 1,000 verified views. Cut Jam also lets you hire vetted editors, which is a separate product from its campaigns.
+Cut Jam adds a 10% fee on top of your budget, so a $5,000 campaign costs $5,500. That $5,000 is also the minimum budget. You set the rate, from $0.10 to $20 per 1,000 verified views. Cut Jam also lets you hire vetted editors, which is a separate product from its campaigns.
 
 ### Reach Clipping
 
@@ -109,7 +109,7 @@ We started from the top clipping agencies and platforms that show up in search f
 
 - It runs clipping campaigns for brands or creators, not only for its own channels.
 - Its site states how it prices, or says plainly that pricing is by quote.
-- Its site was live and readable when we checked on 7 December 2026.
+- Its site was live and readable when we checked on 1 January 2027.
 
 We left out agencies whose sites we couldn't read on that date. If you run one and want it reviewed, [contact us](/contact).
 
@@ -123,7 +123,7 @@ We left out agencies whose sites we couldn't read on that date. If you run one a
 
 ### What is the best clipping agency for a small budget?
 
-A self-serve platform. Content Rewards, ClipFlip and Vyro start at $1,000. Cut Jam doesn't list a minimum. Managed agencies usually start higher. ClipFlip's managed option starts at $5,000, and ClippingAgency.ai says its campaigns run from $5,000.
+A self-serve platform. Content Rewards, ClipFlip and Vyro start at $1,000. Cut Jam starts at $5,000. Managed agencies usually start higher. ClipFlip's managed option starts at $5,000, and ClippingAgency.ai says its campaigns run from $5,000.
 
 ### Should I use a managed agency or a self-serve platform?
 

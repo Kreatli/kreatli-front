@@ -1,4 +1,4 @@
-# How to Become a Clipper: The 2026 Step-by-Step Guide
+# How to Become a Clipper: The 2027 Step-by-Step Guide
 
 To become a clipper (or start clipping), you learn to turn long videos and streams into short vertical clips, build a small portfolio of samples, then find paid work either as a **fixed-pay freelance clip editor** or through **CPM campaigns** that pay per 1,000 views. Becoming a clipper and starting to clip are the same path. You do not need a degree, a following or expensive gear. You need a reliable editing workflow, a sense for what makes a moment worth posting, and a few samples that prove it.
 

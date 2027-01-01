@@ -1,8 +1,8 @@
 # How to Clip a YouTube Video Now the Clip Button Is Gone
 
-**To clip a YouTube video in 2026, select Share under the video, turn on the start time, and copy the link.** The link opens the video at the moment you chose. YouTube replaced its old Clip button with this in April 2026. If you want a video file or a Short instead of a link, you need another method, and it depends on whether the video is yours.
+**To clip a YouTube video in 2027, select Share under the video, turn on the start time, and copy the link.** The link opens the video at the moment you chose. YouTube replaced its old Clip button with this in April 2026. If you want a video file or a Short instead of a link, you need another method, and it depends on whether the video is yours.
 
-We checked each method on YouTube's own pages, and looked for the Clip button on YouTube itself, in December 2026.
+We checked each method on YouTube's own pages in December 2026, and looked for the Clip button on YouTube itself again in January 2027.
 
 ## Which way to clip do you need?
 

@@ -1,6 +1,6 @@
 # Vyro Clipping: How It Works and What It Pays
 
-**Vyro clipping** means cutting short clips for brand and creator campaigns on Vyro, the clipping platform MrBeast unveiled in October 2025, and posting them on your own TikTok, Instagram Reels, YouTube Shorts or X account. You get paid per 1,000 verified views, at a rate each campaign sets, until its budget runs out. On December 24, 2026, Vyro's campaign board showed rates from **$0.75 to $2.10 per 1,000 views**, and most campaigns need 5,000 views on a post before it earns.
+**Vyro clipping** means cutting short clips for brand and creator campaigns on Vyro, the clipping platform MrBeast unveiled in October 2025, and posting them on your own TikTok, Instagram Reels, YouTube Shorts or X account. You get paid per 1,000 verified views, at a rate each campaign sets, until its budget runs out. On January 1, 2027, Vyro's campaign board showed rates from **$0.70 to $2 per 1,000 views**, and most campaigns need 5,000 views on a post before it earns.
 
 This guide covers how Vyro works, what it pays, its payout rules, and how it compares with fixed-pay clipping.
 
@@ -24,13 +24,14 @@ Two details on the brand side matter to clippers. Brands aren't charged for flag
 
 ## How much does Vyro pay?
 
-Vyro pays per 1,000 verified views, and each campaign sets its own rate. You can see the rates on Vyro's [campaign board](https://vyro.com/campaigns) without signing in. These are some we saw on December 24, 2026:
+Vyro pays per 1,000 verified views, and each campaign sets its own rate. You can see the rates on Vyro's [campaign board](https://vyro.com/campaigns) without signing in. These are some we saw on January 1, 2027:
 
 | Campaign | Rate per 1 million views | Per 1,000 views |
 | --- | --- | --- |
 | Beast Games Season 3 episodes | $750 | $0.75 |
-| MrBeast main channel video | $1,000 | $1.00 |
-| A podcast promotion | $2,100 | $2.10 |
+| A creator's viral clips | $700 | $0.70 |
+| An AI company promotion | $1,050 | $1.05 |
+| A podcast promotion | $2,000 | $2.00 |
 
 Treat these as a snapshot, not a promise. Several were already locked for new posts, so new campaigns fill up fast. One clip can earn up to **$1,000**, whatever its views.
 
@@ -70,7 +71,7 @@ Never pay anyone who promises access to Vyro campaigns or guaranteed views. For 
 | --- | --- | --- |
 | Who posts the clip | You, on your own accounts | The creator, on their channels |
 | How you're paid | Per 1,000 verified views | An agreed price per clip, batch or month |
-| Typical pay | $0.75 to $2.10 per 1,000 views on its board (December 24, 2026) | $15 to $35 per simple clip, $50 to $75+ for complex edits |
+| Typical pay | $0.70 to $2 per 1,000 views on its board (January 1, 2027) | $15 to $35 per simple clip, $50 to $75+ for complex edits |
 | Do your accounts matter? | Yes, reach drives earnings | No, your samples matter |
 | How steady | Low | High |
 
@@ -96,7 +97,7 @@ Vyro clipping is cutting short clips for campaigns on Vyro and posting them on y
 
 ### How much does Vyro pay per 1,000 views?
 
-Each campaign sets its own rate. On December 24, 2026, Vyro's campaign board showed $0.75 to $2.10 per 1,000 views, and a clip can earn up to $1,000. Check the rate and the remaining budget on each campaign before you post.
+Each campaign sets its own rate. On January 1, 2027, Vyro's campaign board showed $0.70 to $2 per 1,000 views, and a clip can earn up to $1,000. Check the rate and the remaining budget on each campaign before you post.
 
 ### Is Vyro clipping legit?
 

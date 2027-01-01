@@ -63,7 +63,7 @@ What reaches your bank account depends on the fee, the payout cycle and Whop's p
 
 - **Fee:** Content Rewards takes **10% of what you earn**, deducted when a payout settles. Per-post and retainer campaigns with a budget of $5,000 or more are free, and some older campaigns carried over from Whop still show 7%.
 - **Payout cycle:** CPM campaigns pay out about **every 10 days**: seven days of earning, then a three-day hold. A pool campaign pays when the brand ends it, after the same hold. Earnings marked "Queued" or "Arriving" can't be withdrawn yet.
-- **Minimum withdrawal:** **$1**, with no fee from Content Rewards to move money to your Whop balance.
+- **Minimum withdrawal:** **$10** as of January 2027, per its FAQ and campaign page (an older help article says $1), with no fee from Content Rewards to move money to your Whop balance.
 - **Getting the money out:** from your Whop balance, a standard payout takes up to five business days. Instant payouts arrive in minutes but carry a Whop fee. Methods differ by country.
 - **Identity check:** Whop runs the identity check (KYC) under its own terms. Expect to add your details and upload ID before your first withdrawal, so do it early.
 
@@ -136,7 +136,7 @@ Each campaign sets its own rate. Across clipping platforms, rates commonly sit a
 
 ### How long does Whop clipping take to pay out?
 
-On CPM campaigns, about every 10 days: seven days of earning plus a three-day hold. You can withdraw from $1, and a standard payout from your Whop balance takes up to five business days.
+On CPM campaigns, about every 10 days: seven days of earning plus a three-day hold. You need $10 in your balance to withdraw, and a standard payout from your Whop balance takes up to five business days.
 
 ### Do you need followers to make money clipping on Whop?
 

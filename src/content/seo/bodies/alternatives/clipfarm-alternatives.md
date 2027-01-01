@@ -45,7 +45,7 @@ ClipFarm is one community among many. Other brands and creators run Content Rewa
 
 ### Vyro
 
-Unveiled by MrBeast in October 2025. Per Vyro's public site (checked December 2026), campaigns pay per 1,000 verified views and you post to Instagram, TikTok, YouTube Shorts, or X from connected accounts. On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views, and most campaigns need 5,000 views on each post. More in [Vyro alternatives](/alternatives/vyro-alternatives).
+Unveiled by MrBeast in October 2025. Per Vyro's public site (checked December 2026), campaigns pay per 1,000 verified views and you post to Instagram, TikTok, YouTube Shorts, or X from connected accounts. On January 1, 2027, its campaign board showed $0.70 to $2 per 1,000 views, and most campaigns need 5,000 views on each post. More in [Vyro alternatives](/alternatives/vyro-alternatives).
 
 ### ClipAffiliates
 

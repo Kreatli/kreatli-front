@@ -160,7 +160,7 @@ export const Footer = () => {
         </div>
 
         <span className="text-sm text-foreground-500">
-          © {BRAND_NAME} 2026. All rights reserved.
+          © {BRAND_NAME} 2027. All rights reserved.
         </span>
       </div>
     </footer>

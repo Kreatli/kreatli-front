@@ -72,7 +72,7 @@ See [Kreatli vs. Whop clipping](/compare/kreatli-vs-whop-clips) for a direct com
 
 These are the closest match if you want a clipping website like Whop's program.
 
-- **Vyro**, unveiled by MrBeast in October 2025, pays per 1,000 verified views on clips you post from your own connected accounts. On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views, and you can cash out once every 7 days. See [how Vyro clipping works](/guides/vyro-clipping).
+- **Vyro**, unveiled by MrBeast in October 2025, pays per 1,000 verified views on clips you post from your own connected accounts. On January 1, 2027, its campaign board showed $0.70 to $2 per 1,000 views, and you can cash out once every 7 days. See [how Vyro clipping works](/guides/vyro-clipping).
 - **ClipAffiliates** also lets clippers join campaigns and earn on results.
 - **ClipFarm** is Airrack's clipping community. It runs its campaigns through Content Rewards, so it's a source of campaigns more than a separate system.
 

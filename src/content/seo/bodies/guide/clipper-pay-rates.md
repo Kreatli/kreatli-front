@@ -1,6 +1,6 @@
-# Clipper Pay Rates in 2026: Per Clip, Per Hour and Per 1,000 Views
+# Clipper Pay Rates in 2027: Per Clip, Per Hour and Per 1,000 Views
 
-Typical **clipper pay rates** in 2026 are **$15 to $35 per simple clip**, **$50 to $75 or more per complex clip**, monthly retainers of roughly **$800 to $3,500 or more**, and CPM campaign rates of about **$0.50 to $3 per 1,000 views**. Where you land depends on edit complexity, source footage, turnaround, and, for CPM work, how your clips perform.
+Typical **clipper pay rates** in 2027 are **$15 to $35 per simple clip**, **$50 to $75 or more per complex clip**, monthly retainers of roughly **$800 to $3,500 or more**, and CPM campaign rates of about **$0.50 to $3 per 1,000 views**. Where you land depends on edit complexity, source footage, turnaround, and, for CPM work, how your clips perform.
 
 These are **market ranges** drawn from public rates and freelance norms, not Kreatli platform data. On Kreatli Marketplace, each creator sets the pay when they post a job. For worked income math, see [how much clippers make](/guides/how-much-do-clippers-make). For budgeting as a creator, see [how much to pay clippers](/guides/how-much-to-pay-clippers).
 
@@ -58,7 +58,7 @@ In CPM campaigns you post clips on your own accounts and earn per 1,000 views at
 
 | Source | Stated rate | What it covers |
 | --- | --- | --- |
-| Vyro campaign board (December 24, 2026) | $0.75 to $2.10 per 1,000 views | Rates on its public listings |
+| Vyro campaign board (January 1, 2027) | $0.70 to $2 per 1,000 views | Rates on its public listings |
 | [ClipFarm](/alternatives/clipfarm-alternatives) campaign listing (October 2026) | $0.05 to $3 per 1,000 views; most of the 48 shown paid $1 to $1.50 | Live and recent campaigns |
 | Whop's earlier Content Rewards terms | "$1 per 1000 views" | Example rate in the terms |
 | Clipping, per Bloomberg (reported by Complex, November 2025) | $300 to $1,500 per million views ($0.30 to $1.50 per 1,000) | What the agency paid editors |
@@ -77,7 +77,7 @@ The headline CPM rate is only part of the deal. Check these before you start:
 - **Maximum payout per clip.** Whop's example: a $3,000 cap at $3 per 1,000 views stops paying at 1 million views. See [payout caps](/glossary/payout-cap-meaning).
 - **Campaign budget.** Vyro pays until the campaign's budget runs out. A strong clip submitted late can earn little.
 - **Approval.** Most platforms review clips against the brief, and a rejected clip earns nothing.
-- **Fees.** As of December 2026, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates) takes 9% of clipper payouts and charges brands 9% on deposits. Content Rewards takes 10% of what clippers earn. On Vyro you can cash out once every 7 days. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
+- **Fees.** As of December 2026, [ClipAffiliates](/compare/kreatli-vs-clipaffiliates) takes 9% of clipper payouts and charges brands 9% on deposits. As of January 2027, Content Rewards takes 10% of what clippers earn and needs $10 in your balance before you can withdraw. On Vyro you can cash out once every 7 days. Vyro's help center gives a $10 minimum, but its Creator Terms, updated December 3, 2026, say $25.
 
 A $3 rate with a low cap can pay less than a $1 rate with a high cap. Compare the whole package.
 
@@ -113,7 +113,7 @@ For simple talking-head or podcast clips, $15 to $35 is typical. Complex gaming 
 
 ### How much do clipping campaigns pay per 1,000 views?
 
-As of December 2026, most advertised rates sit around $0.50 to $3 per 1,000 views, with many campaigns near $1. Your real earnings depend on minimum thresholds, payout caps, approval, fees, and whether the budget lasts.
+As of January 2027, most advertised rates sit around $0.50 to $3 per 1,000 views, with many campaigns near $1. Your real earnings depend on minimum thresholds, payout caps, approval, fees, and whether the budget lasts.
 
 ### What is a typical monthly retainer for a clipper?
 

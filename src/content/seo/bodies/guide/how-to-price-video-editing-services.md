@@ -1,6 +1,6 @@
-# How Much to Charge for Video Editing in 2026
+# How Much to Charge for Video Editing in 2027
 
-How much should you charge for video editing? **For short-form clip editing in 2026, charge about $15 to $35 per simple clip, $30 to $50 for mid-level clips and $50 to $75 or more for complex edits.** Regular clients usually move to a weekly or monthly retainer. Price the finished clips and the turnaround, not the hours you spend. Fast, skilled editors earn less when they bill by the hour.
+How much should you charge for video editing? **For short-form clip editing in 2027, charge about $15 to $35 per simple clip, $30 to $50 for mid-level clips and $50 to $75 or more for complex edits.** Regular clients usually move to a weekly or monthly retainer. Price the finished clips and the turnaround, not the hours you spend. Fast, skilled editors earn less when they bill by the hour.
 
 This guide shows how to turn those ranges into a quote: which pricing model to use, what to add for rush work and extra costs, how to set up a retainer, and when to raise your rates. For the full rate tables and campaign rates, see [clipper pay rates](/guides/clipper-pay-rates).
 

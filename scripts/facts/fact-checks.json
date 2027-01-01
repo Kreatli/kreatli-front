@@ -102,6 +102,30 @@
       "source": "https://marketplace.kreatli.com/signup/professional",
       "since": "2026-12-24",
       "allow": []
+    },
+    {
+      "id": "content-rewards-minimum",
+      "pattern": "withdraw from \\*{0,2}\\$1(?![0-9,.]*[0-9])",
+      "reason": "Content Rewards needs $10 in the balance to withdraw, per its FAQ and campaign page. Its September 2026 help article still says $1.",
+      "source": "https://contentrewards.com/faqs",
+      "since": "2027-01-01",
+      "allow": []
+    },
+    {
+      "id": "klap-free-video",
+      "pattern": "klap[^.\\n]{0,60}(?:one video|free (?:plan|try|trial))",
+      "reason": "Klap has no free try. Making clips needs a paid plan.",
+      "source": "https://klap.app/pricing",
+      "since": "2027-01-01",
+      "allow": []
+    },
+    {
+      "id": "cutjam-no-minimum",
+      "pattern": "cut jam[^.|\\n]{0,40}(?:doesn't|does not) (?:list|publish)",
+      "reason": "Cut Jam lists a $5,000 minimum campaign budget.",
+      "source": "https://www.cutjam.io/clipping/pricing",
+      "since": "2027-01-01",
+      "allow": []
     }
   ],
   "pages": {
@@ -122,46 +146,33 @@
       ]
     },
     "alternatives/nexus-clips-alternatives": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, tiktok, nexus clips, opus clip, submagic, vizard, capcut, subscription compared with the sources below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year price check: Nexus Clips, OpusClip, Submagic, Vizard and CapCut plan pages read and compared with the page. Usage limits and refund steps not rechecked since December 2026.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
         "https://nexusclips.com/about",
         "https://www.opus.pro/pricing",
         "https://www.submagic.co/pricing",
         "https://vizard.ai/pricing",
-        "https://capcut.com/resource/capcut-standard-vs-pro",
-        "https://vidchops.com/pricing-details"
+        "https://capcut.com/resource/capcut-standard-vs-pro"
       ],
       "recheckBy": "2027-01-31"
     },
     "alternatives/opus-clip-alternatives": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, opus clip, submagic, vizard, klap, capcut, subscription compared with the sources below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year price check: OpusClip plans and the free plans of Vizard, Quso, StreamLadder, Klap and CapCut read on their own pages. Klap no longer has a free try.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://help.instagram.com/2720958398006062",
-        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
         "https://www.opus.pro/pricing",
-        "https://www.submagic.co/pricing",
         "https://vizard.ai/pricing",
+        "https://quso.ai/pricing",
+        "https://streamladder.com/pricing",
         "https://klap.app/pricing",
         "https://capcut.com/resource/capcut-standard-vs-pro"
       ]
     },
     "alternatives/submagic-alternatives": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, opus clip, submagic, capcut compared with the sources below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year price check: Submagic's plans, limits and free try read on its pricing page, and CapCut's caption rule on its comparison page.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://www.opus.pro/pricing",
         "https://www.submagic.co/pricing",
         "https://capcut.com/resource/capcut-standard-vs-pro"
       ]
@@ -513,49 +524,50 @@
       ]
     },
     "guide/best-ai-clipping-tools": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, twitch, kick, opus clip, submagic, vizard, klap, streamladder compared with the sources below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year price check: every tool's own pricing page read and compared with the table. Klap no longer has a free try.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://help.instagram.com/2720958398006062",
-        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
-        "https://help.twitch.tv/s/article/how-to-use-clips",
-        "https://help.twitch.tv/s/article/video-on-demand",
-        "https://help.kick.com/en/articles/7120566-how-to-create-clips-on-kick",
-        "https://help.kick.com/en/articles/11091744-multistreaming-and-the-kick-partner-program",
-        "https://www.opus.pro/pricing"
+        "https://www.opus.pro/pricing",
+        "https://vizard.ai/pricing",
+        "https://klap.app/pricing",
+        "https://riverside.com/pricing",
+        "https://quso.ai/pricing",
+        "https://streamladder.com/pricing",
+        "https://eklipse.gg/pricing",
+        "https://www.submagic.co/pricing",
+        "https://www.captions.ai/pricing"
       ]
     },
     "guide/best-clipping-agencies": {
-      "checkedAt": "2026-12-24",
-      "how": "Page read in full; its claims about Content Rewards, ClipFlip, Cut Jam and Vyro (fees, minimums, view checks) compared with the vendors' own pages below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year check: fees, minimum budgets and view checks of all nine vendors read on their own sites. Cut Jam now has a $5,000 minimum.",
       "sources": [
         "https://contentrewards.com/faqs",
         "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://clippingagency.ai/pricing",
+        "https://ocromedia.com",
+        "https://clippingagency.co",
         "https://clipflip.io",
+        "https://www.clipster.com/faq",
         "https://www.cutjam.io/clipping/pricing",
-        "https://www.cutjam.io/for-editors",
-        "https://vyro.com",
-        "https://vyro.com/help/earnings-and-payments/payouts",
-        "https://vyro.com/creator-terms"
+        "https://reachclipping.com",
+        "https://vyro.com"
       ]
     },
     "guide/best-clipping-platforms": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, content rewards, vyro, clipfarm, clipaffiliates, clipflip, fiverr, upwork compared with the sources below. Clipster's paid-out total, fee, methods and payout timing read on its FAQ, About and help pages.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year check of rates, fees and payout rules on each platform's own pages. Fiverr, Upwork and ClipAffiliates blocked reading, so their December 2026 figures keep that date.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://help.instagram.com/2720958398006062",
-        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
         "https://contentrewards.com/faqs",
         "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://contentrewards.com/c/discover",
         "https://vyro.com/campaigns",
         "https://vyro.com/help/earnings-and-payments/payouts",
         "https://vyro.com/creator-terms",
+        "https://clipflip.io/campaigns",
+        "https://reachclipping.com",
+        "https://www.cutjam.io/clipping/pricing",
+        "https://www.cutjam.io/for-editors",
         "https://www.clipster.com/faq",
         "https://www.clipster.com/about",
         "https://www.clipster.com/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees",
@@ -579,19 +591,16 @@
       ]
     },
     "guide/clipper-pay-rates": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, content rewards, vyro, clipfarm, clipaffiliates compared with the sources below. Fiverr, Upwork and ClipAffiliates block automated reading, so those were read through search results.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year check: Vyro's board and payout rules, and Content Rewards' rates, fee and withdrawal minimum read on their own pages. ClipAffiliates blocked reading, so its December 2026 figures keep that date.",
       "sources": [
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
         "https://contentrewards.com/faqs",
         "https://help.contentrewards.com/en/articles/16830146-what-content-rewards-costs",
+        "https://contentrewards.com/c/discover",
+        "https://contentrewards.com/clip-farm",
         "https://vyro.com/campaigns",
         "https://vyro.com/help/earnings-and-payments/payouts",
-        "https://vyro.com/creator-terms",
-        "https://contentrewards.com/clipfarm",
-        "https://www.clipaffiliates.com/pricing"
+        "https://vyro.com/creator-terms"
       ]
     },
     "guide/cost-to-hire-a-video-editor": {
@@ -713,15 +722,11 @@
       ]
     },
     "guide/how-to-clip-a-youtube-video": {
-      "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok compared with the sources below.",
+      "checkedAt": "2027-01-01",
+      "how": "New-year check: YouTube's announcement still says timestamps replaced Clips, and a live watch page offers Share and Save but no Clip option.",
       "sources": [
         "https://support.google.com/youtube/thread/425735532",
-        "https://support.google.com/youtube/answer/1311392",
-        "https://support.google.com/youtube/answer/12843009",
-        "https://support.google.com/youtube/answer/15424877",
-        "https://help.instagram.com/2720958398006062",
-        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/"
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
       ]
     },
     "guide/how-to-find-a-tiktok-clipper": {

@@ -14,7 +14,7 @@ Vyro is the clipping platform MrBeast unveiled in October 2025. Brands and creat
 - Every post passes **compliance and fraud checks** before its views count, and off-brief posts are removed
 - Clips earn until the campaign's **budget is spent**
 
-On December 24, 2026, its campaign board showed $0.75 to $2.10 per 1,000 views. Vyro's help center says most campaigns need 5,000 views on each post, and money is usually ready 7 to 10 days after a campaign ends. You can cash out once every 7 days, through Whop. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
+On January 1, 2027, its campaign board showed $0.70 to $2 per 1,000 views. Vyro's help center says most campaigns need 5,000 views on each post, and money is usually ready 7 to 10 days after a campaign ends. You can cash out once every 7 days, through Whop. Our [Vyro clipping](/guides/vyro-clipping) guide covers the details and sources.
 
 A clip that takes off can pay well. The flip side is that income tracks views, not effort, and campaign budgets are finite. The site's [Kreatli vs. Vyro comparison](/compare/kreatli-vs-vyro) covers the head-to-head.
 
