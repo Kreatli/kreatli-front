@@ -131,6 +131,12 @@ For pricing context, read [how much to pay clippers](/guides/how-much-to-pay-cli
 
 That post gives clippers enough information to self-select and quote honestly.
 
+### Example AI video job post
+
+> I need an AI video editor for short product ads. I will send the script, product photos and two ads I like. Please make three vertical videos, 15 to 20 seconds each, with AI scenes, captions and music I am allowed to use in ads. Use Runway or Kling, or tell me what you prefer. The product must look the same in every shot. Budget is $180 for all three, tool credits included, with one round of changes. Please hand over the prompts and project files. To apply, send one AI video you made and tell me which parts you did by hand.
+
+This one says who pays for credits and what must stay the same. Those are the two things AI jobs most often leave out. For samples and a paid test, see [how to hire an AI video editor](/hire/hire-an-ai-video-editor).
+
 ## Copy-paste clipper job post template
 
 Prefer a file? [Download the clipper job post template](/templates/clipper-job-post-template.txt).

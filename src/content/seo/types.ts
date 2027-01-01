@@ -8,6 +8,14 @@ export type SearchIntent = 'commercial' | 'informational' | 'transactional';
 
 export type SeoPageStatus = 'draft' | 'ready' | 'published';
 
+export interface SeoCtaCopy {
+  title: string;
+  description: string;
+  button: string;
+  /** The line for people looking for this work (hire pages only). */
+  joinNote?: string;
+}
+
 export interface SeoPage {
   id: number;
   type: SeoPageType;
@@ -25,6 +33,8 @@ export interface SeoPage {
   notes?: string;
   relatedSlugs?: string[];
   ctaHref?: string;
+  /** Replaces the standard "post a clipping job" wording in the page's closing box, for pages about other work. */
+  ctaCopy?: SeoCtaCopy;
   /** ISO date (YYYY-MM-DD) the page was first published. */
   publishedAt?: string;
   /** ISO date (YYYY-MM-DD) of the last meaningful content update. */

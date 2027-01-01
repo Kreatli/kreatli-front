@@ -26,7 +26,11 @@ export const SeoContentPage = ({ page, relatedPages }: Props) => (
       updatedAt={page.updatedAt ?? page.publishedAt}
     >
       <ContentBody html={page.body} />
-      {page.type === 'hire' ? <HirePageCta page={page} /> : <ContentCta type={page.type} funnelSide={page.funnelSide} />}
+      {page.type === 'hire' ? (
+        <HirePageCta page={page} />
+      ) : (
+        <ContentCta type={page.type} funnelSide={page.funnelSide} copy={page.ctaCopy} />
+      )}
       <RelatedPages pages={relatedPages} />
     </ContentPageLayout>
   </>

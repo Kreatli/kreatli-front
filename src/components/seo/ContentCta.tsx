@@ -7,9 +7,10 @@ import { SeoPage, SeoPageType } from '../../content/seo/types';
 interface Props {
   type: SeoPageType;
   funnelSide: SeoPage['funnelSide'];
+  copy?: SeoPage['ctaCopy'];
 }
 
-export const ContentCta = ({ type, funnelSide }: Props) => {
+export const ContentCta = ({ type, funnelSide, copy }: Props) => {
   if (type === 'hire') {
     return null;
   }
@@ -24,10 +25,10 @@ export const ContentCta = ({ type, funnelSide }: Props) => {
 
   return (
     <div className="mt-12 p-6 bg-secondary-50 dark:bg-secondary-900/20 rounded-lg">
-      <p className="text-lg font-semibold mb-2">{title}</p>
-      <p className="mb-4">{description}</p>
+      <p className="text-lg font-semibold mb-2">{copy?.title ?? title}</p>
+      <p className="mb-4">{copy?.description ?? description}</p>
       <Link as={NextLink} href={href} color="secondary" underline="hover">
-        {label}
+        {copy ? `${copy.button} →` : label}
       </Link>
     </div>
   );

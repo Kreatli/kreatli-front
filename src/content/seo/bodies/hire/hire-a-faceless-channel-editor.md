@@ -33,7 +33,7 @@ Strong signs include:
 - **Clean text design** - captions and callouts are readable on mobile.
 - **Niche fit** - finance, true crime, gaming, and education all need different tone.
 
-If your channel uses AI voice, AI images, or AI video tools, ask how the editor keeps the result from feeling generic. AI can speed production, but human curation still matters. Our [AI YouTube channel guide](/guides/ai-youtube-channel) shows which steps to hand over.
+If your channel uses AI voice, AI images, or AI video tools, ask how the editor keeps the result from feeling generic. AI can speed production, but human curation still matters. Our [AI YouTube channel guide](/guides/ai-youtube-channel) shows which steps to hand over. If most of the picture is made with AI, [hire an AI video editor](/hire/hire-an-ai-video-editor) instead.
 
 ## Pricing and scope
 

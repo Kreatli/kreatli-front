@@ -1767,7 +1767,7 @@ export const SEO_PAGES: SeoPage[] = [
     status: 'published',
     relatedSlugs: ['how-to-brief-a-clipper', 'how-much-to-pay-clippers', 'hire-a-youtube-clipper'],
     publishedAt: '2026-07-09',
-    updatedAt: '2026-12-24',
+    updatedAt: '2027-01-01',
     targets: {
       primary: { query: 'clipper job post', variants: ['clipper job posting'], volume: null },
       secondary: [
@@ -4411,6 +4411,11 @@ export const SEO_PAGES: SeoPage[] = [
           label: 'Is a freelancer or an agency cheaper?',
           headingPhrases: ['freelancer vs. agency', 'freelancer or an agency'],
         },
+        {
+          id: 'ai-editor',
+          label: 'How much does it cost to hire an AI video editor?',
+          headingPhrases: ['cost to hire an ai video editor', 'ai video editor cost'],
+        },
       ],
       ownedElsewhere: [
         {
@@ -5292,6 +5297,148 @@ export const SEO_PAGES: SeoPage[] = [
       ],
       ownedElsewhere: [
         { query: 'video editor job description', owner: '/guides/video-editor-job-description' },
+      ],
+      exceptions: [],
+    },
+  },
+  {
+    id: 119,
+    type: 'hire',
+    funnelSide: 'creator',
+    slug: 'hire-an-ai-video-editor',
+    title: 'Hire an AI Video Editor or Creator',
+    metaDescription:
+      'Hire an AI video editor or freelance AI video creator: what each costs, how to check an AI sample, who owns the video, label rules and a job post template.',
+    primaryKeyword: 'hire ai video editor',
+    searchIntent: 'transactional',
+    wave: 1,
+    status: 'published',
+    ctaHref: '/jobs/create',
+    ctaCopy: {
+      title: 'Post your AI video job on Kreatli Marketplace',
+      description:
+        'Say what you need, which parts to make with AI, and your budget. People apply with their samples, and you choose who to test. Posting is free.',
+      button: 'Post an AI video job',
+      joinNote: 'Do you make AI videos? Create a free profile and apply to jobs.',
+    },
+    notes: 'SEO-137: hire ai video editor 70/mo worldwide, 0 to 133 over 2026. Judge jobs only after 100 visits. Owner asked for the draft on 1 Jan 2027',
+    relatedSlugs: ['ai-video-agency-vs-freelancer', 'hire-an-ai-ugc-creator', 'cost-to-hire-a-video-editor'],
+    publishedAt: '2027-01-01',
+    targets: {
+      primary: { query: 'hire ai video editor', variants: ['hire an ai video editor'], volume: 70 },
+      secondary: [
+        { query: 'freelance ai video creator', volume: 90 },
+        { query: 'hire ai video creator', variants: ['hire an ai video creator'], volume: 50 },
+        { query: 'ai video freelancer', volume: 70 },
+      ],
+      questions: [
+        {
+          id: 'cost',
+          label: 'How much does it cost to hire an AI video editor?',
+          headingPhrases: ['cost to hire an ai video editor'],
+        },
+        { id: 'sample', label: 'How do I check an AI video sample?', headingPhrases: ['check an ai video sample'] },
+        { id: 'owner', label: 'Who owns an AI video?', headingPhrases: ['who owns an ai video'] },
+        { id: 'label', label: 'Do AI videos need a label?', headingPhrases: ['ai videos need a label'] },
+        {
+          id: 'job-post',
+          label: 'How do I write a job post for an AI video editor?',
+          headingPhrases: ['ai video job post template'],
+        },
+      ],
+      ownedElsewhere: [
+        { query: 'ai video production agency', owner: '/compare/ai-video-agency-vs-freelancer' },
+        { query: 'ai ugc creator', owner: '/hire/hire-an-ai-ugc-creator' },
+      ],
+      exceptions: [],
+    },
+  },
+  {
+    id: 120,
+    type: 'compare',
+    funnelSide: 'creator',
+    slug: 'ai-video-agency-vs-freelancer',
+    title: 'AI Video Production Agency vs Freelancer: What Each Costs',
+    seoTitle: 'AI Video Production Agency vs Freelancer: Costs',
+    metaDescription:
+      'AI video production agency vs freelancer: published agency prices, freelance rates, a worked example for five ads a month, and questions to ask before you pay.',
+    primaryKeyword: 'ai video production agency',
+    searchIntent: 'commercial',
+    wave: 1,
+    status: 'published',
+    ctaHref: '/jobs/create',
+    ctaCopy: {
+      title: 'Ready to hire a freelancer for AI video?',
+      description:
+        'Say what you need, which parts to make with AI, and your budget. People apply with their samples, and you choose who to test. Posting is free.',
+      button: 'Post an AI video job',
+    },
+    notes: 'SEO-139: agency prices read on each company site 1 Jan 2027. "ai video agency" (1,600/mo) is a long shot, do not judge the page on it',
+    relatedSlugs: ['hire-an-ai-video-editor', 'hire-an-ai-ugc-creator', 'clipping-agency-vs-clipping-marketplace'],
+    publishedAt: '2027-01-01',
+    targets: {
+      primary: { query: 'ai video production agency', volume: 320 },
+      secondary: [
+        { query: 'ai video agency', volume: 1600 },
+        { query: 'ai video production companies', variants: ['ai video production company'], volume: 50 },
+        { query: 'ai video production services', volume: 140 },
+        { query: 'ai video ads agency', volume: 110 },
+        { query: 'ai video cost', volume: 50 },
+      ],
+      questions: [
+        { id: 'cost', label: 'How much does an AI video agency cost?', headingPhrases: ['ai video agency cost'] },
+        {
+          id: 'cheaper',
+          label: 'Is a freelancer cheaper than an AI video agency?',
+          headingPhrases: ['cheaper than an ai video agency'],
+        },
+        { id: 'do', label: 'What does an AI video agency do?', headingPhrases: ['does an ai video agency do'] },
+      ],
+      ownedElsewhere: [
+        { query: 'hire ai video editor', owner: '/hire/hire-an-ai-video-editor' },
+        { query: 'ai ugc agency', owner: '/hire/hire-an-ai-ugc-creator' },
+      ],
+      exceptions: [],
+    },
+  },
+  {
+    id: 121,
+    type: 'hire',
+    funnelSide: 'creator',
+    slug: 'hire-an-ai-ugc-creator',
+    title: 'Hire an AI UGC Creator for Your Ads',
+    metaDescription:
+      'Hire an AI UGC creator for short ads: what it costs, when a real person works better, how to avoid fake reviews, label rules and a job post template.',
+    primaryKeyword: 'ai ugc creator',
+    searchIntent: 'transactional',
+    wave: 1,
+    status: 'published',
+    ctaHref: '/jobs/create',
+    ctaCopy: {
+      title: 'Post your AI ad job on Kreatli Marketplace',
+      description:
+        'Say what you need, which parts to make with AI, and your budget. People apply with their samples, and you choose who to test. Posting is free.',
+      button: 'Post an AI ad job',
+      joinNote: 'Do you make AI videos? Create a free profile and apply to jobs.',
+    },
+    notes: 'SEO-140: many people searching "ai ugc creator" want a tool, so expect a low click rate. Fake-testimonial rule checked at the FTC 1 Jan 2027',
+    relatedSlugs: ['hire-an-ai-video-editor', 'ai-video-agency-vs-freelancer', 'cost-to-hire-a-video-editor'],
+    publishedAt: '2027-01-01',
+    targets: {
+      primary: { query: 'ai ugc creator', variants: ['ai ugc creators'], volume: 720 },
+      secondary: [
+        { query: 'ai ugc agency', volume: 170 },
+        { query: 'ai ugc ads', volume: 1300 },
+      ],
+      questions: [
+        { id: 'what', label: 'What is AI UGC?', headingPhrases: ['what is ai ugc'] },
+        { id: 'cost', label: 'How much does an AI UGC creator cost?', headingPhrases: ['ai ugc creator cost'] },
+        { id: 'legal', label: 'Are AI UGC ads legal?', headingPhrases: ['ai ugc ads legal'] },
+        { id: 'label', label: 'Do AI UGC ads need a label?', headingPhrases: ['ai ugc ads need a label'] },
+      ],
+      ownedElsewhere: [
+        { query: 'hire ai video editor', owner: '/hire/hire-an-ai-video-editor' },
+        { query: 'ai video production agency', owner: '/compare/ai-video-agency-vs-freelancer' },
       ],
       exceptions: [],
     },

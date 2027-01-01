@@ -42,6 +42,23 @@ Typical prices from our [clipper pay rates](/guides/clipper-pay-rates):
 
 Most of the time goes into finding the moments, not the editing. That's why sending timestamps can bring the price down.
 
+## How much does an AI video editor cost?
+
+An AI video editor typically costs the same per clip as any short-form editor: about $15 to $75 or more. What changes the price is how much they make from scratch.
+
+| What you hand over | What they do | Typical price |
+| --- | --- | --- |
+| AI scenes you already picked | Cut them into one short clip | $15 to $35 |
+| AI drafts that need work | Add captions and a new opening, and clean up mistakes | $30 to $50 |
+| An idea or a script | Write the prompts, throw out bad takes, finish the clip | $50 to $75 or more |
+| A weekly batch | An agreed number of clips | About $800 to $3,500 a month |
+
+These are the same ranges as our [clipper pay rates](/guides/clipper-pay-rates). Budgets posted by buyers can be lower. In [one count of Upwork jobs](https://v4v.ai/blog/ai-video-jobs-upwork-demand-2026/) from 10 to 24 November 2026, the middle budget was $38 for an AI product video, $50 for an AI ad in a customer style and $120 for a cinematic AI ad. Those are budgets offered, not amounts paid, and the company behind the count sells AI video tools.
+
+**Ask who pays for the AI tools.** Most charge in credits, and every thrown-out take uses some. As an example, Runway's Standard plan was $15 a month for 625 credits in January 2027.
+
+Ready to hire? See [hire an AI video editor](/hire/hire-an-ai-video-editor). If you want a team to run it all, compare [an AI video agency with a freelancer](/compare/ai-video-agency-vs-freelancer).
+
 ## What drives the price
 
 - **Raw footage length:** a four-hour stream takes longer to review than a 20-minute video.
@@ -105,6 +122,10 @@ A short-form editor typically charges $15 to $35 per simple clip, $30 to $50 for
 ### Is it cheaper to hire a freelancer or an agency?
 
 A freelancer is usually cheaper per clip or video. An agency charges more because the price includes project management and its margin. An agency can still make sense if you want someone else to handle the whole process.
+
+### How much does it cost to hire an AI video editor?
+
+Expect about $30 to $50 for a short clip when you supply the AI drafts, and $50 to $75 or more when the editor makes the scenes too. Agree who pays for the AI tool credits before the work starts.
 
 ### How much should I budget per month for short-form clips?
 

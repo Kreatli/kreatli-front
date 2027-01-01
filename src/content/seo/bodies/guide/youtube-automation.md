@@ -52,7 +52,7 @@ Pay follows the work. These ranges are the market ranges in [clipper pay rates](
 
 A long faceless video costs more than a short, because the editor is finding visuals for every line. Say in the job post whether you supply the script and the voice, or whether they generate the pictures too. [How to write a clipper job post](/guides/how-to-write-a-clipper-job-post) is the checklist.
 
-On Kreatli you set the pay yourself. You pay the editor directly. The site does not run the payment, and it does not generate the video.
+On Kreatli you set the pay yourself. You pay the editor directly. The site does not run the payment, and it does not generate the video. If the editor makes the pictures too, see [how to hire an AI video editor](/hire/hire-an-ai-video-editor).
 
 ## One month, as a worked example
 

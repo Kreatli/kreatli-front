@@ -209,6 +209,22 @@
         "https://www.clipaffiliates.com/pricing"
       ]
     },
+    "compare/ai-video-agency-vs-freelancer": {
+      "checkedAt": "2027-01-01",
+      "how": "Each company's own pricing page read; label rules, copyright release and Runway pricing read on the official pages.",
+      "sources": [
+        "https://gisteo.com/ai-video-production-services/",
+        "https://www.lemonlight.com/blog/ai-video-for-ecommerce-brands/",
+        "https://admiral.media/engagement-and-pricing/",
+        "https://www.superside.com/pricing",
+        "https://runway.com/pricing",
+        "https://www.copyright.gov/newsnet/2025/1060.html",
+        "https://support.google.com/youtube/answer/14328491",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity",
+        "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+        "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems"
+      ]
+    },
     "compare/clipping-agency-vs-clipping-marketplace": {
       "checkedAt": "2026-12-24",
       "how": "Site-wide check: page read in full, and its claims about other services compared with the sources below.",
@@ -605,14 +621,16 @@
     },
     "guide/cost-to-hire-a-video-editor": {
       "checkedAt": "2026-12-24",
-      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, subscription compared with the sources below.",
+      "how": "Site-wide check: page read in full, and its claims about youtube, instagram, tiktok, subscription compared with the sources below. AI video editor section added and checked 1 January 2027 (Runway pricing and the v4v.ai job count).",
       "sources": [
         "https://support.google.com/youtube/answer/1311392",
         "https://support.google.com/youtube/answer/12843009",
         "https://support.google.com/youtube/answer/15424877",
         "https://help.instagram.com/2720958398006062",
         "https://www.tiktok.com/community-guidelines/en/integrity-authenticity/",
-        "https://vidchops.com/pricing-details"
+        "https://vidchops.com/pricing-details",
+        "https://runway.com/pricing",
+        "https://v4v.ai/blog/ai-video-jobs-upwork-demand-2026/"
       ]
     },
     "guide/do-you-need-permission-to-clip-streams": {
@@ -1087,6 +1105,32 @@
         "https://support.google.com/youtube/answer/1311392",
         "https://support.google.com/youtube/answer/12843009",
         "https://support.google.com/youtube/answer/15424877"
+      ]
+    },
+    "hire/hire-an-ai-ugc-creator": {
+      "checkedAt": "2027-01-01",
+      "how": "FTC release and Q&A, platform label rules, EU guidelines, Admiral Media pricing and the v4v.ai job count read.",
+      "sources": [
+        "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+        "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+        "https://support.google.com/youtube/answer/14328491",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity",
+        "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+        "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+        "https://admiral.media/engagement-and-pricing/",
+        "https://v4v.ai/blog/ai-video-jobs-upwork-demand-2026/"
+      ]
+    },
+    "hire/hire-an-ai-video-editor": {
+      "checkedAt": "2027-01-01",
+      "how": "Platform label rules, EU guidelines, US Copyright Office release and Runway terms read on the official pages.",
+      "sources": [
+        "https://support.google.com/youtube/answer/14328491",
+        "https://www.tiktok.com/community-guidelines/en/integrity-authenticity",
+        "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+        "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+        "https://www.copyright.gov/newsnet/2025/1060.html",
+        "https://runway.com/terms-of-use"
       ]
     },
     "hire/hire-an-instagram-reels-clipper": {

@@ -52,7 +52,7 @@ The tool makes the draft. A person picks the take, cuts the hook, adds captions,
 | Prompt the scene, reject bad drafts, and deliver a finished short | $50 to $75 or more |
 | A weekly batch | About $800 to $3,500 a month |
 
-On Kreatli you set the pay in the job. You pay the editor directly. The site does not generate the video and it does not run the payment. Say whether you supply the script, the voice, and the drafts. [How to write a clipper job post](/guides/how-to-write-a-clipper-job-post) is the checklist. Ask for two samples of original shorts.
+On Kreatli you set the pay in the job. You pay the editor directly. The site does not generate the video and it does not run the payment. Say whether you supply the script, the voice, and the drafts. [How to write a clipper job post](/guides/how-to-write-a-clipper-job-post) is the checklist. Ask for two samples of original shorts. Our page on [hiring an AI video editor](/hire/hire-an-ai-video-editor) shows what to check in them.
 
 A [faceless channel editor](/hire/hire-a-faceless-channel-editor) is the usual hire when you supply the script and the voice. A [YouTube clipper](/hire/hire-a-youtube-clipper) is the usual hire when the job is cutting shorts from footage you already have.
 

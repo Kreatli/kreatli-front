@@ -52,7 +52,7 @@ Pay follows the work. These ranges are the same ones in [clipper pay rates](/gui
 | Prompt the scene, reject bad drafts and deliver a finished short | $50 to $75 or more |
 | An agreed batch every week | About $800 to $3,500 a month |
 
-On Kreatli you set the pay in the job post. You pay the clipper directly. The site does not run the payment. Say in the post whether they are cutting footage you supply or generating it as well. [How to write a clipper job post](/guides/how-to-write-a-clipper-job-post) is the checklist. Ask for two samples of original shorts, not edits of a show.
+On Kreatli you set the pay in the job post. You pay the clipper directly. The site does not run the payment. Say in the post whether they are cutting footage you supply or generating it as well. [How to write a clipper job post](/guides/how-to-write-a-clipper-job-post) is the checklist. Ask for two samples of original shorts, not edits of a show. Our page on [hiring an AI video editor](/hire/hire-an-ai-video-editor) shows what to check in them.
 
 ## One week of AI shorts
 
