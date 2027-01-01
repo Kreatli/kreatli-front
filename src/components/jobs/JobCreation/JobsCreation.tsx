@@ -17,7 +17,7 @@ import { getJobOfferPayload } from '../../../utils/getJobOfferPayload';
 import { clearJobDraft, getJobDraft, saveJobDraft } from '../../../utils/jobDraft';
 import { AccordionContent } from '../../various/AccordionContent';
 import { Icon } from '../../various/Icon';
-import { CLIPPING_JOB_TEMPLATE, DEFAULT_VALUES, DefaultValues } from './constants';
+import { canUseTemplate, DEFAULT_VALUES, DefaultValues, JOB_TEMPLATES } from './constants';
 import { ActionNotice, RejectedNotice } from './JobsCreationNotices';
 import { JobsCreationStep1 } from './JobsCreationStep1';
 import { JobsCreationStep2 } from './JobsCreationStep2';
@@ -68,7 +68,8 @@ export const JobsCreation = () => {
     watch,
   } = useForm<DefaultValues>({ defaultValues: draft ?? DEFAULT_VALUES, mode: 'onTouched' });
 
-  const isTextEmpty = !watch(['title', 'shortDescription', 'description']).some((value) => value.trim());
+  // Stays until they edit the text, so picking the wrong template is easy to undo.
+  const areTemplatesShown = canUseTemplate(watch());
 
   React.useEffect(() => {
     trackConversion('job_form_started', { is_approved: !!currentUser?.isVerified, has_draft: !!draft });
@@ -94,8 +95,8 @@ export const JobsCreation = () => {
     setFormKey((key) => key + 1);
   };
 
-  const handleUseTemplate = () => {
-    const values = { ...getValues(), ...CLIPPING_JOB_TEMPLATE };
+  const handleUseTemplate = (template: Partial<DefaultValues>) => {
+    const values = { ...getValues(), ...template };
 
     resetForm(values);
 
@@ -224,16 +225,14 @@ export const JobsCreation = () => {
         <ActionNotice
           title="We kept your draft"
           text="Pick up where you left off, or start with an empty form."
-          buttonLabel="Start over"
-          onClick={handleStartOver}
+          actions={[{ label: 'Start over', onClick: handleStartOver }]}
         />
       )}
-      {isTextEmpty && (
+      {areTemplatesShown && (
         <ActionNotice
-          title="Hiring a clipper?"
-          text="Start from a ready-made clipping job, change what you like and add your budget."
-          buttonLabel="Use the clipping template"
-          onClick={handleUseTemplate}
+          title="Start from a ready-made job"
+          text="Pick one to fill in the form, change what you like and add your budget."
+          actions={JOB_TEMPLATES.map(({ label, values }) => ({ label, onClick: () => handleUseTemplate(values) }))}
         />
       )}
       <Progress className="mb-10" aria-label="Progress" value={progressValue} color="secondary" />

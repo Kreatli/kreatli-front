@@ -21,20 +21,23 @@ export const RejectedNotice = () => (
 interface ActionNoticeProps {
   title: string;
   text: string;
-  buttonLabel: string;
-  onClick: () => void;
+  actions: { label: string; onClick: () => void }[];
 }
 
-export const ActionNotice = ({ title, text, buttonLabel, onClick }: ActionNoticeProps) => (
+export const ActionNotice = ({ title, text, actions }: ActionNoticeProps) => (
   <Card shadow="none" className="mb-6 bg-default-100">
     <CardBody className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
       <div>
         <p className="font-semibold mb-1">{title}</p>
         <p className="text-foreground-500">{text}</p>
       </div>
-      <Button variant="flat" color="secondary" className="shrink-0" onClick={onClick}>
-        {buttonLabel}
-      </Button>
+      <div className="flex flex-wrap gap-2 shrink-0">
+        {actions.map(({ label, onClick }) => (
+          <Button key={label} variant="flat" color="secondary" className="grow" onClick={onClick}>
+            {label}
+          </Button>
+        ))}
+      </div>
     </CardBody>
   </Card>
 );

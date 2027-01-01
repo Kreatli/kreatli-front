@@ -29,7 +29,7 @@ export const DEFAULT_VALUES = {
 
 export type DefaultValues = typeof DEFAULT_VALUES;
 
-// Reads as a complete job even if nobody edits it; the budget is left for the creator to fill in.
+// The templates read as a complete job even if nobody edits them; the budget is left for the creator to fill in.
 export const CLIPPING_JOB_TEMPLATE: Partial<DefaultValues> = {
   title: 'Clipper for my YouTube channel',
   shortDescription: 'Find the best moments in my long videos and turn them into short vertical clips.',
@@ -47,6 +47,39 @@ When you apply, please share links to two or three clips you've made.`,
   availability: 'part-time' as Availability.Type,
   location: 'remote',
 };
+
+export const AI_VIDEO_JOB_TEMPLATE: Partial<DefaultValues> = {
+  title: 'AI video editor for short videos and ads',
+  shortDescription: 'Turn my ideas, scripts and photos into short vertical videos made with AI tools.',
+  description: `I need short vertical videos made with AI tools, for social media and ads. I'll send you the idea or script, and any photos or examples you need.
+
+What you'll do:
+- Make the AI scenes, and keep people and products looking the same in every shot
+- Edit everything into a finished vertical (9:16) video with clean, easy-to-read captions
+- Only use music, voices and images I'm allowed to use in ads
+- Make one round of changes after I review each video
+- Send me the finished video, the prompts and the project files
+
+Your price per video should include any AI tool credits you use.
+
+When you apply, please share one or two AI videos you've made, and tell me which tools you used and which parts you did yourself.`,
+  skills: ['video-editing', 'short-form-video', 'video-production'],
+  paymentType: 'per-clip' as Payment.Type,
+  availability: 'part-time' as Availability.Type,
+  location: 'remote',
+};
+
+export const JOB_TEMPLATES = [
+  { label: 'Clipping job', values: CLIPPING_JOB_TEMPLATE },
+  { label: 'AI video job', values: AI_VIDEO_JOB_TEMPLATE },
+];
+
+const TEXT_FIELDS = ['title', 'shortDescription', 'description'] as const;
+
+/** Nothing of their own would be lost by filling in a template: the text is empty or still a template's. */
+export const canUseTemplate = (values: Pick<DefaultValues, (typeof TEXT_FIELDS)[number]>) =>
+  TEXT_FIELDS.every((field) => !values[field].trim()) ||
+  JOB_TEMPLATES.some((template) => TEXT_FIELDS.every((field) => values[field] === template.values[field]));
 
 export const SHORT_DESCRIPTION_PLACEHOLDER =
   "Briefly describe the job you're hiring for. This information is going to be shown on your job card.";
